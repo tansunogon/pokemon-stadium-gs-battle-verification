@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""シミュレーターの出力を cases/ の .trace と比べ、一致率を results.md に書く。
+"""シミュレーターの出力を cases/ の .trace と比べ、一致率を result/NNNN/result.md に書く。
 
 使い方: ./verify.py <シミュレーターの実行ファイル> [-o 結果のファイル]
 出力が .trace とバイト単位で同じで、終了コードが 0 なら一致とする。
+-o がなければ、result/ の次の番号のディレクトリを作って書く。
 """
 import argparse
 import datetime
@@ -15,6 +16,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 CASES = ROOT / "cases"
+RESULTS = ROOT / "result"
 TIMEOUT = 10
 
 
@@ -53,6 +55,11 @@ def commit_of(path):
     return head + ("（未コミットの変更あり）" if git("status", "--porcelain", "-uno") else "")
 
 
+def next_output():
+    used = [int(d.name) for d in RESULTS.glob("*") if d.name.isdigit()]
+    return RESULTS / f"{max(used, default=-1) + 1:04}" / "result.md"
+
+
 def rate(ok, n):
     # 切り捨て。全部一致したときだけ 100.00% になる
     return f"{ok * 10000 // n / 100:.2f}%"
@@ -61,7 +68,7 @@ def rate(ok, n):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("simulator", type=Path)
-    ap.add_argument("-o", "--output", type=Path, default=ROOT / "results.md")
+    ap.add_argument("-o", "--output", type=Path)
     args = ap.parse_args()
     sim = args.simulator.resolve()
     if not (sim.is_file() and os.access(sim, os.X_OK)):
@@ -93,7 +100,9 @@ def main():
             for d in sorted(total)]
     out += ["", "## 一致しなかったケース", ""]
     out += [f"- `{c}` — {kind}。{detail}" for c, kind, detail in failures] or ["なし"]
-    args.output.write_text("\n".join(out) + "\n", encoding="utf-8")
+    output = args.output or next_output()
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text("\n".join(out) + "\n", encoding="utf-8")
     print("\n".join(out[:9 + len(total)]))
     return 1 if failures else 0
 
