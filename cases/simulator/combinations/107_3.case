@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・カウンター・たいあたり
+rule: normal
+
+party 1p: 2
+フォレトス type=むし/はがね lv=50 sex=m hp=373 atk=96 def=134 spe=82 s_atk=148 s_def=78 item=きあいのハチマキ moves=ほえる,ふきとばし,ギガドレイン,まきびし happiness=19 hidden_power=ほのお/59
+バルキー type=かくとう lv=50 sex=m hp=340 atk=75 def=177 spe=158 s_atk=123 s_def=71 item=みずたまリボン moves=ほえる,ふきとばし,ネコにこばん,ほのおのパンチ happiness=156 hidden_power=みず/40
+
+party 2p: 2
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=360 atk=142 def=131 spe=14 s_atk=194 s_def=162 item=ピントレンズ moves=アンコール,カウンター,たいあたり,とびげり hidden_power=みず/47
+サイドン type=じめん/いわ lv=50 sex=f hp=377 atk=113 def=159 spe=13 s_atk=118 s_def=199 item=けむりだま moves=アンコール,カウンター,たいあたり,ゆめくい happiness=104 hidden_power=エスパー/49
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move1
+2p encore_turns: 3/4 => 5
+1p force_switch: 2
+
+turn 3
+choose: 1p=move3 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 182/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 56/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 243/256 => no
+1p force_switch: 1
+
+turn 8
+choose: 1p=move1 2p=move1
+1p force_switch: 2

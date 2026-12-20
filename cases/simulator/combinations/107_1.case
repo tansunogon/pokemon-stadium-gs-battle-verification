@@ -1,0 +1,52 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・カウンター・たいあたり
+rule: normal
+
+party 1p: 2
+ヘルガー type=ほのお/あく lv=50 sex=f hp=324 atk=159 def=182 spe=68 s_atk=84 s_def=85 moves=ほえる,ふきとばし,ほのおのうず hidden_power=あく/47
+パルシェン type=みず/こおり lv=50 sex=m hp=357 atk=176 def=101 spe=73 s_atk=128 s_def=107 moves=ほえる,ふきとばし,へびにらみ,ソーラービーム hidden_power=ほのお/54
+
+party 2p: 2
+シェルダー type=みず lv=50 sex=f hp=340 atk=152 def=71 spe=11 s_atk=88 s_def=194 item=じしゃく moves=アンコール,カウンター,たいあたり,れんぞくぎり happiness=210 hidden_power=むし/33
+ニドラン♂ type=どく lv=50 sex=m hp=330 atk=157 def=86 spe=13 s_atk=198 s_def=191 item=しんぴのしずく moves=アンコール,カウンター,たいあたり,ねむる hidden_power=むし/40
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 37/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 212/256 => yes
+1p force_switch: 2
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 243/256 => no
+1p force_switch: 1
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 43/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 242/256 => yes
+1p force_switch: 2
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move1
+2p encore_turns: 4/4 => 6
+1p force_switch: 1
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 100/256 => yes

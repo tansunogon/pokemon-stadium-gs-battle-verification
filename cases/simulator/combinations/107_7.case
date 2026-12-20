@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・カウンター・たいあたり
+rule: normal
+
+party 1p: 2
+タッツー type=みず lv=50 sex=m hp=332 atk=79 def=163 spe=168 s_atk=168 s_def=100 item=ひかりのこな moves=ほえる,ふきとばし,いばる,ふみつけ hidden_power=はがね/66
+サニーゴ type=みず/いわ lv=50 sex=m hp=308 atk=162 def=142 spe=64 s_atk=109 s_def=65 item=もくたん moves=ほえる,ふきとばし,みきり,ハサミギロチン happiness=10 hidden_power=じめん/66
+
+party 2p: 3
+バクフーン type=ほのお lv=50 sex=m hp=395 atk=121 def=80 spe=14 s_atk=151 s_def=110 item=きあいのハチマキ moves=アンコール,カウンター,たいあたり,みずでっぽう happiness=181 hidden_power=でんき/31
+レディバ type=ひこう/むし lv=50 sex=m hp=339 atk=175 def=116 spe=12 s_atk=89 s_def=99 item=するどいくちばし moves=アンコール,カウンター,たいあたり,いかり hidden_power=いわ/58
+ガーディ type=ほのお lv=50 sex=m hp=385 atk=183 def=169 spe=10 s_atk=196 s_def=90 item=やけたきのみ moves=アンコール,カウンター,たいあたり,ヘドロこうげき hidden_power=でんき/57
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 211/256 => no
+2p damage: 31/39 => 247
+2p accuracy: 86/256 => yes
+1p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 227/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 223/256 => no
+1p force_switch: 3
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 235/256 => yes
+1p force_switch: 2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 9/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 223/256 => no
+1p force_switch: 3
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 150/256 => yes
+1p force_switch: 2
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 8/256 => yes
+2p damage: 3/39 => 219
+2p accuracy: 139/256 => yes
+1p force_switch: 3
