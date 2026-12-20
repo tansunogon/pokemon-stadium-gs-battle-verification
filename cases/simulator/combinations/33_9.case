@@ -2,44 +2,57 @@ format: 1
 # 組み合わせ: カウンター 対 めざめるパワー
 rule: normal
 
-party 1p: 3
-ニャース type=ノーマル lv=50 sex=m hp=224 atk=65 def=122 spe=192 s_atk=152 s_def=105 item=にがいきのみ moves=カウンター,おいうち,こらえる,いたみわけ hidden_power=ゴースト/64
-コダック type=みず lv=50 sex=m hp=177 atk=126 def=164 spe=101 s_atk=184 s_def=112 item=たべのこし moves=カウンター,いやなおと,とげキャノン,うずしお happiness=137 hidden_power=むし/58
-ゴーリキー type=かくとう lv=50 sex=m hp=161 atk=158 def=65 spe=162 s_atk=121 s_def=103 item=きよめのおふだ moves=カウンター,しめつける happiness=247 hidden_power=ひこう/55
+party 1p: 2
+ニョロトノ type=みず lv=50 sex=m hp=169 atk=138 def=171 spe=90 s_atk=67 s_def=99 moves=カウンター,ねんりき,したでなめる hidden_power=あく/66
+アーボ type=どく lv=50 sex=f hp=175 atk=79 def=159 spe=170 s_atk=150 s_def=95 item=ひかりのこな moves=カウンター,みだれづき,かみくだく,みきり hidden_power=ひこう/42
 
-party 2p: 2
-ヌオー type=みず/じめん lv=50 sex=m hp=245 atk=86 def=146 spe=191 s_atk=162 s_def=136 item=ラッキーパンチ moves=めざめるパワー,なきごえ hidden_power=ゴースト/51
-ピクシー type=ノーマル lv=50 sex=f hp=234 atk=143 def=112 spe=132 s_atk=189 s_def=85 item=やけたきのみ moves=めざめるパワー,エアロブラスト,スモッグ,かなしばり hidden_power=いわ/37
+party 2p: 3
+ヤドラン type=みず/エスパー lv=50 sex=m hp=179 atk=129 def=188 spe=122 s_atk=170 s_def=150 moves=めざめるパワー,タマゴばくだん,あばれる,げきりん hidden_power=ゴースト/56
+ヒメグマ type=ノーマル lv=50 sex=m hp=145 atk=152 def=64 spe=190 s_atk=98 s_def=91 item=ピンクのリボン moves=めざめるパワー,こわいかお,あまいかおり,きゅうけつ hidden_power=かくとう/51
+マルマイン type=でんき lv=50 sex=none hp=199 atk=196 def=168 spe=122 s_atk=200 s_def=116 moves=めざめるパワー,たたきつける,ミサイルばり,メロメロ hidden_power=あく/38
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 29/256 => no
+2p crit: 33/256 => no
+2p damage: 21/39 => 237
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 12/256 => yes
+choose: 1p=move3 2p=move1
+2p crit: 132/256 => no
+2p damage: 37/39 => 253
+1p crit: 239/256 => no
+1p damage: 6/39 => 222
+1p secondary: 77/256 => no
 
 turn 3
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
+2p crit: 256/256 => no
+2p damage: 35/39 => 251
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 76/256 => no
+2p crit: 152/256 => no
+2p damage: 17/39 => 233
 
 turn 5
-choose: 1p=move4 2p=move1
-2p crit: 17/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
 
 turn 6
 choose: 1p=move1 2p=move1
-2p crit: 155/256 => no
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+replace: 2p=3
 
 turn 7
-choose: 1p=move3 2p=move1
-1p protect: 78/255 => yes
-2p crit: 16/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
 
 turn 8
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move2
 2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 191/256 => yes
+replace: 1p=2

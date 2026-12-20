@@ -2,46 +2,53 @@ format: 1
 # 組み合わせ: ねむる・ねごと 対 あくむ・たいあたり
 rule: normal
 
-party 1p: 2
-エビワラー type=かくとう lv=50 sex=m hp=316 atk=175 def=126 spe=94 s_atk=106 s_def=128 item=おうじゃのしるし moves=ねむる,ねごと,スモッグ,やつあたり hidden_power=いわ/64
-ヤドキング type=みず/エスパー lv=50 sex=m hp=286 atk=130 def=92 spe=158 s_atk=141 s_def=165 moves=ねむる,ねごと,かみなりパンチ,みねうち happiness=78 hidden_power=こおり/62
+party 1p: 3
+マタドガス type=どく lv=50 sex=m hp=322 atk=92 def=93 spe=196 s_atk=187 s_def=185 item=けむりだま moves=ねむる,ねごと,バトンタッチ,かいりき hidden_power=でんき/67
+ディグダ type=じめん lv=50 sex=f hp=222 atk=155 def=110 spe=118 s_atk=60 s_def=122 item=どくけしのみ moves=ねむる,ねごと,スパーク,いわおとし happiness=74 hidden_power=じめん/32
+ツボツボ type=むし/いわ lv=50 sex=f hp=247 atk=87 def=63 spe=68 s_atk=165 s_def=62 item=きあいのハチマキ moves=ねむる,ねごと,えんまく,いかりのまえば happiness=39 hidden_power=むし/31
 
 party 2p: 2
-ポニータ type=ほのお lv=50 sex=f hp=238 atk=123 def=62 spe=104 s_atk=142 s_def=91 moves=あくむ,たいあたり,テレポート,ずつき hidden_power=ドラゴン/50
-ゴース type=どく/ゴースト lv=50 sex=m hp=232 atk=168 def=107 spe=118 s_atk=61 s_def=186 item=はかいのいでんし moves=あくむ,たいあたり,ふくろだたき,じわれ happiness=51 hidden_power=かくとう/62
+ルギア type=ひこう/エスパー lv=50 sex=none hp=390 atk=185 def=122 spe=138 s_atk=125 s_def=82 item=もくたん moves=あくむ,たいあたり,タマゴばくだん,ハイドロポンプ happiness=41 hidden_power=あく/42
+ドガース type=どく lv=50 sex=m hp=261 atk=110 def=128 spe=144 s_atk=192 s_def=154 item=するどいくちばし moves=あくむ,たいあたり,じたばた,とびひざげり happiness=251 hidden_power=みず/56
 
 turn 1
-choose: 1p=move2 2p=move1
+choose: 1p=move4 2p=move2
+1p crit: 251/256 => no
+1p damage: 34/39 => 250
+2p crit: 1/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 214/256 => yes
 
 turn 2
-choose: 1p=move2 2p=move2
-2p crit: 16/256 => yes
-2p damage: 39/39 => 255
-2p accuracy: 23/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 206/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 26/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move2
+2p crit: 223/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 8/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
 
 turn 5
-choose: 1p=move2 2p=move3
-1p sleep_talk: やつあたり
-1p crit: 27/256 => no
-1p kings_rock: 38/256 => no
+choose: 1p=move2 2p=move1
 
 turn 6
 choose: 1p=move1 2p=move1
 
 turn 7
-choose: 1p=move2 2p=move2
-2p crit: 5/256 => yes
-2p damage: 10/39 => 226
-2p accuracy: 129/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 15/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 242/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move2
-2p crit: 1/256 => yes
-2p damage: 34/39 => 250
-2p accuracy: 212/256 => yes
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 40/256 => yes
+replace: 1p=3

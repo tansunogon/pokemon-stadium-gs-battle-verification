@@ -2,69 +2,67 @@ format: 1
 # 組み合わせ: メタモン・メタルパウダー・へんしん 対 のしかかり
 rule: normal
 
-party 1p: 2
-メタモン type=ノーマル lv=50 sex=none hp=214 atk=166 def=79 spe=66 s_atk=121 s_def=151 item=メタルパウダー moves=へんしん,れいとうビーム,たきのぼり,こわいかお happiness=115 hidden_power=あく/47
-アリアドス type=どく/むし lv=50 sex=m hp=253 atk=162 def=159 spe=140 s_atk=61 s_def=177 item=メタルパウダー moves=へんしん,みねうち,へびにらみ,とける happiness=14 hidden_power=ひこう/63
+party 1p: 3
+メタモン type=ノーマル lv=50 sex=none hp=242 atk=129 def=105 spe=144 s_atk=141 s_def=116 item=メタルパウダー moves=へんしん,スモッグ,おうふくビンタ,れいとうパンチ hidden_power=いわ/47
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=199 atk=173 def=112 spe=137 s_atk=121 s_def=176 item=メタルパウダー moves=へんしん,ちいさくなる,スプーンまげ,げきりん happiness=122 hidden_power=あく/65
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=148 atk=68 def=113 spe=191 s_atk=169 s_def=73 item=メタルパウダー moves=へんしん,サイケこうせん hidden_power=どく/57
 
 party 2p: 2
-バルキー type=かくとう lv=50 sex=m hp=259 atk=156 def=168 spe=169 s_atk=96 s_def=170 item=けむりだま moves=のしかかり,メロメロ,たきのぼり,とげキャノン hidden_power=エスパー/40
-ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=255 atk=140 def=120 spe=69 s_atk=180 s_def=181 item=とけないこおり moves=のしかかり,はっぱカッター,とげキャノン,みだれづき hidden_power=でんき/58
+ゴルダック type=みず lv=50 sex=m hp=186 atk=124 def=75 spe=113 s_atk=80 s_def=164 item=じしゃく moves=のしかかり,ハサミギロチン,にらみつける,リフレクター hidden_power=こおり/69
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=218 atk=188 def=159 spe=183 s_atk=70 s_def=93 item=にがいきのみ moves=のしかかり,あばれる,オクタンほう,やどりぎのタネ hidden_power=むし/59
 
 turn 1
-choose: 1p=move3 2p=move1
-2p crit: 18/256 => no
-2p damage: 33/39 => 249
-2p secondary: 77/256 => no
-1p crit: 218/256 => no
-1p damage: 1/39 => 217
+choose: 1p=move1 2p=move4
 
 turn 2
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 9/39 => 225
-2p secondary: 131/256 => no
+both speed_tie: 2/2 => 2p
+2p crit: 6/256 => yes
+2p damage: 19/39 => 235
+2p secondary: 27/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 92/256 => no
+1p damage: 6/39 => 222
+1p secondary: 65/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
-2p crit: 149/256 => no
-2p damage: 39/39 => 255
-2p secondary: 31/256 => yes
-1p paralysis: 57/256 => yes
+both speed_tie: 1/2 => 1p
+1p paralysis: 28/256 => yes
+2p paralysis: 9/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 122/256 => no
-2p damage: 13/39 => 229
-2p secondary: 52/256 => yes
-1p paralysis: 34/256 => yes
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+2p paralysis: 2/256 => yes
+1p paralysis: 110/256 => no
+1p crit: 7/256 => yes
+1p damage: 38/39 => 254
+1p secondary: 5/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 14/256 => yes
-2p damage: 33/39 => 249
-2p secondary: 76/256 => yes
-replace: 1p=2
+both speed_tie: 1/2 => 1p
+1p paralysis: 10/256 => yes
+2p paralysis: 63/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-2p crit: 59/256 => no
-2p damage: 18/39 => 234
-2p secondary: 77/256 => no
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+1p paralysis: 178/256 => no
+2p paralysis: 37/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
 both speed_tie: 1/2 => 1p
-1p crit: 14/256 => yes
-1p damage: 15/39 => 231
-1p secondary: 73/256 => yes
-2p paralysis: 256/256 => no
-2p crit: 11/256 => yes
-2p damage: 5/39 => 221
-2p secondary: 59/256 => yes
+1p paralysis: 4/256 => yes
+2p paralysis: 155/256 => no
+2p crit: 209/256 => no
+2p damage: 24/39 => 240
+2p secondary: 22/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-1p paralysis: 19/256 => yes
-2p paralysis: 49/256 => yes
+choose: 1p=move4 2p=move3
+both speed_tie: 2/2 => 2p
+2p paralysis: 64/256 => no
+1p paralysis: 64/256 => no

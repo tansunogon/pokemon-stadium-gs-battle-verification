@@ -2,43 +2,46 @@ format: 1
 # 組み合わせ: いびき・がまん・ソーラービーム 対 じたばた
 rule: normal
 
-party 1p: 3
-ヒトカゲ type=ほのお lv=50 sex=m hp=379 atk=97 def=100 spe=132 s_atk=114 s_def=182 moves=いびき,がまん,ソーラービーム,いばる happiness=227 hidden_power=はがね/57
-ワニノコ type=みず lv=50 sex=f hp=344 atk=159 def=95 spe=93 s_atk=105 s_def=118 item=どくけしのみ moves=いびき,がまん,ソーラービーム,いやしのすず hidden_power=じめん/43
-ビリリダマ type=でんき lv=50 sex=none hp=318 atk=94 def=85 spe=179 s_atk=139 s_def=159 item=おうじゃのしるし moves=いびき,がまん,ソーラービーム,したでなめる hidden_power=むし/59
+party 1p: 2
+キマワリ type=くさ lv=50 sex=m hp=388 atk=138 def=152 spe=176 s_atk=189 s_def=108 item=きせきのタネ moves=いびき,がまん,ソーラービーム,あくむ hidden_power=エスパー/53
+サイホーン type=じめん/いわ lv=50 sex=m hp=398 atk=187 def=128 spe=104 s_atk=98 s_def=60 item=おうじゃのしるし moves=いびき,がまん,ソーラービーム,ほえる hidden_power=あく/66
 
-party 2p: 3
-ゴローン type=じめん/いわ lv=50 sex=f hp=368 atk=199 def=103 spe=136 s_atk=108 s_def=188 item=ひかりのこな moves=じたばた,つつく,ハサミギロチン,しっぽをふる hidden_power=むし/34
-ロコン type=ほのお lv=50 sex=f hp=389 atk=184 def=105 spe=186 s_atk=130 s_def=82 moves=じたばた,きゅうけつ hidden_power=エスパー/37
-シャワーズ type=みず lv=50 sex=m hp=378 atk=185 def=138 spe=185 s_atk=188 s_def=89 item=やけたきのみ moves=じたばた,みだれづき,オーロラビーム,かいりき happiness=235 hidden_power=じめん/62
+party 2p: 2
+ニョロモ type=みず lv=50 sex=m hp=363 atk=196 def=140 spe=126 s_atk=188 s_def=181 item=おうじゃのしるし moves=じたばた,あなをほる,はねる,ふきとばし hidden_power=こおり/65
+ニドクイン type=どく/じめん lv=50 sex=f hp=377 atk=162 def=186 spe=104 s_atk=87 s_def=162 moves=じたばた,ねむりごな,どくどく,いびき hidden_power=みず/48
 
 turn 1
 choose: 1p=move2 2p=move1
 1p bide_turns: 2/2 => 4
+2p kings_rock: 222/256 => no
 
 turn 2
-choose: 1p=move3 2p=move1
+choose: 1p=move4 2p=move1
+2p kings_rock: 203/256 => no
 
 turn 3
 choose: 1p=move3 2p=move1
+2p kings_rock: 84/256 => no
 
 turn 4
-choose: 1p=move1 2p=move1
-1p accuracy: 20/256 => yes
+choose: 1p=move1 2p=move2
 
 turn 5
-choose: 1p=move3 2p=move1
+choose: 1p=move3 2p=none
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+2p kings_rock: 24/256 => yes
 
 turn 6
 choose: 1p=none 2p=move1
-1p crit: 13/256 => yes
-1p damage: 27/39 => 243
-1p accuracy: 146/256 => yes
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=2
 
 turn 7
 choose: 1p=move3 2p=move1
 
 turn 8
-choose: 1p=none 2p=move3
-2p accuracy: 5/256 => yes
-replace: 1p=3
+choose: 1p=none 2p=move1
+1p crit: 60/256 => no
+1p damage: 14/39 => 230

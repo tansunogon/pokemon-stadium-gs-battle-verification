@@ -3,47 +3,63 @@ format: 1
 rule: normal
 
 party 1p: 2
-イノムー type=こおり/じめん lv=50 sex=m hp=226 atk=87 def=80 spe=146 s_atk=105 s_def=74 item=ふしぎなきのみ moves=れいとうビーム,トライアタック,ねむる,いびき hidden_power=かくとう/59
-ファイヤー type=ほのお/ひこう lv=50 sex=none hp=172 atk=103 def=166 spe=105 s_atk=180 s_def=142 item=ながねぎ moves=れいとうビーム,トライアタック,みやぶる,やどりぎのタネ hidden_power=どく/59
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=228 atk=182 def=91 spe=75 s_atk=73 s_def=80 item=きのみジュース moves=れいとうビーム,トライアタック,こごえるかぜ,シャドーボール hidden_power=むし/43
+クラブ type=みず lv=50 sex=m hp=167 atk=133 def=122 spe=116 s_atk=81 s_def=187 item=ピントレンズ moves=れいとうビーム,トライアタック,ドリルくちばし,ねんりき hidden_power=ひこう/54
 
 party 2p: 2
-キャタピー type=むし lv=50 sex=m hp=169 atk=110 def=153 spe=63 s_atk=63 s_def=135 item=でんきだま moves=はねる,おうふくビンタ,ふきとばし happiness=228 hidden_power=でんき/60
-エレブー type=でんき lv=50 sex=f hp=175 atk=61 def=83 spe=164 s_atk=152 s_def=166 item=おまもりこばん moves=はねる,じしん,はがねのつばさ,ものまね hidden_power=こおり/34
+バクフーン type=ほのお lv=50 sex=m hp=231 atk=70 def=166 spe=98 s_atk=124 s_def=171 item=こおったきのみ moves=はねる,サイコウェーブ,はっぱカッター,マッハパンチ hidden_power=くさ/61
+カブトプス type=みず/いわ lv=50 sex=m hp=212 atk=193 def=142 spe=79 s_atk=148 s_def=63 item=おうじゃのしるし moves=はねる,しんそく,クモのす,とびげり happiness=71 hidden_power=エスパー/59
 
 turn 1
 choose: 1p=move2 2p=move1
-1p crit: 79/256 => no
-1p damage: 39/39 => 255
-1p secondary: 52/256 => no
+1p crit: 214/256 => no
+1p damage: 12/39 => 228
+1p secondary: 169/256 => no
 
 turn 2
-choose: 1p=move2 2p=move1
-1p crit: 174/256 => no
-1p damage: 14/39 => 230
-1p secondary: 47/256 => yes
-1p tri_attack: やけど
+choose: 1p=move1 2p=move2
+2p psywave: 42/75 => 42
+2p accuracy: 54/256 => yes
+1p crit: 16/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 26/256 => no
 
 turn 3
 choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 18/39 => 234
-1p secondary: 101/256 => no
-replace: 2p=2
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p secondary: 4/256 => yes
 
 turn 4
-choose: 1p=move2 2p=move1
-1p crit: 108/256 => no
-1p damage: 11/39 => 227
-1p secondary: 52/256 => no
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+1p secondary: 26/256 => no
+2p thaw: 26/256 => no
 
 turn 5
-choose: 1p=move2 2p=move1
-1p crit: 12/256 => yes
-1p damage: 8/39 => 224
-1p secondary: 111/256 => no
+choose: 1p=move4 2p=move3
+1p crit: 7/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 242/256 => no
+2p thaw: 25/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 142/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 3/256 => yes
+1p damage: 28/39 => 244
+1p secondary: 161/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+2p psywave: 46/75 => 46
+2p accuracy: 247/256 => no
 1p crit: 17/256 => yes
-1p damage: 32/39 => 248
-1p secondary: 23/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 205/256 => no

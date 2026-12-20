@@ -3,64 +3,60 @@ format: 1
 rule: normal
 
 party 1p: 2
-バリヤード type=エスパー lv=50 sex=m hp=259 atk=68 def=141 spe=133 s_atk=95 s_def=178 item=きよめのおふだ moves=ゴッドバード,じしん,メガドレイン,こらえる hidden_power=むし/56
-ビリリダマ type=でんき lv=50 sex=none hp=192 atk=180 def=97 spe=82 s_atk=198 s_def=200 item=もくたん moves=ゴッドバード,しんぴのまもり,だいもんじ,バトンタッチ happiness=104 hidden_power=ひこう/39
+サイドン type=じめん/いわ lv=50 sex=m hp=176 atk=194 def=63 spe=143 s_atk=138 s_def=129 item=こおったきのみ moves=ゴッドバード,どくばり,わたほうし,ミラーコート hidden_power=みず/51
+リザードン type=ほのお/ひこう lv=50 sex=m hp=181 atk=133 def=195 spe=71 s_atk=75 s_def=130 item=メタルパウダー moves=ゴッドバード,テクスチャー,オウムがえし,スピードスター happiness=226 hidden_power=くさ/41
 
-party 2p: 2
-ドククラゲ type=みず/どく lv=50 sex=m hp=172 atk=182 def=63 spe=68 s_atk=65 s_def=139 item=せんせいのツメ moves=ハイドロポンプ,みずでっぽう,とっしん,うらみ hidden_power=あく/53
-サンド type=じめん lv=50 sex=f hp=201 atk=105 def=161 spe=94 s_atk=188 s_def=64 item=どくけしのみ moves=みきり,ホネこんぼう,したでなめる,ハイドロポンプ hidden_power=みず/44
+party 2p: 3
+ヒトデマン type=みず lv=50 sex=none hp=205 atk=151 def=139 spe=126 s_atk=162 s_def=84 item=せんせいのツメ moves=いわなだれ,ネコにこばん,ねむる,かいりき hidden_power=ほのお/58
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=162 atk=159 def=64 spe=122 s_atk=91 s_def=75 item=ながねぎ moves=げんしのちから hidden_power=みず/69
+アーボ type=どく lv=50 sex=f hp=154 atk=195 def=94 spe=134 s_atk=196 s_def=157 moves=ころがる,かみなりパンチ,どろかけ hidden_power=ひこう/32
 
 turn 1
-choose: 1p=move2 2p=move4
-2p quick_claw: 220/256 => no
-1p crit: 14/256 => yes
-1p damage: 4/39 => 220
-1p secondary: 77/256 => no
-2p spite: 2/4 => 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 23/256 => yes
 
 turn 2
-choose: 1p=move4 2p=move3
-1p protect: 16/255 => yes
-2p crit: 56/256 => no
-2p damage: 22/39 => 238
-2p accuracy: 49/256 => yes
-replace: 2p=2
+choose: 1p=none 2p=move3
+2p quick_claw: 42/256 => yes
+1p crit: 7/256 => yes
+1p damage: 35/39 => 251
+1p accuracy: 55/256 => yes
+1p secondary: 93/256 => no
 
 turn 3
-choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-2p accuracy: 102/256 => yes
-2p secondary: 32/256 => no
+choose: 1p=move3 2p=move4
+2p quick_claw: 8/256 => yes
+2p crit: 29/256 => no
+2p damage: 22/39 => 238
+1p accuracy: 217/256 => no
 
 turn 4
-choose: 1p=none 2p=move4
-1p crit: 17/256 => yes
-1p damage: 35/39 => 251
-1p accuracy: 21/256 => yes
-1p secondary: 182/256 => no
-2p crit: 5/256 => yes
-2p damage: 39/39 => 255
-2p accuracy: 60/256 => yes
+choose: 1p=move1 2p=move3
+2p quick_claw: 34/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p protect: 132/255 => yes
+choose: 1p=none 2p=move4
+2p quick_claw: 155/256 => no
+1p crit: 10/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 93/256 => yes
+1p secondary: 71/256 => no
 
 turn 6
-choose: 1p=none 2p=move1
-2p protect: 4/255 => yes
-1p crit: 17/256 => yes
-1p damage: 26/39 => 242
-1p secondary: 191/256 => no
+choose: 1p=move1 2p=move4
+2p quick_claw: 46/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 1/39 => 217
-2p accuracy: 171/256 => yes
-replace: 1p=2
+choose: 1p=none 2p=move2
+2p quick_claw: 133/256 => no
+1p crit: 133/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 154/256 => yes
+1p secondary: 147/256 => no
+replace: 2p=2
 
 turn 8
-choose: 1p=move4 2p=move1
-2p protect: 104/255 => yes
+choose: 1p=move1 2p=move1
+2p crit: 61/256 => no
+2p damage: 2/39 => 218
+2p secondary: 38/256 => no

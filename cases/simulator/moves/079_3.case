@@ -3,51 +3,64 @@ format: 1
 rule: normal
 
 party 1p: 2
-フーディン type=エスパー lv=50 sex=m hp=146 atk=155 def=74 spe=71 s_atk=95 s_def=125 item=せんせいのツメ moves=ねむりごな,みねうち,いあいぎり,ピヨピヨパンチ happiness=32 hidden_power=ひこう/57
-フシギバナ type=くさ/どく lv=50 sex=m hp=174 atk=171 def=145 spe=73 s_atk=182 s_def=67 item=やけたきのみ moves=ねむりごな,がまん,サイコウェーブ,あまごい hidden_power=ほのお/38
+エーフィ type=エスパー lv=50 sex=m hp=199 atk=167 def=130 spe=81 s_atk=135 s_def=154 item=きあいのハチマキ moves=ねむりごな,くろいまなざし,ミルクのみ,バブルこうせん hidden_power=かくとう/69
+ズバット type=どく/ひこう lv=50 sex=f hp=207 atk=177 def=91 spe=180 s_atk=136 s_def=199 item=せんせいのツメ moves=ねむりごな,かえんほうしゃ,あまごい,ヨガのポーズ hidden_power=くさ/46
 
 party 2p: 2
-ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=227 atk=106 def=170 spe=117 s_atk=195 s_def=170 moves=こなゆき,うらみ,いかり,あなをほる hidden_power=じめん/56
-ゼニガメ type=みず lv=50 sex=m hp=226 atk=141 def=100 spe=116 s_atk=141 s_def=64 item=せんせいのツメ moves=ミルクのみ,たきのぼり,かえんぐるま,ひのこ happiness=90 hidden_power=でんき/42
+ミルタンク type=ノーマル lv=50 sex=f hp=258 atk=64 def=73 spe=158 s_atk=165 s_def=83 item=せんせいのツメ moves=ハサミギロチン,ダブルニードル,にほんばれ hidden_power=こおり/59
+キュウコン type=ほのお lv=50 sex=f hp=150 atk=175 def=93 spe=174 s_atk=111 s_def=105 moves=れいとうパンチ,ころがる,スケッチ,そらをとぶ happiness=249 hidden_power=かくとう/47
 
 turn 1
-choose: 1p=move1 2p=move2
-1p quick_claw: 60/256 => yes
-1p accuracy: 192/256 => no
-2p spite: 2/4 => 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 194/256 => no
+2p accuracy: 26/256 => yes
+1p focus_band: 16/256 => yes
+1p accuracy: 106/256 => yes
+1p sleep: 2/19 => 2
 
 turn 2
-choose: 1p=move1 2p=move3
-1p quick_claw: 60/256 => yes
-1p accuracy: 192/256 => no
-2p crit: 18/256 => no
-2p damage: 12/39 => 228
+choose: 1p=move1 2p=move1
+2p quick_claw: 24/256 => yes
+1p accuracy: 30/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move2
-1p quick_claw: 106/256 => no
-2p spite: 4/4 => 5
-1p accuracy: 67/256 => yes
-1p sleep: 11/19 => 3
+2p quick_claw: 11/256 => yes
+1p accuracy: 191/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-1p quick_claw: 70/256 => no
-1p accuracy: 159/256 => yes
+choose: 1p=move1 2p=move2
+2p quick_claw: 232/256 => no
+2p secondary: 115/256 => no
+2p crit: 14/256 => yes
+2p damage: 15/39 => 231
+1p focus_band: 4/256 => yes
+2p crit: 13/256 => yes
+2p damage: 36/39 => 252
+1p focus_band: 30/256 => yes
+1p accuracy: 149/256 => yes
+1p sleep: 12/19 => 3
 
 turn 5
-choose: 1p=switch2 2p=move3
+choose: 1p=move3 2p=move2
+2p quick_claw: 29/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move3
-1p accuracy: 192/256 => no
+choose: 1p=move3 2p=move1
+2p quick_claw: 180/256 => no
 
 turn 7
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move3
+2p quick_claw: 129/256 => no
+1p accuracy: 192/256 => no
 
 turn 8
-choose: 1p=move1 2p=none
-2p crit: 100/256 => no
-2p damage: 8/39 => 224
-1p accuracy: 43/256 => yes
-1p sleep: 11/19 => 3
+choose: 1p=move1 2p=move2
+2p quick_claw: 60/256 => yes
+2p secondary: 51/256 => yes
+2p crit: 3/256 => yes
+2p damage: 3/39 => 219
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+1p accuracy: 32/256 => yes
+1p sleep: 1/19 => 1

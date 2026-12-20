@@ -2,34 +2,69 @@ format: 1
 # 組み合わせ: ものまね 対 スケッチ
 rule: normal
 
-party 1p: 2
-バリヤード type=エスパー lv=50 sex=m hp=217 atk=100 def=166 spe=91 s_atk=129 s_def=68 item=やわらかいすな moves=ものまね,テクスチャー,ネコにこばん,からにこもる hidden_power=ゴースト/60
-ハクリュー type=ドラゴン lv=50 sex=f hp=253 atk=96 def=77 spe=165 s_atk=106 s_def=89 item=せんせいのツメ moves=ものまね,ヨガのポーズ,つきのひかり happiness=156 hidden_power=かくとう/42
+party 1p: 3
+イワーク type=じめん/いわ lv=50 sex=f hp=224 atk=138 def=199 spe=121 s_atk=80 s_def=68 item=まがったスプーン moves=ものまね,かえんぐるま,しんそく,のろい hidden_power=あく/37
+バンギラス type=いわ/あく lv=50 sex=f hp=229 atk=156 def=68 spe=134 s_atk=89 s_def=111 moves=ものまね,どろぼう,こごえるかぜ,みきり hidden_power=エスパー/36
+ヒトデマン type=みず lv=50 sex=none hp=235 atk=123 def=105 spe=199 s_atk=130 s_def=101 item=はかいのいでんし moves=ものまね,ダブルニードル,ちきゅうなげ,かたくなる hidden_power=どく/38
 
-party 2p: 2
-プテラ type=ひこう/いわ lv=50 sex=m hp=201 atk=108 def=164 spe=172 s_atk=196 s_def=180 item=かたいいし moves=スケッチ,はねる hidden_power=いわ/51
-ファイヤー type=ほのお/ひこう lv=50 sex=none hp=238 atk=184 def=169 spe=174 s_atk=72 s_def=191 item=ふしぎなきのみ moves=スケッチ,すてみタックル,でんじは,スモッグ happiness=247 hidden_power=かくとう/69
+party 2p: 3
+ウソッキー type=いわ lv=50 sex=f hp=255 atk=117 def=147 spe=145 s_atk=105 s_def=125 item=にがいきのみ moves=スケッチ,とっしん,いあいぎり,てんしのキッス happiness=38 hidden_power=こおり/32
+ヘルガー type=ほのお/あく lv=50 sex=f hp=258 atk=90 def=73 spe=64 s_atk=109 s_def=69 item=きあいのハチマキ moves=スケッチ,いわおとし,あてみなげ,ゆめくい hidden_power=みず/39
+フォレトス type=むし/はがね lv=50 sex=m hp=178 atk=121 def=129 spe=158 s_atk=148 s_def=149 item=りゅうのキバ moves=スケッチ,まきつく,しめつける,テクスチャー hidden_power=あく/51
 
 turn 1
 choose: 1p=move1 2p=move1
 
 turn 2
-choose: 1p=move1 2p=move2
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+2p crit: 45/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 121/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move2
+2p crit: 10/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 216/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
+choose: 1p=move4 2p=move4
+2p accuracy: 165/256 => yes
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes
 
 turn 5
 choose: 1p=move1 2p=move2
+2p crit: 48/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 149/256 => yes
+1p crit: 6/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 7/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move2
+2p crit: 30/256 => no
+2p damage: 23/39 => 239
+2p accuracy: 61/256 => yes
+1p crit: 130/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 216/256 => yes
 
 turn 7
-choose: 1p=move4 2p=move2
+choose: 1p=move1 2p=move2
+2p crit: 137/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 37/256 => yes
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 176/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move4
+2p accuracy: 192/256 => no
+1p crit: 133/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 77/256 => yes

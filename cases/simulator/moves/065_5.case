@@ -3,58 +3,65 @@ format: 1
 rule: normal
 
 party 1p: 2
-エンテイ type=ほのお lv=50 sex=none hp=172 atk=174 def=91 spe=98 s_atk=101 s_def=176 item=きせきのみ moves=ドリルくちばし,からみつく,サイコキネシス,けたぐり hidden_power=みず/36
-ベトベトン type=どく lv=50 sex=f hp=242 atk=111 def=176 spe=102 s_atk=122 s_def=113 item=ピントレンズ moves=ドリルくちばし,のしかかり,りゅうのいぶき,こごえるかぜ hidden_power=あく/41
+ライコウ type=でんき lv=50 sex=none hp=196 atk=69 def=84 spe=69 s_atk=87 s_def=101 item=じしゃく moves=ドリルくちばし,ひのこ,ひっかく,こころのめ hidden_power=じめん/47
+ペルシアン type=ノーマル lv=50 sex=f hp=184 atk=111 def=133 spe=151 s_atk=121 s_def=162 moves=ドリルくちばし,しんそく hidden_power=じめん/45
 
 party 2p: 2
-ピジョン type=ノーマル/ひこう lv=50 sex=m hp=194 atk=89 def=131 spe=126 s_atk=63 s_def=104 moves=テレポート,どくガス,あわ,せいなるほのお happiness=50 hidden_power=ドラゴン/53
-ギャラドス type=みず/ひこう lv=50 sex=m hp=191 atk=106 def=68 spe=139 s_atk=113 s_def=165 item=りゅうのキバ moves=１０まんボルト,こころのめ,だましうち,ばくれつパンチ happiness=22 hidden_power=みず/68
+キマワリ type=くさ lv=50 sex=f hp=187 atk=73 def=121 spe=152 s_atk=120 s_def=124 item=メタルパウダー moves=オクタンほう,ころがる,いたみわけ,ものまね hidden_power=ひこう/48
+ポリゴン type=ノーマル lv=50 sex=none hp=160 atk=169 def=199 spe=150 s_atk=98 s_def=67 item=こおったきのみ moves=はねる happiness=241 hidden_power=あく/36
 
 turn 1
-choose: 1p=move2 2p=move1
-1p crit: 18/256 => no
-1p damage: 1/39 => 217
-1p secondary: 13/256 => yes
+choose: 1p=move4 2p=move1
+2p crit: 186/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 217/256 => no
+2p secondary: 58/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-1p crit: 18/256 => no
-1p damage: 6/39 => 222
-2p accuracy: 140/256 => yes
+choose: 1p=move3 2p=move2
+2p crit: 15/256 => yes
+2p accuracy: 234/256 => no
+1p crit: 92/256 => no
+1p damage: 9/39 => 225
 
 turn 3
-choose: 1p=move1 2p=move3
-1p crit: 6/256 => yes
-1p damage: 20/39 => 236
-2p crit: 18/256 => no
-2p damage: 8/39 => 224
-2p secondary: 26/256 => no
+choose: 1p=move2 2p=move2
+2p crit: 33/256 => no
+2p accuracy: 13/256 => yes
+2p damage: 11/39 => 227
+1p crit: 106/256 => no
+1p damage: 28/39 => 244
+1p secondary: 25/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move3
-1p crit: 59/256 => no
-1p damage: 12/39 => 228
-2p crit: 165/256 => no
-2p damage: 5/39 => 221
-2p secondary: 23/256 => yes
+choose: 1p=move3 2p=none
+2p crit: 245/256 => no
+2p accuracy: 173/256 => yes
+2p damage: 11/39 => 227
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
 
 turn 5
-choose: 1p=move1 2p=move2
-2p accuracy: 36/256 => yes
-1p crit: 221/256 => no
-1p damage: 3/39 => 219
-replace: 2p=2
+choose: 1p=move1 2p=none
+2p crit: 236/256 => no
+2p accuracy: 228/256 => yes
+2p damage: 35/39 => 251
+1p crit: 215/256 => no
+1p damage: 32/39 => 248
 
 turn 6
-choose: 1p=move1 2p=move3
-2p crit: 22/256 => no
-2p damage: 30/39 => 246
-1p crit: 17/256 => yes
-1p damage: 6/39 => 222
+choose: 1p=move2 2p=none
+2p crit: 17/256 => yes
+2p accuracy: 248/256 => no
+1p crit: 6/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 15/256 => yes
+replace: 2p=2
 
 turn 7
-choose: 1p=move1 2p=move3
-2p crit: 4/256 => yes
-2p damage: 20/39 => 236
-1p crit: 12/256 => yes
-1p damage: 14/39 => 230
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 83/256 => no
+1p damage: 35/39 => 251

@@ -2,60 +2,73 @@ format: 1
 # 組み合わせ: へんしん 対 めざめるパワー
 rule: normal
 
-party 1p: 2
-マリルリ type=みず lv=50 sex=f hp=216 atk=164 def=104 spe=94 s_atk=179 s_def=78 item=きのみジュース moves=へんしん,ねむる,いびき,つのドリル happiness=155 hidden_power=かくとう/35
-メガニウム type=くさ lv=50 sex=f hp=209 atk=116 def=185 spe=177 s_atk=196 s_def=163 item=やけたきのみ moves=へんしん,しびれごな,どくばり,からではさむ hidden_power=ひこう/44
+party 1p: 3
+ププリン type=ノーマル lv=50 sex=f hp=228 atk=96 def=71 spe=177 s_atk=108 s_def=113 item=やわらかいすな moves=へんしん,かえんほうしゃ,クロスチョップ,かまいたち hidden_power=じめん/34
+バルキー type=かくとう lv=50 sex=m hp=156 atk=102 def=154 spe=164 s_atk=64 s_def=123 item=みずたまリボン moves=へんしん,せいちょう happiness=227 hidden_power=いわ/33
+ギャロップ type=ほのお lv=50 sex=m hp=184 atk=182 def=115 spe=173 s_atk=186 s_def=163 item=ふといホネ moves=へんしん,きしかいせい,すなかけ,とける hidden_power=あく/52
 
-party 2p: 2
-ヨーギラス type=じめん/いわ lv=50 sex=m hp=195 atk=191 def=117 spe=74 s_atk=174 s_def=79 item=りゅうのキバ moves=めざめるパワー,クロスチョップ happiness=219 hidden_power=いわ/64
-キングドラ type=みず/ドラゴン lv=50 sex=f hp=229 atk=97 def=138 spe=88 s_atk=173 s_def=147 item=もくたん moves=めざめるパワー,アンコール,こらえる,がまん happiness=85 hidden_power=かくとう/46
+party 2p: 3
+イノムー type=こおり/じめん lv=50 sex=m hp=198 atk=99 def=186 spe=177 s_atk=194 s_def=76 moves=めざめるパワー,ヘドロばくだん,かいりき,はらだいこ happiness=1 hidden_power=はがね/54
+ププリン type=ノーマル lv=50 sex=f hp=256 atk=128 def=80 spe=156 s_atk=75 s_def=153 item=くろおび moves=めざめるパワー,ちいさくなる,だましうち,メガホーン hidden_power=エスパー/38
+ドガース type=どく lv=50 sex=m hp=200 atk=111 def=94 spe=95 s_atk=116 s_def=99 moves=めざめるパワー,けたぐり,いびき,あさのひざし happiness=108 hidden_power=ほのお/61
 
 turn 1
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 9/256 => yes
+2p damage: 31/39 => 247
 
 turn 2
 choose: 1p=move1 2p=move1
 both speed_tie: 1/2 => 1p
-1p crit: 3/256 => yes
-1p damage: 25/39 => 241
-2p crit: 34/256 => no
-2p damage: 9/39 => 225
+1p crit: 64/256 => no
+1p damage: 7/39 => 223
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
 
 turn 3
 choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
-2p crit: 147/256 => no
-2p damage: 18/39 => 234
-1p crit: 17/256 => yes
-1p damage: 13/39 => 229
+both speed_tie: 1/2 => 1p
+1p crit: 109/256 => no
+1p damage: 25/39 => 241
+2p crit: 1/256 => yes
+2p damage: 14/39 => 230
 
 turn 4
 choose: 1p=move1 2p=move1
 both speed_tie: 1/2 => 1p
-1p crit: 9/256 => yes
-1p damage: 35/39 => 251
-2p crit: 62/256 => no
-2p damage: 15/39 => 231
+1p crit: 61/256 => no
+1p damage: 28/39 => 244
+2p crit: 107/256 => no
+2p damage: 19/39 => 235
 
 turn 5
-choose: 1p=move4 2p=move3
-2p protect: 112/255 => yes
-1p bide_turns: 2/2 => 4
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 163/256 => no
+1p damage: 25/39 => 241
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
 
 turn 6
 choose: 1p=move1 2p=move1
 both speed_tie: 1/2 => 1p
-2p crit: 120/256 => no
-2p damage: 33/39 => 249
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+2p crit: 198/256 => no
+2p damage: 9/39 => 225
 
 turn 7
-choose: 1p=move1 2p=move1
+choose: 1p=move3 2p=move2
 both speed_tie: 1/2 => 1p
-2p crit: 114/256 => no
-2p damage: 26/39 => 242
+1p crit: 80/256 => no
+1p damage: 11/39 => 227
+2p crit: 11/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 38/256 => yes
+replace: 1p=2
 
 turn 8
-choose: 1p=move2 2p=move1
-both speed_tie: 1/2 => 1p
-2p crit: 98/256 => no
-2p damage: 36/39 => 252
+choose: 1p=move1 2p=move1
+2p crit: 194/256 => no
+2p damage: 14/39 => 230

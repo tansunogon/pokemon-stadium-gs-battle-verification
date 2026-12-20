@@ -2,48 +2,52 @@ format: 1
 # 技: まもる
 rule: normal
 
-party 1p: 3
-ガラガラ type=じめん lv=50 sex=f hp=164 atk=60 def=167 spe=75 s_atk=173 s_def=99 item=やけたきのみ moves=まもる,しめつける,はなびらのまい,どろぼう hidden_power=ひこう/38
-パラス type=くさ/むし lv=50 sex=f hp=162 atk=181 def=89 spe=193 s_atk=75 s_def=139 item=きあいのハチマキ moves=まもる,れんぞくパンチ,テクスチャー,じわれ happiness=245 hidden_power=エスパー/31
-ドンファン type=じめん lv=50 sex=m hp=210 atk=142 def=71 spe=166 s_atk=105 s_def=153 item=きのみジュース moves=まもる,ねむる,ねごと,こなゆき happiness=216 hidden_power=ゴースト/59
+party 1p: 2
+ポリゴン type=ノーマル lv=50 sex=none hp=140 atk=171 def=182 spe=124 s_atk=70 s_def=95 item=おうじゃのしるし moves=まもる,ころがる,ひかりのかべ,ちいさくなる hidden_power=はがね/53
+ワンリキー type=かくとう lv=50 sex=m hp=189 atk=135 def=98 spe=161 s_atk=83 s_def=199 moves=まもる,じわれ,いわおとし,ナイトヘッド hidden_power=ほのお/52
 
-party 2p: 2
-フォレトス type=むし/はがね lv=50 sex=m hp=152 atk=122 def=105 spe=95 s_atk=192 s_def=74 item=もくたん moves=きゅうけつ,なみのり,ナイトヘッド hidden_power=かくとう/64
-イワーク type=じめん/いわ lv=50 sex=f hp=213 atk=102 def=184 spe=167 s_atk=68 s_def=72 item=おうじゃのしるし moves=かまいたち hidden_power=エスパー/38
+party 2p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=222 atk=75 def=132 spe=173 s_atk=195 s_def=140 item=するどいくちばし moves=じばく,こうごうせい,ほろびのうた,きゅうけつ hidden_power=ドラゴン/57
+ドガース type=どく lv=50 sex=m hp=159 atk=130 def=150 spe=107 s_atk=75 s_def=78 item=ながねぎ moves=たたきつける,にどげり,おんがえし,たまなげ hidden_power=ひこう/59
+ププリン type=ノーマル lv=50 sex=m hp=209 atk=119 def=167 spe=63 s_atk=165 s_def=184 item=はっかのみ moves=にらみつける,しんそく,だいばくはつ,トライアタック happiness=164 hidden_power=ゴースト/66
 
 turn 1
-choose: 1p=move1 2p=move3
-1p protect: 52/255 => yes
+choose: 1p=move1 2p=move2
+1p protect: 150/255 => yes
 
 turn 2
-choose: 1p=move3 2p=move2
-2p crit: 5/256 => yes
-2p damage: 39/39 => 255
-replace: 1p=3
+choose: 1p=move1 2p=move4
+1p protect: 127/255 => yes
+2p crit: 117/256 => no
+2p damage: 31/39 => 247
 
 turn 3
 choose: 1p=move1 2p=move3
-1p protect: 11/255 => yes
+1p protect: 193/255 => no
 
 turn 4
-choose: 1p=move1 2p=move1
-1p protect: 127/255 => yes
-2p crit: 222/256 => no
-2p damage: 7/39 => 223
+choose: 1p=move4 2p=move4
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
 
 turn 5
-choose: 1p=move1 2p=move3
-1p protect: 50/255 => yes
-
-turn 6
 choose: 1p=move1 2p=switch2
 
+turn 6
+choose: 1p=move1 2p=move3
+1p protect: 1/255 => yes
+2p crit: 12/256 => yes
+2p damage: 29/39 => 245
+replace: 1p=2
+
 turn 7
-choose: 1p=move1 2p=move1
-1p protect: 79/255 => yes
+choose: 1p=move1 2p=move3
+1p protect: 204/255 => yes
+2p crit: 11/256 => yes
+2p damage: 26/39 => 242
 
 turn 8
-choose: 1p=move1 2p=none
-1p protect: 74/255 => yes
-2p crit: 2/256 => yes
-2p damage: 14/39 => 230
+choose: 1p=move1 2p=move4
+1p protect: 12/255 => yes
+2p crit: 13/256 => yes
+2p damage: 6/39 => 222

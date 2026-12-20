@@ -2,74 +2,71 @@ format: 1
 # 持ち物: ふしぎなきのみ
 rule: normal
 
-party 1p: 3
-エアームド type=ひこう/はがね lv=50 sex=m hp=234 atk=93 def=72 spe=138 s_atk=191 s_def=133 item=ふしぎなきのみ moves=たいあたり,いびき,いわなだれ,けたぐり happiness=147 hidden_power=あく/57 pp=2,2,2,2
-ピィ type=ノーマル lv=50 sex=f hp=213 atk=165 def=104 spe=115 s_atk=132 s_def=189 item=ふしぎなきのみ moves=たいあたり,かえんほうしゃ,みだれひっかき,ゴッドバード hidden_power=エスパー/56 pp=2,2,2,2
-スピアー type=どく/むし lv=50 sex=f hp=177 atk=102 def=170 spe=106 s_atk=81 s_def=67 item=ふしぎなきのみ moves=たいあたり,ねんりき,はねる,でんじは hidden_power=エスパー/44 pp=1,2,1,2
+party 1p: 2
+ロコン type=ほのお lv=50 sex=f hp=250 atk=192 def=181 spe=178 s_atk=165 s_def=102 item=ふしぎなきのみ moves=たいあたり,はたく,ロケットずつき,ふきとばし hidden_power=むし/34 pp=2,1,2,1
+フォレトス type=むし/はがね lv=50 sex=f hp=141 atk=143 def=116 spe=141 s_atk=187 s_def=90 item=ふしぎなきのみ moves=たいあたり,くろいきり hidden_power=むし/44 pp=1,2
 
 party 2p: 2
-エーフィ type=エスパー lv=50 sex=f hp=156 atk=109 def=124 spe=145 s_atk=177 s_def=106 item=でんきだま moves=ねむる,ねごと,こごえるかぜ,はなびらのまい happiness=73 hidden_power=ゴースト/36
-ゴローニャ type=じめん/いわ lv=50 sex=m hp=220 atk=61 def=140 spe=64 s_atk=128 s_def=166 item=おうじゃのしるし moves=ねむる,ねごと,ゆびをふる,こなゆき happiness=131 hidden_power=でんき/65
+トゲピー type=ノーマル lv=50 sex=m hp=215 atk=99 def=160 spe=78 s_atk=116 s_def=195 item=りゅうのキバ moves=ロケットずつき,したでなめる,メロメロ,きあいだめ hidden_power=エスパー/42
+エビワラー type=かくとう lv=50 sex=m hp=165 atk=132 def=174 spe=61 s_atk=175 s_def=77 item=するどいくちばし moves=はかいこうせん,プレゼント,てんしのキッス happiness=24 hidden_power=こおり/40
 
 turn 1
-choose: 1p=move1 2p=move4
-2p rampage_turns: 1/2 => 2
-2p crit: 15/256 => yes
-2p damage: 14/39 => 230
-1p crit: 17/256 => yes
-1p damage: 33/39 => 249
-1p accuracy: 169/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 65/256 => yes
+2p crit: 12/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 29/256 => yes
 
 turn 2
-choose: 1p=move1 2p=none
-2p rampage_confuse: 2/2 => 3
-2p crit: 4/256 => yes
-2p damage: 21/39 => 237
-1p crit: 2/256 => yes
-1p damage: 10/39 => 226
-1p accuracy: 31/256 => yes
+choose: 1p=move1 2p=move4
+1p paralysis: 99/256 => no
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 190/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move4
-2p confusion: 2/2 => no
-2p rampage_turns: 1/2 => 2
-2p crit: 4/256 => yes
-2p damage: 39/39 => 255
-1p crit: 17/256 => yes
-1p damage: 39/39 => 255
-1p secondary: 77/256 => no
+choose: 1p=move2 2p=move3
+1p attract: 1/2 => yes
 
 turn 4
-choose: 1p=move1 2p=none
-2p confusion: 1/2 => yes
-1p crit: 198/256 => no
-1p damage: 12/39 => 228
-1p accuracy: 89/256 => yes
+choose: 1p=move1 2p=move1
+1p attract: 2/2 => no
+1p paralysis: 63/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-1p crit: 37/256 => no
-1p damage: 9/39 => 225
-1p accuracy: 202/256 => yes
+choose: 1p=move4 2p=none
+2p crit: 85/256 => no
+2p damage: 12/39 => 228
+1p attract: 2/2 => no
+1p paralysis: 232/256 => no
+1p force_switch: 2
 
 turn 6
 choose: 1p=move1 2p=move2
-2p sleep_talk: ねむる
-1p crit: 8/256 => yes
-1p damage: 16/39 => 232
-1p accuracy: 231/256 => yes
+2p accuracy: 149/256 => yes
+2p crit: 230/256 => no
+2p present: 162/256 => 80
+2p damage: 16/39 => 232
+1p paralysis: 15/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move4
-1p crit: 9/256 => yes
-1p damage: 36/39 => 252
-1p accuracy: 119/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 113/256 => yes
+2p crit: 8/256 => yes
+2p present: 196/256 => 120
+2p damage: 36/39 => 252
+1p paralysis: 79/256 => no
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 243/256 => no
 
 turn 8
-choose: 1p=move1 2p=move2
-2p sleep_talk: はなびらのまい
-2p crit: 243/256 => no
-2p damage: 36/39 => 252
-1p crit: 1/256 => yes
-1p damage: 36/39 => 252
-1p accuracy: 182/256 => yes
+choose: 1p=move2 2p=move2
+2p accuracy: 17/256 => yes
+2p crit: 225/256 => no
+2p present: 226/256 => heal
+1p paralysis: 222/256 => no
+1p crit: 225/256 => no
+1p damage: 9/39 => 225

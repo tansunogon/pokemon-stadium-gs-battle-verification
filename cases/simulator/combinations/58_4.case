@@ -3,49 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=248 atk=121 def=96 spe=150 s_atk=163 s_def=127 item=ふといホネ moves=うらみ,うずしお happiness=207 hidden_power=じめん/49
-ポポッコ type=くさ/ひこう lv=50 sex=f hp=214 atk=124 def=175 spe=177 s_atk=137 s_def=61 item=しんぴのしずく moves=うらみ,クラブハンマー,ひっかく,くろいまなざし happiness=224 hidden_power=はがね/46
+サンダー type=でんき/ひこう lv=50 sex=none hp=152 atk=189 def=101 spe=161 s_atk=95 s_def=89 item=じしゃく moves=うらみ,のろい,はがねのつばさ hidden_power=ひこう/36
+ウインディ type=ほのお lv=50 sex=f hp=252 atk=81 def=82 spe=89 s_atk=162 s_def=137 item=メタルパウダー moves=うらみ,ハイドロポンプ,シャドーボール,つるのムチ hidden_power=くさ/49
 
 party 2p: 2
-ゴルダック type=みず lv=50 sex=m hp=160 atk=160 def=141 spe=140 s_atk=159 s_def=144 item=どくバリ moves=ものまね,なきごえ,とける,でんきショック happiness=20 hidden_power=ゴースト/64
-ワニノコ type=みず lv=50 sex=m hp=222 atk=102 def=156 spe=89 s_atk=103 s_def=194 item=せんせいのツメ moves=ものまね,なみのり,ピヨピヨパンチ,サイケこうせん happiness=151 hidden_power=くさ/61
+ラプラス type=みず/こおり lv=50 sex=f hp=175 atk=114 def=65 spe=79 s_atk=76 s_def=152 item=けむりだま moves=ものまね,メタルクロー,いばる,にほんばれ hidden_power=どく/42
+ドククラゲ type=みず/どく lv=50 sex=f hp=225 atk=149 def=200 spe=139 s_atk=62 s_def=85 item=ひかりのこな moves=ものまね,とっしん,しんぴのまもり,スケッチ hidden_power=じめん/36
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 3/256 => yes
-2p damage: 34/39 => 250
-2p secondary: 123/256 => no
+choose: 1p=move1 2p=move1
 
 turn 2
-choose: 1p=move1 2p=move1
-1p spite: 2/4 => 3
+choose: 1p=move1 2p=switch2
+1p accuracy: 3/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-2p spite: 3/4 => 4
+1p accuracy: 58/256 => yes
 
 turn 4
-choose: 1p=move1 2p=switch2
+choose: 1p=move3 2p=switch1
+1p crit: 9/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 32/256 => yes
+1p secondary: 25/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p quick_claw: 24/256 => yes
+choose: 1p=move2 2p=move1
 
 turn 6
 choose: 1p=move1 2p=move1
-2p quick_claw: 60/256 => yes
-2p spite: 1/4 => 2
 
 turn 7
-choose: 1p=move2 2p=move1
-2p quick_claw: 43/256 => yes
-1p accuracy: 184/256 => no
-1p crit: 17/256 => yes
-1p damage: 10/39 => 226
+choose: 1p=move1 2p=switch2
+1p accuracy: 200/256 => yes
 
 turn 8
-choose: 1p=move2 2p=switch1
-1p accuracy: 118/256 => yes
-1p crit: 71/256 => no
-1p damage: 17/39 => 233
-1p trap_turns: 3/4 => 5
+choose: 1p=move1 2p=move1
+1p accuracy: 236/256 => no

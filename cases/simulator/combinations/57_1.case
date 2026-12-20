@@ -2,45 +2,64 @@ format: 1
 # 組み合わせ: うらみ 対 たいあたり・なみのり
 rule: normal
 
-party 1p: 2
-ニドラン♂ type=どく lv=50 sex=m hp=161 atk=96 def=87 spe=181 s_atk=125 s_def=80 item=のろいのおふだ moves=うらみ,はっぱカッター,スプーンまげ,ロケットずつき hidden_power=くさ/60 pp=1,2,3,3
-カブト type=みず/いわ lv=50 sex=m hp=152 atk=67 def=63 spe=77 s_atk=92 s_def=140 item=やわらかいすな moves=うらみ,トライアタック hidden_power=エスパー/57 pp=1,3
+party 1p: 3
+ミルタンク type=ノーマル lv=50 sex=f hp=217 atk=124 def=92 spe=200 s_atk=114 s_def=143 item=せんせいのツメ moves=うらみ,すいとる,いやしのすず,じごくぐるま hidden_power=でんき/62 pp=1,2,3,1
+ヤドラン type=みず/エスパー lv=50 sex=m hp=155 atk=143 def=129 spe=117 s_atk=76 s_def=160 moves=うらみ,まわしげり,ひのこ,しめつける hidden_power=じめん/62 pp=4,4,1,2
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=249 atk=165 def=159 spe=136 s_atk=119 s_def=88 item=どくバリ moves=うらみ,どくばり,くろいまなざし,てんしのキッス hidden_power=じめん/36 pp=1,3,4,1
 
 party 2p: 2
-ゴーリキー type=かくとう lv=50 sex=m hp=186 atk=167 def=86 spe=85 s_atk=145 s_def=199 item=にがいきのみ moves=たいあたり,なみのり,はねる,はなびらのまい happiness=236 hidden_power=いわ/66 pp=4,1,4,1
-ニドリーノ type=どく lv=50 sex=m hp=198 atk=165 def=99 spe=192 s_atk=186 s_def=176 item=きあいのハチマキ moves=たいあたり,なみのり,さいみんじゅつ,どくのこな happiness=215 hidden_power=みず/69 pp=1,4,3,3
+トゲピー type=ノーマル lv=50 sex=m hp=205 atk=135 def=95 spe=187 s_atk=171 s_def=117 item=するどいくちばし moves=たいあたり,なみのり,かくばる,みねうち hidden_power=むし/35 pp=1,3,3,3
+サンダース type=でんき lv=50 sex=m hp=170 atk=185 def=77 spe=65 s_atk=145 s_def=182 item=メタルコート moves=たいあたり,なみのり,メガドレイン happiness=123 hidden_power=いわ/70 pp=3,2,3
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 242/256 => yes
+choose: 1p=move3 2p=move2
+1p quick_claw: 186/256 => no
+2p crit: 229/256 => no
+2p damage: 8/39 => 224
 
 turn 2
-choose: 1p=move4 2p=move1
-2p crit: 218/256 => no
-2p damage: 19/39 => 235
-2p accuracy: 242/256 => yes
+choose: 1p=move1 2p=move4
+1p quick_claw: 19/256 => yes
+1p spite: 4/4 => 5
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
 
 turn 3
-choose: 1p=none 2p=move2
-1p crit: 127/256 => no
-1p damage: 17/39 => 233
-2p crit: 18/256 => no
-2p damage: 12/39 => 228
+choose: 1p=move4 2p=move3
+1p quick_claw: 61/256 => no
+1p crit: 181/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 152/256 => yes
 
 turn 4
-choose: 1p=move3 2p=move4
-1p accuracy: 204/256 => yes
-2p rampage_turns: 1/2 => 2
-2p accuracy: 13/256 => yes
-2p crit: 17/256 => yes
-2p damage: 1/39 => 217
-replace: 1p=2
+choose: 1p=move2 2p=move1
+1p quick_claw: 60/256 => yes
+1p crit: 204/256 => no
+1p damage: 33/39 => 249
+2p crit: 33/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 203/256 => yes
 
 turn 5
-choose: 1p=move1 2p=none
-2p rampage_confuse: 1/2 => 2
-2p accuracy: 168/256 => yes
-2p crit: 15/256 => yes
-2p damage: 10/39 => 226
+choose: 1p=move2 2p=move4
+1p quick_claw: 8/256 => yes
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+2p crit: 13/256 => yes
+2p damage: 3/39 => 219
+
+turn 6
+choose: 1p=move3 2p=switch2
+
+turn 7
+choose: 1p=move3 2p=move2
+1p quick_claw: 61/256 => no
+2p crit: 107/256 => no
+2p damage: 20/39 => 236
+replace: 1p=3
+
+turn 8
+choose: 1p=move3 2p=move1
+2p crit: 1/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 243/256 => no

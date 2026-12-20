@@ -2,18 +2,18 @@ format: 1
 # 組み合わせ: メタモン・メタルパウダー・はねる 対 あやしいひかり
 rule: normal
 
-party 1p: 2
-メタモン type=ノーマル lv=50 sex=none hp=241 atk=176 def=172 spe=91 s_atk=74 s_def=171 item=メタルパウダー moves=はねる,きゅうけつ,れんぞくパンチ,あくまのキッス happiness=159 hidden_power=ゴースト/36
-ラッキー type=ノーマル lv=50 sex=f hp=164 atk=175 def=111 spe=91 s_atk=120 s_def=183 item=メタルパウダー moves=はねる,でんきショック hidden_power=あく/56
+party 1p: 3
+メタモン type=ノーマル lv=50 sex=none hp=148 atk=66 def=111 spe=145 s_atk=70 s_def=94 item=メタルパウダー moves=はねる,いびき,つつく,たたきつける happiness=132 hidden_power=くさ/65
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=217 atk=152 def=113 spe=95 s_atk=176 s_def=118 item=メタルパウダー moves=はねる,プレゼント,じわれ hidden_power=じめん/48
+ゴルバット type=どく/ひこう lv=50 sex=m hp=150 atk=96 def=77 spe=147 s_atk=135 s_def=61 item=メタルパウダー moves=はねる,じたばた,かくばる,じばく hidden_power=ゴースト/69
 
 party 2p: 2
-ニドラン♀ type=どく lv=50 sex=f hp=192 atk=199 def=83 spe=165 s_atk=87 s_def=158 item=ぎんのこな moves=あやしいひかり,ヨガのポーズ,こころのめ,タマゴうみ happiness=217 hidden_power=こおり/46
-ゴルバット type=どく/ひこう lv=50 sex=f hp=255 atk=95 def=198 spe=77 s_atk=133 s_def=188 item=はっかのみ moves=あやしいひかり,がまん,エアロブラスト,ほえる hidden_power=ゴースト/41
+ニャース type=ノーマル lv=50 sex=f hp=259 atk=104 def=155 spe=121 s_atk=66 s_def=79 item=ぎんのこな moves=あやしいひかり,まもる,カウンター hidden_power=みず/41
+ベトベター type=どく lv=50 sex=m hp=148 atk=118 def=83 spe=141 s_atk=107 s_def=103 item=ふといホネ moves=あやしいひかり,サイケこうせん,じごくぐるま,キノコのほうし happiness=219 hidden_power=みず/63
 
 turn 1
 choose: 1p=move1 2p=move1
-2p confuse_turns: 2/4 => 3
-1p confusion: 1/2 => yes
+2p confuse_turns: 4/4 => 5
 
 turn 2
 choose: 1p=move1 2p=move1
@@ -21,22 +21,24 @@ choose: 1p=move1 2p=move1
 
 turn 3
 choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 4
-choose: 1p=move2 2p=move1
-2p confuse_turns: 1/4 => 2
+choose: 1p=move1 2p=move1
 1p confusion: 1/2 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
-2p confuse_turns: 1/4 => 2
-1p confusion: 1/2 => yes
+2p confuse_turns: 3/4 => 4
 
 turn 7
 choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 8
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes

@@ -3,47 +3,46 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヘラクロス type=かくとう/むし lv=50 sex=m hp=349 atk=81 def=81 spe=194 s_atk=72 s_def=122 moves=ねむる,ねごと,オウムがえし,ヨガのポーズ happiness=134 hidden_power=どく/69
-ニューラ type=こおり/あく lv=50 sex=f hp=361 atk=176 def=143 spe=128 s_atk=181 s_def=195 moves=ねむる,ねごと,オウムがえし,ロケットずつき happiness=93 hidden_power=じめん/42
+パウワウ type=みず lv=50 sex=f hp=303 atk=148 def=73 spe=160 s_atk=104 s_def=186 moves=ねむる,ねごと,オウムがえし,サイケこうせん hidden_power=ほのお/34
+オドシシ type=ノーマル lv=50 sex=f hp=342 atk=80 def=110 spe=139 s_atk=116 s_def=169 moves=ねむる,ねごと,オウムがえし,ふぶき hidden_power=じめん/36
 
 party 2p: 3
-ヒメグマ type=ノーマル lv=50 sex=f hp=326 atk=70 def=112 spe=164 s_atk=90 s_def=155 moves=ソーラービーム,ロケットずつき,にほんばれ,１０まんボルト hidden_power=みず/39
-マンキー type=かくとう lv=50 sex=m hp=386 atk=84 def=79 spe=170 s_atk=127 s_def=191 item=ふしぎなきのみ moves=ソーラービーム,ロケットずつき,にほんばれ,はねる hidden_power=エスパー/57
-マグカルゴ type=ほのお/いわ lv=50 sex=m hp=330 atk=71 def=115 spe=100 s_atk=141 s_def=126 item=はっかのみ moves=ソーラービーム,ロケットずつき,にほんばれ,オウムがえし happiness=81 hidden_power=ドラゴン/69
+ズバット type=どく/ひこう lv=50 sex=f hp=353 atk=115 def=104 spe=150 s_atk=118 s_def=162 item=しんぴのしずく moves=ソーラービーム,ロケットずつき,にほんばれ,つばさでうつ happiness=0 hidden_power=ひこう/31
+ユンゲラー type=エスパー lv=50 sex=m hp=322 atk=72 def=90 spe=119 s_atk=101 s_def=65 item=きあいのハチマキ moves=ソーラービーム,ロケットずつき,にほんばれ,たいあたり happiness=160 hidden_power=みず/69
+ドガース type=どく lv=50 sex=f hp=338 atk=173 def=69 spe=194 s_atk=178 s_def=200 item=はっかのみ moves=ソーラービーム,ロケットずつき,にほんばれ,トライアタック happiness=110 hidden_power=どく/37
 
 turn 1
-choose: 1p=move2 2p=move1
+choose: 1p=move2 2p=move3
 
 turn 2
-choose: 1p=move4 2p=none
-2p crit: 88/256 => no
-2p damage: 18/39 => 234
+choose: 1p=move2 2p=move1
+2p crit: 12/256 => yes
+2p damage: 21/39 => 237
 
 turn 3
-choose: 1p=move1 2p=move2
+choose: 1p=move3 2p=move2
+1p crit: 9/256 => yes
+1p damage: 29/39 => 245
 
 turn 4
-choose: 1p=move1 2p=none
-2p crit: 95/256 => no
-2p damage: 2/39 => 218
+choose: 1p=move3 2p=none
+2p crit: 2/256 => yes
+2p damage: 8/39 => 224
 
 turn 5
-choose: 1p=move3 2p=move1
+choose: 1p=none 2p=move2
+1p crit: 211/256 => no
+1p damage: 18/39 => 234
 
 turn 6
-choose: 1p=move2 2p=none
-2p crit: 13/256 => yes
-2p damage: 38/39 => 254
+choose: 1p=move1 2p=none
+2p crit: 83/256 => no
+2p damage: 16/39 => 232
 
 turn 7
-choose: 1p=move1 2p=move4
-2p crit: 16/256 => yes
-2p damage: 29/39 => 245
-2p secondary: 12/256 => yes
+choose: 1p=move3 2p=move1
 
 turn 8
-choose: 1p=move2 2p=move2
-1p sleep_talk: オウムがえし
-1p crit: 17/256 => yes
-1p damage: 27/39 => 243
-1p secondary: 98/256 => no
+choose: 1p=move3 2p=none
+2p crit: 11/256 => yes
+2p damage: 37/39 => 253

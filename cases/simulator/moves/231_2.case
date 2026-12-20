@@ -3,72 +3,75 @@ format: 1
 rule: normal
 
 party 1p: 3
-マタドガス type=どく lv=50 sex=f hp=239 atk=99 def=96 spe=101 s_atk=146 s_def=108 item=どくバリ moves=アイアンテール,かいりき,ひのこ,まもる hidden_power=はがね/42
-クラブ type=みず lv=50 sex=m hp=175 atk=116 def=193 spe=114 s_atk=175 s_def=143 item=ぎんのこな moves=アイアンテール,ゴッドバード,とげキャノン,ひのこ hidden_power=むし/68
-ルギア type=ひこう/エスパー lv=50 sex=none hp=141 atk=148 def=153 spe=132 s_atk=101 s_def=87 item=りゅうのキバ moves=アイアンテール,どくばり,かくばる happiness=193 hidden_power=はがね/55
+ギャラドス type=みず/ひこう lv=50 sex=m hp=151 atk=103 def=161 spe=150 s_atk=200 s_def=101 moves=アイアンテール,つるのムチ,ほのおのうず,ほえる hidden_power=ほのお/54
+ニョロゾ type=みず lv=50 sex=f hp=232 atk=186 def=138 spe=78 s_atk=70 s_def=195 item=おうごんのみ moves=アイアンテール,ねごと,ちいさくなる,ヘドロこうげき hidden_power=ゴースト/32
+ニョロボン type=みず/かくとう lv=50 sex=m hp=177 atk=197 def=162 spe=112 s_atk=131 s_def=119 item=しんぴのしずく moves=アイアンテール,はたく,にらみつける,からみつく hidden_power=みず/53
 
 party 2p: 3
-ナッシー type=くさ/エスパー lv=50 sex=f hp=187 atk=86 def=133 spe=144 s_atk=129 s_def=141 item=りゅうのキバ moves=いとをはく,ロックオン,ゴッドバード,かぜおこし hidden_power=あく/34
-フシギソウ type=くさ/どく lv=50 sex=m hp=186 atk=176 def=118 spe=66 s_atk=95 s_def=108 item=きよめのおふだ moves=にどげり,ナイトヘッド,なみのり,スプーンまげ hidden_power=ほのお/42
-コンパン type=どく/むし lv=50 sex=m hp=225 atk=147 def=119 spe=118 s_atk=89 s_def=182 item=せんせいのツメ moves=あさのひざし,とっしん,こうそくスピン,にどげり hidden_power=くさ/59
+デルビル type=ほのお/あく lv=50 sex=f hp=160 atk=173 def=100 spe=165 s_atk=127 s_def=190 moves=はなびらのまい,はっぱカッター,ちいさくなる,こうごうせい hidden_power=いわ/47
+ゴーリキー type=かくとう lv=50 sex=m hp=204 atk=150 def=191 spe=98 s_atk=188 s_def=64 moves=いばる happiness=250 hidden_power=エスパー/64
+ピクシー type=ノーマル lv=50 sex=f hp=229 atk=131 def=89 spe=109 s_atk=169 s_def=82 item=するどいくちばし moves=いわくだき,とびひざげり,すてみタックル hidden_power=ゴースト/57
 
 turn 1
 choose: 1p=move4 2p=move1
-1p protect: 133/255 => yes
+2p rampage_turns: 2/2 => 3
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+1p force_switch: 3
 
 turn 2
-choose: 1p=move1 2p=move2
-1p crit: 17/256 => yes
-1p damage: 11/39 => 227
-1p accuracy: 191/256 => yes
-1p secondary: 76/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 44/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 194/256 => no
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p secondary: 67/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 31/39 => 247
-1p accuracy: 191/256 => yes
-1p secondary: 12/256 => yes
+choose: 1p=move3 2p=move2
+1p accuracy: 179/256 => no
+1p crit: 74/256 => no
+1p damage: 34/39 => 250
+2p crit: 13/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 230/256 => no
 
 turn 4
-choose: 1p=move1 2p=move1
-2p accuracy: 170/256 => yes
-1p crit: 7/256 => yes
-1p damage: 14/39 => 230
-1p accuracy: 120/256 => yes
-replace: 2p=3
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 192/256 => no
+2p crit: 5/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=2
 
 turn 5
-choose: 1p=move1 2p=move4
-2p quick_claw: 136/256 => no
-2p crit: 8/256 => yes
-2p damage: 31/39 => 247
-2p crit: 206/256 => no
-2p damage: 11/39 => 227
-1p crit: 174/256 => no
-1p damage: 36/39 => 252
-1p accuracy: 192/256 => no
+choose: 1p=move4 2p=move3
+2p crit: 169/256 => no
+2p damage: 16/39 => 232
+1p crit: 8/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 34/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
-2p quick_claw: 47/256 => yes
-1p crit: 98/256 => no
-1p damage: 3/39 => 219
-1p accuracy: 119/256 => yes
-1p secondary: 9/256 => yes
+2p crit: 4/256 => yes
+2p damage: 30/39 => 246
+2p secondary: 44/256 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 192/256 => no
 
 turn 7
-choose: 1p=move2 2p=move1
-2p quick_claw: 15/256 => yes
-1p crit: 3/256 => yes
-1p damage: 16/39 => 232
+choose: 1p=move3 2p=move2
+2p crit: 156/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 91/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move3
-2p quick_claw: 59/256 => yes
-2p crit: 12/256 => yes
-2p damage: 32/39 => 248
-1p crit: 18/256 => no
-1p damage: 30/39 => 246
-1p accuracy: 75/256 => yes
-1p secondary: 214/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 14/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 178/256 => no
+replace: 2p=2

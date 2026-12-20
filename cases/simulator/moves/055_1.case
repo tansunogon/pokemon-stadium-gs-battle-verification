@@ -3,49 +3,56 @@ format: 1
 rule: normal
 
 party 1p: 2
-ドーブル type=ノーマル lv=50 sex=f hp=236 atk=109 def=100 spe=177 s_atk=186 s_def=72 item=ピンクのリボン moves=みずでっぽう,ずつき,うずしお,じたばた hidden_power=むし/33
-アリゲイツ type=みず lv=50 sex=m hp=175 atk=159 def=141 spe=115 s_atk=79 s_def=114 moves=みずでっぽう,バリアー hidden_power=ドラゴン/64
+マリル type=みず lv=50 sex=f hp=150 atk=143 def=124 spe=69 s_atk=91 s_def=162 item=するどいくちばし moves=みずでっぽう,ボーンラッシュ,しろいきり hidden_power=ドラゴン/44
+アリアドス type=どく/むし lv=50 sex=f hp=220 atk=161 def=122 spe=175 s_atk=96 s_def=97 moves=みずでっぽう,すいとる,けたぐり hidden_power=じめん/39
 
 party 2p: 2
-モココ type=でんき lv=50 sex=f hp=149 atk=150 def=72 spe=134 s_atk=190 s_def=151 moves=じこさいせい hidden_power=エスパー/34
-マグマッグ type=ほのお lv=50 sex=f hp=204 atk=101 def=132 spe=120 s_atk=150 s_def=195 item=とけないこおり moves=つのでつく hidden_power=はがね/34
+ズバット type=どく/ひこう lv=50 sex=f hp=211 atk=80 def=161 spe=120 s_atk=181 s_def=182 item=りゅうのウロコ moves=みちづれ,でんじほう,じこあんじ,ソーラービーム happiness=55 hidden_power=はがね/34
+ドガース type=どく lv=50 sex=f hp=182 atk=129 def=186 spe=109 s_atk=77 s_def=163 item=こおったきのみ moves=ずつき,とっしん,かみなりパンチ,たきのぼり happiness=251 hidden_power=むし/41
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 1/256 => yes
-1p damage: 8/39 => 224
+choose: 1p=move1 2p=move3
+1p crit: 70/256 => no
+1p damage: 14/39 => 230
 
 turn 2
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 30/39 => 246
+choose: 1p=move1 2p=move4
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 6/39 => 222
+choose: 1p=move2 2p=none
+2p crit: 12/256 => yes
+2p damage: 19/39 => 235
+replace: 1p=2
 
 turn 4
 choose: 1p=move1 2p=move1
-1p crit: 190/256 => no
-1p damage: 5/39 => 221
+1p crit: 157/256 => no
+1p damage: 29/39 => 245
 
 turn 5
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 36/39 => 252
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 124/256 => yes
+1p secondary: 36/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p crit: 13/256 => yes
-1p damage: 17/39 => 233
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 184/256 => no
+2p secondary: 105/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
-1p crit: 155/256 => no
-1p damage: 2/39 => 218
+1p crit: 21/256 => no
+1p damage: 39/39 => 255
 
 turn 8
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 22/39 => 238
+choose: 1p=move2 2p=move1
+1p crit: 2/256 => yes
+1p damage: 4/39 => 220

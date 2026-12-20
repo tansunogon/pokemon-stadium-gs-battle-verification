@@ -2,18 +2,16 @@ format: 1
 # 組み合わせ: ほろびのうた 対 交代
 rule: normal
 
-party 1p: 3
-リザード type=ほのお lv=50 sex=m hp=253 atk=187 def=192 spe=136 s_atk=118 s_def=75 item=まがったスプーン moves=ほろびのうた,しっぽをふる,まるくなる,こころのめ hidden_power=どく/63
-キマワリ type=くさ lv=50 sex=f hp=188 atk=125 def=98 spe=82 s_atk=158 s_def=74 item=おうじゃのしるし moves=ほろびのうた,クモのす,タマゴうみ hidden_power=はがね/47
-チコリータ type=くさ lv=50 sex=m hp=219 atk=153 def=109 spe=65 s_atk=185 s_def=63 item=おうごんのみ moves=ほろびのうた,からにこもる,はがねのつばさ hidden_power=ゴースト/41
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=245 atk=152 def=91 spe=90 s_atk=104 s_def=194 moves=ほろびのうた,こらえる,どろかけ,かえんほうしゃ hidden_power=むし/44
+ブビィ type=ほのお lv=50 sex=m hp=249 atk=115 def=183 spe=86 s_atk=158 s_def=127 item=おうごんのみ moves=ほろびのうた,フラッシュ,メロメロ,あくまのキッス hidden_power=くさ/38
 
-party 2p: 3
-サイドン type=じめん/いわ lv=50 sex=m hp=226 atk=100 def=191 spe=145 s_atk=125 s_def=121 item=くろおび moves=ロックオン,はがねのつばさ,きしかいせい,みらいよち hidden_power=エスパー/56
-ガラガラ type=じめん lv=50 sex=m hp=252 atk=163 def=80 spe=144 s_atk=107 s_def=155 item=せんせいのツメ moves=ハサミギロチン,ようかいえき,とびひざげり,どくガス hidden_power=あく/54
-リザード type=ほのお lv=50 sex=m hp=166 atk=91 def=131 spe=108 s_atk=109 s_def=95 moves=ふぶき,そらをとぶ hidden_power=くさ/51
+party 2p: 2
+マルマイン type=でんき lv=50 sex=none hp=184 atk=91 def=167 spe=67 s_atk=72 s_def=198 moves=なみのり,みきり,うたう hidden_power=ほのお/64
+サンドパン type=じめん lv=50 sex=m hp=153 atk=93 def=73 spe=102 s_atk=62 s_def=90 item=やわらかいすな moves=ばくれつパンチ,いわおとし,はっぱカッター,みねうち hidden_power=でんき/54
 
 turn 1
-choose: 1p=move1 2p=switch3
+choose: 1p=move1 2p=switch2
 
 turn 2
 choose: 1p=move1 2p=switch1
@@ -22,25 +20,19 @@ turn 3
 choose: 1p=move1 2p=switch2
 
 turn 4
-choose: 1p=move1 2p=switch3
-replace: 1p=3
+choose: 1p=move1 2p=switch1
+replace: 1p=2
 
 turn 5
-choose: 1p=move3 2p=switch2
-1p crit: 252/256 => no
-1p damage: 29/39 => 245
-1p accuracy: 16/256 => yes
-1p secondary: 26/256 => no
+choose: 1p=move1 2p=move2
+2p protect: 145/255 => yes
 
 turn 6
-choose: 1p=move3 2p=switch3
-1p crit: 4/256 => yes
-1p damage: 37/39 => 253
-1p accuracy: 236/256 => no
-1p secondary: 26/256 => no
+choose: 1p=move1 2p=switch2
 
 turn 7
 choose: 1p=move1 2p=switch1
 
 turn 8
-choose: 1p=move1 2p=switch2
+choose: 1p=move2 2p=switch2
+1p accuracy: 137/256 => yes

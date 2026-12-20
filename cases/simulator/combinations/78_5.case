@@ -3,51 +3,56 @@ format: 1
 rule: normal
 
 party 1p: 2
-オドシシ type=ノーマル lv=50 sex=f hp=232 atk=84 def=182 spe=136 s_atk=134 s_def=124 item=かたいいし moves=ねごと,れんぞくぎり,あまごい,じこあんじ hidden_power=じめん/33
-マタドガス type=どく lv=50 sex=m hp=255 atk=168 def=90 spe=166 s_atk=110 s_def=61 item=せんせいのツメ moves=ねごと,れんぞくぎり,じこさいせい,ミラーコート happiness=172 hidden_power=あく/67
+コイキング type=みず lv=50 sex=f hp=310 atk=184 def=80 spe=122 s_atk=92 s_def=176 item=せんせいのツメ moves=ねごと,れんぞくぎり,きしかいせい,メロメロ happiness=2 hidden_power=はがね/31
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=238 atk=193 def=138 spe=110 s_atk=158 s_def=185 item=おうじゃのしるし moves=ねごと,れんぞくぎり,マッハパンチ,あまいかおり happiness=9 hidden_power=じめん/62
 
 party 2p: 2
-オオタチ type=ノーマル lv=50 sex=m hp=275 atk=141 def=79 spe=125 s_atk=132 s_def=114 moves=ねむりごな,アンコール,かまいたち,マッハパンチ happiness=36 hidden_power=ひこう/70
-レディアン type=ひこう/むし lv=50 sex=f hp=242 atk=94 def=162 spe=200 s_atk=144 s_def=93 item=おうごんのみ moves=ねむりごな,メガドレイン,ひのこ,ミルクのみ happiness=142 hidden_power=あく/39
+マンタイン type=みず/ひこう lv=50 sex=m hp=259 atk=115 def=176 spe=103 s_atk=158 s_def=161 item=おうごんのみ moves=ねむりごな,じわれ,どくばり,ホネこんぼう hidden_power=エスパー/62
+ブラッキー type=あく lv=50 sex=m hp=229 atk=181 def=103 spe=189 s_atk=110 s_def=84 item=でんきだま moves=ねむりごな,サイコウェーブ,あまえる,メロメロ happiness=25 hidden_power=むし/37
 
 turn 1
-choose: 1p=move1 2p=move1
-2p accuracy: 192/256 => no
+choose: 1p=move3 2p=move1
+1p quick_claw: 38/256 => yes
+2p accuracy: 191/256 => yes
+2p sleep: 7/19 => 2
 
 turn 2
-choose: 1p=move1 2p=move1
-2p accuracy: 221/256 => no
+choose: 1p=move2 2p=move1
+1p quick_claw: 253/256 => no
+2p accuracy: 191/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move1
-1p crit: 7/256 => yes
-1p accuracy: 193/256 => yes
-1p damage: 12/39 => 228
-2p accuracy: 191/256 => yes
-2p sleep: 11/19 => 3
+choose: 1p=move3 2p=move1
+1p quick_claw: 115/256 => no
+2p accuracy: 69/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-1p sleep_talk: れんぞくぎり
-1p crit: 187/256 => no
-1p accuracy: 98/256 => yes
-1p damage: 12/39 => 228
-2p accuracy: 192/256 => no
+choose: 1p=move3 2p=move1
+1p quick_claw: 3/256 => yes
+2p accuracy: 111/256 => yes
+2p sleep: 1/19 => 1
 
 turn 5
-choose: 1p=move1 2p=move2
-1p sleep_talk: じこあんじ
+choose: 1p=move2 2p=move1
+1p quick_claw: 61/256 => no
+2p accuracy: 139/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p sleep_talk: あまごい
-2p accuracy: 237/256 => no
+choose: 1p=move2 2p=move1
+1p quick_claw: 40/256 => yes
+1p crit: 9/256 => yes
+1p accuracy: 22/256 => yes
+1p damage: 25/39 => 241
+2p accuracy: 72/256 => yes
+2p sleep: 10/19 => 2
 
 turn 7
 choose: 1p=move1 2p=move1
-2p accuracy: 191/256 => yes
-2p sleep: 16/19 => 3
+1p quick_claw: 13/256 => yes
+1p sleep_talk: メロメロ
+2p attract: 1/2 => yes
 
 turn 8
 choose: 1p=move2 2p=move1
-2p accuracy: 139/256 => yes
+1p quick_claw: 48/256 => yes
+2p attract: 1/2 => yes

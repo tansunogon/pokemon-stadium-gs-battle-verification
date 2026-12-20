@@ -2,72 +2,65 @@ format: 1
 # 技: ばくれつパンチ
 rule: normal
 
-party 1p: 2
-ピチュー type=でんき lv=50 sex=m hp=249 atk=138 def=63 spe=88 s_atk=60 s_def=92 item=おうじゃのしるし moves=ばくれつパンチ,あばれる,ゆびをふる,はがねのつばさ hidden_power=ひこう/51
-レアコイル type=でんき/はがね lv=50 sex=none hp=205 atk=65 def=150 spe=177 s_atk=67 s_def=63 item=ラッキーパンチ moves=ばくれつパンチ,かみつく,さいみんじゅつ,バリアー happiness=175 hidden_power=みず/32
+party 1p: 3
+レディバ type=ひこう/むし lv=50 sex=f hp=244 atk=74 def=75 spe=191 s_atk=158 s_def=146 moves=ばくれつパンチ,れいとうパンチ,りゅうのいぶき happiness=38 hidden_power=でんき/42
+サナギラス type=じめん/いわ lv=50 sex=f hp=246 atk=80 def=71 spe=137 s_atk=79 s_def=60 item=ラッキーパンチ moves=ばくれつパンチ,いわなだれ,トライアタック,かげぶんしん happiness=140 hidden_power=かくとう/35
+ヤドラン type=みず/エスパー lv=50 sex=m hp=150 atk=79 def=179 spe=171 s_atk=115 s_def=141 item=おうじゃのしるし moves=ばくれつパンチ,スプーンまげ,オクタンほう,ハサミギロチン hidden_power=かくとう/70
 
-party 2p: 3
-メガニウム type=くさ lv=50 sex=f hp=230 atk=70 def=132 spe=126 s_atk=156 s_def=120 item=おうじゃのしるし moves=ねごと,すなかけ,みちづれ,なみのり happiness=151 hidden_power=じめん/47
-マグカルゴ type=ほのお/いわ lv=50 sex=m hp=160 atk=87 def=156 spe=178 s_atk=60 s_def=140 item=でんきだま moves=ねむる,ねごと,テクスチャー,ドリルくちばし happiness=46 hidden_power=はがね/52
-ネイティオ type=ひこう/エスパー lv=50 sex=f hp=219 atk=133 def=184 spe=87 s_atk=68 s_def=158 item=はっかのみ moves=テレポート,にらみつける,ヘドロこうげき,すてみタックル hidden_power=ひこう/47
+party 2p: 2
+ストライク type=ひこう/むし lv=50 sex=f hp=163 atk=161 def=88 spe=182 s_atk=136 s_def=115 item=メタルパウダー moves=つのドリル,じこさいせい,こらえる,ソニックブーム happiness=58 hidden_power=いわ/45
+ワニノコ type=みず lv=50 sex=m hp=156 atk=144 def=108 spe=80 s_atk=139 s_def=178 item=りゅうのキバ moves=じわれ hidden_power=でんき/70
 
 turn 1
-choose: 1p=move1 2p=move3
-1p crit: 17/256 => yes
-1p damage: 21/39 => 237
+choose: 1p=move1 2p=move4
+1p crit: 194/256 => no
+1p damage: 25/39 => 241
 1p accuracy: 127/256 => yes
-1p secondary: 71/256 => yes
-1p confuse_turns: 4/4 => 5
+1p secondary: 47/256 => yes
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
 
 turn 2
-choose: 1p=move3 2p=move3
+choose: 1p=move1 2p=move4
+1p crit: 6/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 78/256 => yes
+1p secondary: 161/256 => yes
 2p confusion: 1/2 => yes
-1p metronome: れんぞくパンチ
-1p accuracy: 233/256 => no
-1p crit: 18/256 => no
-1p damage: 29/39 => 245
 
 turn 3
-choose: 1p=move1 2p=move2
-2p confusion: 1/2 => yes
-1p crit: 10/256 => yes
-1p damage: 17/39 => 233
-1p accuracy: 127/256 => yes
-1p secondary: 24/256 => yes
+choose: 1p=move2 2p=move2
+1p crit: 13/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 26/256 => no
+replace: 2p=2
 
 turn 4
-choose: 1p=move1 2p=move3
-2p confusion: 2/2 => no
-1p crit: 6/256 => yes
-1p damage: 18/39 => 234
-1p accuracy: 55/256 => yes
-1p secondary: 35/256 => yes
-replace: 1p=2 2p=2
+choose: 1p=move1 2p=move1
+1p crit: 1/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 143/256 => no
+1p secondary: 223/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 115/256 => no
-1p damage: 6/39 => 222
-1p accuracy: 78/256 => yes
-1p secondary: 196/256 => yes
+1p crit: 15/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 21/256 => yes
+1p secondary: 90/256 => yes
 1p confuse_turns: 3/4 => 4
+2p confusion: 1/2 => yes
 
 turn 6
-choose: 1p=move3 2p=move3
-2p confusion: 1/2 => yes
-1p accuracy: 21/256 => yes
-1p sleep: 9/19 => 2
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+1p secondary: 26/256 => no
+2p confusion: 2/2 => no
 
 turn 7
 choose: 1p=move1 2p=move1
-1p crit: 20/256 => no
-1p damage: 38/39 => 254
-1p accuracy: 45/256 => yes
-1p secondary: 30/256 => yes
-
-turn 8
-choose: 1p=move1 2p=move4
 1p crit: 6/256 => yes
-1p damage: 7/39 => 223
-1p accuracy: 128/256 => no
-1p secondary: 183/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 32/256 => yes
+1p secondary: 155/256 => yes

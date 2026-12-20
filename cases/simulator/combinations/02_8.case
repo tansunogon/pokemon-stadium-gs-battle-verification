@@ -3,41 +3,60 @@ format: 1
 rule: normal
 
 party 1p: 2
-ゲンガー type=どく/ゴースト lv=50 sex=f hp=170 atk=150 def=66 spe=125 s_atk=180 s_def=167 item=せんせいのツメ moves=のろい,こうそくいどう,ちきゅうなげ hidden_power=ほのお/42
-ポポッコ type=くさ/ひこう lv=50 sex=m hp=182 atk=69 def=126 spe=179 s_atk=99 s_def=178 item=くろいメガネ moves=のろい,こうそくいどう,とびげり,ヘドロこうげき happiness=112 hidden_power=じめん/51
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=234 atk=68 def=110 spe=181 s_atk=144 s_def=181 item=りゅうのキバ moves=のろい,こうそくいどう,げきりん,たまなげ hidden_power=いわ/63
+ビリリダマ type=でんき lv=50 sex=none hp=203 atk=159 def=152 spe=118 s_atk=128 s_def=126 moves=のろい,こうそくいどう,ハサミギロチン,ハイドロポンプ happiness=243 hidden_power=どく/64
 
 party 2p: 2
-モココ type=でんき lv=50 sex=f hp=247 atk=184 def=162 spe=131 s_atk=87 s_def=161 item=きあいのハチマキ moves=みがわり,どくどく,からてチョップ,たたきつける happiness=211 hidden_power=ゴースト/31
-ゴースト type=どく/ゴースト lv=50 sex=m hp=166 atk=183 def=99 spe=68 s_atk=174 s_def=182 item=はっかのみ moves=みがわり,どくどく,のろい,ギガドレイン happiness=181 hidden_power=じめん/61
+ピッピ type=ノーマル lv=50 sex=f hp=151 atk=150 def=119 spe=169 s_atk=143 s_def=100 item=きあいのハチマキ moves=みがわり,どくどく,わたほうし,かみくだく hidden_power=エスパー/56
+ガルーラ type=ノーマル lv=50 sex=f hp=260 atk=60 def=133 spe=185 s_atk=93 s_def=171 item=せんせいのツメ moves=みがわり,どくどく,からではさむ happiness=219 hidden_power=みず/32
 
 turn 1
-choose: 1p=move1 2p=move1
-1p quick_claw: 61/256 => no
+choose: 1p=move3 2p=move4
+1p rampage_turns: 1/2 => 2
+1p crit: 96/256 => no
+1p damage: 36/39 => 252
+2p crit: 28/256 => no
+2p damage: 15/39 => 231
+2p secondary: 35/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-1p quick_claw: 11/256 => yes
+choose: 1p=none 2p=move1
+1p rampage_confuse: 2/2 => 3
+1p crit: 6/256 => yes
+1p damage: 26/39 => 242
+2p focus_band: 51/256 => no
+replace: 2p=2
 
 turn 3
 choose: 1p=move1 2p=move1
-1p quick_claw: 24/256 => yes
+2p quick_claw: 104/256 => no
+1p confusion: 1/2 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-1p quick_claw: 61/256 => no
+choose: 1p=move1 2p=move2
+2p quick_claw: 60/256 => yes
+2p accuracy: 32/256 => yes
+1p confusion: 1/2 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-1p quick_claw: 16/256 => yes
+2p quick_claw: 33/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
-1p quick_claw: 92/256 => no
+2p quick_claw: 60/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move1
-1p quick_claw: 5/256 => yes
+choose: 1p=move3 2p=move2
+2p quick_claw: 44/256 => yes
+2p accuracy: 84/256 => yes
+1p rampage_turns: 1/2 => 2
+1p crit: 8/256 => yes
+1p damage: 12/39 => 228
 
 turn 8
-choose: 1p=move1 2p=move1
-1p quick_claw: 32/256 => yes
+choose: 1p=none 2p=move1
+2p quick_claw: 36/256 => yes
+1p rampage_confuse: 2/2 => 3
+1p crit: 73/256 => no
+1p damage: 17/39 => 233

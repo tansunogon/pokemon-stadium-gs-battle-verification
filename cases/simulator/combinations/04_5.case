@@ -3,58 +3,65 @@ format: 1
 rule: normal
 
 party 1p: 2
-カモネギ type=ノーマル/ひこう lv=50 sex=m hp=150 atk=123 def=174 spe=146 s_atk=161 s_def=66 item=ながねぎ moves=つばさでうつ,うたう,とげキャノン,こわいかお hidden_power=かくとう/53
-スピアー type=どく/むし lv=50 sex=f hp=147 atk=129 def=72 spe=77 s_atk=112 s_def=98 item=ながねぎ moves=つばさでうつ,ねごと,ホネこんぼう,ネコにこばん hidden_power=でんき/46
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=150 atk=162 def=64 spe=175 s_atk=159 s_def=176 item=ながねぎ moves=つばさでうつ,ほのおのうず,とげキャノン,おうふくビンタ happiness=165 hidden_power=じめん/51
+ポリゴン２ type=ノーマル lv=50 sex=none hp=203 atk=179 def=133 spe=195 s_atk=109 s_def=198 item=ながねぎ moves=つばさでうつ,ねむる happiness=108 hidden_power=くさ/34
 
-party 2p: 3
-マグマラシ type=ほのお lv=50 sex=f hp=146 atk=156 def=179 spe=169 s_atk=77 s_def=200 moves=あさのひざし,ゆびをふる,あまえる,からではさむ hidden_power=むし/40
-キュウコン type=ほのお lv=50 sex=m hp=186 atk=110 def=171 spe=109 s_atk=79 s_def=70 item=きのみジュース moves=いやしのすず,こわいかお,ものまね,じしん hidden_power=エスパー/52
-イノムー type=こおり/じめん lv=50 sex=m hp=199 atk=119 def=106 spe=143 s_atk=63 s_def=180 item=ふといホネ moves=かまいたち happiness=118 hidden_power=くさ/54
+party 2p: 2
+オムナイト type=みず/いわ lv=50 sex=m hp=147 atk=78 def=65 spe=83 s_atk=74 s_def=77 item=きあいのハチマキ moves=からみつく,サイコウェーブ,こうごうせい hidden_power=くさ/32
+ププリン type=ノーマル lv=50 sex=f hp=231 atk=131 def=163 spe=124 s_atk=94 s_def=152 item=りゅうのウロコ moves=かみつく,サイコウェーブ,じばく happiness=70 hidden_power=ドラゴン/45
 
 turn 1
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move1
 1p crit: 64/256 => yes
-1p damage: 4/39 => 220
+1p damage: 7/39 => 223
+2p crit: 16/256 => yes
+2p damage: 21/39 => 237
+2p secondary: 148/256 => no
 
 turn 2
-choose: 1p=move1 2p=move2
-2p metronome: みやぶる
-1p crit: 49/256 => yes
-1p damage: 19/39 => 235
+choose: 1p=move1 2p=move3
+1p crit: 65/256 => no
+1p damage: 6/39 => 222
 
 turn 3
-choose: 1p=move2 2p=move2
-2p metronome: りゅうのいぶき
-2p crit: 9/256 => yes
-2p damage: 12/39 => 228
-2p secondary: 39/256 => yes
-1p paralysis: 194/256 => no
-1p accuracy: 109/256 => yes
-1p sleep: 7/19 => 2
+choose: 1p=move1 2p=move2
+1p crit: 34/256 => yes
+1p damage: 7/39 => 223
+2p psywave: 11/75 => 11
+2p accuracy: 144/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
-1p paralysis: 22/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 69/256 => no
+1p damage: 32/39 => 248
+2p focus_band: 24/256 => yes
 
 turn 5
-choose: 1p=move1 2p=switch3
-1p paralysis: 63/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 65/256 => no
+1p damage: 35/39 => 251
 
 turn 6
 choose: 1p=move1 2p=move1
-1p paralysis: 20/256 => yes
+1p crit: 63/256 => yes
+1p damage: 19/39 => 235
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+2p secondary: 61/256 => no
 
 turn 7
-choose: 1p=move1 2p=none
-2p crit: 43/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 182/256 => yes
-1p paralysis: 64/256 => no
-1p crit: 64/256 => yes
-1p damage: 25/39 => 241
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+2p focus_band: 12/256 => yes
+2p crit: 103/256 => no
+2p damage: 39/39 => 255
+2p secondary: 94/256 => no
 
 turn 8
-choose: 1p=move1 2p=move1
-1p paralysis: 255/256 => no
-1p crit: 212/256 => no
-1p damage: 39/39 => 255
+choose: 1p=move1 2p=move2
+1p crit: 3/256 => yes
+1p damage: 17/39 => 233
+2p focus_band: 13/256 => yes
+2p psywave: 15/75 => 15
+2p accuracy: 53/256 => yes

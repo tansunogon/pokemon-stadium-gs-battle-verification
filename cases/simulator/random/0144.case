@@ -2,69 +2,156 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-トゲチック type=ノーマル/ひこう lv=50 sex=m hp=207 atk=96 def=68 spe=104 s_atk=141 s_def=116 item=おうじゃのしるし moves=からみつく,スプーンまげ hidden_power=でんき/64 ppup=1,1
+party 1p: 3
+トランセル type=むし lv=50 sex=m hp=88 atk=103 def=110 spe=36 s_atk=55 s_def=130 moves=てんしのキッス,わたほうし,テクスチャー２,じこあんじ hidden_power=でんき/67 ppup=1,0,0,0
+ゴース type=どく/ゴースト lv=50 sex=m hp=81 atk=39 def=139 spe=153 s_atk=82 s_def=84 item=きのみジュース moves=ばくれつパンチ,しびれごな,きあいだめ,きゅうけつ hidden_power=ドラゴン/68 ppup=3,0,0,1
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=138 atk=42 def=140 spe=129 s_atk=104 s_def=101 item=ひかりのこな moves=とびげり,ちきゅうなげ,テクスチャー,オクタンほう hidden_power=みず/70 pp=3,19,30,9 ppup=0,0,0,1
 
-party 2p: 1
-ヤミカラス type=ひこう/あく lv=50 sex=m hp=161 atk=118 def=43 spe=128 s_atk=64 s_def=47 item=ラッキーパンチ moves=したでなめる,からにこもる,サイコキネシス,ダブルニードル happiness=197 hidden_power=あく/54 ppup=0,0,3,0
+party 2p: 3
+ユンゲラー type=エスパー lv=50 sex=f hp=222 atk=95 def=88 spe=131 s_atk=81 s_def=44 item=のろいのおふだ moves=トリプルキック,バトンタッチ,じごくぐるま,あくまのキッス happiness=135 hidden_power=いわ/50 ppup=0,3,0,1
+メノクラゲ type=みず/どく lv=50 sex=f hp=127 atk=91 def=124 spe=126 s_atk=32 s_def=110 item=たべのこし moves=からにこもる,ころがる,えんまく,テレポート hidden_power=あく/47 ppup=0,3,1,0
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=109 atk=107 def=140 spe=127 s_atk=130 s_def=143 moves=どくばり,ほのおのうず,にほんばれ,かみくだく happiness=158 hidden_power=はがね/67 pp=30,2,5,13 ppup=0,0,3,3
 
 turn 1
-choose: 1p=move2 2p=move3
-2p crit: 7/256 => yes
-2p damage: 30/39 => 246
-2p secondary: 22/256 => yes
-1p accuracy: 185/256 => yes
+choose: 1p=move4 2p=switch2
 
 turn 2
-choose: 1p=move2 2p=move3
-2p crit: 6/256 => yes
-2p damage: 7/39 => 223
-2p accuracy: 192/256 => no
-2p secondary: 7/256 => yes
-1p accuracy: 169/256 => yes
+choose: 1p=move1 2p=move4
+1p accuracy: 191/256 => yes
+1p confuse_turns: 2/4 => 3
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 5/256 => yes
-2p accuracy: 29/256 => yes
-2p secondary: 206/256 => no
-1p crit: 16/256 => yes
-1p damage: 10/39 => 226
-1p secondary: 193/256 => no
+choose: 1p=move2 2p=move2
+2p confusion: 1/2 => yes
+1p accuracy: 33/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
-1p crit: 18/256 => no
-1p damage: 29/39 => 245
-1p secondary: 96/256 => no
+choose: 1p=switch2 2p=move4
+2p confusion: 2/2 => no
 
 turn 5
-choose: 1p=move1 2p=move1
-2p crit: 190/256 => no
-2p accuracy: 119/256 => yes
-2p secondary: 120/256 => no
-1p crit: 18/256 => no
-1p damage: 32/39 => 248
-1p secondary: 131/256 => no
+choose: 1p=switch1 2p=move4
 
 turn 6
 choose: 1p=move2 2p=move4
-2p accuracy: 96/256 => yes
-2p secondary: 38/256 => yes
-2p crit: 5/256 => yes
-2p damage: 12/39 => 228
-2p crit: 12/256 => yes
-2p damage: 31/39 => 247
-1p accuracy: 204/256 => yes
+1p accuracy: 217/256 => no
 
 turn 7
-choose: 1p=move2 2p=move2
-1p accuracy: 205/256 => no
+choose: 1p=move1 2p=move4
+1p accuracy: 44/256 => yes
+1p confuse_turns: 3/4 => 4
 
 turn 8
+choose: 1p=move2 2p=move2
+2p confusion: 2/2 => no
+2p crit: 151/256 => no
+2p accuracy: 230/256 => no
+1p accuracy: 217/256 => no
+
+turn 9
+choose: 1p=move1 2p=move4
+2p confusion: 2/2 => no
+1p accuracy: 26/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move4
+2p confusion: 2/2 => no
+
+turn 11
+choose: 1p=move3 2p=move1
+1p conversion2: みず
+
+turn 12
+choose: 1p=move4 2p=move3
+
+turn 13
+choose: 1p=move4 2p=move1
+
+turn 14
+choose: 1p=move4 2p=move3
+
+turn 15
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p accuracy: 219/256 => yes
+2p damage: 9/39 => 225
+1p accuracy: 26/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 16
+choose: 1p=move3 2p=none
+2p confusion: 1/2 => yes
+1p conversion2: はがね
+
+turn 17
+choose: 1p=move3 2p=move2
+2p confusion: 1/2 => yes
+1p conversion2: かくとう
+
+turn 18
+choose: 1p=move4 2p=move4
+2p confusion: 1/2 => yes
+
+turn 19
+choose: 1p=move2 2p=move1
+2p confusion: 2/2 => no
+1p accuracy: 115/256 => yes
+
+turn 20
 choose: 1p=move2 2p=move3
-2p crit: 9/256 => yes
-2p damage: 3/39 => 219
-2p accuracy: 124/256 => yes
-2p secondary: 5/256 => yes
-1p accuracy: 227/256 => no
+1p accuracy: 163/256 => no
+
+turn 21
+choose: 1p=move2 2p=move4
+1p accuracy: 111/256 => yes
+
+turn 22
+choose: 1p=move2 2p=move1
+1p accuracy: 104/256 => yes
+
+turn 23
+choose: 1p=move1 2p=move1
+1p accuracy: 214/256 => no
+
+turn 24
+choose: 1p=move1 2p=move3
+1p accuracy: 52/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 25
+choose: 1p=move2 2p=move1
+2p confusion: 2/2 => no
+1p accuracy: 27/256 => yes
+
+turn 26
+choose: 1p=move2 2p=move4
+2p confusion: 1/2 => yes
+1p accuracy: 39/256 => yes
+
+turn 27
+choose: 1p=move3 2p=move2
+2p confusion: 1/2 => yes
+1p accuracy: 10/256 => yes
+1p conversion2: ドラゴン
+
+turn 28
+choose: 1p=move1 2p=move2
+2p confusion: 2/2 => no
+2p crit: 11/256 => yes
+2p accuracy: 208/256 => yes
+2p damage: 37/39 => 253
+1p accuracy: 87/256 => yes
+
+turn 29
+choose: 1p=move4 2p=none
+2p crit: 5/256 => yes
+2p accuracy: 4/256 => yes
+2p damage: 27/39 => 243
+
+turn 30
+choose: 1p=move1 2p=none
+2p crit: 133/256 => no
+2p accuracy: 123/256 => yes
+2p damage: 23/39 => 239
+1p accuracy: 24/256 => yes
+1p confuse_turns: 1/4 => 2

@@ -2,191 +2,74 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 2
-フォレトス type=むし/はがね lv=50 sex=f hp=118 atk=107 def=154 spe=149 s_atk=114 s_def=76 item=ピントレンズ moves=ドわすれ,いとをはく,そらをとぶ,はねる happiness=101 hidden_power=どく/40
-リザードン type=ほのお/ひこう lv=50 sex=m hp=183 atk=114 def=81 spe=78 s_atk=73 s_def=49 item=せんせいのツメ moves=ダブルニードル,つるぎのまい,ハイドロポンプ,そらをとぶ hidden_power=でんき/43 ppup=0,0,0,1
+party 1p: 3
+キレイハナ type=くさ lv=50 sex=f hp=160 atk=62 def=130 spe=140 s_atk=71 s_def=141 moves=テクスチャー,スピードスター,こごえるかぜ,こなゆき hidden_power=かくとう/43 pp=6,20,0,21 ppup=0,1,3,0
+ヤドキング type=みず/エスパー lv=100 sex=f hp=169 atk=272 def=154 spe=68 s_atk=116 s_def=141 item=まひなおしのみ moves=１０まんボルト,きしかいせい,サイコウェーブ,アンコール hidden_power=どく/37 ppup=3,0,0,0
+モルフォン type=どく/むし lv=30 sex=f hp=127 atk=98 def=93 spe=40 s_atk=78 s_def=20 item=きせきのタネ moves=かたくなる,どろぼう,きあいだめ,じこさいせい hidden_power=こおり/32 ppup=0,1,0,1
 
-party 2p: 3
-ミュウ type=エスパー lv=30 sex=none hp=54 atk=33 def=86 spe=71 s_atk=42 s_def=81 item=せんせいのツメ moves=ねむる,リフレクター,じごくぐるま,どくのこな hidden_power=エスパー/62 ppup=3,0,3,1
-トランセル type=むし lv=50 sex=m hp=150 atk=76 def=118 spe=68 s_atk=114 s_def=124 moves=ひのこ,じこあんじ,のしかかり hidden_power=ゴースト/56 ppup=1,0,1
-アズマオウ type=みず lv=55 sex=f hp=220 atk=126 def=80 spe=60 s_atk=34 s_def=48 item=けむりだま moves=へんしん,かみくだく,じこあんじ,ロケットずつき hidden_power=エスパー/37 ppup=1,3,0,1
+party 2p: 6
+キマワリ type=くさ lv=100 sex=f hp=259 atk=137 def=65 spe=291 s_atk=148 s_def=173 moves=あさのひざし,メガドレイン hidden_power=じめん/44 ppup=3,0
+ウツボット type=くさ/どく lv=100 sex=f hp=366 atk=183 def=164 spe=186 s_atk=159 s_def=213 item=おうじゃのしるし moves=にどげり,あまえる,したでなめる,スパーク happiness=166 hidden_power=ゴースト/34 ppup=1,3,0,0
+ペルシアン type=ノーマル lv=100 sex=f hp=402 atk=173 def=284 spe=236 s_atk=99 s_def=129 item=こおったきのみ moves=ほのおのうず happiness=34 hidden_power=ひこう/39 ppup=1
+キリンリキ type=ノーマル/エスパー lv=100 sex=f hp=324 atk=226 def=61 spe=87 s_atk=203 s_def=245 item=きあいのハチマキ moves=からてチョップ,とける,みらいよち,おいうち happiness=63 hidden_power=みず/35
+ピチュー type=でんき lv=50 sex=f hp=65 atk=46 def=65 spe=39 s_atk=142 s_def=107 item=まひなおしのみ moves=クロスチョップ,おんがえし happiness=183 hidden_power=ゴースト/39 ppup=0,3
+ブルー type=ノーマル lv=100 sex=f hp=355 atk=192 def=94 spe=249 s_atk=216 s_def=213 item=するどいくちばし moves=じたばた,こうそくスピン,マグニチュード,くろいきり hidden_power=いわ/68
 
 turn 1
-choose: 1p=move4 2p=move1
-2p quick_claw: 175/256 => no
+choose: 1p=move1 2p=move1
+1p conversion: 1
 
 turn 2
-choose: 1p=move4 2p=move4
-2p quick_claw: 172/256 => no
-2p accuracy: 68/256 => yes
+choose: 1p=move2 2p=move2
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
 
 turn 3
-choose: 1p=move3 2p=move1
-2p quick_claw: 26/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 150/256 => no
+1p damage: 6/39 => 222
 
 turn 4
-choose: 1p=none 2p=move1
-2p quick_claw: 80/256 => no
-1p crit: 9/256 => yes
-1p damage: 37/39 => 253
-1p accuracy: 243/256 => no
+choose: 1p=move1 2p=move1
+1p conversion: 3
 
 turn 5
-choose: 1p=move4 2p=move2
-2p quick_claw: 15/256 => yes
+choose: 1p=move1 2p=move1
+1p conversion: 2
 
 turn 6
-choose: 1p=move2 2p=move2
-2p quick_claw: 32/256 => yes
-1p accuracy: 16/256 => yes
+choose: 1p=move4 2p=move1
+1p crit: 224/256 => no
+1p damage: 27/39 => 243
+1p secondary: 98/256 => no
 
 turn 7
-choose: 1p=move3 2p=move4
-2p quick_claw: 43/256 => yes
-2p accuracy: 105/256 => yes
+choose: 1p=move2 2p=move2
+2p crit: 5/256 => yes
+2p damage: 29/39 => 245
+1p crit: 18/256 => no
+1p damage: 38/39 => 254
 
 turn 8
-choose: 1p=none 2p=move3
-2p quick_claw: 60/256 => yes
-2p crit: 248/256 => no
-2p damage: 23/39 => 239
-1p crit: 32/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 243/256 => no
-
-turn 9
-choose: 1p=move2 2p=move3
-2p quick_claw: 61/256 => no
-1p accuracy: 219/256 => yes
-2p crit: 17/256 => yes
-2p damage: 30/39 => 246
-2p accuracy: 13/256 => yes
-
-turn 10
-choose: 1p=move4 2p=move3
-2p quick_claw: 61/256 => no
-2p crit: 209/256 => no
-2p damage: 7/39 => 223
-2p accuracy: 152/256 => yes
-
-turn 11
 choose: 1p=move4 2p=move2
-2p quick_claw: 27/256 => yes
-
-turn 12
-choose: 1p=move1 2p=move1
-2p quick_claw: 32/256 => yes
-
-turn 13
-choose: 1p=move2 2p=move2
-2p quick_claw: 192/256 => no
-1p accuracy: 28/256 => yes
-
-turn 14
-choose: 1p=move2 2p=move1
-2p quick_claw: 192/256 => no
-1p accuracy: 147/256 => yes
-
-turn 15
-choose: 1p=move2 2p=move4
-2p quick_claw: 65/256 => no
-1p accuracy: 232/256 => yes
-2p accuracy: 192/256 => no
-
-turn 16
-choose: 1p=move3 2p=move3
-2p quick_claw: 171/256 => no
-2p crit: 1/256 => yes
-2p damage: 7/39 => 223
-
-turn 17
-choose: 1p=none 2p=move2
-2p quick_claw: 52/256 => yes
-1p crit: 4/256 => yes
-1p damage: 9/39 => 225
-1p accuracy: 169/256 => yes
-replace: 2p=2
-
-turn 18
-choose: 1p=move3 2p=move2
-
-turn 19
-choose: 1p=none 2p=move3
-1p crit: 234/256 => no
-1p damage: 23/39 => 239
-1p accuracy: 243/256 => no
-2p crit: 36/256 => no
-2p damage: 19/39 => 235
-2p secondary: 73/256 => yes
-
-turn 20
-choose: 1p=move1 2p=move3
-2p crit: 17/256 => yes
-2p damage: 22/39 => 238
-2p secondary: 122/256 => no
-1p paralysis: 1/256 => yes
-
-turn 21
-choose: 1p=move4 2p=move1
-2p crit: 13/256 => yes
-2p damage: 7/39 => 223
-2p secondary: 182/256 => no
+2p crit: 125/256 => no
+2p damage: 11/39 => 227
 replace: 1p=2
 
-turn 22
-choose: 1p=move2 2p=move3
-1p quick_claw: 60/256 => yes
-2p crit: 11/256 => yes
-2p damage: 9/39 => 225
-2p secondary: 20/256 => yes
+turn 9
+choose: 1p=move2 2p=move2
+2p crit: 124/256 => no
+2p damage: 16/39 => 232
 
-turn 23
-choose: 1p=move2 2p=move1
-1p quick_claw: 250/256 => no
-2p crit: 8/256 => yes
-2p damage: 14/39 => 230
-2p secondary: 17/256 => yes
-1p paralysis: 36/256 => yes
+turn 10
+choose: 1p=move2 2p=move2
+2p crit: 15/256 => yes
+2p damage: 31/39 => 247
+replace: 1p=3
 
-turn 24
-choose: 1p=move4 2p=move3
-1p quick_claw: 177/256 => no
-2p crit: 117/256 => no
-2p damage: 1/39 => 217
-2p secondary: 64/256 => yes
-1p paralysis: 64/256 => no
-
-turn 25
-choose: 1p=none 2p=move2
-1p quick_claw: 5/256 => yes
-1p paralysis: 190/256 => no
-1p crit: 17/256 => yes
-1p damage: 35/39 => 251
-1p accuracy: 71/256 => yes
-replace: 2p=3
-
-turn 26
-choose: 1p=move4 2p=move3
-1p quick_claw: 56/256 => yes
-1p paralysis: 38/256 => yes
-
-turn 27
-choose: 1p=move3 2p=move3
-1p quick_claw: 186/256 => no
-1p paralysis: 63/256 => yes
-
-turn 28
-choose: 1p=move1 2p=move2
-1p quick_claw: 60/256 => yes
-1p paralysis: 17/256 => yes
-2p crit: 14/256 => yes
-2p damage: 20/39 => 236
-2p secondary: 1/256 => yes
-
-turn 29
-choose: 1p=move4 2p=move2
-1p quick_claw: 40/256 => yes
-1p paralysis: 21/256 => yes
-2p crit: 164/256 => no
-2p damage: 19/39 => 235
-2p secondary: 51/256 => yes
+turn 11
+choose: 1p=move3 2p=move2
+2p crit: 1/256 => yes
+2p damage: 17/39 => 233

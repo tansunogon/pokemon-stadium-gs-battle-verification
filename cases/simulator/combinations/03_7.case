@@ -2,63 +2,61 @@ format: 1
 # 組み合わせ: カモネギ・ながねぎ・きりさく 対 なし
 rule: normal
 
-party 1p: 2
-カモネギ type=ノーマル/ひこう lv=50 sex=m hp=234 atk=94 def=159 spe=132 s_atk=182 s_def=182 item=ながねぎ moves=きりさく,マグニチュード,せいなるほのお,どくばり hidden_power=こおり/58
-ホウオウ type=ほのお/ひこう lv=50 sex=none hp=237 atk=193 def=116 spe=115 s_atk=152 s_def=183 item=ながねぎ moves=きりさく,のしかかり,とっしん,ホネこんぼう happiness=130 hidden_power=でんき/52
+party 1p: 3
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=240 atk=172 def=64 spe=93 s_atk=142 s_def=188 item=ながねぎ moves=きりさく,みねうち,わたほうし,かえんほうしゃ hidden_power=いわ/42
+ウツボット type=くさ/どく lv=50 sex=f hp=177 atk=106 def=116 spe=193 s_atk=73 s_def=164 item=ながねぎ moves=きりさく,サイコウェーブ,いかりのまえば,すてみタックル happiness=71 hidden_power=でんき/43
+エンテイ type=ほのお lv=50 sex=none hp=228 atk=174 def=102 spe=114 s_atk=145 s_def=168 item=ながねぎ moves=きりさく,うたう,りゅうのいぶき,ゴッドバード hidden_power=ひこう/65
 
 party 2p: 2
-ワタッコ type=くさ/ひこう lv=50 sex=f hp=246 atk=75 def=99 spe=166 s_atk=79 s_def=121 moves=いわくだき,はねる,かまいたち happiness=96 hidden_power=はがね/37
-ベロリンガ type=ノーマル lv=50 sex=f hp=192 atk=65 def=107 spe=108 s_atk=112 s_def=195 item=たべのこし moves=テレポート hidden_power=はがね/36
+シャワーズ type=みず lv=50 sex=m hp=236 atk=101 def=194 spe=182 s_atk=199 s_def=128 moves=ようかいえき,テレポート,カウンター,あわ happiness=229 hidden_power=あく/62
+オコリザル type=かくとう lv=50 sex=f hp=213 atk=197 def=124 spe=65 s_atk=155 s_def=188 item=どくけしのみ moves=いわなだれ,かぜおこし hidden_power=かくとう/45
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 8/256 => yes
-2p damage: 32/39 => 248
-2p secondary: 204/256 => no
-1p crit: 6/256 => yes
-1p damage: 28/39 => 244
+choose: 1p=move1 2p=move3
+1p crit: 10/256 => yes
+1p damage: 6/39 => 222
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 16/256 => yes
-2p damage: 15/39 => 231
-2p secondary: 66/256 => yes
-1p crit: 64/256 => yes
-1p damage: 2/39 => 218
+choose: 1p=move1 2p=switch2
+1p crit: 243/256 => no
+1p damage: 7/39 => 223
 
 turn 3
 choose: 1p=move1 2p=move2
-1p crit: 65/256 => no
-1p damage: 28/39 => 244
+1p crit: 10/256 => yes
+1p damage: 3/39 => 219
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=3
 
 turn 4
-choose: 1p=move3 2p=move1
-2p crit: 12/256 => yes
-2p damage: 12/39 => 228
-2p secondary: 128/256 => no
-1p crit: 30/256 => yes
-1p damage: 36/39 => 252
-1p accuracy: 48/256 => yes
-1p secondary: 30/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move1
+1p crit: 64/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=1
 
 turn 5
-choose: 1p=move4 2p=move1
-1p crit: 60/256 => yes
-1p damage: 21/39 => 237
-1p secondary: 104/256 => no
+choose: 1p=move1 2p=move4
+2p crit: 5/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 17/256 => yes
+1p crit: 254/256 => no
+1p damage: 23/39 => 239
 
 turn 6
-choose: 1p=move1 2p=move1
-1p crit: 64/256 => yes
-1p damage: 8/39 => 224
+choose: 1p=move1 2p=move2
+1p crit: 69/256 => no
+1p damage: 26/39 => 242
 
 turn 7
-choose: 1p=move1 2p=move1
-1p crit: 64/256 => yes
-1p damage: 15/39 => 231
+choose: 1p=move1 2p=move2
+1p crit: 65/256 => no
+1p damage: 35/39 => 251
 
 turn 8
 choose: 1p=move1 2p=move1
-1p crit: 39/256 => yes
-1p damage: 2/39 => 218
+2p crit: 7/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 5/256 => yes
+1p crit: 65/256 => no
+1p damage: 30/39 => 246

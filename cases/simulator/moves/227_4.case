@@ -3,39 +3,73 @@ format: 1
 rule: normal
 
 party 1p: 2
-サニーゴ type=みず/いわ lv=50 sex=f hp=235 atk=152 def=121 spe=136 s_atk=69 s_def=196 item=のろいのおふだ moves=アンコール,だましうち,かみつく,あてみなげ hidden_power=エスパー/57
-ベロリンガ type=ノーマル lv=50 sex=f hp=188 atk=115 def=157 spe=169 s_atk=65 s_def=170 moves=アンコール,ねむる,ねごと,プレゼント hidden_power=こおり/35
+ヒトデマン type=みず lv=50 sex=none hp=260 atk=69 def=177 spe=171 s_atk=96 s_def=192 item=まひなおしのみ moves=アンコール,だいばくはつ,ひっさつまえば,トリプルキック hidden_power=かくとう/43
+トランセル type=むし lv=50 sex=m hp=185 atk=185 def=87 spe=163 s_atk=60 s_def=196 item=ぎんのこな moves=アンコール,たまなげ hidden_power=あく/66
 
 party 2p: 2
-ヘラクロス type=かくとう/むし lv=50 sex=f hp=204 atk=108 def=124 spe=79 s_atk=62 s_def=117 moves=ちきゅうなげ,ちょうおんぱ,あまいかおり,りゅうのいかり hidden_power=いわ/39
-ミルタンク type=ノーマル lv=50 sex=f hp=227 atk=160 def=192 spe=134 s_atk=74 s_def=106 item=おうじゃのしるし moves=スパーク,ヘドロこうげき hidden_power=はがね/36
+アンノーン type=エスパー lv=50 sex=none hp=186 atk=142 def=109 spe=141 s_atk=106 s_def=106 item=ひかりのこな moves=ミラーコート,スモッグ,でんじは,いかりのまえば hidden_power=いわ/46
+フーディン type=エスパー lv=50 sex=m hp=230 atk=195 def=74 spe=174 s_atk=147 s_def=113 item=ラッキーパンチ moves=なみのり,ダブルニードル,つるのムチ,いわくだき hidden_power=ドラゴン/46
 
 turn 1
-choose: 1p=move3 2p=move4
-1p crit: 219/256 => no
-1p damage: 15/39 => 231
-1p secondary: 150/256 => no
+choose: 1p=move1 2p=move4
+1p accuracy: 177/256 => yes
+2p accuracy: 35/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-1p encore_turns: 2/4 => 4
+choose: 1p=move3 2p=move4
+1p crit: 15/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 247/256 => no
+1p secondary: 209/256 => no
+2p accuracy: 10/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move2
+1p accuracy: 236/256 => no
+2p crit: 15/256 => yes
+2p damage: 8/39 => 224
+2p accuracy: 178/256 => yes
+2p secondary: 66/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move4
+1p accuracy: 235/256 => yes
+1p encore_turns: 4/4 => 6
+2p crit: 5/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 178/256 => yes
+2p secondary: 103/256 => no
 
 turn 5
 choose: 1p=move1 2p=move3
+1p accuracy: 73/256 => yes
+replace: 1p=2
 
 turn 6
-choose: 1p=move1 2p=move4
-1p encore_turns: 4/4 => 6
-replace: 1p=2
+choose: 1p=move2 2p=move1
+1p accuracy: 192/256 => yes
+1p crit: 20/256 => no
+1p damage: 13/39 => 229
+1p multi_hit: 1/8 => 2
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+2p crit: 242/256 => no
+2p damage: 38/39 => 254
+2p accuracy: 19/256 => yes
+2p secondary: 32/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move4
+1p accuracy: 228/256 => yes
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 5/256 => yes
+2p secondary: 86/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move2
+choose: 1p=move1 2p=move1
+1p accuracy: 18/256 => yes
+2p crit: 157/256 => no
+2p damage: 34/39 => 250
+2p accuracy: 178/256 => yes
+2p secondary: 11/256 => yes

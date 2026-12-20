@@ -2,33 +2,54 @@ format: 1
 # 技: しんぴのまもり
 rule: normal
 
-party 1p: 3
-パルシェン type=みず/こおり lv=50 sex=m hp=247 atk=176 def=117 spe=189 s_atk=165 s_def=101 moves=しんぴのまもり,みだれづき,いたみわけ,じばく hidden_power=かくとう/66
-ヤドキング type=みず/エスパー lv=50 sex=m hp=236 atk=135 def=96 spe=68 s_atk=122 s_def=121 item=するどいくちばし moves=しんぴのまもり,タマゴうみ,フラッシュ hidden_power=エスパー/66
-ミュウ type=エスパー lv=50 sex=none hp=174 atk=156 def=130 spe=143 s_atk=64 s_def=127 item=くろおび moves=しんぴのまもり,でんじほう,げんしのちから happiness=222 hidden_power=はがね/47
+party 1p: 2
+ウツドン type=くさ/どく lv=50 sex=m hp=196 atk=69 def=195 spe=74 s_atk=144 s_def=85 item=きあいのハチマキ moves=しんぴのまもり,つるぎのまい,ふきとばし,すなあらし happiness=21 hidden_power=ひこう/69
+ゴースト type=どく/ゴースト lv=50 sex=f hp=187 atk=154 def=85 spe=96 s_atk=84 s_def=177 moves=しんぴのまもり,かえんほうしゃ,のしかかり,ネコにこばん hidden_power=みず/38
 
 party 2p: 2
-ガルーラ type=ノーマル lv=50 sex=f hp=208 atk=185 def=172 spe=108 s_atk=188 s_def=155 item=きよめのおふだ moves=ふみつけ,クラブハンマー,ロケットずつき,ふくろだたき hidden_power=じめん/36
-コラッタ type=ノーマル lv=50 sex=m hp=191 atk=152 def=131 spe=150 s_atk=75 s_def=162 item=ラッキーパンチ moves=ねむる,ねごと,じばく,みがわり hidden_power=じめん/69
+エレブー type=でんき lv=50 sex=m hp=156 atk=127 def=78 spe=65 s_atk=75 s_def=150 item=ながねぎ moves=ドリルくちばし,ミルクのみ,こうごうせい hidden_power=かくとう/43
+セレビィ type=くさ/エスパー lv=50 sex=none hp=143 atk=165 def=193 spe=184 s_atk=94 s_def=178 item=するどいくちばし moves=ネコにこばん,うずしお hidden_power=エスパー/53
 
 turn 1
-choose: 1p=move1 2p=move3
+choose: 1p=move3 2p=move3
+1p force_switch: 2
 
 turn 2
-choose: 1p=move1 2p=none
-2p crit: 120/256 => no
-2p damage: 20/39 => 236
+choose: 1p=move4 2p=move1
+2p crit: 5/256 => yes
+2p damage: 15/39 => 231
 
 turn 3
-choose: 1p=move4 2p=move3
-1p crit: 11/256 => yes
-1p damage: 23/39 => 239
-replace: 1p=3 2p=2
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
 
 turn 4
 choose: 1p=move1 2p=move2
+2p accuracy: 206/256 => no
+2p crit: 100/256 => no
+2p damage: 23/39 => 239
 
 turn 5
-choose: 1p=move2 2p=move3
-2p crit: 17/256 => yes
-2p damage: 11/39 => 227
+choose: 1p=move1 2p=move1
+2p crit: 5/256 => yes
+2p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move4 2p=move1
+2p crit: 9/256 => yes
+2p damage: 27/39 => 243
+
+turn 7
+choose: 1p=move4 2p=move2
+2p accuracy: 16/256 => yes
+2p crit: 115/256 => no
+2p damage: 7/39 => 223
+1p focus_band: 134/256 => no
+replace: 1p=2
+
+turn 8
+choose: 1p=move4 2p=move1
+2p crit: 89/256 => no
+1p crit: 18/256 => no
+1p damage: 14/39 => 230

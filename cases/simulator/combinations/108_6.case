@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・カウンター・ふきとばし・でんこうせっか
+rule: normal
+
+party 1p: 2
+エーフィ type=エスパー lv=50 sex=m hp=323 atk=118 def=68 spe=187 s_atk=184 s_def=66 item=メタルパウダー moves=ほえる,ふきとばし,かぜおこし,とげキャノン happiness=60 hidden_power=いわ/38
+コクーン type=どく/むし lv=50 sex=f hp=357 atk=109 def=106 spe=187 s_atk=164 s_def=98 item=ふといホネ moves=ほえる,ふきとばし,ナイトヘッド,たたきつける hidden_power=ひこう/41
+
+party 2p: 2
+ブビィ type=ほのお lv=50 sex=m hp=399 atk=87 def=184 spe=14 s_atk=195 s_def=90 item=もくたん moves=アンコール,カウンター,ふきとばし,でんこうせっか hidden_power=ゴースト/51
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=358 atk=152 def=186 spe=13 s_atk=122 s_def=119 item=やわらかいすな moves=アンコール,カウンター,ふきとばし,でんこうせっか happiness=80 hidden_power=こおり/56
+
+turn 1
+choose: 1p=move2 2p=move1
+1p force_switch: 2
+
+turn 2
+choose: 1p=move2 2p=move1
+1p force_switch: 1
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 85/256 => no
+2p damage: 10/39 => 226
+1p force_switch: 2
+
+turn 4
+choose: 1p=switch2 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+1p force_switch: 1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p force_switch: 2
+
+turn 7
+choose: 1p=move2 2p=move1
+1p force_switch: 1
+
+turn 8
+choose: 1p=move1 2p=move3
+2p force_switch: 1

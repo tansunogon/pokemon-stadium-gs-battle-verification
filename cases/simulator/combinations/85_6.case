@@ -3,59 +3,59 @@ format: 1
 rule: normal
 
 party 1p: 2
-カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=242 atk=177 def=199 spe=156 s_atk=139 s_def=93 item=きせきのみ moves=でんじは,へんしん,きゅうけつ,クモのす hidden_power=むし/39
-ゴマゾウ type=じめん lv=50 sex=f hp=160 atk=153 def=191 spe=93 s_atk=174 s_def=85 item=きせきのみ moves=でんじは,へんしん,リフレクター hidden_power=ほのお/49
+カブトプス type=みず/いわ lv=50 sex=m hp=142 atk=153 def=113 spe=91 s_atk=136 s_def=87 item=きせきのみ moves=でんじは,へんしん,プレゼント,はなびらのまい hidden_power=ほのお/57
+ビードル type=どく/むし lv=50 sex=m hp=157 atk=125 def=169 spe=85 s_atk=96 s_def=198 item=きせきのみ moves=でんじは,へんしん,いわなだれ,アンコール hidden_power=ゴースト/67
 
 party 2p: 2
-クロバット type=どく/ひこう lv=50 sex=f hp=187 atk=199 def=151 spe=100 s_atk=73 s_def=196 item=じしゃく moves=でんじは,のしかかり,つるのムチ,メガドレイン hidden_power=いわ/42
-ウリムー type=こおり/じめん lv=50 sex=f hp=181 atk=184 def=67 spe=113 s_atk=104 s_def=104 moves=でんじは,のしかかり,へびにらみ,きあいだめ hidden_power=じめん/31
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=259 atk=82 def=166 spe=199 s_atk=200 s_def=71 item=おうじゃのしるし moves=でんじは,のしかかり,えんまく hidden_power=あく/61
+サニーゴ type=みず/いわ lv=50 sex=f hp=231 atk=138 def=61 spe=140 s_atk=98 s_def=85 moves=でんじは,のしかかり,ちきゅうなげ,かなしばり happiness=110 hidden_power=こおり/44
 
 turn 1
-choose: 1p=move1 2p=move1
-2p paralysis: 64/256 => no
+choose: 1p=move2 2p=move1
 
 turn 2
 choose: 1p=move2 2p=move1
-2p paralysis: 123/256 => no
+both speed_tie: 2/2 => 2p
+1p paralysis: 63/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move2
-both speed_tie: 1/2 => 1p
-1p paralysis: 206/256 => no
-2p paralysis: 64/256 => no
-2p crit: 17/256 => yes
-2p damage: 11/39 => 227
-2p secondary: 42/256 => yes
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p secondary: 77/256 => no
+1p paralysis: 13/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-1p paralysis: 143/256 => no
-2p paralysis: 227/256 => no
+choose: 1p=move2 2p=move1
+1p paralysis: 51/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move2
-both speed_tie: 2/2 => 2p
-2p paralysis: 64/256 => no
-2p crit: 17/256 => yes
-2p damage: 21/39 => 237
-2p secondary: 9/256 => yes
-1p paralysis: 21/256 => yes
+choose: 1p=move2 2p=move2
+2p crit: 119/256 => no
+2p damage: 9/39 => 225
+2p secondary: 76/256 => yes
+1p paralysis: 219/256 => no
+1p crit: 10/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 51/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move3
+choose: 1p=move2 2p=move2
 both speed_tie: 1/2 => 1p
-1p paralysis: 1/256 => yes
-2p paralysis: 63/256 => yes
+1p paralysis: 29/256 => yes
+2p paralysis: 3/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
 both speed_tie: 1/2 => 1p
-1p paralysis: 3/256 => yes
-2p paralysis: 201/256 => no
+1p paralysis: 29/256 => yes
+2p paralysis: 41/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move2
 both speed_tie: 2/2 => 2p
-2p paralysis: 177/256 => no
-1p paralysis: 27/256 => yes
+2p paralysis: 246/256 => no
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 77/256 => no
+1p paralysis: 168/256 => no

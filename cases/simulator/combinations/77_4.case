@@ -3,66 +3,75 @@ format: 1
 rule: normal
 
 party 1p: 2
-ミュウツー type=エスパー lv=50 sex=none hp=207 atk=80 def=102 spe=150 s_atk=165 s_def=128 item=せんせいのツメ moves=にほんばれ,かみなり,いばる,うたう hidden_power=ドラゴン/57
-コクーン type=どく/むし lv=50 sex=m hp=222 atk=124 def=103 spe=120 s_atk=135 s_def=177 item=ピントレンズ moves=にほんばれ,かみなり,ねむる,ねごと hidden_power=むし/67
+ピカチュウ type=でんき lv=50 sex=f hp=232 atk=80 def=60 spe=168 s_atk=147 s_def=115 item=せんせいのツメ moves=にほんばれ,かみなり,メガホーン,たまなげ hidden_power=ほのお/39
+サンダース type=でんき lv=50 sex=m hp=257 atk=182 def=99 spe=93 s_atk=100 s_def=170 item=けむりだま moves=にほんばれ,かみなり,ナイトヘッド,たまなげ hidden_power=かくとう/61
 
 party 2p: 3
-ウツドン type=くさ/どく lv=50 sex=m hp=198 atk=141 def=146 spe=114 s_atk=134 s_def=134 item=メタルパウダー moves=スモッグ,いかりのまえば,がまん,じこあんじ happiness=1 hidden_power=くさ/56
-メガニウム type=くさ lv=50 sex=f hp=179 atk=103 def=123 spe=113 s_atk=190 s_def=117 item=ピンクのリボン moves=ホネこんぼう,クロスチョップ,ミラーコート hidden_power=むし/50
-ガーディ type=ほのお lv=50 sex=f hp=220 atk=146 def=98 spe=185 s_atk=200 s_def=164 item=メタルコート moves=ばくれつパンチ,プレゼント,かくばる,ゆめくい hidden_power=どく/48
+ウパー type=みず/じめん lv=50 sex=f hp=151 atk=125 def=183 spe=93 s_atk=72 s_def=171 item=きのみジュース moves=いびき,いばる hidden_power=じめん/34
+ゴーリキー type=かくとう lv=50 sex=m hp=144 atk=181 def=71 spe=162 s_atk=79 s_def=122 item=みずたまリボン moves=テクスチャー２,ほのおのうず,ずつき,ほえる hidden_power=じめん/54
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=166 atk=85 def=100 spe=72 s_atk=83 s_def=127 item=くろおび moves=サイケこうせん,ゆびをふる,みずでっぽう hidden_power=かくとう/42
 
 turn 1
-choose: 1p=move2 2p=move3
-1p quick_claw: 61/256 => no
-1p crit: 17/256 => yes
-1p accuracy: 178/256 => yes
-1p secondary: 77/256 => no
-1p damage: 34/39 => 250
-2p bide_turns: 1/2 => 3
+choose: 1p=move2 2p=move2
+1p quick_claw: 11/256 => yes
+1p crit: 72/256 => no
+1p accuracy: 103/256 => yes
+1p secondary: 217/256 => no
+2p accuracy: 151/256 => yes
+2p confuse_turns: 3/4 => 4
 
 turn 2
-choose: 1p=move1 2p=move3
-1p quick_claw: 60/256 => yes
+choose: 1p=move1 2p=move2
+1p quick_claw: 244/256 => no
+1p confusion: 2/2 => no
+2p accuracy: 229/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-1p quick_claw: 5/256 => yes
+1p quick_claw: 84/256 => no
+1p confusion: 2/2 => no
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p secondary: 77/256 => no
 
 turn 4
-choose: 1p=move2 2p=move4
-1p quick_claw: 37/256 => yes
-1p crit: 12/256 => yes
-1p accuracy: 79/256 => yes
-1p secondary: 2/256 => yes
-1p damage: 19/39 => 235
-2p paralysis: 51/256 => yes
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+1p confusion: 2/2 => no
+2p crit: 7/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 120/256 => no
 
 turn 5
-choose: 1p=move1 2p=move1
-1p quick_claw: 64/256 => no
-2p paralysis: 60/256 => yes
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+1p crit: 239/256 => no
+1p accuracy: 36/256 => yes
+1p secondary: 174/256 => no
+2p accuracy: 230/256 => no
 
 turn 6
-choose: 1p=move3 2p=move2
-1p quick_claw: 19/256 => yes
-1p accuracy: 212/256 => yes
-1p confuse_turns: 4/4 => 5
-2p confusion: 2/2 => no
-2p paralysis: 64/256 => no
-2p accuracy: 9/256 => yes
+choose: 1p=move2 2p=move2
+1p quick_claw: 60/256 => yes
+1p crit: 1/256 => yes
+1p accuracy: 98/256 => yes
+1p secondary: 20/256 => yes
+2p accuracy: 117/256 => yes
+2p confuse_turns: 3/4 => 4
 
 turn 7
-choose: 1p=move1 2p=move4
-1p quick_claw: 61/256 => no
-2p confusion: 2/2 => no
-2p paralysis: 95/256 => no
+choose: 1p=move2 2p=move2
+1p quick_claw: 86/256 => no
+1p confusion: 2/2 => no
+1p crit: 11/256 => yes
+1p accuracy: 76/256 => yes
+1p secondary: 24/256 => yes
+2p accuracy: 156/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move3
-1p quick_claw: 61/256 => no
-1p crit: 6/256 => yes
-1p accuracy: 40/256 => yes
-1p secondary: 36/256 => yes
-1p damage: 35/39 => 251
-2p confusion: 1/2 => yes
-replace: 2p=2
+choose: 1p=move4 2p=move1
+1p quick_claw: 149/256 => no
+1p confusion: 1/2 => yes
+2p crit: 144/256 => no
+2p damage: 23/39 => 239
+2p secondary: 66/256 => yes

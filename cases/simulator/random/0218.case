@@ -2,46 +2,80 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 3
-ハッサム type=むし/はがね lv=5 sex=f hp=19 atk=26 def=8 spe=12 s_atk=27 s_def=29 item=おうじゃのしるし moves=ようかいえき,れんぞくぎり hidden_power=ドラゴン/37 ppup=1,3
-ビードル type=どく/むし lv=5 sex=f hp=24 atk=9 def=24 spe=29 s_atk=14 s_def=10 moves=はがねのつばさ,じこさいせい,てんしのキッス,あやしいひかり hidden_power=くさ/41 ppup=0,3,0,0
-スイクン type=みず lv=30 sex=none hp=148 atk=101 def=78 spe=23 s_atk=93 s_def=26 moves=こごえるかぜ,ゴッドバード,ほえる,ふみつけ happiness=127 hidden_power=かくとう/64 pp=6,3,18,7 ppup=0,3,0,3
+party 1p: 1
+ラッタ type=ノーマル lv=55 sex=f hp=89 atk=123 def=62 spe=92 s_atk=55 s_def=108 item=こおったきのみ moves=こらえる hidden_power=どく/46 ppup=1
 
-party 2p: 1
-ププリン type=ノーマル lv=5 sex=m hp=19 atk=26 def=22 spe=16 s_atk=19 s_def=10 item=まひなおしのみ moves=みらいよち,ふくろだたき,ねむりごな,メガトンパンチ hidden_power=かくとう/56 pp=13,5,10,13 ppup=1,0,0,0
+party 2p: 6
+メタモン type=ノーマル lv=55 sex=none hp=237 atk=61 def=74 spe=175 s_atk=38 s_def=138 item=ひかりのこな moves=アイアンテール,じわれ,みらいよち,げんしのちから hidden_power=くさ/38 ppup=0,0,1,0
+アリゲイツ type=みず lv=55 sex=f hp=213 atk=88 def=101 spe=155 s_atk=105 s_def=88 item=はかいのいでんし moves=ようかいえき,ずつき,せいちょう,いあいぎり happiness=245 hidden_power=いわ/43 pp=9,15,0,6 ppup=0,3,1,0
+ドガース type=どく lv=55 sex=m hp=235 atk=126 def=36 spe=84 s_atk=147 s_def=173 item=かたいいし moves=ねごと,しめつける hidden_power=ほのお/65 ppup=1,0
+ラッタ type=ノーマル lv=55 sex=f hp=219 atk=156 def=136 spe=93 s_atk=170 s_def=140 item=まがったスプーン moves=ロックオン,でんじほう,へびにらみ,へんしん hidden_power=ドラゴン/31 ppup=3,1,0,0
+ソーナンス type=エスパー lv=55 sex=m hp=104 atk=148 def=56 spe=164 s_atk=118 s_def=64 item=まひなおしのみ moves=みだれづき,ようかいえき,しめつける happiness=56 hidden_power=でんき/56 ppup=3,3,0
+ヘラクロス type=かくとう/むし lv=55 sex=f hp=139 atk=139 def=36 spe=133 s_atk=72 s_def=162 item=せんせいのツメ moves=ミサイルばり,ねむりごな,じたばた,まきびし hidden_power=エスパー/49 ppup=3,0,0,0
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 22/39 => 238
-1p secondary: 90/256 => no
+choose: 1p=move1 2p=move3
+1p protect: 122/255 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 3/39 => 219
-1p secondary: 8/256 => yes
+choose: 1p=move1 2p=switch3
 
 turn 3
-choose: 1p=move1 2p=move2
-2p crit: 39/256 => no
-2p damage: 18/39 => 234
-1p crit: 18/256 => no
-1p damage: 11/39 => 227
-1p secondary: 130/256 => no
+choose: 1p=move1 2p=switch4
 2p future_damage: 38/39 => 254
-2p future_accuracy: 13/256 => yes
+2p future_accuracy: 44/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move4
-2p crit: 3/256 => yes
-2p damage: 39/39 => 255
-2p accuracy: 65/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=move2
+1p protect: 219/255 => yes
+2p crit: 1/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 122/256 => yes
+2p secondary: 95/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move2
-1p crit: 18/256 => no
-1p damage: 10/39 => 226
-1p accuracy: 149/256 => yes
-1p secondary: 18/256 => yes
+1p paralysis: 7/256 => yes
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 128/256 => no
+2p secondary: 256/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+1p paralysis: 151/256 => no
+1p protect: 127/255 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p paralysis: 63/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p protect: 236/255 => yes
+1p paralysis: 63/256 => yes
+
+turn 9
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p protect: 58/255 => yes
+1p paralysis: 63/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p paralysis: 64/256 => no
+1p protect: 13/255 => yes
+
+turn 11
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p paralysis: 41/256 => yes
+
+turn 12
+choose: 1p=move1 2p=struggle
+1p paralysis: 32/256 => yes
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223

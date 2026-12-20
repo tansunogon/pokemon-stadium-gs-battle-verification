@@ -2,68 +2,67 @@ format: 1
 # 技: つるのムチ
 rule: normal
 
-party 1p: 2
-ニドリーノ type=どく lv=50 sex=m hp=252 atk=198 def=73 spe=113 s_atk=126 s_def=96 moves=つるのムチ,めざめるパワー,クロスチョップ,プレゼント hidden_power=ドラゴン/37
-レアコイル type=でんき/はがね lv=50 sex=none hp=152 atk=74 def=190 spe=83 s_atk=105 s_def=186 moves=つるのムチ,ほのおのうず,ふみつけ hidden_power=かくとう/32
+party 1p: 3
+クラブ type=みず lv=50 sex=m hp=240 atk=124 def=101 spe=81 s_atk=136 s_def=146 moves=つるのムチ,うらみ,メロメロ,でんきショック happiness=241 hidden_power=エスパー/63
+ベイリーフ type=くさ lv=50 sex=m hp=195 atk=79 def=150 spe=95 s_atk=115 s_def=99 item=おうじゃのしるし moves=つるのムチ,じしん,ミサイルばり,トライアタック hidden_power=ひこう/56
+サンダース type=でんき lv=50 sex=f hp=228 atk=195 def=129 spe=64 s_atk=155 s_def=127 item=もくたん moves=つるのムチ,ひのこ,しんそく,メタルクロー hidden_power=ひこう/41
 
 party 2p: 2
-ヘルガー type=ほのお/あく lv=50 sex=m hp=146 atk=124 def=101 spe=160 s_atk=167 s_def=140 item=けむりだま moves=りゅうのいかり,アイアンテール,みだれひっかき,たきのぼり hidden_power=でんき/58
-ラフレシア type=くさ/どく lv=50 sex=m hp=251 atk=198 def=132 spe=78 s_atk=187 s_def=150 item=ピントレンズ moves=おうふくビンタ,マッハパンチ,なきごえ,しろいきり happiness=141 hidden_power=くさ/69
+スピアー type=どく/むし lv=50 sex=m hp=195 atk=153 def=133 spe=191 s_atk=200 s_def=143 item=りゅうのウロコ moves=ほのおのうず,サイコウェーブ,れんぞくぎり,はっぱカッター hidden_power=あく/53
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=197 atk=80 def=61 spe=155 s_atk=147 s_def=68 item=りゅうのキバ moves=たつまき hidden_power=みず/42
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 182/256 => no
-2p damage: 25/39 => 241
-1p crit: 16/256 => yes
-1p damage: 19/39 => 235
+choose: 1p=move3 2p=move2
+2p psywave: 74/75 => 74
+2p accuracy: 205/256 => no
 
 turn 2
-choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
-2p damage: 9/39 => 225
-2p accuracy: 167/256 => yes
-2p secondary: 149/256 => no
-1p crit: 17/256 => yes
-1p damage: 18/39 => 234
+choose: 1p=move1 2p=move3
+2p crit: 23/256 => no
+2p accuracy: 36/256 => yes
+2p damage: 3/39 => 219
+1p crit: 18/256 => no
+1p damage: 4/39 => 220
 
 turn 3
-choose: 1p=move1 2p=move2
-2p crit: 18/256 => no
-2p damage: 5/39 => 221
-2p accuracy: 7/256 => yes
-replace: 1p=2
+choose: 1p=move2 2p=move2
+2p psywave: 38/75 => 38
+2p accuracy: 205/256 => no
+1p spite: 2/4 => 3
 
 turn 4
-choose: 1p=move1 2p=move1
-1p crit: 166/256 => no
-1p damage: 27/39 => 243
+choose: 1p=move1 2p=move4
+2p crit: 37/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 220/256 => yes
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
 
 turn 5
-choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
+choose: 1p=move1 2p=move4
+2p crit: 224/256 => no
 2p damage: 28/39 => 244
-2p accuracy: 20/256 => yes
-2p secondary: 76/256 => yes
-1p crit: 11/256 => yes
+2p accuracy: 64/256 => yes
+1p crit: 5/256 => yes
 1p damage: 21/39 => 237
 
 turn 6
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 19/39 => 235
-1p crit: 9/256 => yes
-1p damage: 17/39 => 233
+choose: 1p=move1 2p=switch2
+1p crit: 68/256 => no
+1p damage: 36/39 => 252
 
 turn 7
-choose: 1p=move1 2p=move2
-2p crit: 136/256 => no
-2p damage: 13/39 => 229
-2p accuracy: 33/256 => yes
-2p secondary: 99/256 => no
-1p crit: 16/256 => yes
-1p damage: 39/39 => 255
+choose: 1p=move4 2p=move1
+2p crit: 15/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 51/256 => yes
+replace: 1p=2
 
 turn 8
 choose: 1p=move1 2p=move1
-1p crit: 150/256 => no
-1p damage: 7/39 => 223
+2p crit: 221/256 => no
+2p damage: 22/39 => 238
+2p secondary: 245/256 => no
+1p crit: 163/256 => no
+1p damage: 25/39 => 241
+1p kings_rock: 101/256 => no

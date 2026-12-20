@@ -2,49 +2,164 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 2
-コイル type=でんき/はがね lv=5 sex=none hp=17 atk=14 def=24 spe=27 s_atk=12 s_def=21 moves=あばれる,きりさく,ハサミギロチン,かえんほうしゃ hidden_power=エスパー/66 pp=17,2,5,11 ppup=3,0,0,1
-スピアー type=どく/むし lv=5 sex=f hp=22 atk=9 def=20 spe=12 s_atk=10 s_def=11 item=きせきのみ moves=ナイトヘッド hidden_power=あく/44 pp=12
+party 1p: 3
+バリヤード type=エスパー lv=30 sex=m hp=132 atk=68 def=63 spe=94 s_atk=66 s_def=46 item=やけたきのみ moves=あまいかおり,プレゼント,とびひざげり,しんぴのまもり happiness=17 hidden_power=ドラゴン/59 pp=4,2,14,21 ppup=3,1,1,3
+パラス type=くさ/むし lv=30 sex=f hp=150 atk=54 def=21 spe=70 s_atk=94 s_def=90 item=ふしぎなきのみ moves=ソニックブーム,きしかいせい,ソーラービーム,みだれひっかき hidden_power=エスパー/41 pp=11,3,9,0 ppup=0,3,1,3
+ウインディ type=ほのお lv=30 sex=m hp=97 atk=72 def=83 spe=23 s_atk=94 s_def=76 item=ながねぎ moves=つるぎのまい,しろいきり,じこさいせい,あやしいひかり happiness=30 hidden_power=どく/44 ppup=0,1,1,1
 
 party 2p: 1
-オムスター type=みず/いわ lv=5 sex=m hp=38 atk=22 def=19 spe=21 s_atk=18 s_def=13 item=ふしぎなきのみ moves=あわ,にらみつける,こなゆき,ボーンラッシュ happiness=12 hidden_power=ドラゴン/63 pp=5,3,17,4 ppup=3,3,0,3
+バルキー type=かくとう lv=30 sex=m hp=137 atk=77 def=82 spe=36 s_atk=33 s_def=73 moves=にどげり hidden_power=ゴースト/57 pp=22
 
 turn 1
-choose: 1p=move1 2p=move4
-1p rampage_turns: 2/2 => 3
-1p crit: 4/256 => yes
-1p damage: 1/39 => 217
-2p accuracy: 43/256 => yes
-2p crit: 10/256 => yes
-2p damage: 13/39 => 229
-2p multi_hit: 7/8 => 4
+choose: 1p=move1 2p=move1
+2p crit: 52/256 => no
+2p damage: 18/39 => 234
 2p crit: 17/256 => yes
-2p damage: 1/39 => 217
-replace: 1p=2
+2p damage: 15/39 => 231
 
 turn 2
-choose: 1p=move1 2p=move1
+choose: 1p=move2 2p=move1
+1p crit: 235/256 => no
+1p present: 77/256 => 40
+1p damage: 23/39 => 239
 2p crit: 18/256 => no
-2p damage: 1/39 => 217
-2p secondary: 19/256 => yes
+2p damage: 2/39 => 218
+2p crit: 8/256 => yes
+2p damage: 19/39 => 235
 
 turn 3
-choose: 1p=move1 2p=move2
+choose: 1p=move2 2p=move1
+1p crit: 4/256 => yes
+1p present: 52/256 => 40
+1p damage: 12/39 => 228
+2p crit: 253/256 => no
+2p damage: 9/39 => 225
+2p crit: 58/256 => no
+2p damage: 1/39 => 217
 
 turn 4
-choose: 1p=move1 2p=move3
-2p crit: 66/256 => no
-2p damage: 38/39 => 254
-2p secondary: 12/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 181/256 => no
+2p damage: 27/39 => 243
+2p crit: 52/256 => no
+2p damage: 6/39 => 222
 
 turn 5
-choose: 1p=move1 2p=move3
-2p crit: 5/256 => yes
-2p damage: 4/39 => 220
-2p secondary: 154/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p crit: 13/256 => yes
+2p damage: 29/39 => 245
 
 turn 6
-choose: 1p=move1 2p=move3
-2p crit: 21/256 => no
-2p damage: 20/39 => 236
-2p secondary: 239/256 => no
+choose: 1p=move4 2p=move1
+2p crit: 235/256 => no
+2p damage: 30/39 => 246
+2p crit: 7/256 => yes
+2p damage: 9/39 => 225
+
+turn 7
+choose: 1p=move4 2p=move1
+2p crit: 177/256 => no
+2p damage: 16/39 => 232
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+replace: 1p=3
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 127/256 => no
+2p damage: 24/39 => 240
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+
+turn 9
+choose: 1p=move1 2p=move1
+2p crit: 131/256 => no
+2p damage: 14/39 => 230
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+
+turn 10
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+2p crit: 1/256 => yes
+2p damage: 30/39 => 246
+
+turn 11
+choose: 1p=move4 2p=move1
+2p crit: 1/256 => yes
+2p damage: 25/39 => 241
+2p crit: 8/256 => yes
+2p damage: 24/39 => 240
+1p confuse_turns: 3/4 => 4
+
+turn 12
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes
+
+turn 13
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes
+
+turn 14
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+
+turn 15
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p crit: 77/256 => no
+2p damage: 21/39 => 237
+1p confuse_turns: 2/4 => 3
+
+turn 16
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+
+turn 17
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+
+turn 18
+choose: 1p=switch2 2p=move1
+2p crit: 18/256 => no
+2p damage: 12/39 => 228
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+
+turn 19
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 12/39 => 228
+2p crit: 18/256 => no
+2p damage: 38/39 => 254
+
+turn 20
+choose: 1p=move2 2p=move1
+2p crit: 13/256 => yes
+2p damage: 7/39 => 223
+2p crit: 171/256 => no
+2p damage: 10/39 => 226
+replace: 1p=3
+
+turn 21
+choose: 1p=move1 2p=move1
+2p crit: 5/256 => yes
+2p damage: 5/39 => 221
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+
+turn 22
+choose: 1p=move1 2p=move1
+2p crit: 27/256 => no
+2p damage: 19/39 => 235
+2p crit: 23/256 => no
+2p damage: 33/39 => 249
+
+turn 23
+choose: 1p=move4 2p=move1
+2p crit: 13/256 => yes
+2p damage: 24/39 => 240

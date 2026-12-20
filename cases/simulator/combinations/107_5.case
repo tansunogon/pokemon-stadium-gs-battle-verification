@@ -3,51 +3,44 @@ format: 1
 rule: normal
 
 party 1p: 2
-キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=338 atk=151 def=115 spe=189 s_atk=116 s_def=80 item=きあいのハチマキ moves=ほえる,ふきとばし,あなをほる hidden_power=ゴースト/41
-シェルダー type=みず lv=50 sex=m hp=306 atk=82 def=89 spe=102 s_atk=77 s_def=164 item=りゅうのウロコ moves=ほえる,ふきとばし,かみくだく,りゅうのいかり hidden_power=じめん/54
+ヒノアラシ type=ほのお lv=50 sex=m hp=347 atk=81 def=160 spe=108 s_atk=61 s_def=178 moves=ほえる,ふきとばし,うずしお hidden_power=ドラゴン/32
+サンダース type=でんき lv=50 sex=f hp=360 atk=119 def=75 spe=180 s_atk=165 s_def=85 moves=ほえる,ふきとばし,そらをとぶ happiness=210 hidden_power=ゴースト/39
 
 party 2p: 2
-スターミー type=みず/エスパー lv=50 sex=none hp=350 atk=96 def=77 spe=12 s_atk=99 s_def=176 item=きあいのハチマキ moves=アンコール,カウンター,たいあたり,だいばくはつ hidden_power=ほのお/42
-アリゲイツ type=みず lv=50 sex=f hp=337 atk=174 def=67 spe=11 s_atk=74 s_def=166 item=けむりだま moves=アンコール,カウンター,たいあたり,リフレクター hidden_power=どく/32
+エアームド type=ひこう/はがね lv=50 sex=f hp=395 atk=96 def=133 spe=13 s_atk=151 s_def=180 item=どくバリ moves=アンコール,カウンター,たいあたり,ちきゅうなげ hidden_power=ゴースト/35
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=323 atk=86 def=186 spe=13 s_atk=170 s_def=89 item=きのみジュース moves=アンコール,カウンター,たいあたり,たたきつける happiness=222 hidden_power=くさ/56
 
 turn 1
-choose: 1p=move3 2p=move3
-2p crit: 5/256 => yes
-2p damage: 4/39 => 220
+choose: 1p=move2 2p=move1
+1p force_switch: 2
 
 turn 2
-choose: 1p=none 2p=move2
-1p crit: 18/256 => no
-1p damage: 1/39 => 217
+choose: 1p=move2 2p=move1
+1p force_switch: 1
 
 turn 3
-choose: 1p=move2 2p=move3
-2p crit: 3/256 => yes
-2p damage: 32/39 => 248
-2p accuracy: 67/256 => yes
+choose: 1p=move1 2p=move4
 1p force_switch: 2
 
 turn 4
-choose: 1p=move2 2p=move3
-2p crit: 1/256 => yes
-2p damage: 14/39 => 230
-2p accuracy: 133/256 => yes
+choose: 1p=move1 2p=move1
 1p force_switch: 1
 
 turn 5
-choose: 1p=move2 2p=move3
-2p crit: 81/256 => no
-2p damage: 26/39 => 242
-2p accuracy: 163/256 => yes
+choose: 1p=move2 2p=move1
 1p force_switch: 2
 
 turn 6
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move3
+2p crit: 13/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 143/256 => yes
 1p force_switch: 1
 
 turn 7
-choose: 1p=move1 2p=move1
-1p force_switch: 2
+choose: 1p=move1 2p=move2
 
 turn 8
-choose: 1p=move1 2p=move2
+choose: 1p=move2 2p=move1
+2p encore_turns: 3/4 => 5
+1p force_switch: 2

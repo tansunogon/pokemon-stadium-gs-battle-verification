@@ -2,57 +2,48 @@ format: 1
 # 組み合わせ: ほえる・ふきとばし 対 アンコール・かなしばり・うらみ
 rule: normal
 
-party 1p: 2
-サイドン type=じめん/いわ lv=50 sex=f hp=205 atk=108 def=117 spe=115 s_atk=84 s_def=131 item=ピントレンズ moves=ほえる,ふきとばし,メガトンキック,はっぱカッター hidden_power=はがね/45
-プテラ type=ひこう/いわ lv=50 sex=m hp=193 atk=72 def=95 spe=115 s_atk=138 s_def=149 item=でんきだま moves=ほえる,ふきとばし,ソニックブーム,からてチョップ happiness=116 hidden_power=でんき/56
+party 1p: 3
+パラス type=くさ/むし lv=50 sex=m hp=260 atk=125 def=190 spe=149 s_atk=186 s_def=181 item=しんぴのしずく moves=ほえる,ふきとばし,ばくれつパンチ,ロックオン happiness=190 hidden_power=むし/54
+ハガネール type=じめん/はがね lv=50 sex=m hp=231 atk=105 def=126 spe=61 s_atk=123 s_def=137 moves=ほえる,ふきとばし,ドわすれ,じしん hidden_power=こおり/58
+フシギソウ type=くさ/どく lv=50 sex=f hp=159 atk=200 def=131 spe=138 s_atk=89 s_def=125 item=きあいのハチマキ moves=ほえる,ふきとばし,しびれごな,クロスチョップ happiness=156 hidden_power=かくとう/45
 
-party 2p: 2
-ニドラン♂ type=どく lv=50 sex=m hp=198 atk=111 def=126 spe=95 s_atk=200 s_def=189 item=ふといホネ moves=アンコール,かなしばり,うらみ,ホネブーメラン happiness=185 hidden_power=はがね/31
-ケーシィ type=エスパー lv=50 sex=m hp=225 atk=90 def=161 spe=115 s_atk=151 s_def=63 item=メタルパウダー moves=アンコール,かなしばり,うらみ,じしん hidden_power=こおり/69
+party 2p: 3
+ディグダ type=じめん lv=50 sex=m hp=211 atk=66 def=192 spe=150 s_atk=164 s_def=157 item=やけたきのみ moves=アンコール,かなしばり,うらみ,にどげり hidden_power=はがね/59
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=244 atk=160 def=103 spe=96 s_atk=132 s_def=73 moves=アンコール,かなしばり,うらみ,くろいきり happiness=139 hidden_power=あく/47
+ワンリキー type=かくとう lv=50 sex=m hp=217 atk=103 def=82 spe=178 s_atk=130 s_def=100 item=きせきのみ moves=アンコール,かなしばり,うらみ,だいもんじ happiness=183 hidden_power=でんき/37
 
 turn 1
-choose: 1p=move1 2p=move2
-2p accuracy: 50/256 => yes
-1p force_switch: 2
+choose: 1p=move1 2p=move1
+1p force_switch: 3
 
 turn 2
-choose: 1p=move1 2p=move2
-2p accuracy: 34/256 => yes
+choose: 1p=move2 2p=move1
 1p force_switch: 1
 
 turn 3
-choose: 1p=move4 2p=move1
-1p crit: 21/256 => yes
-1p damage: 1/39 => 217
-1p accuracy: 97/256 => yes
-2p encore_turns: 2/4 => 4
+choose: 1p=move2 2p=move1
+1p force_switch: 3
 
 turn 4
-choose: 1p=move2 2p=move3
-1p crit: 114/256 => no
-1p damage: 2/39 => 218
-1p accuracy: 195/256 => yes
-2p spite: 2/4 => 3
+choose: 1p=move2 2p=move2
+2p accuracy: 36/256 => yes
+1p force_switch: 2
 
 turn 5
-choose: 1p=move2 2p=move3
-1p crit: 191/256 => no
-1p damage: 26/39 => 242
-1p accuracy: 111/256 => yes
-2p spite: 2/4 => 3
+choose: 1p=move1 2p=move2
+2p accuracy: 140/256 => yes
+1p force_switch: 3
 
 turn 6
-choose: 1p=move1 2p=move1
-1p crit: 217/256 => no
-1p damage: 2/39 => 218
-1p accuracy: 50/256 => yes
+choose: 1p=move2 2p=move2
+2p accuracy: 61/256 => yes
+1p force_switch: 1
 
 turn 7
-choose: 1p=move1 2p=move3
-2p spite: 2/4 => 3
+choose: 1p=move2 2p=move2
+2p accuracy: 37/256 => yes
 1p force_switch: 2
 
 turn 8
-choose: 1p=move1 2p=move2
-2p accuracy: 120/256 => yes
+choose: 1p=move2 2p=move3
 1p force_switch: 1

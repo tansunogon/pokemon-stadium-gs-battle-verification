@@ -2,130 +2,117 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 2
-コイキング type=みず lv=100 sex=m hp=275 atk=287 def=138 spe=110 s_atk=119 s_def=226 moves=ねむる,ねごと,こうそくいどう,なみのり hidden_power=ゴースト/57 ppup=0,0,3,0
-ワタッコ type=くさ/ひこう lv=100 sex=m hp=124 atk=228 def=68 spe=87 s_atk=148 s_def=196 item=きあいのハチマキ moves=テレポート,キノコのほうし,きしかいせい,わたほうし hidden_power=はがね/62 ppup=3,0,3,0
+party 1p: 1
+ウリムー type=こおり/じめん lv=5 sex=f hp=43 atk=23 def=29 spe=20 s_atk=19 s_def=22 item=でんきだま moves=うらみ,バブルこうせん,いかり,マグニチュード hidden_power=ドラゴン/33 ppup=3,1,0,0
 
-party 2p: 2
-アリゲイツ type=みず lv=100 sex=m hp=305 atk=193 def=310 spe=109 s_atk=145 s_def=287 item=のろいのおふだ moves=すなあらし,じたばた,だいもんじ,かげぶんしん hidden_power=ゴースト/59 pp=0,10,5,1 ppup=0,0,0,3
-イトマル type=どく/むし lv=100 sex=m hp=379 atk=242 def=105 spe=190 s_atk=213 s_def=186 item=どくけしのみ moves=ものまね,あさのひざし,ふくろだたき,なみのり hidden_power=でんき/66 ppup=0,0,0,1
+party 2p: 3
+ウツボット type=くさ/どく lv=5 sex=m hp=42 atk=18 def=9 spe=7 s_atk=7 s_def=17 item=かたいいし moves=でんじは,みがわり,ばくれつパンチ,みだれひっかき hidden_power=かくとう/60 ppup=0,1,0,1
+イノムー type=こおり/じめん lv=5 sex=f hp=35 atk=9 def=30 spe=25 s_atk=18 s_def=15 item=きあいのハチマキ moves=リフレクター,シャドーボール,サイケこうせん,つるのムチ hidden_power=どく/36 ppup=3,0,1,3
+マリルリ type=みず lv=5 sex=m hp=46 atk=30 def=15 spe=15 s_atk=12 s_def=30 item=せんせいのツメ moves=めざめるパワー hidden_power=でんき/55 ppup=1
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 175/256 => no
-2p damage: 29/39 => 245
-2p accuracy: 216/256 => yes
-2p secondary: 23/256 => yes
+choose: 1p=move3 2p=move1
+1p crit: 14/256 => yes
+1p damage: 17/39 => 233
 
 turn 2
-choose: 1p=move4 2p=move3
-1p crit: 101/256 => no
-1p damage: 1/39 => 217
-2p crit: 17/256 => yes
-2p damage: 19/39 => 235
-2p accuracy: 145/256 => yes
-2p secondary: 12/256 => yes
+choose: 1p=move1 2p=move2
+1p spite: 4/4 => 5
 
 turn 3
-choose: 1p=move3 2p=move3
-2p crit: 175/256 => no
-2p damage: 25/39 => 241
-2p accuracy: 221/256 => no
-2p secondary: 6/256 => yes
+choose: 1p=move3 2p=switch3
+1p crit: 23/256 => no
+1p damage: 15/39 => 231
 
 turn 4
-choose: 1p=move4 2p=move3
-1p crit: 92/256 => no
-1p damage: 29/39 => 245
-2p crit: 89/256 => no
-2p damage: 36/39 => 252
-2p accuracy: 216/256 => yes
-2p secondary: 25/256 => yes
+choose: 1p=move4 2p=move1
+2p quick_claw: 61/256 => no
+1p crit: 159/256 => no
+1p magnitude: 136/256 => 7
+1p damage: 7/39 => 223
+2p crit: 17/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move3
-2p crit: 127/256 => no
-2p damage: 19/39 => 235
-2p accuracy: 203/256 => yes
-2p secondary: 228/256 => no
+choose: 1p=move3 2p=move1
+2p quick_claw: 57/256 => yes
+2p crit: 17/256 => yes
+1p crit: 5/256 => yes
+1p damage: 25/39 => 241
 
 turn 6
-choose: 1p=move1 2p=move4
+choose: 1p=move3 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 1/256 => yes
+1p crit: 222/256 => no
+1p damage: 6/39 => 222
 
 turn 7
-choose: 1p=move2 2p=move2
-1p sleep_talk: ねむる
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p spite: 2/4 => 3
+2p crit: 5/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move2
-1p sleep_talk: こうそくいどう
+choose: 1p=move3 2p=move1
+2p quick_claw: 52/256 => yes
+2p crit: 18/256 => no
+1p crit: 16/256 => yes
+1p damage: 30/39 => 246
 
 turn 9
-choose: 1p=move4 2p=move2
+choose: 1p=move4 2p=move1
+2p quick_claw: 210/256 => no
+1p crit: 18/256 => no
+1p magnitude: 253/256 => 10
+1p damage: 35/39 => 251
+replace: 2p=2
 
 turn 10
-choose: 1p=move3 2p=move2
+choose: 1p=move4 2p=move4
+2p crit: 11/256 => yes
+2p damage: 23/39 => 239
+1p crit: 17/256 => yes
+1p magnitude: 189/256 => 8
+1p damage: 5/39 => 221
 
 turn 11
-choose: 1p=move2 2p=move2
+choose: 1p=move3 2p=move4
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+1p crit: 15/256 => yes
+1p damage: 36/39 => 252
 
 turn 12
-choose: 1p=move3 2p=move2
+choose: 1p=move2 2p=move4
+2p crit: 128/256 => no
+2p damage: 11/39 => 227
+1p crit: 148/256 => no
+1p damage: 39/39 => 255
+1p secondary: 25/256 => yes
 
 turn 13
-choose: 1p=move3 2p=move2
+choose: 1p=move1 2p=move2
+1p spite: 2/4 => 3
+2p crit: 3/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 188/256 => no
 
 turn 14
-choose: 1p=move4 2p=move2
-1p crit: 18/256 => no
-1p damage: 28/39 => 244
-1p accuracy: 209/256 => no
+choose: 1p=move4 2p=move1
+1p crit: 1/256 => yes
+1p magnitude: 33/256 => 5
+1p damage: 11/39 => 227
+2p focus_band: 174/256 => no
+replace: 2p=1
 
 turn 15
 choose: 1p=move4 2p=move2
-1p crit: 5/256 => yes
-1p damage: 14/39 => 230
-1p accuracy: 191/256 => yes
+1p crit: 158/256 => no
+1p magnitude: 98/256 => 7
+1p damage: 9/39 => 225
 
 turn 16
-choose: 1p=move1 2p=move2
-
-turn 17
-choose: 1p=move4 2p=struggle
-2p crit: 4/256 => yes
-2p damage: 22/39 => 238
-
-turn 18
-choose: 1p=move1 2p=struggle
-2p crit: 16/256 => yes
-2p damage: 17/39 => 233
-
-turn 19
-choose: 1p=move1 2p=struggle
-2p crit: 3/256 => yes
-2p damage: 31/39 => 247
-
-turn 20
-choose: 1p=move2 2p=struggle
-1p sleep_talk: こうそくいどう
-2p crit: 7/256 => yes
-2p damage: 18/39 => 234
-
-turn 21
-choose: 1p=move3 2p=struggle
-2p crit: 11/256 => yes
-2p damage: 17/39 => 233
-replace: 1p=2
-
-turn 22
-choose: 1p=move4 2p=struggle
-2p crit: 17/256 => yes
-2p damage: 28/39 => 244
-1p focus_band: 17/256 => yes
-1p accuracy: 251/256 => no
-
-turn 23
-choose: 1p=move3 2p=struggle
-2p crit: 17/256 => yes
-2p damage: 13/39 => 229
-1p focus_band: 31/256 => no
+choose: 1p=move4 2p=move1
+1p crit: 36/256 => no
+1p magnitude: 158/256 => 7
+1p damage: 24/39 => 240

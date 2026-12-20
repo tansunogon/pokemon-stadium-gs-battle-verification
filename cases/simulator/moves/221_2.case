@@ -3,70 +3,73 @@ format: 1
 rule: normal
 
 party 1p: 3
-ヒマナッツ type=くさ lv=50 sex=f hp=229 atk=114 def=174 spe=130 s_atk=148 s_def=135 moves=せいなるほのお,こうそくいどう,シャドーボール,ふぶき happiness=159 hidden_power=ゴースト/32
-ブビィ type=ほのお lv=50 sex=m hp=224 atk=192 def=73 spe=169 s_atk=192 s_def=192 item=ながねぎ moves=せいなるほのお,メガホーン,つのでつく,しびれごな hidden_power=こおり/49
-ヒマナッツ type=くさ lv=50 sex=f hp=166 atk=146 def=129 spe=139 s_atk=113 s_def=181 item=ふしぎなきのみ moves=せいなるほのお,おうふくビンタ,バリアー,ロケットずつき happiness=52 hidden_power=あく/45
+ポニータ type=ほのお lv=50 sex=m hp=159 atk=156 def=130 spe=100 s_atk=90 s_def=138 moves=せいなるほのお,スプーンまげ,プレゼント,いあいぎり hidden_power=ほのお/51
+ガラガラ type=じめん lv=50 sex=f hp=144 atk=129 def=61 spe=123 s_atk=173 s_def=62 item=せんせいのツメ moves=せいなるほのお,じたばた,じわれ,ミラーコート hidden_power=みず/50
+サンド type=じめん lv=50 sex=m hp=207 atk=154 def=119 spe=64 s_atk=90 s_def=140 moves=せいなるほのお,いわおとし,かげぶんしん,まるくなる happiness=143 hidden_power=じめん/57
 
 party 2p: 3
-ゴローニャ type=じめん/いわ lv=50 sex=m hp=220 atk=172 def=195 spe=93 s_atk=99 s_def=86 item=せんせいのツメ moves=テクスチャー２ hidden_power=はがね/67
-リングマ type=ノーマル lv=50 sex=m hp=242 atk=71 def=187 spe=119 s_atk=106 s_def=130 item=おうじゃのしるし moves=いかりのまえば hidden_power=はがね/54
-ミュウツー type=エスパー lv=50 sex=none hp=236 atk=175 def=137 spe=93 s_atk=120 s_def=85 item=ながねぎ moves=だましうち,ミラーコート,タマゴばくだん,はっぱカッター happiness=52 hidden_power=みず/62
+オムスター type=みず/いわ lv=50 sex=m hp=150 atk=187 def=161 spe=60 s_atk=135 s_def=91 item=おうじゃのしるし moves=ドリルくちばし,いかり,ゆめくい,つのでつく hidden_power=ひこう/56
+パルシェン type=みず/こおり lv=50 sex=m hp=163 atk=158 def=92 spe=121 s_atk=75 s_def=127 item=りゅうのウロコ moves=どろかけ happiness=150 hidden_power=ほのお/51
+レディバ type=ひこう/むし lv=50 sex=f hp=174 atk=97 def=94 spe=177 s_atk=100 s_def=173 moves=たたきつける,えんまく,ちいさくなる,あわ happiness=85 hidden_power=ドラゴン/44
 
 turn 1
-choose: 1p=move1 2p=move1
-2p quick_claw: 141/256 => no
-1p crit: 87/256 => no
-1p damage: 27/39 => 243
-1p accuracy: 88/256 => yes
-1p secondary: 79/256 => yes
-2p conversion2: みず
+choose: 1p=move2 2p=move1
+1p accuracy: 217/256 => no
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p kings_rock: 161/256 => no
 
 turn 2
-choose: 1p=move1 2p=move1
-2p quick_claw: 54/256 => yes
-2p conversion2: ドラゴン
-1p crit: 4/256 => yes
-1p damage: 36/39 => 252
-1p accuracy: 166/256 => yes
-1p secondary: 93/256 => yes
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 89/256 => yes
+1p secondary: 62/256 => yes
+2p crit: 83/256 => no
+2p damage: 9/39 => 225
+2p kings_rock: 14/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
-2p quick_claw: 128/256 => no
-1p crit: 197/256 => no
-1p damage: 27/39 => 243
-1p secondary: 37/256 => yes
-2p conversion2: はがね
+choose: 1p=move4 2p=move4
+1p crit: 42/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 242/256 => yes
+2p crit: 254/256 => no
+2p damage: 8/39 => 224
+2p kings_rock: 13/256 => yes
 
 turn 4
-choose: 1p=move3 2p=move1
-2p quick_claw: 54/256 => yes
-2p conversion2: ノーマル
-replace: 2p=2
+choose: 1p=switch3 2p=move3
+2p crit: 7/256 => yes
+2p damage: 26/39 => 242
 
 turn 5
-choose: 1p=move1 2p=move1
-1p crit: 255/256 => no
-1p damage: 12/39 => 228
-1p accuracy: 243/256 => no
-1p secondary: 127/256 => yes
-2p accuracy: 230/256 => no
+choose: 1p=move1 2p=move2
+1p crit: 58/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 242/256 => yes
+1p secondary: 128/256 => no
+2p crit: 11/256 => yes
+2p damage: 11/39 => 227
+2p kings_rock: 111/256 => no
 
 turn 6
-choose: 1p=move2 2p=move1
-2p accuracy: 47/256 => yes
-2p kings_rock: 96/256 => no
+choose: 1p=move1 2p=move1
+1p crit: 112/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 16/256 => yes
+1p secondary: 106/256 => yes
+2p crit: 88/256 => no
+2p damage: 10/39 => 226
+2p kings_rock: 77/256 => no
 
 turn 7
 choose: 1p=move1 2p=move1
-1p crit: 141/256 => no
-1p damage: 12/39 => 228
-1p accuracy: 8/256 => yes
-1p secondary: 191/256 => no
-2p accuracy: 100/256 => yes
-2p kings_rock: 165/256 => no
+1p crit: 146/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 195/256 => yes
+1p secondary: 51/256 => yes
+replace: 2p=2
 
 turn 8
-choose: 1p=move2 2p=move1
-2p accuracy: 196/256 => yes
-2p kings_rock: 30/256 => yes
+choose: 1p=move3 2p=switch3

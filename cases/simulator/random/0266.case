@@ -2,26 +2,44 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-レディバ type=ひこう/むし lv=100 sex=f hp=168 atk=221 def=260 spe=296 s_atk=161 s_def=184 moves=ねむる,いびき,はらだいこ,だいばくはつ hidden_power=ひこう/36 ppup=0,0,1,1
+party 1p: 3
+キレイハナ type=くさ lv=50 sex=f hp=192 atk=128 def=49 spe=67 s_atk=101 s_def=136 item=きせきのタネ moves=アンコール,せいちょう,スケッチ,マグニチュード happiness=150 hidden_power=こおり/47 pp=5,13,1,19 ppup=1,1,0,3
+コダック type=みず lv=50 sex=f hp=88 atk=34 def=119 spe=127 s_atk=104 s_def=32 item=くろいメガネ moves=つるのムチ,メガドレイン,つのドリル,ようかいえき happiness=34 hidden_power=ほのお/47 ppup=3,0,0,3
+ヒマナッツ type=くさ lv=50 sex=f hp=142 atk=153 def=114 spe=36 s_atk=117 s_def=72 item=おうじゃのしるし moves=バトンタッチ,れんぞくぎり,テクスチャー,みがわり happiness=175 hidden_power=あく/44 pp=39,19,23,3 ppup=1,0,3,1
 
 party 2p: 1
-タッツー type=みず lv=100 sex=f hp=160 atk=298 def=76 spe=225 s_atk=126 s_def=134 moves=ソーラービーム,あくまのキッス,みちづれ hidden_power=ひこう/46
+ケーシィ type=エスパー lv=50 sex=f hp=179 atk=165 def=89 spe=133 s_atk=92 s_def=61 item=きあいのハチマキ moves=つのドリル,りゅうのいかり hidden_power=くさ/33 ppup=0,3
 
 turn 1
-choose: 1p=move3 2p=move1
+choose: 1p=move4 2p=move2
+1p crit: 250/256 => no
+1p magnitude: 246/256 => 10
+1p damage: 22/39 => 238
 
 turn 2
-choose: 1p=move1 2p=none
-2p crit: 126/256 => no
-2p damage: 23/39 => 239
+choose: 1p=move2 2p=move1
+2p accuracy: 246/256 => no
 
 turn 3
-choose: 1p=move3 2p=move2
-2p accuracy: 191/256 => yes
+choose: 1p=move1 2p=move2
+1p encore_turns: 2/4 => 4
 
 turn 4
-choose: 1p=move2 2p=move3
-1p crit: 81/256 => no
-1p damage: 2/39 => 218
-1p secondary: 171/256 => no
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 77/256 => no
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=move2
+1p accuracy: 37/256 => yes
+2p focus_band: 157/256 => no

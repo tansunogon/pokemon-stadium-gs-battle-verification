@@ -2,40 +2,45 @@ format: 1
 # 組み合わせ: カウンター 対 めざめるパワー
 rule: normal
 
-party 1p: 3
-エレキッド type=でんき lv=50 sex=m hp=201 atk=102 def=168 spe=74 s_atk=63 s_def=124 item=おうじゃのしるし moves=カウンター,ハサミギロチン,のしかかり,ねんりき hidden_power=どく/62
-イノムー type=こおり/じめん lv=50 sex=m hp=171 atk=159 def=143 spe=149 s_atk=105 s_def=73 moves=カウンター,ロケットずつき,ものまね,にほんばれ happiness=8 hidden_power=ゴースト/64
-ゴローン type=じめん/いわ lv=50 sex=f hp=144 atk=195 def=145 spe=65 s_atk=176 s_def=172 moves=カウンター,ヨガのポーズ,にほんばれ,じこあんじ hidden_power=あく/36
+party 1p: 2
+ヘルガー type=ほのお/あく lv=50 sex=f hp=198 atk=153 def=99 spe=136 s_atk=189 s_def=113 item=くろいメガネ moves=カウンター,げんしのちから,どくどく,からにこもる hidden_power=みず/35
+メガニウム type=くさ lv=50 sex=m hp=220 atk=155 def=75 spe=173 s_atk=168 s_def=96 moves=カウンター,じたばた,でんこうせっか,れいとうビーム hidden_power=こおり/41
 
 party 2p: 2
-カポエラー type=かくとう lv=50 sex=m hp=234 atk=196 def=152 spe=68 s_atk=168 s_def=162 item=きよめのおふだ moves=めざめるパワー,うずしお,マグニチュード,あまごい hidden_power=エスパー/52
-カラカラ type=じめん lv=50 sex=m hp=239 atk=172 def=87 spe=150 s_atk=199 s_def=197 item=りゅうのウロコ moves=めざめるパワー,ゆめくい hidden_power=みず/61
+イノムー type=こおり/じめん lv=50 sex=m hp=165 atk=153 def=109 spe=164 s_atk=67 s_def=74 item=せんせいのツメ moves=めざめるパワー,あてみなげ hidden_power=かくとう/58
+パウワウ type=みず lv=50 sex=f hp=223 atk=65 def=141 spe=183 s_atk=118 s_def=96 moves=めざめるパワー,げんしのちから,ソーラービーム,つるのムチ hidden_power=ひこう/49
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 3/256 => yes
-2p damage: 15/39 => 231
-1p kings_rock: 16/256 => yes
+2p crit: 16/256 => yes
+2p damage: 3/39 => 219
+replace: 2p=2
 
 turn 2
 choose: 1p=move1 2p=move1
-2p crit: 56/256 => no
-2p damage: 35/39 => 251
-1p kings_rock: 30/256 => yes
+2p crit: 8/256 => yes
+2p damage: 29/39 => 245
 
 turn 3
 choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-replace: 2p=2
+2p crit: 67/256 => no
+2p damage: 10/39 => 226
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 13/256 => yes
-2p damage: 5/39 => 221
-replace: 1p=2
+2p crit: 160/256 => no
+2p damage: 39/39 => 255
 
 turn 5
+choose: 1p=move1 2p=move3
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 15/256 => yes
+2p damage: 39/39 => 255
+replace: 1p=2
+
+turn 7
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 23/39 => 239
+2p crit: 16/256 => yes
+2p damage: 31/39 => 247

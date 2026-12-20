@@ -2,76 +2,74 @@ format: 1
 # 技: げきりん
 rule: normal
 
-party 1p: 3
-マグマラシ type=ほのお lv=50 sex=m hp=246 atk=87 def=191 spe=187 s_atk=74 s_def=123 moves=げきりん,だいもんじ,ふきとばし,いわなだれ hidden_power=でんき/55
-ピッピ type=ノーマル lv=50 sex=f hp=148 atk=75 def=97 spe=167 s_atk=74 s_def=127 item=りゅうのウロコ moves=げきりん,じこさいせい,カウンター,ダブルニードル happiness=25 hidden_power=ひこう/42
-ポリゴン２ type=ノーマル lv=50 sex=none hp=234 atk=112 def=91 spe=82 s_atk=120 s_def=74 moves=げきりん,つつく,でんじほう,ねんりき hidden_power=じめん/67
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=m hp=202 atk=160 def=85 spe=196 s_atk=103 s_def=83 item=おうじゃのしるし moves=げきりん,かえんほうしゃ,でんじは,トリプルキック happiness=202 hidden_power=ドラゴン/60
+オクタン type=みず lv=50 sex=m hp=141 atk=167 def=117 spe=116 s_atk=154 s_def=137 item=きせきのタネ moves=げきりん,エアロブラスト,ひっかく,りゅうのいかり hidden_power=いわ/56
 
-party 2p: 3
-ズバット type=どく/ひこう lv=50 sex=m hp=141 atk=87 def=180 spe=148 s_atk=154 s_def=74 item=おうじゃのしるし moves=リフレクター,のしかかり,からてチョップ,とげキャノン happiness=205 hidden_power=いわ/64
-パルシェン type=みず/こおり lv=50 sex=f hp=203 atk=156 def=198 spe=109 s_atk=170 s_def=76 moves=バブルこうせん happiness=103 hidden_power=ひこう/43
-コイル type=でんき/はがね lv=50 sex=none hp=215 atk=200 def=161 spe=126 s_atk=97 s_def=134 item=ラッキーパンチ moves=ねんりき,テクスチャー,つばさでうつ,はがねのつばさ hidden_power=ほのお/41
+party 2p: 2
+ベトベトン type=どく lv=50 sex=m hp=149 atk=91 def=127 spe=86 s_atk=88 s_def=148 item=とけないこおり moves=いたみわけ,てんしのキッス,からではさむ,うたう hidden_power=でんき/52
+ハリーセン type=みず/どく lv=50 sex=m hp=143 atk=114 def=85 spe=76 s_atk=191 s_def=178 item=にがいきのみ moves=ねむる,トリプルキック,うらみ,サイコキネシス hidden_power=ゴースト/68
 
 turn 1
-choose: 1p=move2 2p=move2
-1p crit: 17/256 => yes
+choose: 1p=move1 2p=move4
+1p rampage_turns: 1/2 => 2
+1p crit: 18/256 => no
 1p damage: 30/39 => 246
-1p accuracy: 189/256 => yes
-1p secondary: 24/256 => yes
-replace: 2p=3
+1p kings_rock: 36/256 => no
+2p accuracy: 171/256 => no
 
 turn 2
-choose: 1p=move1 2p=move2
-1p rampage_turns: 1/2 => 2
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
 1p crit: 17/256 => yes
-1p damage: 19/39 => 235
-2p conversion: 1
+1p damage: 20/39 => 236
+1p kings_rock: 48/256 => no
 
 turn 3
-choose: 1p=none 2p=move4
-1p rampage_confuse: 2/2 => 3
-1p crit: 248/256 => no
-1p damage: 7/39 => 223
-2p crit: 7/256 => yes
-2p damage: 34/39 => 250
-2p accuracy: 100/256 => yes
-2p secondary: 25/256 => yes
+choose: 1p=move1 2p=move4
+1p confusion: 2/2 => no
+1p rampage_turns: 1/2 => 2
+1p crit: 198/256 => no
+1p damage: 12/39 => 228
+1p kings_rock: 31/256 => no
+2p accuracy: 141/256 => no
 
 turn 4
-choose: 1p=move1 2p=move2
-1p confusion: 1/2 => yes
-2p conversion: 2
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 6/256 => yes
+1p damage: 13/39 => 229
+1p kings_rock: 73/256 => no
 
 turn 5
-choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
-2p crit: 16/256 => yes
-2p damage: 35/39 => 251
-2p secondary: 25/256 => yes
+choose: 1p=move1 2p=move3
+1p confusion: 2/2 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 108/256 => no
+1p damage: 1/39 => 217
+1p kings_rock: 128/256 => no
+2p accuracy: 192/256 => no
+2p crit: 6/256 => yes
+2p damage: 21/39 => 237
 
 turn 6
-choose: 1p=move1 2p=move1
-1p rampage_turns: 2/2 => 3
-1p crit: 1/256 => yes
-1p damage: 7/39 => 223
-2p crit: 253/256 => no
-2p damage: 39/39 => 255
-2p secondary: 26/256 => no
+choose: 1p=none 2p=move3
+1p crit: 234/256 => no
+1p damage: 22/39 => 238
+1p kings_rock: 75/256 => no
+2p accuracy: 191/256 => yes
+2p crit: 1/256 => yes
+2p damage: 15/39 => 231
+2p trap_turns: 3/4 => 5
 
 turn 7
-choose: 1p=none 2p=move1
-1p crit: 14/256 => yes
-1p damage: 8/39 => 224
-2p crit: 18/256 => no
-2p damage: 3/39 => 219
-2p secondary: 17/256 => yes
-2p confuse_turns: 1/4 => 2
+choose: 1p=none 2p=move3
+1p rampage_confuse: 1/2 => 2
+1p crit: 41/256 => no
+1p damage: 36/39 => 252
+1p kings_rock: 2/256 => yes
 
 turn 8
-choose: 1p=none 2p=move3
-1p confusion: 2/2 => no
-1p rampage_confuse: 2/2 => 3
-1p crit: 251/256 => no
-1p damage: 23/39 => 239
-2p crit: 1/256 => yes
-2p damage: 32/39 => 248
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+replace: 1p=2

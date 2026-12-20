@@ -3,70 +3,68 @@ format: 1
 rule: normal
 
 party 1p: 2
-ストライク type=ひこう/むし lv=50 sex=m hp=62 atk=114 def=77 spe=186 s_atk=74 s_def=192 item=おうじゃのしるし moves=たいあたり,にどげり,ちいさくなる,いわおとし hidden_power=むし/58
-ファイヤー type=ほのお/ひこう lv=50 sex=none hp=69 atk=140 def=97 spe=171 s_atk=198 s_def=84 item=おうじゃのしるし moves=たいあたり,にどげり,かえんぐるま,りゅうのいぶき happiness=53 hidden_power=でんき/44
+ズバット type=どく/ひこう lv=50 sex=f hp=116 atk=179 def=138 spe=67 s_atk=64 s_def=93 item=おうじゃのしるし moves=たいあたり,にどげり,ヘドロこうげき,いやなおと hidden_power=はがね/48
+サニーゴ type=みず/いわ lv=50 sex=f hp=96 atk=120 def=108 spe=127 s_atk=127 s_def=176 item=おうじゃのしるし moves=たいあたり,にどげり,かくばる,れいとうビーム hidden_power=ひこう/52
 
-party 2p: 3
-ニョロモ type=みず lv=50 sex=f hp=110 atk=163 def=147 spe=76 s_atk=92 s_def=81 item=ラッキーパンチ moves=みがわり,どくどく,はがねのつばさ,ひっさつまえば hidden_power=ドラゴン/39
-オムナイト type=みず/いわ lv=50 sex=f hp=119 atk=77 def=145 spe=83 s_atk=68 s_def=72 item=メタルコート moves=みがわり,どくどく,どくばり happiness=107 hidden_power=ひこう/45
-ミュウツー type=エスパー lv=50 sex=none hp=43 atk=112 def=103 spe=147 s_atk=82 s_def=115 item=やわらかいすな moves=みがわり,どくどく,みねうち,こなゆき hidden_power=いわ/31
+party 2p: 2
+フシギダネ type=くさ/どく lv=50 sex=m hp=44 atk=122 def=150 spe=107 s_atk=117 s_def=143 item=ひかりのこな moves=みがわり,どくどく,かなしばり,あまごい hidden_power=みず/47
+ハリーセン type=みず/どく lv=50 sex=m hp=107 atk=62 def=118 spe=100 s_atk=65 s_def=199 item=のろいのおふだ moves=みがわり,どくどく,メガトンパンチ happiness=53 hidden_power=ゴースト/54
 
 turn 1
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
 1p crit: 18/256 => no
-1p damage: 26/39 => 242
-1p crit: 15/256 => yes
-1p damage: 38/39 => 254
-1p kings_rock: 13/256 => yes
+1p damage: 24/39 => 240
+1p accuracy: 60/256 => yes
+1p kings_rock: 31/256 => no
 
 turn 2
-choose: 1p=move2 2p=move1
-1p crit: 3/256 => yes
-1p damage: 23/39 => 239
-1p crit: 8/256 => yes
-1p damage: 19/39 => 235
-1p kings_rock: 27/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 137/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 167/256 => yes
+1p kings_rock: 222/256 => no
 
 turn 3
 choose: 1p=move2 2p=move1
-1p crit: 18/256 => no
-1p damage: 33/39 => 249
-1p crit: 111/256 => no
-1p damage: 4/39 => 220
-1p kings_rock: 12/256 => yes
+1p accuracy: 76/256 => yes
+1p crit: 227/256 => no
+1p damage: 15/39 => 231
+1p crit: 192/256 => no
+1p damage: 19/39 => 235
+1p kings_rock: 30/256 => yes
 
 turn 4
-choose: 1p=move2 2p=move1
-1p crit: 16/256 => yes
-1p damage: 14/39 => 230
-replace: 2p=2
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 223/256 => no
 
 turn 5
-choose: 1p=move2 2p=move1
+choose: 1p=move2 2p=move4
+1p accuracy: 182/256 => yes
+1p crit: 33/256 => no
+1p damage: 26/39 => 242
 1p crit: 7/256 => yes
-1p damage: 32/39 => 248
-1p crit: 18/256 => no
-1p damage: 16/39 => 232
-1p kings_rock: 26/256 => yes
+1p damage: 1/39 => 217
+replace: 2p=2
 
 turn 6
-choose: 1p=move2 2p=move1
-1p crit: 211/256 => no
-1p damage: 34/39 => 250
-1p crit: 17/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 47/256 => no
 1p damage: 19/39 => 235
-replace: 2p=3
+1p accuracy: 77/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move1
-1p crit: 10/256 => yes
-1p damage: 9/39 => 225
-1p accuracy: 185/256 => yes
-1p kings_rock: 206/256 => no
+choose: 1p=move2 2p=move2
+2p accuracy: 205/256 => yes
+1p crit: 13/256 => yes
+1p damage: 34/39 => 250
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238
+1p kings_rock: 213/256 => no
 
 turn 8
-choose: 1p=move2 2p=move1
-1p crit: 17/256 => yes
-1p damage: 27/39 => 243
-1p crit: 125/256 => no
-1p damage: 34/39 => 250
+choose: 1p=move1 2p=move1
+1p crit: 173/256 => no
+1p damage: 9/39 => 225
+1p accuracy: 100/256 => yes

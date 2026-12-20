@@ -3,12 +3,13 @@ format: 1
 rule: normal
 
 party 1p: 2
-シャワーズ type=みず lv=50 sex=m hp=186 atk=152 def=129 spe=143 s_atk=143 s_def=190 item=メタルパウダー moves=まきびし,うらみ hidden_power=くさ/48
-サンダース type=でんき lv=50 sex=m hp=199 atk=176 def=133 spe=199 s_atk=167 s_def=104 moves=まきびし,きりさく,ふきとばし hidden_power=ドラゴン/69
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=245 atk=178 def=90 spe=86 s_atk=65 s_def=87 moves=まきびし,あてみなげ,ギガドレイン,のろい hidden_power=ドラゴン/58
+ウインディ type=ほのお lv=50 sex=m hp=224 atk=200 def=70 spe=163 s_atk=105 s_def=182 moves=まきびし,いかり,ふぶき hidden_power=むし/66
 
-party 2p: 2
-シェルダー type=みず lv=50 sex=f hp=142 atk=161 def=195 spe=132 s_atk=89 s_def=127 item=くろいメガネ moves=ほえる,やどりぎのタネ,がまん happiness=84 hidden_power=こおり/42
-リザード type=ほのお lv=50 sex=m hp=203 atk=143 def=199 spe=161 s_atk=65 s_def=95 moves=ほえる,れんぞくパンチ,まもる,なきごえ happiness=71 hidden_power=どく/62
+party 2p: 3
+パラス type=くさ/むし lv=50 sex=f hp=218 atk=116 def=147 spe=92 s_atk=184 s_def=148 item=かたいいし moves=ほえる,すなかけ,みちづれ,からにこもる hidden_power=ドラゴン/41
+ムチュール type=こおり/エスパー lv=50 sex=f hp=256 atk=60 def=126 spe=108 s_atk=123 s_def=118 item=メタルパウダー moves=ほえる,かぜおこし hidden_power=くさ/58
+リザードン type=ほのお/ひこう lv=50 sex=m hp=254 atk=135 def=82 spe=85 s_atk=113 s_def=79 item=ながねぎ moves=ほえる,のろい,のしかかり,がまん happiness=202 hidden_power=じめん/47
 
 turn 1
 choose: 1p=move1 2p=move1
@@ -23,7 +24,11 @@ choose: 1p=move1 2p=move1
 2p force_switch: 2
 
 turn 4
-choose: 1p=move1 2p=move1
+choose: 1p=move3 2p=move1
+1p crit: 6/256 => yes
+1p damage: 30/39 => 246
+1p accuracy: 179/256 => no
+1p secondary: 29/256 => no
 2p force_switch: 1
 
 turn 5
@@ -31,9 +36,7 @@ choose: 1p=move1 2p=move1
 2p force_switch: 2
 
 turn 6
-choose: 1p=move2 2p=move1
-1p crit: 65/256 => no
-1p damage: 27/39 => 243
+choose: 1p=move1 2p=move1
 2p force_switch: 1
 
 turn 7

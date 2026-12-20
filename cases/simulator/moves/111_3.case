@@ -2,51 +2,65 @@ format: 1
 # 技: まるくなる
 rule: normal
 
-party 1p: 2
-ハクリュー type=ドラゴン lv=50 sex=f hp=255 atk=102 def=76 spe=102 s_atk=86 s_def=100 item=りゅうのウロコ moves=まるくなる,ころがる,ネコにこばん,しんそく hidden_power=はがね/39
-ニドクイン type=どく/じめん lv=50 sex=f hp=238 atk=118 def=163 spe=128 s_atk=104 s_def=191 moves=まるくなる,ころがる,ちきゅうなげ,あまごい hidden_power=ゴースト/56
+party 1p: 3
+シャワーズ type=みず lv=50 sex=m hp=171 atk=64 def=138 spe=198 s_atk=180 s_def=157 item=ひかりのこな moves=まるくなる,ころがる,いやなおと,へびにらみ hidden_power=くさ/52
+ヒマナッツ type=くさ lv=50 sex=m hp=173 atk=92 def=113 spe=165 s_atk=186 s_def=165 item=くろいメガネ moves=まるくなる,ころがる,ねむる,いびき hidden_power=くさ/54
+ヒノアラシ type=ほのお lv=50 sex=m hp=237 atk=73 def=133 spe=170 s_atk=195 s_def=166 item=メタルコート moves=まるくなる,ころがる,かげぶんしん,いわおとし hidden_power=むし/56
 
 party 2p: 2
-ゼニガメ type=みず lv=50 sex=m hp=215 atk=127 def=126 spe=73 s_atk=189 s_def=79 moves=ずつき,いばる,タマゴばくだん,ゆめくい hidden_power=こおり/44
-プテラ type=ひこう/いわ lv=50 sex=m hp=255 atk=128 def=108 spe=126 s_atk=114 s_def=148 item=きあいのハチマキ moves=リフレクター,クモのす,わたほうし,かみくだく hidden_power=あく/48
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=224 atk=100 def=155 spe=82 s_atk=199 s_def=122 item=やけたきのみ moves=のしかかり,バブルこうせん,せいちょう,はなびらのまい hidden_power=ゴースト/36
+サンドパン type=じめん lv=50 sex=m hp=204 atk=119 def=92 spe=198 s_atk=129 s_def=157 item=とけないこおり moves=かいりき,やつあたり happiness=98 hidden_power=ほのお/59
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 17/256 => yes
-2p damage: 20/39 => 236
+choose: 1p=move1 2p=move2
+2p crit: 197/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 67/256 => yes
+2p secondary: 14/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-2p accuracy: 243/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 108/256 => no
+2p damage: 25/39 => 241
+2p accuracy: 50/256 => yes
+2p secondary: 62/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move4
-2p crit: 2/256 => yes
-2p damage: 35/39 => 251
+choose: 1p=move4 2p=move2
+2p crit: 158/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 51/256 => yes
+2p secondary: 25/256 => yes
+1p paralysis: 188/256 => no
+1p accuracy: 16/256 => yes
 
 turn 4
-choose: 1p=move3 2p=switch2
-1p crit: 144/256 => no
-1p damage: 30/39 => 246
+choose: 1p=move3 2p=move4
+1p paralysis: 63/256 => yes
+2p paralysis: 58/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=switch2
+1p paralysis: 64/256 => no
 
 turn 6
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 31/39 => 247
-2p secondary: 79/256 => no
+choose: 1p=move3 2p=move1
+2p crit: 11/256 => yes
+2p damage: 6/39 => 222
+2p accuracy: 31/256 => yes
+1p paralysis: 79/256 => no
+1p accuracy: 217/256 => no
 
 turn 7
-choose: 1p=move2 2p=move2
-1p crit: 1/256 => yes
-1p accuracy: 63/256 => yes
-1p damage: 10/39 => 226
+choose: 1p=move1 2p=move1
+2p crit: 204/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 99/256 => yes
+1p paralysis: 105/256 => no
 
 turn 8
-choose: 1p=none 2p=move3
-2p accuracy: 140/256 => yes
-1p crit: 46/256 => no
-1p accuracy: 76/256 => yes
-1p damage: 33/39 => 249
+choose: 1p=move1 2p=move1
+2p crit: 163/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 171/256 => yes
+1p paralysis: 64/256 => no

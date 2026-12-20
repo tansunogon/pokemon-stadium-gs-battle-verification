@@ -2,72 +2,60 @@ format: 1
 # 組み合わせ: ねごと・れんぞくぎり 対 ねむりごな
 rule: normal
 
-party 1p: 3
-メガニウム type=くさ lv=50 sex=m hp=351 atk=197 def=77 spe=195 s_atk=158 s_def=114 item=せんせいのツメ moves=ねごと,れんぞくぎり,たまなげ,いやなおと happiness=194 hidden_power=ドラゴン/66
-ルージュラ type=こおり/エスパー lv=50 sex=f hp=326 atk=76 def=184 spe=126 s_atk=138 s_def=111 item=きせきのタネ moves=ねごと,れんぞくぎり,みだれづき,えんまく hidden_power=でんき/34
-ブラッキー type=あく lv=50 sex=f hp=389 atk=175 def=96 spe=72 s_atk=142 s_def=68 item=きせきのタネ moves=ねごと,れんぞくぎり,フラッシュ,シャドーボール happiness=120 hidden_power=むし/36
+party 1p: 2
+オオタチ type=ノーマル lv=50 sex=f hp=346 atk=158 def=158 spe=114 s_atk=182 s_def=95 item=おうじゃのしるし moves=ねごと,れんぞくぎり,スプーンまげ,とける hidden_power=みず/34
+ベトベター type=どく lv=50 sex=f hp=361 atk=198 def=82 spe=179 s_atk=100 s_def=67 item=ふしぎなきのみ moves=ねごと,れんぞくぎり,いかりのまえば hidden_power=こおり/40
 
 party 2p: 2
-ププリン type=ノーマル lv=50 sex=f hp=260 atk=152 def=128 spe=197 s_atk=137 s_def=131 item=かたいいし moves=ねむりごな,けたぐり,ミサイルばり,せいちょう hidden_power=むし/49
-ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=212 atk=155 def=86 spe=70 s_atk=76 s_def=155 moves=ねむりごな,ピヨピヨパンチ,まわしげり,れんぞくぎり hidden_power=いわ/49
+コクーン type=どく/むし lv=50 sex=f hp=313 atk=125 def=176 spe=71 s_atk=134 s_def=190 item=おまもりこばん moves=ねむりごな,りゅうのいかり hidden_power=ひこう/47
+タッツー type=みず lv=50 sex=f hp=257 atk=140 def=184 spe=111 s_atk=105 s_def=140 item=ひかりのこな moves=ねむりごな,ころがる,やどりぎのタネ,ものまね hidden_power=ゴースト/49
 
 turn 1
-choose: 1p=move2 2p=move3
-1p quick_claw: 38/256 => yes
-1p crit: 14/256 => yes
-1p accuracy: 106/256 => yes
-1p damage: 7/39 => 223
-2p accuracy: 199/256 => yes
-2p crit: 18/256 => no
-2p damage: 13/39 => 229
-2p multi_hit: 1/8 => 2
-2p crit: 4/256 => yes
-2p damage: 27/39 => 243
+choose: 1p=move1 2p=move1
+2p accuracy: 207/256 => no
 
 turn 2
 choose: 1p=move2 2p=move1
-1p quick_claw: 56/256 => yes
-1p crit: 193/256 => no
-1p accuracy: 169/256 => yes
-1p damage: 10/39 => 226
-2p accuracy: 109/256 => yes
-2p sleep: 13/19 => 3
+1p crit: 84/256 => no
+1p accuracy: 188/256 => yes
+1p damage: 11/39 => 227
+1p kings_rock: 30/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
-1p quick_claw: 60/256 => yes
-2p accuracy: 191/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 107/256 => no
+1p accuracy: 96/256 => yes
+1p damage: 32/39 => 248
+1p kings_rock: 31/256 => no
+2p accuracy: 14/256 => yes
+2p sleep: 15/19 => 3
 
 turn 4
 choose: 1p=move2 2p=move1
-1p quick_claw: 47/256 => yes
-2p accuracy: 86/256 => yes
+2p accuracy: 84/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-1p quick_claw: 160/256 => no
-2p accuracy: 101/256 => yes
-1p sleep_talk: れんぞくぎり
-1p crit: 193/256 => no
-1p accuracy: 223/256 => yes
-1p damage: 32/39 => 248
+choose: 1p=move2 2p=move1
+2p accuracy: 10/256 => yes
 
 turn 6
 choose: 1p=move2 2p=move1
-1p quick_claw: 46/256 => yes
-1p crit: 18/256 => no
-1p accuracy: 243/256 => no
-2p accuracy: 22/256 => yes
-2p sleep: 12/19 => 3
+2p accuracy: 192/256 => no
 
 turn 7
-choose: 1p=move2 2p=move3
-1p quick_claw: 46/256 => yes
-2p accuracy: 217/256 => no
-2p crit: 68/256 => no
-2p damage: 26/39 => 242
+choose: 1p=move2 2p=move1
+1p crit: 11/256 => yes
+1p accuracy: 76/256 => yes
+1p damage: 25/39 => 241
+1p kings_rock: 105/256 => no
+2p accuracy: 36/256 => yes
+2p sleep: 10/19 => 2
 
 turn 8
-choose: 1p=move4 2p=move1
-1p quick_claw: 175/256 => no
+choose: 1p=move1 2p=move1
+1p sleep_talk: れんぞくぎり
+1p crit: 3/256 => yes
+1p accuracy: 200/256 => yes
+1p damage: 34/39 => 250
+1p kings_rock: 202/256 => no
 2p accuracy: 192/256 => no

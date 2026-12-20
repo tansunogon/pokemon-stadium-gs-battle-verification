@@ -2,55 +2,55 @@ format: 1
 # 組み合わせ: はかいこうせん 対 さいみんじゅつ・ねむりごな
 rule: normal
 
-party 1p: 2
-サナギラス type=じめん/いわ lv=50 sex=m hp=292 atk=144 def=69 spe=169 s_atk=170 s_def=128 moves=はかいこうせん,わたほうし,ちょうおんぱ,かみくだく hidden_power=どく/66
-オーダイル type=みず lv=50 sex=m hp=261 atk=62 def=64 spe=190 s_atk=135 s_def=75 item=じしゃく moves=はかいこうせん,とびひざげり,たたきつける,オーロラビーム hidden_power=こおり/59
+party 1p: 3
+ヒトデマン type=みず lv=50 sex=none hp=261 atk=84 def=92 spe=200 s_atk=179 s_def=139 item=ふしぎなきのみ moves=はかいこうせん,あばれる hidden_power=いわ/66
+ニューラ type=こおり/あく lv=50 sex=m hp=249 atk=63 def=148 spe=62 s_atk=61 s_def=188 item=ぎんのこな moves=はかいこうせん,いわおとし,トライアタック,ちいさくなる happiness=188 hidden_power=ひこう/59
+エレブー type=でんき lv=50 sex=m hp=306 atk=162 def=156 spe=185 s_atk=106 s_def=100 moves=はかいこうせん,すいとる,こころのめ,ふきとばし hidden_power=むし/44
 
-party 2p: 2
-デンリュウ type=でんき lv=50 sex=f hp=298 atk=189 def=199 spe=14 s_atk=103 s_def=161 item=ピントレンズ moves=さいみんじゅつ,ねむりごな,しんそく,ハサミギロチン hidden_power=みず/31
-ギャロップ type=ほのお lv=50 sex=f hp=336 atk=168 def=92 spe=10 s_atk=112 s_def=113 item=ピントレンズ moves=さいみんじゅつ,ねむりごな,あてみなげ,いあいぎり hidden_power=みず/46
+party 2p: 3
+アリアドス type=どく/むし lv=50 sex=m hp=280 atk=199 def=181 spe=10 s_atk=129 s_def=194 item=はかいのいでんし moves=さいみんじゅつ,ねむりごな,メタルクロー,かみなり happiness=10 hidden_power=ほのお/68
+エレキッド type=でんき lv=50 sex=f hp=221 atk=74 def=112 spe=12 s_atk=65 s_def=71 item=メタルパウダー moves=さいみんじゅつ,ねむりごな,いわくだき,くろいまなざし hidden_power=ゴースト/42
+ハリーセン type=みず/どく lv=50 sex=m hp=369 atk=101 def=169 spe=14 s_atk=98 s_def=143 moves=さいみんじゅつ,ねむりごな,しめつける,いあいぎり hidden_power=どく/67
 
 turn 1
 choose: 1p=move1 2p=move1
-1p crit: 13/256 => yes
-1p damage: 7/39 => 223
-1p accuracy: 38/256 => yes
-2p accuracy: 73/256 => yes
-2p sleep: 18/19 => 3
+2p confuse_turns: 2/4 => 3
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+1p accuracy: 230/256 => no
+2p confusion: 2/2 => no
+2p accuracy: 41/256 => yes
+2p sleep: 15/19 => 3
 
 turn 2
-choose: 1p=none 2p=move3
-2p crit: 33/256 => no
-2p damage: 27/39 => 243
+choose: 1p=move2 2p=move2
+2p confusion: 2/2 => no
+2p accuracy: 178/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move2
-2p accuracy: 14/256 => yes
-
-turn 4
-choose: 1p=move4 2p=move2
-2p accuracy: 28/256 => yes
-
-turn 5
-choose: 1p=move1 2p=move3
-2p crit: 4/256 => yes
-2p damage: 19/39 => 235
-
-turn 6
-choose: 1p=move1 2p=move3
-2p crit: 17/256 => yes
-2p damage: 37/39 => 253
-1p crit: 8/256 => yes
-1p damage: 27/39 => 243
-1p accuracy: 36/256 => yes
-
-turn 7
-choose: 1p=none 2p=move1
+choose: 1p=move1 2p=move1
 2p accuracy: 154/256 => no
 
-turn 8
+turn 4
 choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 12/39 => 228
-1p accuracy: 54/256 => yes
-2p accuracy: 187/256 => no
+2p accuracy: 154/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 7/256 => yes
+1p damage: 39/39 => 255
+2p accuracy: 64/256 => yes
+2p sleep: 11/19 => 3
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 154/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p accuracy: 174/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+2p accuracy: 45/256 => yes

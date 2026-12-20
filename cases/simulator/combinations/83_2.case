@@ -3,54 +3,54 @@ format: 1
 rule: normal
 
 party 1p: 1
-ラフレシア type=くさ/どく lv=50 sex=f hp=156 atk=134 def=151 spe=191 s_atk=112 s_def=107 item=おうじゃのしるし moves=ふくろだたき,きしかいせい,はらだいこ,へんしん hidden_power=エスパー/50
+イシツブテ type=じめん/いわ lv=50 sex=m hp=143 atk=89 def=196 spe=77 s_atk=193 s_def=176 item=おうじゃのしるし moves=ふくろだたき,きしかいせい,エアロブラスト,ボーンラッシュ happiness=0 hidden_power=ゴースト/69
 
 party 2p: 2
-ランターン type=みず/でんき lv=50 sex=m hp=194 atk=160 def=156 spe=129 s_atk=109 s_def=185 item=きせきのタネ moves=でんじは,たいあたり,はらだいこ happiness=129 hidden_power=くさ/57
-シェルダー type=みず lv=50 sex=f hp=177 atk=81 def=64 spe=168 s_atk=76 s_def=153 moves=でんじは,たいあたり,あわ,スピードスター hidden_power=くさ/49
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=209 atk=116 def=105 spe=155 s_atk=171 s_def=142 moves=でんじは,たいあたり,ちきゅうなげ,はたく hidden_power=みず/31
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=226 atk=185 def=74 spe=135 s_atk=126 s_def=146 item=でんきだま moves=でんじは,たいあたり,いわなだれ,じこあんじ hidden_power=かくとう/37
 
 turn 1
-choose: 1p=move2 2p=move1
-1p kings_rock: 90/256 => no
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 30/39 => 246
 
 turn 2
 choose: 1p=move1 2p=move1
-1p paralysis: 4/256 => yes
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
 
 turn 3
 choose: 1p=move1 2p=move1
-1p paralysis: 56/256 => yes
+1p crit: 6/256 => yes
+1p damage: 29/39 => 245
 
 turn 4
-choose: 1p=move2 2p=move1
-1p paralysis: 82/256 => no
-1p kings_rock: 7/256 => yes
+choose: 1p=move2 2p=move2
+2p crit: 40/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 22/256 => yes
+1p kings_rock: 64/256 => no
 
 turn 5
-choose: 1p=move3 2p=move2
-2p crit: 104/256 => no
-2p damage: 13/39 => 229
-2p accuracy: 243/256 => no
-1p paralysis: 56/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
 
 turn 6
-choose: 1p=move4 2p=move2
-2p crit: 10/256 => yes
-2p damage: 18/39 => 234
-2p accuracy: 242/256 => yes
-1p paralysis: 38/256 => yes
+choose: 1p=move2 2p=move1
+1p kings_rock: 30/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move2
-2p crit: 48/256 => no
-2p damage: 1/39 => 217
-2p accuracy: 79/256 => yes
-1p paralysis: 109/256 => no
-1p kings_rock: 30/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 6/39 => 222
+2p accuracy: 242/256 => yes
+1p crit: 2/256 => yes
+1p damage: 21/39 => 237
 
 turn 8
 choose: 1p=move2 2p=move2
-2p crit: 49/256 => no
-2p damage: 33/39 => 249
-2p accuracy: 186/256 => yes
-1p paralysis: 55/256 => yes
+2p crit: 39/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 58/256 => yes
+1p kings_rock: 108/256 => no

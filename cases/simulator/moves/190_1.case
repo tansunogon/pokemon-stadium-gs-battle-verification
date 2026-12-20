@@ -3,73 +3,72 @@ format: 1
 rule: normal
 
 party 1p: 2
-フシギダネ type=くさ/どく lv=50 sex=m hp=241 atk=115 def=107 spe=179 s_atk=155 s_def=73 item=はかいのいでんし moves=オクタンほう,ねむる,いびき,からにこもる hidden_power=むし/33
-オムスター type=みず/いわ lv=50 sex=m hp=216 atk=99 def=61 spe=74 s_atk=127 s_def=134 moves=オクタンほう,クモのす,はねる,どろぼう happiness=97 hidden_power=あく/54
+フォレトス type=むし/はがね lv=50 sex=f hp=171 atk=112 def=164 spe=60 s_atk=102 s_def=143 item=おうじゃのしるし moves=オクタンほう,しんそく,オウムがえし,いやなおと happiness=169 hidden_power=ドラゴン/34
+フリーザー type=こおり/ひこう lv=50 sex=none hp=240 atk=110 def=185 spe=123 s_atk=70 s_def=192 item=もくたん moves=オクタンほう,テレポート,ミサイルばり,じしん hidden_power=じめん/50
 
 party 2p: 2
-フシギダネ type=くさ/どく lv=50 sex=m hp=234 atk=151 def=91 spe=94 s_atk=200 s_def=145 item=もくたん moves=メガトンキック,オクタンほう,しびれごな,とびげり hidden_power=じめん/70
-デリバード type=こおり/ひこう lv=50 sex=m hp=150 atk=145 def=120 spe=142 s_atk=131 s_def=62 moves=じごくぐるま,でんきショック,クモのす,かみなり happiness=212 hidden_power=かくとう/64
+ギャラドス type=みず/ひこう lv=50 sex=m hp=214 atk=74 def=101 spe=129 s_atk=194 s_def=111 item=おうじゃのしるし moves=はねる,どくばり,いわくだき,いびき happiness=82 hidden_power=あく/51
+ベロリンガ type=ノーマル lv=50 sex=m hp=231 atk=100 def=184 spe=66 s_atk=196 s_def=86 item=せんせいのツメ moves=エアロブラスト,たまなげ,ほろびのうた,せいなるほのお hidden_power=エスパー/66
 
 turn 1
-choose: 1p=move1 2p=move2
-1p confuse_turns: 4/4 => 5
-1p confusion: 1/2 => yes
-2p crit: 18/256 => no
-2p damage: 12/39 => 228
-2p accuracy: 202/256 => yes
-2p secondary: 164/256 => no
+choose: 1p=move4 2p=move1
+1p accuracy: 210/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move3
-1p confusion: 1/2 => yes
-2p accuracy: 191/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 15/256 => yes
+1p damage: 24/39 => 240
+1p accuracy: 216/256 => yes
+1p secondary: 209/256 => no
 
 turn 3
-choose: 1p=move2 2p=move4
-2p crit: 16/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 46/256 => yes
-1p confusion: 1/2 => yes
+choose: 1p=move1 2p=move4
+2p crit: 79/256 => no
+2p damage: 24/39 => 240
+2p secondary: 96/256 => no
+1p crit: 72/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 49/256 => yes
+1p secondary: 112/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move3
-2p accuracy: 205/256 => no
-1p confusion: 2/2 => no
-1p paralysis: 204/256 => no
-1p crit: 12/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 5/256 => yes
-1p secondary: 47/256 => yes
+2p crit: 7/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 191/256 => yes
+2p secondary: 122/256 => yes
+1p crit: 88/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 209/256 => yes
+1p secondary: 128/256 => no
 
 turn 5
-choose: 1p=move3 2p=move3
-2p accuracy: 51/256 => yes
-1p paralysis: 63/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 8/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 184/256 => yes
+1p secondary: 223/256 => no
 
 turn 6
-choose: 1p=move3 2p=move3
-2p accuracy: 13/256 => yes
-1p paralysis: 64/256 => no
-1p crit: 17/256 => yes
-1p damage: 13/39 => 229
-1p secondary: 77/256 => no
+choose: 1p=move1 2p=move4
+2p crit: 1/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 217/256 => no
+2p secondary: 124/256 => no
+1p crit: 222/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 154/256 => yes
+1p secondary: 127/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move3
-2p accuracy: 216/256 => no
-1p paralysis: 64/256 => no
-1p crit: 1/256 => yes
-1p damage: 39/39 => 255
-1p accuracy: 47/256 => yes
-1p secondary: 94/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 89/256 => yes
+1p secondary: 55/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move4
-2p crit: 17/256 => yes
-2p damage: 39/39 => 255
-2p accuracy: 106/256 => yes
-1p paralysis: 64/256 => no
-1p crit: 16/256 => yes
-1p damage: 18/39 => 234
-1p accuracy: 217/256 => no
-1p secondary: 46/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 188/256 => no
+1p damage: 29/39 => 245
+1p kings_rock: 193/256 => no

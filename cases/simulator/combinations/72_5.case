@@ -3,42 +3,46 @@ format: 1
 rule: normal
 
 party 1p: 3
-メタモン type=ノーマル lv=50 sex=none hp=260 atk=93 def=144 spe=94 s_atk=92 s_def=161 item=メタルパウダー moves=はねる,つばさでうつ,テクスチャー,オクタンほう happiness=23 hidden_power=どく/47
-アリゲイツ type=みず lv=50 sex=f hp=174 atk=199 def=74 spe=73 s_atk=61 s_def=200 item=メタルパウダー moves=はねる,げきりん,バブルこうせん,こうそくスピン hidden_power=むし/44
-キュウコン type=ほのお lv=50 sex=f hp=242 atk=83 def=176 spe=175 s_atk=139 s_def=104 item=メタルパウダー moves=はねる,つばさでうつ,いわおとし,でんじほう hidden_power=みず/36
+メタモン type=ノーマル lv=50 sex=none hp=200 atk=196 def=195 spe=78 s_atk=137 s_def=155 item=メタルパウダー moves=はねる,つきのひかり,ロケットずつき,みだれづき happiness=222 hidden_power=みず/47
+ガルーラ type=ノーマル lv=50 sex=f hp=168 atk=157 def=190 spe=117 s_atk=109 s_def=134 item=メタルパウダー moves=はねる,あくまのキッス,のしかかり,ドリルくちばし happiness=163 hidden_power=ドラゴン/43
+オコリザル type=かくとう lv=50 sex=f hp=229 atk=157 def=124 spe=118 s_atk=129 s_def=121 item=メタルパウダー moves=はねる,せいなるほのお,ほのおのうず,とける happiness=153 hidden_power=あく/43
 
 party 2p: 2
-ウツボット type=くさ/どく lv=50 sex=f hp=244 atk=149 def=127 spe=194 s_atk=106 s_def=144 item=ふといホネ moves=あやしいひかり,ねごと,ゆびをふる,テクスチャー２ hidden_power=じめん/37
-キングラー type=みず lv=50 sex=f hp=220 atk=187 def=184 spe=111 s_atk=121 s_def=179 item=ラッキーパンチ moves=あやしいひかり,ゆびをふる,かぜおこし,ほろびのうた hidden_power=はがね/34
+ラッキー type=ノーマル lv=50 sex=f hp=238 atk=78 def=166 spe=138 s_atk=177 s_def=86 item=おうごんのみ moves=あやしいひかり,かみなり,リフレクター,みちづれ hidden_power=ほのお/49
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=249 atk=197 def=131 spe=93 s_atk=96 s_def=180 item=しんぴのしずく moves=あやしいひかり,あてみなげ,れいとうパンチ,うらみ hidden_power=エスパー/42
 
 turn 1
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move1
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
-2p confuse_turns: 1/4 => 2
 1p confusion: 2/2 => no
 
 turn 3
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p accuracy: 116/256 => yes
+2p secondary: 77/256 => no
+2p damage: 7/39 => 223
 
 turn 4
-choose: 1p=move1 2p=move1
-2p confuse_turns: 1/4 => 2
-1p confusion: 1/2 => yes
-
-turn 5
-choose: 1p=move1 2p=move1
-
-turn 6
 choose: 1p=move1 2p=move1
 2p confuse_turns: 4/4 => 5
 1p confusion: 2/2 => no
 
-turn 7
-choose: 1p=move3 2p=move1
+turn 5
+choose: 1p=move1 2p=move1
 1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p confusion: 2/2 => no
 
 turn 8
 choose: 1p=move1 2p=move1
-1p confusion: 2/2 => no

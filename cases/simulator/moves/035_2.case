@@ -2,73 +2,84 @@ format: 1
 # 技: まきつく
 rule: normal
 
-party 1p: 3
-アリアドス type=どく/むし lv=50 sex=m hp=143 atk=185 def=154 spe=154 s_atk=193 s_def=117 item=きせきのタネ moves=まきつく,とっしん,あなをほる happiness=11 hidden_power=みず/54
-コラッタ type=ノーマル lv=50 sex=m hp=146 atk=127 def=185 spe=69 s_atk=165 s_def=104 item=おまもりこばん moves=まきつく,なきごえ,おうふくビンタ,スプーンまげ happiness=168 hidden_power=あく/51
-タッツー type=みず lv=50 sex=f hp=238 atk=94 def=102 spe=72 s_atk=132 s_def=75 item=ふしぎなきのみ moves=まきつく,つばさでうつ,ピヨピヨパンチ,うらみ happiness=68 hidden_power=ドラゴン/49
+party 1p: 2
+ゴマゾウ type=じめん lv=50 sex=f hp=220 atk=92 def=166 spe=155 s_atk=197 s_def=152 item=ラッキーパンチ moves=まきつく,どろかけ,クロスチョップ,すてみタックル happiness=8 hidden_power=みず/47
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=200 atk=87 def=170 spe=69 s_atk=140 s_def=183 item=じしゃく moves=まきつく,スピードスター,かたくなる happiness=50 hidden_power=ドラゴン/31
 
-party 2p: 3
-シャワーズ type=みず lv=50 sex=m hp=140 atk=106 def=111 spe=151 s_atk=141 s_def=146 item=みずたまリボン moves=ホネこんぼう,からではさむ hidden_power=どく/53
-ポッポ type=ノーマル/ひこう lv=50 sex=m hp=194 atk=109 def=123 spe=144 s_atk=199 s_def=121 item=おうじゃのしるし moves=カウンター,はたく,スケッチ,こなゆき hidden_power=どく/60
-クラブ type=みず lv=50 sex=m hp=236 atk=143 def=177 spe=183 s_atk=133 s_def=101 moves=つのでつく,せいなるほのお,はがねのつばさ,とげキャノン hidden_power=ゴースト/69
+party 2p: 2
+エンテイ type=ほのお lv=50 sex=none hp=143 atk=106 def=196 spe=88 s_atk=168 s_def=96 item=おうじゃのしるし moves=サイケこうせん,とげキャノン,あまごい,どくのこな hidden_power=ドラゴン/63
+コクーン type=どく/むし lv=50 sex=f hp=218 atk=143 def=138 spe=77 s_atk=184 s_def=122 item=やけたきのみ moves=ホネブーメラン,ゆめくい,かみつく,ちきゅうなげ happiness=170 hidden_power=はがね/46
 
 turn 1
 choose: 1p=move1 2p=move2
-1p accuracy: 19/256 => yes
-1p crit: 3/256 => yes
-1p damage: 27/39 => 243
-1p trap_turns: 1/4 => 3
-2p accuracy: 1/256 => yes
-2p crit: 17/256 => yes
-2p damage: 30/39 => 246
-2p trap_turns: 1/4 => 3
-
-turn 2
-choose: 1p=move2 2p=move1
-1p crit: 17/256 => yes
-1p damage: 36/39 => 252
-1p accuracy: 75/256 => yes
-replace: 2p=2
-
-turn 3
-choose: 1p=move1 2p=move2
-1p accuracy: 106/256 => yes
-1p crit: 17/256 => yes
+1p accuracy: 189/256 => yes
+1p crit: 18/256 => no
 1p damage: 10/39 => 226
 1p trap_turns: 3/4 => 5
-2p crit: 16/256 => yes
-2p damage: 11/39 => 227
-2p kings_rock: 14/256 => yes
+2p crit: 79/256 => no
+2p damage: 19/39 => 235
+2p multi_hit: 4/8 => 3
+2p crit: 2/256 => yes
+2p damage: 16/39 => 232
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p kings_rock: 30/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 104/256 => yes
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+2p crit: 200/256 => no
+2p damage: 33/39 => 249
+2p secondary: 138/256 => no
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 8/256 => yes
+1p damage: 25/39 => 241
 
 turn 4
-choose: 1p=move1 2p=move1
-1p accuracy: 217/256 => no
-1p crit: 124/256 => no
-1p damage: 31/39 => 247
+choose: 1p=move1 2p=move4
+1p accuracy: 197/256 => yes
+1p crit: 214/256 => no
+1p damage: 28/39 => 244
+2p accuracy: 192/256 => no
 
 turn 5
-choose: 1p=move1 2p=move1
-1p accuracy: 14/256 => yes
+choose: 1p=move4 2p=move2
 1p crit: 17/256 => yes
-1p damage: 4/39 => 220
-replace: 1p=2
-
-turn 6
-choose: 1p=move1 2p=move1
-1p accuracy: 40/256 => yes
-1p crit: 18/256 => no
-1p damage: 29/39 => 245
-1p trap_turns: 2/4 => 4
+1p damage: 38/39 => 254
+2p crit: 3/256 => yes
+2p damage: 9/39 => 225
+2p multi_hit: 6/8 => 3
+2p crit: 6/256 => yes
+2p damage: 10/39 => 226
+2p crit: 213/256 => no
+2p damage: 32/39 => 248
 2p kings_rock: 31/256 => no
 
+turn 6
+choose: 1p=move3 2p=move2
+1p crit: 118/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 114/256 => yes
+replace: 2p=2
+
 turn 7
-choose: 1p=move1 2p=move3
-1p accuracy: 100/256 => yes
-1p crit: 212/256 => no
-1p damage: 20/39 => 236
+choose: 1p=move3 2p=move3
+1p crit: 220/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 115/256 => yes
+2p crit: 143/256 => no
+2p damage: 11/39 => 227
+2p secondary: 38/256 => yes
 
 turn 8
 choose: 1p=move1 2p=move2
-2p crit: 6/256 => yes
-2p damage: 28/39 => 244
-2p kings_rock: 3/256 => yes
+1p accuracy: 209/256 => yes
+1p crit: 14/256 => yes
+1p damage: 33/39 => 249
+1p trap_turns: 3/4 => 5
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220

@@ -2,59 +2,57 @@ format: 1
 # 組み合わせ: やどりぎのタネ 対 どくどく
 rule: normal
 
-party 1p: 3
-メガニウム type=くさ lv=50 sex=m hp=168 atk=100 def=70 spe=68 s_atk=66 s_def=166 item=せんせいのツメ moves=やどりぎのタネ,テクスチャー,しめつける,サイコウェーブ hidden_power=はがね/50
-ニョロゾ type=みず lv=50 sex=f hp=256 atk=103 def=122 spe=112 s_atk=120 s_def=172 item=きのみジュース moves=やどりぎのタネ,たたきつける,とっしん,あてみなげ hidden_power=ドラゴン/31
-サンド type=じめん lv=50 sex=f hp=197 atk=88 def=196 spe=181 s_atk=124 s_def=70 moves=やどりぎのタネ,みらいよち hidden_power=かくとう/34
+party 1p: 2
+リザード type=ほのお lv=50 sex=m hp=181 atk=185 def=100 spe=184 s_atk=155 s_def=134 item=まがったスプーン moves=やどりぎのタネ,スプーンまげ,ちきゅうなげ,めざめるパワー happiness=59 hidden_power=ほのお/37
+コイル type=でんき/はがね lv=50 sex=none hp=219 atk=113 def=103 spe=132 s_atk=132 s_def=146 item=ピンクのリボン moves=やどりぎのタネ,そらをとぶ,とげキャノン,あまえる hidden_power=ほのお/64
 
-party 2p: 2
-ニドリーナ type=どく lv=50 sex=f hp=174 atk=161 def=196 spe=182 s_atk=107 s_def=178 moves=どくどく,つつく,みやぶる,かいりき happiness=167 hidden_power=かくとう/52
-アンノーン type=エスパー lv=50 sex=none hp=168 atk=119 def=75 spe=179 s_atk=154 s_def=175 moves=どくどく,バリアー happiness=66 hidden_power=エスパー/37
+party 2p: 3
+ウツドン type=くさ/どく lv=50 sex=m hp=205 atk=104 def=119 spe=68 s_atk=166 s_def=113 item=きせきのタネ moves=どくどく,ヘドロばくだん,トリプルキック,おうふくビンタ happiness=253 hidden_power=いわ/57
+ミルタンク type=ノーマル lv=50 sex=f hp=157 atk=100 def=138 spe=130 s_atk=191 s_def=166 item=りゅうのウロコ moves=どくどく,リフレクター,つのドリル,みねうち hidden_power=はがね/57
+ピチュー type=でんき lv=50 sex=f hp=210 atk=147 def=98 spe=63 s_atk=199 s_def=68 item=きせきのみ moves=どくどく,ふくろだたき,えんまく,メロメロ hidden_power=でんき/36
 
 turn 1
-choose: 1p=move1 2p=move1
-1p quick_claw: 33/256 => yes
-1p accuracy: 167/256 => yes
-2p accuracy: 6/256 => yes
+choose: 1p=switch2 2p=move1
+2p accuracy: 254/256 => no
 
 turn 2
 choose: 1p=move1 2p=move1
-1p quick_claw: 61/256 => no
-2p accuracy: 216/256 => yes
-1p accuracy: 82/256 => yes
+1p accuracy: 34/256 => yes
+2p accuracy: 145/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-1p quick_claw: 173/256 => no
-2p accuracy: 111/256 => yes
-1p accuracy: 94/256 => yes
+1p accuracy: 111/256 => yes
+2p accuracy: 64/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-1p quick_claw: 61/256 => no
-2p accuracy: 92/256 => yes
-1p accuracy: 229/256 => yes
+1p accuracy: 54/256 => yes
+2p accuracy: 216/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-1p quick_claw: 22/256 => yes
-1p accuracy: 223/256 => yes
-2p accuracy: 111/256 => yes
+1p accuracy: 249/256 => no
+2p accuracy: 151/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p quick_claw: 60/256 => yes
-1p accuracy: 229/256 => yes
-2p accuracy: 216/256 => yes
+choose: 1p=move1 2p=move4
+1p accuracy: 5/256 => yes
+2p accuracy: 64/256 => yes
+2p crit: 188/256 => no
+2p damage: 14/39 => 230
+2p multi_hit: 4/8 => 3
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
 
 turn 7
 choose: 1p=move1 2p=move1
-1p quick_claw: 97/256 => no
-2p accuracy: 145/256 => yes
-1p accuracy: 185/256 => yes
+1p accuracy: 25/256 => yes
+2p accuracy: 217/256 => no
 
 turn 8
 choose: 1p=move1 2p=move1
-1p quick_claw: 24/256 => yes
-1p accuracy: 229/256 => yes
-replace: 1p=2
+1p accuracy: 84/256 => yes
+2p accuracy: 208/256 => yes

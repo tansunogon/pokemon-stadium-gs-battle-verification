@@ -2,52 +2,57 @@ format: 1
 # 組み合わせ: あばれる・はなびらのまい・げきりん 対 さいみんじゅつ・ねむりごな
 rule: normal
 
-party 1p: 2
-ピクシー type=ノーマル lv=50 sex=f hp=230 atk=163 def=107 spe=100 s_atk=148 s_def=99 item=まがったスプーン moves=あばれる,はなびらのまい,げきりん,スプーンまげ hidden_power=じめん/48
-イーブイ type=ノーマル lv=50 sex=m hp=336 atk=185 def=85 spe=167 s_atk=69 s_def=92 moves=あばれる,はなびらのまい,げきりん,かぜおこし hidden_power=ゴースト/51
+party 1p: 3
+オコリザル type=かくとう lv=50 sex=m hp=233 atk=81 def=108 spe=112 s_atk=176 s_def=177 item=きのみ moves=あばれる,はなびらのまい,げきりん,ギガドレイン happiness=108 hidden_power=でんき/59
+サンド type=じめん lv=50 sex=m hp=356 atk=170 def=158 spe=80 s_atk=121 s_def=99 item=やわらかいすな moves=あばれる,はなびらのまい,げきりん,まきびし hidden_power=どく/54
+サイドン type=じめん/いわ lv=50 sex=f hp=290 atk=90 def=80 spe=112 s_atk=175 s_def=122 item=おうじゃのしるし moves=あばれる,はなびらのまい,げきりん,つるのムチ hidden_power=でんき/38
 
 party 2p: 2
-デリバード type=こおり/ひこう lv=50 sex=f hp=362 atk=168 def=101 spe=14 s_atk=124 s_def=116 item=どくバリ moves=さいみんじゅつ,ねむりごな,おうふくビンタ,ナイトヘッド happiness=181 hidden_power=エスパー/36
-トゲチック type=ノーマル/ひこう lv=50 sex=m hp=287 atk=91 def=130 spe=10 s_atk=76 s_def=186 item=じしゃく moves=さいみんじゅつ,ねむりごな,ちいさくなる,クモのす hidden_power=エスパー/68
+ニドリーノ type=どく lv=50 sex=m hp=371 atk=133 def=99 spe=12 s_atk=159 s_def=197 item=ピントレンズ moves=さいみんじゅつ,ねむりごな,ネコにこばん,はがねのつばさ happiness=199 hidden_power=じめん/43
+ピィ type=ノーマル lv=50 sex=f hp=288 atk=92 def=79 spe=13 s_atk=91 s_def=83 item=たべのこし moves=さいみんじゅつ,ねむりごな,メガトンパンチ,おうふくビンタ happiness=181 hidden_power=いわ/31
 
 turn 1
-choose: 1p=move3 2p=move2
-1p rampage_turns: 2/2 => 3
-1p crit: 95/256 => no
-1p damage: 32/39 => 248
-2p accuracy: 12/256 => yes
-2p sleep: 18/19 => 3
+choose: 1p=move2 2p=move2
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+2p accuracy: 27/256 => yes
+2p sleep: 19/19 => 3
 
 turn 2
-choose: 1p=move3 2p=move1
-2p accuracy: 109/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 96/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move2
-2p accuracy: 248/256 => no
+choose: 1p=move2 2p=move1
+2p accuracy: 93/256 => yes
 
 turn 4
 choose: 1p=move3 2p=move1
-2p accuracy: 139/256 => yes
+2p accuracy: 24/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-1p rampage_turns: 2/2 => 3
-1p crit: 72/256 => no
-1p damage: 15/39 => 231
-2p accuracy: 202/256 => no
+choose: 1p=move3 2p=move1
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+2p accuracy: 79/256 => yes
+2p sleep: 8/19 => 2
 
 turn 6
-choose: 1p=none 2p=move1
-1p crit: 137/256 => no
-1p damage: 19/39 => 235
-2p accuracy: 118/256 => yes
-2p sleep: 13/19 => 3
+choose: 1p=move3 2p=move1
+2p accuracy: 115/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move1
-2p accuracy: 154/256 => no
+choose: 1p=move2 2p=move4
+2p crit: 30/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 195/256 => yes
+2p secondary: 23/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move2
-2p accuracy: 191/256 => yes
+choose: 1p=move3 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 39/256 => no
+1p damage: 21/39 => 237
+2p accuracy: 241/256 => no

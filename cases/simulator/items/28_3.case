@@ -3,63 +3,67 @@ format: 1
 rule: normal
 
 party 1p: 2
-ニョロボン type=みず/かくとう lv=50 sex=m hp=233 atk=136 def=75 spe=108 s_atk=179 s_def=110 item=のろいのおふだ moves=シャドーボール,ねむる,ねごと,あまごい happiness=122 hidden_power=かくとう/65
-キングラー type=みず lv=50 sex=m hp=191 atk=177 def=67 spe=129 s_atk=192 s_def=62 item=のろいのおふだ moves=シャドーボール,プレゼント,タマゴばくだん,ひっさつまえば hidden_power=かくとう/61
+フォレトス type=むし/はがね lv=50 sex=m hp=258 atk=175 def=197 spe=195 s_atk=131 s_def=129 item=のろいのおふだ moves=シャドーボール,ほろびのうた,あやしいひかり,ねむりごな hidden_power=ひこう/59
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=172 atk=180 def=87 spe=200 s_atk=66 s_def=182 item=のろいのおふだ moves=シャドーボール,りゅうのいぶき,メロメロ,あばれる hidden_power=じめん/64
 
-party 2p: 3
-ライコウ type=でんき lv=50 sex=none hp=151 atk=147 def=172 spe=98 s_atk=173 s_def=94 item=にがいきのみ moves=あさのひざし hidden_power=じめん/48
-ダグトリオ type=じめん lv=50 sex=m hp=188 atk=178 def=90 spe=164 s_atk=107 s_def=126 item=きあいのハチマキ moves=かえんほうしゃ happiness=30 hidden_power=はがね/51
-カポエラー type=かくとう lv=50 sex=m hp=227 atk=132 def=62 spe=179 s_atk=97 s_def=157 item=くろいメガネ moves=したでなめる happiness=146 hidden_power=くさ/66
+party 2p: 2
+フリーザー type=こおり/ひこう lv=50 sex=none hp=144 atk=80 def=150 spe=196 s_atk=177 s_def=143 moves=つきのひかり,うたう,ばくれつパンチ,フラッシュ hidden_power=あく/34
+シャワーズ type=みず lv=50 sex=m hp=223 atk=130 def=67 spe=151 s_atk=73 s_def=110 moves=つるぎのまい,あくまのキッス,あまえる happiness=127 hidden_power=でんき/35
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 25/39 => 241
+choose: 1p=move1 2p=move3
+2p crit: 175/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 53/256 => yes
+2p secondary: 256/256 => no
+1p crit: 1/256 => yes
+1p damage: 37/39 => 253
 1p secondary: 51/256 => yes
 
 turn 2
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+1p secondary: 52/256 => no
 
 turn 3
-choose: 1p=move1 2p=switch3
-1p crit: 18/256 => no
-1p damage: 5/39 => 221
-1p secondary: 39/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 24/256 => yes
+2p sleep: 8/19 => 2
 
 turn 4
-choose: 1p=move3 2p=move1
-2p crit: 16/256 => yes
-2p damage: 20/39 => 236
-2p secondary: 113/256 => no
+choose: 1p=move1 2p=move3
+2p crit: 157/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 127/256 => yes
+2p secondary: 216/256 => yes
+2p confuse_turns: 2/4 => 3
 
 turn 5
-choose: 1p=move1 2p=move1
-2p crit: 5/256 => yes
-2p damage: 14/39 => 230
-2p secondary: 76/256 => yes
-1p paralysis: 69/256 => no
-1p crit: 253/256 => no
-1p damage: 1/39 => 217
-1p secondary: 37/256 => yes
+choose: 1p=move3 2p=move2
+2p accuracy: 140/256 => yes
+1p confusion: 1/2 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-2p crit: 227/256 => no
-2p damage: 9/39 => 225
-2p secondary: 76/256 => yes
-1p paralysis: 100/256 => no
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 127/256 => yes
+2p secondary: 165/256 => yes
+1p confusion: 2/2 => no
 1p crit: 17/256 => yes
 1p damage: 3/39 => 219
-1p secondary: 52/256 => no
-replace: 2p=1
+1p secondary: 46/256 => yes
+replace: 2p=2
 
 turn 7
-choose: 1p=move1 2p=move1
-1p paralysis: 204/256 => no
-1p crit: 4/256 => yes
-1p damage: 32/39 => 248
-1p secondary: 87/256 => no
+choose: 1p=move3 2p=move3
+1p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-1p paralysis: 20/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+1p secondary: 105/256 => no
+2p confusion: 1/2 => yes

@@ -2,64 +2,57 @@ format: 1
 # 技: マグニチュード
 rule: normal
 
-party 1p: 3
-スリーパー type=エスパー lv=50 sex=f hp=251 atk=146 def=82 spe=137 s_atk=78 s_def=114 item=ぎんのこな moves=マグニチュード,いとをはく,したでなめる,おいうち happiness=146 hidden_power=ひこう/31
-ニドクイン type=どく/じめん lv=50 sex=f hp=252 atk=119 def=79 spe=72 s_atk=108 s_def=61 moves=マグニチュード,にどげり,フラッシュ,きしかいせい hidden_power=みず/43
-ノコッチ type=ノーマル lv=50 sex=m hp=197 atk=173 def=186 spe=140 s_atk=146 s_def=64 moves=マグニチュード,えんまく hidden_power=ほのお/64
+party 1p: 2
+イトマル type=どく/むし lv=50 sex=f hp=157 atk=108 def=193 spe=188 s_atk=76 s_def=175 item=きのみ moves=マグニチュード,しびれごな,でんこうせっか,からみつく hidden_power=むし/43
+ビリリダマ type=でんき lv=50 sex=none hp=248 atk=143 def=119 spe=81 s_atk=183 s_def=128 item=まひなおしのみ moves=マグニチュード,にらみつける happiness=149 hidden_power=いわ/62
 
 party 2p: 2
-スターミー type=みず/エスパー lv=50 sex=none hp=250 atk=118 def=102 spe=102 s_atk=185 s_def=171 item=じしゃく moves=ねむる,ねごと,ナイトヘッド,かたくなる hidden_power=じめん/49
-ハピナス type=ノーマル lv=50 sex=f hp=141 atk=86 def=158 spe=163 s_atk=89 s_def=74 item=おまもりこばん moves=すいとる,げきりん,かまいたち,きしかいせい happiness=188 hidden_power=ひこう/41
+ダグトリオ type=じめん lv=50 sex=m hp=163 atk=108 def=81 spe=198 s_atk=105 s_def=150 item=きのみ moves=せいちょう,きりさく,りゅうのいぶき,にらみつける hidden_power=くさ/65
+コイキング type=みず lv=50 sex=f hp=232 atk=156 def=145 spe=125 s_atk=191 s_def=129 item=ひかりのこな moves=なみのり,タマゴばくだん,いあいぎり,かげぶんしん happiness=93 hidden_power=ゴースト/43
 
 turn 1
-choose: 1p=move1 2p=move4
-1p crit: 176/256 => no
-1p magnitude: 249/256 => 10
-1p damage: 9/39 => 225
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p magnitude: 130/256 => 7
+1p damage: 15/39 => 231
 
 turn 2
-choose: 1p=move3 2p=move4
-1p crit: 233/256 => no
-1p damage: 29/39 => 245
-1p secondary: 77/256 => no
+choose: 1p=move3 2p=move3
+1p crit: 57/256 => no
+1p damage: 3/39 => 219
+2p crit: 170/256 => no
+2p damage: 6/39 => 222
+2p secondary: 24/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
-1p crit: 17/256 => yes
-1p damage: 7/39 => 223
-1p secondary: 28/256 => yes
-2p paralysis: 52/256 => yes
+choose: 1p=move1 2p=move1
+1p paralysis: 142/256 => no
+1p crit: 223/256 => no
+1p magnitude: 174/256 => 8
+1p damage: 26/39 => 242
 
 turn 4
-choose: 1p=move1 2p=move1
-1p crit: 239/256 => no
-1p magnitude: 141/256 => 7
-1p damage: 4/39 => 220
-2p paralysis: 50/256 => yes
+choose: 1p=move1 2p=move4
+1p paralysis: 63/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move2
-1p crit: 34/256 => no
-1p magnitude: 74/256 => 6
-1p damage: 31/39 => 247
-2p paralysis: 63/256 => yes
+choose: 1p=move1 2p=move1
+1p paralysis: 63/256 => yes
 
 turn 6
-choose: 1p=move3 2p=move3
-1p crit: 239/256 => no
-1p damage: 17/39 => 233
-1p secondary: 81/256 => no
-2p paralysis: 44/256 => yes
+choose: 1p=move1 2p=move3
+2p crit: 8/256 => yes
+2p damage: 7/39 => 223
+2p secondary: 206/256 => no
+1p paralysis: 50/256 => yes
 
 turn 7
-choose: 1p=move4 2p=move2
-1p crit: 25/256 => no
-1p damage: 11/39 => 227
-2p paralysis: 64/256 => no
+choose: 1p=move1 2p=move4
+1p paralysis: 29/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move4
-1p crit: 17/256 => yes
-1p magnitude: 213/256 => 8
-1p damage: 13/39 => 229
-replace: 2p=2
+choose: 1p=move1 2p=move3
+2p crit: 149/256 => no
+2p damage: 2/39 => 218
+2p secondary: 63/256 => yes
+1p paralysis: 24/256 => yes

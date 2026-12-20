@@ -3,45 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 3
-ストライク type=ひこう/むし lv=50 sex=m hp=196 atk=167 def=168 spe=171 s_atk=192 s_def=104 moves=アンコール,かぜおこし,つきのひかり,じしん happiness=5 hidden_power=どく/54
-ナゾノクサ type=くさ/どく lv=50 sex=m hp=147 atk=141 def=100 spe=103 s_atk=80 s_def=90 item=メタルパウダー moves=アンコール,みがわり,かえんほうしゃ,れんぞくパンチ hidden_power=でんき/54
-フシギソウ type=くさ/どく lv=50 sex=m hp=175 atk=73 def=172 spe=122 s_atk=156 s_def=111 moves=アンコール,しめつける,オーロラビーム,おいうち happiness=192 hidden_power=どく/44
+マグマラシ type=ほのお lv=50 sex=m hp=183 atk=155 def=173 spe=104 s_atk=193 s_def=170 item=もくたん moves=アンコール,だましうち,みきり,いやなおと hidden_power=こおり/69
+マタドガス type=どく lv=50 sex=m hp=152 atk=164 def=105 spe=153 s_atk=167 s_def=90 item=おうじゃのしるし moves=アンコール,メタルクロー,つばさでうつ hidden_power=はがね/59
+ゴースト type=どく/ゴースト lv=50 sex=m hp=228 atk=157 def=73 spe=130 s_atk=141 s_def=91 item=まがったスプーン moves=アンコール,オクタンほう,いわくだき,れいとうビーム happiness=244 hidden_power=みず/69
 
-party 2p: 3
-カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=189 atk=168 def=89 spe=65 s_atk=100 s_def=154 item=おうじゃのしるし moves=はねる,たいあたり,かまいたち,いびき hidden_power=でんき/53
-ジュゴン type=みず/こおり lv=50 sex=f hp=230 atk=183 def=113 spe=114 s_atk=70 s_def=107 item=りゅうのウロコ moves=はねる,たいあたり,かみなりパンチ,せいなるほのお hidden_power=でんき/39
-ライコウ type=でんき lv=50 sex=none hp=246 atk=62 def=156 spe=128 s_atk=61 s_def=69 moves=はねる,たいあたり,スモッグ,しんぴのまもり hidden_power=くさ/64
+party 2p: 2
+エアームド type=ひこう/はがね lv=50 sex=m hp=232 atk=122 def=120 spe=91 s_atk=167 s_def=185 item=きあいのハチマキ moves=はねる,たいあたり,れいとうパンチ,ものまね hidden_power=あく/62
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=253 atk=66 def=121 spe=189 s_atk=76 s_def=195 item=やけたきのみ moves=はねる,たいあたり,１０まんボルト,つるぎのまい hidden_power=はがね/59
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 17/256 => yes
-2p damage: 25/39 => 241
-2p secondary: 5/256 => yes
+choose: 1p=move1 2p=move1
 
 turn 2
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
-1p secondary: 27/256 => no
-
-turn 3
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move1
 1p encore_turns: 3/4 => 5
 
-turn 4
+turn 3
 choose: 1p=move1 2p=move1
 
-turn 5
+turn 4
 choose: 1p=move1 2p=move2
 
+turn 5
+choose: 1p=move1 2p=move4
+
 turn 6
-choose: 1p=move1 2p=move1
+choose: 1p=move3 2p=move2
+1p protect: 123/255 => yes
 
 turn 7
-choose: 1p=move4 2p=move1
-1p crit: 11/256 => yes
-1p secondary: 12/256 => no
+choose: 1p=move3 2p=move1
+1p protect: 38/255 => yes
 
 turn 8
-choose: 1p=move2 2p=move1
-1p crit: 14/256 => yes
-1p damage: 23/39 => 239
+choose: 1p=move4 2p=move2
+1p accuracy: 96/256 => yes
+2p crit: 5/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 100/256 => yes

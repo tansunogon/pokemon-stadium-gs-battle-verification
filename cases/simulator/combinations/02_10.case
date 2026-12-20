@@ -3,15 +3,17 @@ format: 1
 rule: normal
 
 party 1p: 2
-ゲンガー type=どく/ゴースト lv=50 sex=m hp=144 atk=66 def=100 spe=92 s_atk=118 s_def=67 item=きのみジュース moves=のろい,こうそくいどう,まわしげり,ボーンラッシュ hidden_power=ゴースト/53
-パラセクト type=くさ/むし lv=50 sex=f hp=166 atk=123 def=159 spe=171 s_atk=77 s_def=60 item=きあいのハチマキ moves=のろい,こうそくいどう,はねる,いやしのすず happiness=246 hidden_power=くさ/42
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=218 atk=94 def=68 spe=99 s_atk=65 s_def=153 item=きよめのおふだ moves=のろい,こうそくいどう,バブルこうせん,どくどく hidden_power=ほのお/70
+ベロリンガ type=ノーマル lv=50 sex=m hp=142 atk=184 def=133 spe=92 s_atk=150 s_def=154 item=もくたん moves=のろい,こうそくいどう,あまごい,ふぶき hidden_power=いわ/63
 
-party 2p: 2
-バンギラス type=いわ/あく lv=50 sex=m hp=239 atk=116 def=117 spe=164 s_atk=120 s_def=149 item=ひかりのこな moves=みがわり,どくどく,りゅうのいぶき,まきつく hidden_power=エスパー/68
-ウソッキー type=いわ lv=50 sex=f hp=167 atk=139 def=185 spe=188 s_atk=92 s_def=60 item=ながねぎ moves=みがわり,どくどく,トリプルキック hidden_power=あく/34
+party 2p: 3
+マンキー type=かくとう lv=50 sex=m hp=215 atk=175 def=79 spe=158 s_atk=194 s_def=169 item=メタルパウダー moves=みがわり,どくどく,てんしのキッス,きあいだめ happiness=0 hidden_power=でんき/68
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=170 atk=143 def=196 spe=103 s_atk=142 s_def=147 item=するどいくちばし moves=みがわり,どくどく,げきりん,ハイドロポンプ hidden_power=はがね/64
+クロバット type=どく/ひこう lv=50 sex=m hp=254 atk=87 def=93 spe=113 s_atk=77 s_def=142 item=ふしぎなきのみ moves=みがわり,どくどく,にらみつける hidden_power=こおり/65
 
 turn 1
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move2
+2p accuracy: 88/256 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
@@ -23,23 +25,14 @@ turn 4
 choose: 1p=move1 2p=move1
 
 turn 5
-choose: 1p=move3 2p=move4
-2p accuracy: 6/256 => yes
-2p crit: 8/256 => yes
-1p crit: 6/256 => yes
-1p damage: 5/39 => 221
-1p accuracy: 197/256 => no
+choose: 1p=move1 2p=move1
+replace: 2p=2
 
 turn 6
 choose: 1p=move1 2p=move1
 
 turn 7
-choose: 1p=move1 2p=move3
-2p crit: 108/256 => no
-2p damage: 19/39 => 235
-2p secondary: 76/256 => yes
-1p paralysis: 63/256 => yes
+choose: 1p=move1 2p=move1
 
 turn 8
 choose: 1p=move1 2p=move1
-1p paralysis: 54/256 => yes

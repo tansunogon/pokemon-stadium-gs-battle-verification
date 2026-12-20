@@ -3,54 +3,45 @@ format: 1
 rule: normal
 
 party 1p: 2
-ポポッコ type=くさ/ひこう lv=50 sex=m hp=347 atk=150 def=131 spe=127 s_atk=154 s_def=99 moves=ほえる,ふきとばし,かまいたち,へんしん hidden_power=でんき/57
-フーディン type=エスパー lv=50 sex=m hp=396 atk=142 def=128 spe=139 s_atk=153 s_def=107 item=どくバリ moves=ほえる,ふきとばし,ヘドロこうげき,おうふくビンタ happiness=114 hidden_power=こおり/54
+ニドラン♂ type=どく lv=50 sex=m hp=313 atk=138 def=77 spe=146 s_atk=79 s_def=75 item=せんせいのツメ moves=ほえる,ふきとばし,じこあんじ,メガドレイン hidden_power=いわ/60
+ゴルバット type=どく/ひこう lv=50 sex=f hp=331 atk=176 def=124 spe=152 s_atk=112 s_def=150 item=おうごんのみ moves=ほえる,ふきとばし,かえんぐるま,とびげり happiness=157 hidden_power=ひこう/39
 
 party 2p: 3
-ブースター type=ほのお lv=50 sex=m hp=365 atk=192 def=181 spe=60 s_atk=91 s_def=81 item=くろおび moves=アンコール,あやしいひかり,ねむりごな,きしかいせい happiness=161 hidden_power=エスパー/35
-カイリキー type=かくとう lv=50 sex=m hp=374 atk=62 def=124 spe=162 s_atk=134 s_def=141 moves=アンコール,あやしいひかり,ねむりごな,きあいだめ hidden_power=はがね/64
-ヤドン type=みず/エスパー lv=50 sex=m hp=367 atk=181 def=190 spe=94 s_atk=82 s_def=167 item=せんせいのツメ moves=アンコール,あやしいひかり,ねむりごな,じこさいせい hidden_power=ドラゴン/53
+ピッピ type=ノーマル lv=50 sex=f hp=307 atk=74 def=180 spe=106 s_atk=160 s_def=113 item=ふしぎなきのみ moves=アンコール,あやしいひかり,ねむりごな,みやぶる hidden_power=みず/31
+ドンファン type=じめん lv=50 sex=m hp=356 atk=98 def=82 spe=108 s_atk=104 s_def=112 moves=アンコール,あやしいひかり,ねむりごな,ころがる happiness=185 hidden_power=でんき/63
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=326 atk=195 def=121 spe=166 s_atk=77 s_def=98 item=きのみジュース moves=アンコール,あやしいひかり,ねむりごな,へびにらみ hidden_power=はがね/52
 
 turn 1
-choose: 1p=move4 2p=move2
-2p confuse_turns: 1/4 => 2
+choose: 1p=move1 2p=move3
+2p accuracy: 220/256 => no
+1p force_switch: 3
 
 turn 2
-choose: 1p=move1 2p=move3
-both speed_tie: 1/2 => 1p
-1p confusion: 1/2 => yes
-2p accuracy: 191/256 => yes
-2p sleep: 17/19 => 3
+choose: 1p=move1 2p=move1
+1p force_switch: 1
 
 turn 3
-choose: 1p=move2 2p=move2
-both speed_tie: 1/2 => 1p
+choose: 1p=move1 2p=move1
+1p force_switch: 3
 
 turn 4
-choose: 1p=move1 2p=move3
-both speed_tie: 1/2 => 1p
-2p accuracy: 222/256 => no
+choose: 1p=move2 2p=move3
+2p accuracy: 178/256 => yes
+2p sleep: 15/19 => 3
 
 turn 5
-choose: 1p=move4 2p=move3
-both speed_tie: 1/2 => 1p
-2p accuracy: 156/256 => yes
+choose: 1p=move2 2p=move2
+2p confuse_turns: 1/4 => 2
 
 turn 6
-choose: 1p=move2 2p=move2
-both speed_tie: 1/2 => 1p
-1p confuse_turns: 2/4 => 3
-2p confusion: 1/2 => yes
+choose: 1p=move3 2p=move3
+1p quick_claw: 60/256 => yes
+2p accuracy: 191/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move2
-both speed_tie: 2/2 => 2p
-2p confusion: 2/2 => no
-2p confuse_turns: 2/4 => 3
+choose: 1p=move1 2p=move2
 1p confusion: 1/2 => yes
 
 turn 8
-choose: 1p=move3 2p=move1
-both speed_tie: 1/2 => 1p
-1p confusion: 1/2 => yes
-2p encore_turns: 3/4 => 5
+choose: 1p=move1 2p=move2
+1p force_switch: 1

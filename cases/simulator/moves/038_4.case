@@ -3,37 +3,60 @@ format: 1
 rule: normal
 
 party 1p: 2
-コクーン type=どく/むし lv=50 sex=m hp=140 atk=160 def=154 spe=114 s_atk=71 s_def=171 item=ラッキーパンチ moves=すてみタックル,バブルこうせん,はっぱカッター,からではさむ hidden_power=むし/68
-ギャロップ type=ほのお lv=50 sex=m hp=158 atk=96 def=176 spe=142 s_atk=198 s_def=114 item=もくたん moves=すてみタックル,けたぐり,じたばた,ロケットずつき hidden_power=はがね/59
+カイロス type=むし lv=50 sex=f hp=224 atk=71 def=124 spe=107 s_atk=120 s_def=176 item=まひなおしのみ moves=すてみタックル,れいとうパンチ,なみのり,つのドリル happiness=204 hidden_power=むし/49
+ゴースト type=どく/ゴースト lv=50 sex=m hp=257 atk=138 def=149 spe=186 s_atk=168 s_def=132 moves=すてみタックル,ひっさつまえば,ころがる,スプーンまげ happiness=136 hidden_power=みず/57
 
 party 2p: 2
-ポニータ type=ほのお lv=50 sex=m hp=203 atk=145 def=66 spe=72 s_atk=172 s_def=123 item=はかいのいでんし moves=あやしいひかり,はさむ,いわくだき,かえんぐるま hidden_power=あく/51
-イシツブテ type=じめん/いわ lv=50 sex=f hp=166 atk=189 def=128 spe=184 s_atk=112 s_def=196 item=ながねぎ moves=ほろびのうた,じこあんじ happiness=47 hidden_power=むし/40
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=196 atk=78 def=158 spe=92 s_atk=103 s_def=82 item=にがいきのみ moves=ロケットずつき,こうそくいどう,のろい,いとをはく hidden_power=みず/70
+スピアー type=どく/むし lv=50 sex=f hp=239 atk=159 def=170 spe=129 s_atk=184 s_def=158 item=ラッキーパンチ moves=ソニックブーム,ほのおのパンチ,てんしのキッス hidden_power=ゴースト/45
 
 turn 1
-choose: 1p=move1 2p=move3
-2p confuse_turns: 4/4 => 5
-1p crit: 2/256 => yes
-1p damage: 5/39 => 221
-replace: 2p=2
+choose: 1p=move2 2p=move1
+1p crit: 173/256 => no
+1p damage: 32/39 => 248
+1p secondary: 159/256 => no
 
 turn 2
-choose: 1p=move3 2p=move2
-1p crit: 42/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 244/256 => no
+choose: 1p=move1 2p=none
+1p crit: 151/256 => no
+1p damage: 11/39 => 227
+2p crit: 11/256 => yes
+2p damage: 5/39 => 221
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 17/256 => yes
-1p damage: 39/39 => 255
+choose: 1p=move1 2p=move1
+1p crit: 198/256 => no
+1p damage: 7/39 => 223
 
 turn 4
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 18/39 => 234
+choose: 1p=move2 2p=none
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 25/256 => yes
+replace: 2p=2
 
 turn 5
+choose: 1p=switch2 2p=move2
+2p crit: 11/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 7/256 => yes
+
+turn 6
 choose: 1p=move1 2p=move2
 1p crit: 12/256 => yes
-1p damage: 20/39 => 236
+1p damage: 3/39 => 219
+2p crit: 16/256 => yes
+2p damage: 35/39 => 251
+2p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246
+replace: 1p=1
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 231/256 => no
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232

@@ -3,46 +3,48 @@ format: 1
 rule: normal
 
 party 1p: 2
-ウリムー type=こおり/じめん lv=50 sex=f hp=371 atk=149 def=75 spe=68 s_atk=132 s_def=88 item=たべのこし moves=ほえる,ふきとばし,こなゆき,たいあたり hidden_power=どく/33
-サンダース type=でんき lv=50 sex=m hp=320 atk=110 def=184 spe=161 s_atk=99 s_def=105 item=じしゃく moves=ほえる,ふきとばし,ダブルニードル,しっぽをふる happiness=40 hidden_power=ドラゴン/67
+バリヤード type=エスパー lv=50 sex=f hp=321 atk=134 def=171 spe=134 s_atk=102 s_def=193 item=じしゃく moves=ほえる,ふきとばし,さいみんじゅつ,あやしいひかり happiness=134 hidden_power=じめん/38
+ニドリーノ type=どく lv=50 sex=m hp=323 atk=159 def=200 spe=117 s_atk=107 s_def=145 item=せんせいのツメ moves=ほえる,ふきとばし,かなしばり,いわなだれ happiness=212 hidden_power=でんき/46
 
 party 2p: 2
-ミニリュウ type=ドラゴン lv=50 sex=f hp=336 atk=168 def=77 spe=13 s_atk=136 s_def=198 item=くろいメガネ moves=アンコール,カウンター,たいあたり,うたう happiness=60 hidden_power=ドラゴン/50
-トサキント type=みず lv=50 sex=m hp=313 atk=65 def=106 spe=13 s_atk=63 s_def=107 item=くろおび moves=アンコール,カウンター,たいあたり,あまえる hidden_power=はがね/51
+ゴース type=どく/ゴースト lv=50 sex=m hp=399 atk=150 def=122 spe=10 s_atk=169 s_def=146 item=メタルコート moves=アンコール,カウンター,たいあたり,はさむ happiness=241 hidden_power=むし/55
+ウリムー type=こおり/じめん lv=50 sex=f hp=354 atk=160 def=163 spe=11 s_atk=144 s_def=87 item=まひなおしのみ moves=アンコール,カウンター,たいあたり,メガトンパンチ hidden_power=むし/31
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 15/256 => yes
-2p damage: 2/39 => 218
-2p accuracy: 118/256 => yes
+choose: 1p=move2 2p=move1
 1p force_switch: 2
 
 turn 2
-choose: 1p=move1 2p=move2
-
-turn 3
-choose: 1p=move4 2p=move2
-1p crit: 10/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 173/256 => yes
-
-turn 4
-choose: 1p=move1 2p=move3
+choose: 1p=move2 2p=move3
 2p crit: 17/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 21/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 102/256 => yes
 1p force_switch: 1
 
-turn 5
-choose: 1p=move1 2p=move2
+turn 3
+choose: 1p=move2 2p=move2
 
-turn 6
-choose: 1p=move1 2p=move2
-
-turn 7
+turn 4
 choose: 1p=move2 2p=move1
-2p encore_turns: 4/4 => 6
+2p encore_turns: 1/4 => 3
 1p force_switch: 2
 
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 222/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+1p force_switch: 1
+
 turn 8
-choose: 1p=move2 2p=move2
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 209/256 => yes
+1p force_switch: 2

@@ -2,53 +2,56 @@ format: 1
 # 持ち物: にがいきのみ
 rule: normal
 
-party 1p: 3
-ホーホー type=ノーマル/ひこう lv=50 sex=m hp=216 atk=145 def=117 spe=73 s_atk=108 s_def=60 item=にがいきのみ moves=いたみわけ,ハイドロポンプ,サイコウェーブ,おいうち happiness=58 hidden_power=むし/66
-カメックス type=みず lv=50 sex=f hp=248 atk=81 def=142 spe=136 s_atk=195 s_def=117 item=にがいきのみ moves=あばれる,だいもんじ hidden_power=はがね/42
-ダグトリオ type=じめん lv=50 sex=m hp=149 atk=67 def=105 spe=149 s_atk=200 s_def=77 item=にがいきのみ moves=いわおとし,しっぽをふる,いわくだき,ロックオン hidden_power=じめん/68
+party 1p: 2
+ライコウ type=でんき lv=50 sex=none hp=222 atk=151 def=111 spe=92 s_atk=89 s_def=115 item=にがいきのみ moves=スプーンまげ,スケッチ,あてみなげ,タマゴばくだん hidden_power=ドラゴン/49
+ブースター type=ほのお lv=50 sex=m hp=160 atk=131 def=152 spe=97 s_atk=131 s_def=98 item=にがいきのみ moves=きしかいせい,ナイトヘッド,クモのす hidden_power=でんき/41
 
 party 2p: 2
-リングマ type=ノーマル lv=50 sex=m hp=208 atk=167 def=76 spe=92 s_atk=188 s_def=100 item=ひかりのこな moves=あやしいひかり,いやなおと,でんこうせっか,とける happiness=182 hidden_power=エスパー/51
-ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=183 atk=170 def=170 spe=82 s_atk=178 s_def=75 item=きあいのハチマキ moves=あやしいひかり,バリアー,メガトンパンチ,ふくろだたき hidden_power=でんき/32
+トランセル type=むし lv=50 sex=f hp=188 atk=114 def=109 spe=60 s_atk=102 s_def=88 item=ラッキーパンチ moves=あやしいひかり,だいもんじ,たたきつける,じわれ happiness=202 hidden_power=ゴースト/38
+タマタマ type=くさ/エスパー lv=50 sex=m hp=228 atk=175 def=77 spe=78 s_atk=142 s_def=118 item=きあいのハチマキ moves=あやしいひかり,ねごと,ちょうおんぱ hidden_power=どく/68
 
 turn 1
-choose: 1p=move4 2p=move2
-2p accuracy: 29/256 => yes
-1p crit: 10/256 => yes
-1p damage: 6/39 => 222
-1p accuracy: 148/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 205/256 => no
+2p confuse_turns: 1/4 => 2
 
 turn 2
-choose: 1p=move3 2p=move1
-2p confuse_turns: 1/4 => 2
-1p psywave: 74/75 => 74
-1p accuracy: 184/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 204/256 => yes
+2p accuracy: 241/256 => no
 
 turn 3
-choose: 1p=move3 2p=move1
-2p confuse_turns: 3/4 => 4
-1p confusion: 1/2 => yes
+choose: 1p=move2 2p=move1
+2p accuracy: 61/256 => yes
+2p confuse_turns: 2/4 => 3
 
 turn 4
-choose: 1p=move4 2p=move1
+choose: 1p=move1 2p=move4
 1p confusion: 1/2 => yes
+2p accuracy: 58/256 => no
 
 turn 5
-choose: 1p=move4 2p=move1
-1p confusion: 1/2 => yes
-
-turn 6
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
-1p damage: 23/39 => 239
-1p accuracy: 232/256 => yes
-
-turn 7
-choose: 1p=move3 2p=move1
-2p confuse_turns: 2/4 => 3
-1p confusion: 1/2 => yes
-
-turn 8
 choose: 1p=move1 2p=move1
 1p confusion: 1/2 => yes
-replace: 1p=3
+2p accuracy: 94/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move4
+2p accuracy: 132/256 => no
+1p crit: 14/256 => yes
+1p damage: 21/39 => 237
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 1/256 => yes
+1p damage: 6/39 => 222
+1p accuracy: 65/256 => yes
+2p accuracy: 191/256 => yes
+2p confuse_turns: 3/4 => 4
+
+turn 8
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes
+2p crit: 2/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 72/256 => yes

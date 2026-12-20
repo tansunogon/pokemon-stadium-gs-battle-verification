@@ -3,63 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-サンド type=じめん lv=50 sex=m hp=234 atk=193 def=162 spe=173 s_atk=154 s_def=127 moves=にほんばれ,かみなり,ねごと,アイアンテール hidden_power=こおり/57
-ヒトカゲ type=ほのお lv=50 sex=f hp=164 atk=121 def=106 spe=161 s_atk=65 s_def=199 moves=にほんばれ,かみなり,あまえる,カウンター hidden_power=どく/31
+ブルー type=ノーマル lv=50 sex=f hp=260 atk=65 def=97 spe=181 s_atk=196 s_def=154 item=ピンクのリボン moves=にほんばれ,かみなり,バリアー hidden_power=ドラゴン/37
+グライガー type=じめん/ひこう lv=50 sex=m hp=193 atk=181 def=181 spe=190 s_atk=158 s_def=178 item=けむりだま moves=にほんばれ,かみなり,ちいさくなる,でんじは hidden_power=じめん/51
 
 party 2p: 2
-ニドキング type=どく/じめん lv=50 sex=m hp=200 atk=103 def=81 spe=125 s_atk=150 s_def=106 item=くろおび moves=つるぎのまい,どくどく,きりさく,こなゆき happiness=144 hidden_power=こおり/35
-メガニウム type=くさ lv=50 sex=m hp=140 atk=148 def=171 spe=187 s_atk=105 s_def=141 item=おうじゃのしるし moves=がまん,ねむりごな,あてみなげ happiness=0 hidden_power=あく/54
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=173 atk=76 def=133 spe=88 s_atk=152 s_def=148 item=ピンクのリボン moves=ずつき,くろいきり,いびき,つるぎのまい hidden_power=こおり/45
+ニョロゾ type=みず lv=50 sex=m hp=150 atk=114 def=61 spe=90 s_atk=153 s_def=194 item=どくけしのみ moves=がまん,にどげり hidden_power=ほのお/57
 
 turn 1
-choose: 1p=move2 2p=switch2
-1p crit: 65/256 => no
-1p accuracy: 178/256 => yes
-1p secondary: 76/256 => yes
-1p damage: 20/39 => 236
+choose: 1p=move1 2p=move1
+2p crit: 93/256 => no
+2p damage: 34/39 => 250
+2p secondary: 19/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p paralysis: 182/256 => no
-2p bide_turns: 1/2 => 3
+choose: 1p=move1 2p=move4
 
 turn 3
-choose: 1p=move2 2p=move1
-1p crit: 7/256 => yes
-1p accuracy: 129/256 => no
-1p secondary: 14/256 => yes
-2p paralysis: 34/256 => yes
+choose: 1p=move2 2p=move4
+1p crit: 230/256 => no
+1p accuracy: 11/256 => yes
+1p secondary: 63/256 => yes
+1p damage: 14/39 => 230
+2p paralysis: 64/256 => no
 
 turn 4
-choose: 1p=move1 2p=move2
-2p paralysis: 2/256 => yes
+choose: 1p=move2 2p=move2
+1p crit: 224/256 => no
+1p accuracy: 128/256 => yes
+1p secondary: 27/256 => yes
+1p damage: 25/39 => 241
+replace: 2p=2
 
 turn 5
-choose: 1p=move2 2p=move3
-1p crit: 17/256 => yes
-1p accuracy: 52/256 => yes
-1p secondary: 6/256 => yes
-1p damage: 33/39 => 249
-2p paralysis: 48/256 => yes
-
-turn 6
-choose: 1p=move4 2p=move1
-1p crit: 249/256 => no
-1p damage: 32/39 => 248
-1p accuracy: 157/256 => yes
-1p secondary: 76/256 => yes
-2p paralysis: 77/256 => no
-2p bide_turns: 2/2 => 4
-
-turn 7
 choose: 1p=move2 2p=move1
-1p crit: 2/256 => yes
-1p accuracy: 140/256 => no
-1p secondary: 176/256 => no
-2p paralysis: 90/256 => no
-
-turn 8
-choose: 1p=move4 2p=move2
-1p crit: 164/256 => no
-1p damage: 29/39 => 245
-1p accuracy: 17/256 => yes
-replace: 2p=1
+1p crit: 5/256 => yes
+1p accuracy: 57/256 => yes
+1p secondary: 40/256 => yes
+1p damage: 39/39 => 255

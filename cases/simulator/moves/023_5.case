@@ -2,43 +2,64 @@ format: 1
 # 技: ふみつけ
 rule: normal
 
-party 1p: 3
-キャタピー type=むし lv=50 sex=m hp=182 atk=200 def=191 spe=82 s_atk=146 s_def=116 item=じしゃく moves=ふみつけ,いやしのすず,にらみつける,かえんぐるま happiness=101 hidden_power=どく/62
-ヘラクロス type=かくとう/むし lv=50 sex=m hp=201 atk=107 def=72 spe=166 s_atk=143 s_def=120 item=おうじゃのしるし moves=ふみつけ,こうそくいどう hidden_power=かくとう/55
-オムナイト type=みず/いわ lv=50 sex=m hp=242 atk=182 def=80 spe=163 s_atk=130 s_def=146 item=おうじゃのしるし moves=ふみつけ,いたみわけ hidden_power=ひこう/49
+party 1p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=195 atk=199 def=182 spe=156 s_atk=184 s_def=66 item=りゅうのウロコ moves=ふみつけ,とげキャノン,みらいよち,じこさいせい happiness=58 hidden_power=でんき/46
+フシギソウ type=くさ/どく lv=50 sex=m hp=241 atk=92 def=110 spe=142 s_atk=127 s_def=113 item=やわらかいすな moves=ふみつけ,はねる,うらみ,ねむる hidden_power=じめん/47
 
 party 2p: 2
-オニドリル type=ノーマル/ひこう lv=50 sex=m hp=214 atk=124 def=163 spe=156 s_atk=143 s_def=141 item=おうごんのみ moves=つるぎのまい,キノコのほうし,ダブルニードル hidden_power=いわ/52
-ニドリーノ type=どく lv=50 sex=m hp=184 atk=74 def=129 spe=155 s_atk=179 s_def=119 item=きのみ moves=スパーク,メガドレイン hidden_power=むし/40
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=185 atk=124 def=133 spe=187 s_atk=111 s_def=115 item=りゅうのキバ moves=こうそくいどう,ソーラービーム,ねごと,はねる hidden_power=くさ/66
+マリルリ type=みず lv=50 sex=f hp=155 atk=168 def=198 spe=79 s_atk=134 s_def=164 moves=ハイドロポンプ happiness=192 hidden_power=むし/46
 
 turn 1
 choose: 1p=move1 2p=move1
-1p crit: 14/256 => yes
-1p damage: 23/39 => 239
-1p secondary: 52/256 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 15/256 => yes
 
 turn 2
-choose: 1p=switch2 2p=move2
-2p sleep: 6/19 => 2
+choose: 1p=move1 2p=move2
+1p crit: 181/256 => no
+1p damage: 9/39 => 225
+1p secondary: 77/256 => no
 
 turn 3
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=none
+2p crit: 11/256 => yes
+2p damage: 36/39 => 252
+1p crit: 3/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 38/256 => yes
+replace: 2p=2
 
 turn 4
-choose: 1p=move1 2p=move2
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 204/256 => yes
+replace: 1p=2
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 7/256 => yes
-1p damage: 4/39 => 220
-1p secondary: 41/256 => yes
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+1p secondary: 139/256 => no
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 204/256 => yes
 
 turn 6
-choose: 1p=move2 2p=move1
+choose: 1p=move3 2p=move1
+1p spite: 1/4 => 2
+2p crit: 226/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 169/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move2
-2p sleep: 5/19 => 2
+choose: 1p=move3 2p=struggle
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
 
 turn 8
-choose: 1p=move1 2p=move1
+choose: 1p=move3 2p=struggle
+2p crit: 10/256 => yes
+2p damage: 7/39 => 223

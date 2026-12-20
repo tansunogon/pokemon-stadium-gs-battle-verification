@@ -3,75 +3,79 @@ format: 1
 rule: normal
 
 party 1p: 2
-ニョロボン type=みず/かくとう lv=50 sex=m hp=158 atk=156 def=172 spe=105 s_atk=135 s_def=93 item=おうじゃのしるし moves=たいあたり,サイコウェーブ,ちいさくなる,ふみつけ hidden_power=どく/52
-カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=227 atk=108 def=86 spe=76 s_atk=119 s_def=100 item=おうじゃのしるし moves=たいあたり,きりさく,こなゆき,ゴッドバード happiness=105 hidden_power=ドラゴン/61
+ロコン type=ほのお lv=50 sex=f hp=231 atk=88 def=133 spe=197 s_atk=161 s_def=139 item=おうじゃのしるし moves=たいあたり,じわれ,けたぐり hidden_power=かくとう/63
+マグマッグ type=ほのお lv=50 sex=m hp=189 atk=121 def=116 spe=119 s_atk=63 s_def=154 item=おうじゃのしるし moves=たいあたり,みだれづき,ミサイルばり,いかり hidden_power=いわ/67
 
 party 2p: 3
-マリル type=みず lv=50 sex=m hp=190 atk=145 def=118 spe=84 s_atk=111 s_def=103 moves=おいうち,ヘドロこうげき hidden_power=エスパー/62
-パラス type=くさ/むし lv=50 sex=f hp=260 atk=121 def=169 spe=140 s_atk=121 s_def=83 moves=しろいきり,こわいかお,ゆびをふる,ふくろだたき happiness=86 hidden_power=はがね/43
-ヤドラン type=みず/エスパー lv=50 sex=m hp=192 atk=107 def=138 spe=151 s_atk=166 s_def=68 item=ふといホネ moves=ゆびをふる,みだれづき hidden_power=ひこう/59
+マタドガス type=どく lv=50 sex=f hp=201 atk=108 def=116 spe=157 s_atk=67 s_def=192 item=くろいメガネ moves=メガホーン,かみくだく,かみなり,じたばた hidden_power=ひこう/39
+ドンファン type=じめん lv=50 sex=m hp=199 atk=104 def=149 spe=62 s_atk=77 s_def=133 item=きせきのタネ moves=テクスチャー２,みがわり,ふくろだたき,ばくれつパンチ hidden_power=いわ/52
+ポニータ type=ほのお lv=50 sex=m hp=252 atk=90 def=63 spe=96 s_atk=118 s_def=184 item=せんせいのツメ moves=ものまね,フラッシュ,こらえる,いかり hidden_power=ゴースト/55
 
 turn 1
-choose: 1p=move2 2p=move2
-1p psywave: 52/75 => 52
-1p accuracy: 204/256 => yes
-1p kings_rock: 30/256 => yes
+choose: 1p=move1 2p=move4
+1p crit: 169/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 212/256 => yes
+1p kings_rock: 25/256 => yes
 
 turn 2
-choose: 1p=move4 2p=move1
-1p crit: 6/256 => yes
-1p damage: 25/39 => 241
-1p secondary: 39/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 57/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 242/256 => yes
+1p kings_rock: 29/256 => yes
 
 turn 3
-choose: 1p=move4 2p=move2
-1p crit: 18/256 => no
-1p damage: 27/39 => 243
-1p secondary: 137/256 => no
-2p crit: 169/256 => no
-2p damage: 34/39 => 250
-2p secondary: 60/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 243/256 => no
+2p crit: 3/256 => yes
+2p accuracy: 178/256 => yes
+2p secondary: 100/256 => no
+2p damage: 23/39 => 239
 
 turn 4
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
 1p damage: 4/39 => 220
-1p secondary: 39/256 => yes
-replace: 2p=3
+1p accuracy: 19/256 => yes
+1p kings_rock: 25/256 => yes
 
 turn 5
-choose: 1p=move4 2p=move2
-2p accuracy: 85/256 => yes
-2p crit: 18/256 => no
-2p damage: 30/39 => 246
-2p multi_hit: 4/8 => 3
-2p crit: 16/256 => yes
-2p damage: 26/39 => 242
-2p crit: 209/256 => no
-2p damage: 36/39 => 252
-1p crit: 2/256 => yes
-1p damage: 34/39 => 250
-1p secondary: 77/256 => no
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 184/256 => yes
+1p kings_rock: 172/256 => no
+2p crit: 7/256 => yes
+2p accuracy: 169/256 => yes
+2p secondary: 48/256 => yes
+2p damage: 34/39 => 250
 
 turn 6
-choose: 1p=move3 2p=move1
-2p metronome: はたく
-2p crit: 18/256 => no
-2p damage: 10/39 => 226
+choose: 1p=move1 2p=move3
+2p crit: 129/256 => no
+2p accuracy: 173/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 35/39 => 251
+1p paralysis: 75/256 => no
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 242/256 => yes
+1p kings_rock: 23/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move2
-2p accuracy: 163/256 => no
-2p crit: 255/256 => no
-2p damage: 5/39 => 221
-1p crit: 18/256 => no
-1p damage: 7/39 => 223
-1p accuracy: 243/256 => no
+choose: 1p=move2 2p=move3
+2p crit: 7/256 => yes
+2p accuracy: 83/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 11/39 => 227
+1p paralysis: 23/256 => yes
 
 turn 8
-choose: 1p=move4 2p=move1
-2p metronome: なみのり
-2p crit: 18/256 => no
-2p damage: 9/39 => 225
-2p accuracy: 28/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=move2
+2p crit: 162/256 => no
+2p damage: 7/39 => 223
+2p secondary: 147/256 => no
+1p paralysis: 13/256 => yes

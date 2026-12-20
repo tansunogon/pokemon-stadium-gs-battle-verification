@@ -2,43 +2,58 @@ format: 1
 # 持ち物: たべのこし
 rule: normal
 
-party 1p: 2
-イノムー type=こおり/じめん lv=50 sex=f hp=145 atk=98 def=103 spe=152 s_atk=85 s_def=180 item=たべのこし moves=みがわり,どくどく,おんがえし,こうそくいどう hidden_power=ドラゴン/36
-サイドン type=じめん/いわ lv=50 sex=f hp=142 atk=190 def=190 spe=96 s_atk=128 s_def=99 item=たべのこし moves=みがわり,どくどく,ちいさくなる,みきり hidden_power=じめん/41
+party 1p: 3
+クサイハナ type=くさ/どく lv=50 sex=f hp=141 atk=115 def=183 spe=60 s_atk=95 s_def=103 item=たべのこし moves=みがわり,どくどく,うずしお,うたう hidden_power=くさ/42
+エンテイ type=ほのお lv=50 sex=none hp=146 atk=151 def=183 spe=122 s_atk=66 s_def=155 item=たべのこし moves=みがわり,どくどく,あくむ,かたくなる hidden_power=エスパー/31
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=161 atk=162 def=124 spe=167 s_atk=108 s_def=72 item=たべのこし moves=みがわり,どくどく,にほんばれ,かみつく hidden_power=ゴースト/52
 
 party 2p: 2
-ニョロモ type=みず lv=50 sex=m hp=193 atk=162 def=174 spe=85 s_atk=91 s_def=94 item=おうごんのみ moves=のしかかり,あなをほる,がまん,つのでつく happiness=209 hidden_power=むし/69
-バルキー type=かくとう lv=50 sex=m hp=153 atk=162 def=89 spe=154 s_atk=168 s_def=78 moves=のしかかり,うずしお,こわいかお,カウンター happiness=111 hidden_power=でんき/42
+シードラ type=みず lv=50 sex=f hp=176 atk=80 def=66 spe=110 s_atk=200 s_def=138 item=にがいきのみ moves=のしかかり,あくむ,くろいまなざし,クロスチョップ happiness=187 hidden_power=いわ/37
+セレビィ type=くさ/エスパー lv=50 sex=none hp=158 atk=138 def=154 spe=198 s_atk=160 s_def=102 item=おうじゃのしるし moves=のしかかり,ソニックブーム,とっしん,ねんりき happiness=163 hidden_power=ひこう/36
 
 turn 1
-choose: 1p=switch2 2p=move4
-2p crit: 50/256 => no
-2p damage: 1/39 => 217
+choose: 1p=move2 2p=move3
+1p accuracy: 130/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move3
-2p bide_turns: 1/2 => 3
+choose: 1p=move3 2p=move1
+2p crit: 157/256 => no
+2p damage: 19/39 => 235
+2p secondary: 7/256 => yes
+1p paralysis: 27/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move1
-1p accuracy: 146/256 => yes
+choose: 1p=move1 2p=move4
+2p crit: 244/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 205/256 => no
+1p paralysis: 64/256 => no
 
 turn 4
 choose: 1p=move1 2p=move1
+2p crit: 14/256 => yes
+2p damage: 9/39 => 225
+1p paralysis: 10/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p crit: 111/256 => no
-2p damage: 22/39 => 238
+choose: 1p=move3 2p=move1
+2p crit: 200/256 => no
+2p damage: 31/39 => 247
+1p paralysis: 63/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move3
-2p bide_turns: 2/2 => 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 14/39 => 230
+2p secondary: 18/256 => yes
+1p paralysis: 171/256 => no
 
 turn 7
-choose: 1p=move1 2p=switch2
+choose: 1p=move2 2p=move2
+replace: 2p=2
 
 turn 8
-choose: 1p=move1 2p=move1
-2p crit: 33/256 => no
-2p damage: 5/39 => 221
+choose: 1p=move1 2p=move4
+2p crit: 16/256 => yes
+2p damage: 35/39 => 251
+1p paralysis: 63/256 => yes
