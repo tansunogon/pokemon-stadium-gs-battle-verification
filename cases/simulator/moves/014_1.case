@@ -3,49 +3,42 @@ format: 1
 rule: normal
 
 party 1p: 3
-スリーパー type=エスパー lv=50 sex=m hp=229 atk=130 def=133 spe=166 s_atk=109 s_def=125 item=きあいのハチマキ moves=つるぎのまい,はかいこうせん,みねうち,いあいぎり happiness=174 hidden_power=ゴースト/58
-フシギダネ type=くさ/どく lv=50 sex=m hp=211 atk=95 def=116 spe=191 s_atk=113 s_def=149 moves=つるぎのまい,れいとうパンチ,きあいだめ,いたみわけ happiness=137 hidden_power=エスパー/49
-ピィ type=ノーマル lv=50 sex=f hp=242 atk=82 def=103 spe=141 s_atk=116 s_def=70 item=はかいのいでんし moves=つるぎのまい,つのでつく,クロスチョップ,キノコのほうし happiness=43 hidden_power=こおり/39
+マリル type=みず lv=50 sex=f hp=205 atk=82 def=76 spe=173 s_atk=183 s_def=149 moves=つるぎのまい,ほえる,とっしん hidden_power=エスパー/41
+マグマラシ type=ほのお lv=50 sex=m hp=143 atk=99 def=194 spe=134 s_atk=199 s_def=98 item=ながねぎ moves=つるぎのまい,いやなおと,ふきとばし,かみなりパンチ hidden_power=かくとう/36
+デルビル type=ほのお/あく lv=50 sex=m hp=191 atk=88 def=169 spe=88 s_atk=146 s_def=175 item=おうじゃのしるし moves=つるぎのまい,いかりのまえば hidden_power=はがね/67
 
-party 2p: 2
-ケーシィ type=エスパー lv=50 sex=m hp=154 atk=67 def=71 spe=150 s_atk=84 s_def=86 moves=ハサミギロチン,かみつく hidden_power=じめん/54
-ランターン type=みず/でんき lv=50 sex=f hp=199 atk=84 def=126 spe=159 s_atk=126 s_def=96 item=やけたきのみ moves=すなかけ,しんそく,ふぶき,ちいさくなる happiness=52 hidden_power=みず/45
+party 2p: 3
+ライチュウ type=でんき lv=50 sex=m hp=218 atk=100 def=70 spe=85 s_atk=139 s_def=61 moves=あわ,ヨガのポーズ,ものまね,あまごい happiness=178 hidden_power=エスパー/52
+ニャース type=ノーマル lv=50 sex=f hp=170 atk=190 def=159 spe=163 s_atk=190 s_def=107 moves=だましうち happiness=148 hidden_power=みず/34
+オムスター type=みず/いわ lv=50 sex=f hp=150 atk=160 def=198 spe=84 s_atk=167 s_def=171 item=ぎんのこな moves=カウンター hidden_power=じめん/39
 
 turn 1
-choose: 1p=move1 2p=move1
-2p accuracy: 89/256 => no
+choose: 1p=move1 2p=move2
 
 turn 2
-choose: 1p=move1 2p=move2
-2p crit: 3/256 => yes
-2p damage: 19/39 => 235
-2p secondary: 4/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 186/256 => no
+2p damage: 37/39 => 253
+2p secondary: 12/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
-1p crit: 8/256 => yes
-1p damage: 3/39 => 219
-2p accuracy: 76/256 => yes
-1p focus_band: 237/256 => no
-replace: 1p=2
+choose: 1p=move1 2p=move2
 
 turn 4
-choose: 1p=move1 2p=move2
-2p crit: 18/256 => no
-2p damage: 27/39 => 243
-2p secondary: 23/256 => yes
+choose: 1p=move3 2p=move3
+1p crit: 6/256 => yes
+1p damage: 22/39 => 238
+1p accuracy: 8/256 => yes
+replace: 2p=2
 
 turn 5
-choose: 1p=move1 2p=move1
-2p accuracy: 76/256 => yes
-replace: 1p=3
+choose: 1p=move1 2p=switch3
 
 turn 6
 choose: 1p=move1 2p=move1
-1p confuse_turns: 1/4 => 2
-2p accuracy: 77/256 => no
-1p confusion: 1/2 => yes
 
 turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
 choose: 1p=move2 2p=move1
-2p accuracy: 24/256 => yes

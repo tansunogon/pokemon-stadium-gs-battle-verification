@@ -2,62 +2,56 @@ format: 1
 # 組み合わせ: おうじゃのしるし・やつあたり・おんがえし 対 みがわり・カウンター・いかり
 rule: normal
 
-party 1p: 3
-グライガー type=じめん/ひこう lv=50 sex=f hp=158 atk=70 def=169 spe=166 s_atk=74 s_def=163 item=おうじゃのしるし moves=やつあたり,おんがえし,おうふくビンタ,メガトンキック happiness=1 hidden_power=みず/33
-ビードル type=どく/むし lv=50 sex=m hp=225 atk=162 def=110 spe=73 s_atk=193 s_def=154 item=おうじゃのしるし moves=やつあたり,おんがえし,しんそく happiness=252 hidden_power=むし/62
-サナギラス type=じめん/いわ lv=50 sex=m hp=169 atk=153 def=70 spe=159 s_atk=185 s_def=177 item=おうじゃのしるし moves=やつあたり,おんがえし,カウンター happiness=252 hidden_power=みず/56
+party 1p: 2
+カポエラー type=かくとう lv=50 sex=m hp=173 atk=78 def=112 spe=136 s_atk=122 s_def=121 item=おうじゃのしるし moves=やつあたり,おんがえし,じたばた,フラッシュ happiness=253 hidden_power=いわ/64
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=153 atk=161 def=67 spe=98 s_atk=136 s_def=190 item=おうじゃのしるし moves=やつあたり,おんがえし,サイケこうせん,のろい happiness=2 hidden_power=はがね/35
 
-party 2p: 3
-ホーホー type=ノーマル/ひこう lv=50 sex=m hp=219 atk=160 def=127 spe=187 s_atk=63 s_def=80 item=まがったスプーン moves=みがわり,カウンター,いかり,ねんりき happiness=253 hidden_power=ほのお/62
-カイロス type=むし lv=50 sex=m hp=244 atk=176 def=70 spe=169 s_atk=157 s_def=108 item=ピンクのリボン moves=みがわり,カウンター,いかり,テクスチャー happiness=2 hidden_power=はがね/66
-ハッサム type=むし/はがね lv=50 sex=f hp=252 atk=148 def=146 spe=117 s_atk=98 s_def=137 item=きあいのハチマキ moves=みがわり,カウンター,いかり,はさむ happiness=252 hidden_power=ひこう/38
+party 2p: 2
+ヤドラン type=みず/エスパー lv=50 sex=f hp=214 atk=88 def=125 spe=174 s_atk=122 s_def=196 item=きのみジュース moves=みがわり,カウンター,いかり,きりさく happiness=254 hidden_power=みず/39
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=210 atk=68 def=147 spe=179 s_atk=184 s_def=147 item=きのみジュース moves=みがわり,カウンター,いかり,テクスチャー２ happiness=3 hidden_power=いわ/44
 
 turn 1
 choose: 1p=move2 2p=move1
-1p crit: 3/256 => yes
+1p crit: 10/256 => yes
+1p damage: 36/39 => 252
+1p kings_rock: 1/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move3
-2p crit: 152/256 => no
-2p damage: 16/39 => 232
-1p crit: 7/256 => yes
-1p damage: 8/39 => 224
+choose: 1p=move1 2p=move2
+1p crit: 104/256 => no
+1p kings_rock: 8/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move4
-2p crit: 43/256 => no
-2p damage: 5/39 => 221
-2p secondary: 246/256 => no
-1p crit: 202/256 => no
+choose: 1p=move2 2p=move2
+1p crit: 36/256 => no
+1p damage: 12/39 => 228
+1p kings_rock: 23/256 => yes
 
 turn 4
-choose: 1p=move2 2p=move3
-2p crit: 14/256 => yes
-2p damage: 2/39 => 218
-1p crit: 5/256 => yes
+choose: 1p=move3 2p=move3
+2p crit: 11/256 => yes
+2p damage: 12/39 => 228
+1p kings_rock: 235/256 => no
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 12/256 => yes
-1p damage: 9/39 => 225
-1p kings_rock: 31/256 => no
+1p crit: 18/256 => no
 
 turn 6
-choose: 1p=move1 2p=switch2
-1p crit: 18/256 => no
-1p damage: 9/39 => 225
-1p kings_rock: 60/256 => no
+choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
 
 turn 7
 choose: 1p=move2 2p=move3
-2p crit: 18/256 => no
-2p damage: 37/39 => 253
-1p crit: 18/256 => no
-1p kings_rock: 13/256 => yes
+2p crit: 61/256 => no
+2p damage: 23/39 => 239
+1p crit: 4/256 => yes
+1p damage: 30/39 => 246
+1p kings_rock: 31/256 => no
 
 turn 8
-choose: 1p=move2 2p=move3
-2p crit: 112/256 => no
-2p damage: 26/39 => 242
-1p crit: 7/256 => yes
-1p kings_rock: 16/256 => yes
+choose: 1p=move1 2p=move3
+2p crit: 25/256 => no
+2p damage: 1/39 => 217
+1p crit: 17/256 => yes
+1p kings_rock: 11/256 => yes

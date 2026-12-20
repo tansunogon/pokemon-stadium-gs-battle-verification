@@ -2,41 +2,84 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 6
-ゴマゾウ type=じめん lv=5 sex=m hp=21 atk=20 def=15 spe=29 s_atk=27 s_def=23 moves=サイコウェーブ happiness=90 hidden_power=みず/70
-サンド type=じめん lv=5 sex=f hp=46 atk=30 def=24 spe=16 s_atk=18 s_def=16 moves=げんしのちから,かげぶんしん,つるのムチ,スモッグ hidden_power=ひこう/42 pp=1,14,10,12 ppup=1,1,0,3
-ポニータ type=ほのお lv=5 sex=m hp=16 atk=29 def=19 spe=27 s_atk=8 s_def=20 moves=いあいぎり,みずでっぽう,みだれひっかき,ゴッドバード happiness=206 hidden_power=エスパー/63 ppup=0,3,0,0
-ガラガラ type=じめん lv=5 sex=m hp=49 atk=13 def=17 spe=26 s_atk=12 s_def=13 item=ふしぎなきのみ moves=いかり,オクタンほう,てんしのキッス,オウムがえし hidden_power=みず/52 ppup=1,0,1,0
-ポリゴン type=ノーマル lv=5 sex=none hp=36 atk=20 def=9 spe=26 s_atk=16 s_def=13 item=りゅうのキバ moves=いとをはく,はさむ happiness=91 hidden_power=いわ/68 pp=3,19 ppup=3,0
-パラセクト type=くさ/むし lv=100 sex=m hp=123 atk=288 def=191 spe=207 s_atk=269 s_def=131 item=メタルパウダー moves=じごくぐるま,たつまき,とびげり,みずでっぽう hidden_power=むし/60 ppup=0,0,1,3
+party 1p: 2
+サニーゴ type=みず/いわ lv=55 sex=f hp=206 atk=48 def=72 spe=63 s_atk=53 s_def=128 item=のろいのおふだ moves=かげぶんしん,メガトンパンチ,かみくだく,まわしげり hidden_power=むし/56 ppup=1,3,1,0
+ハクリュー type=ドラゴン lv=30 sex=m hp=76 atk=48 def=21 spe=101 s_atk=26 s_def=87 item=するどいくちばし moves=おんがえし hidden_power=じめん/67 ppup=1
 
 party 2p: 3
-サニーゴ type=みず/いわ lv=50 sex=f hp=84 atk=77 def=111 spe=111 s_atk=151 s_def=132 item=まひなおしのみ moves=あなをほる,トリプルキック,メガドレイン,かまいたち hidden_power=みず/31 pp=2,2,3,1
-モンジャラ type=くさ lv=5 sex=m hp=44 atk=11 def=26 spe=26 s_atk=21 s_def=28 item=おうじゃのしるし moves=ドリルくちばし,うらみ,とびげり,ふきとばし hidden_power=でんき/58 ppup=1,3,1,0
-オコリザル type=かくとう lv=5 sex=f hp=15 atk=9 def=8 spe=29 s_atk=25 s_def=10 item=りゅうのウロコ moves=おうふくビンタ,うらみ,だいばくはつ,からにこもる hidden_power=みず/34 pp=10,0,2,15 ppup=0,0,0,3
+ヒメグマ type=ノーマル lv=30 sex=f hp=122 atk=55 def=95 spe=26 s_atk=74 s_def=79 item=ふといホネ moves=ヘドロばくだん,テレポート,かみなり,ミルクのみ hidden_power=ドラゴン/41 ppup=3,0,1,0
+バクフーン type=ほのお lv=30 sex=m hp=87 atk=48 def=35 spe=101 s_atk=36 s_def=31 item=きせきのタネ moves=せいなるほのお,つのでつく,からみつく,ミラーコート happiness=51 hidden_power=じめん/66 ppup=1,3,1,3
+ヒノアラシ type=ほのお lv=30 sex=m hp=100 atk=39 def=20 spe=88 s_atk=61 s_def=22 item=やわらかいすな moves=まもる,きゅうけつ happiness=207 hidden_power=いわ/42 ppup=1,0
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 194/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
 2p damage: 34/39 => 250
-replace: 1p=6
+2p accuracy: 112/256 => yes
+2p secondary: 76/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-1p crit: 18/256 => no
-1p damage: 34/39 => 250
-1p accuracy: 90/256 => yes
-replace: 2p=3
+choose: 1p=move4 2p=move3
+1p crit: 193/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 239/256 => no
+1p secondary: 77/256 => no
+2p crit: 228/256 => no
+2p accuracy: 133/256 => yes
+2p secondary: 169/256 => no
+2p damage: 16/39 => 232
 
 turn 3
-choose: 1p=move3 2p=move3
-1p crit: 15/256 => yes
-1p damage: 23/39 => 239
-1p accuracy: 242/256 => yes
-replace: 2p=2
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 209/256 => yes
+1p secondary: 109/256 => no
+2p crit: 14/256 => yes
+2p accuracy: 194/256 => no
+2p secondary: 77/256 => no
 
 turn 4
-choose: 1p=move2 2p=move4
-1p crit: 201/256 => no
-1p damage: 37/39 => 253
-1p secondary: 52/256 => no
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=move1 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 2/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 195/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move4
+
+turn 8
+choose: 1p=switch1 2p=move3
+replace: 1p=2
+
+turn 9
+choose: 1p=move1 2p=move3
+1p crit: 163/256 => no
+1p damage: 39/39 => 255
+2p crit: 17/256 => yes
+2p accuracy: 179/256 => no
+2p secondary: 60/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 4/39 => 220
+2p crit: 178/256 => no
+2p damage: 28/39 => 244
+2p secondary: 76/256 => yes
+
+turn 11
+choose: 1p=move1 2p=move2
+1p crit: 117/256 => no
+1p damage: 11/39 => 227
+
+turn 12
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245

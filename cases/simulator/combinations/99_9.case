@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: がまん・ねごと・たいあたり 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+カイロス type=むし lv=50 sex=f hp=303 atk=103 def=165 spe=83 s_atk=99 s_def=141 item=りゅうのキバ moves=がまん,ねごと,たいあたり,ゆめくい happiness=152 hidden_power=いわ/33
+ビリリダマ type=でんき lv=50 sex=none hp=217 atk=150 def=164 spe=77 s_atk=75 s_def=170 item=おまもりこばん moves=がまん,ねごと,たいあたり,ふぶき happiness=86 hidden_power=みず/49
+
+party 2p: 2
+ヤドン type=みず/エスパー lv=50 sex=m hp=244 atk=116 def=62 spe=10 s_atk=164 s_def=129 item=おまもりこばん moves=さいみんじゅつ,ねむりごな,あくむ,しめつける happiness=23 hidden_power=むし/52
+コイル type=でんき/はがね lv=50 sex=none hp=215 atk=133 def=160 spe=11 s_atk=161 s_def=78 item=どくバリ moves=さいみんじゅつ,ねむりごな,あまえる,ふぶき hidden_power=ほのお/54
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 6/256 => yes
+1p damage: 30/39 => 246
+2p accuracy: 124/256 => yes
+2p sleep: 16/19 => 3
+
+turn 2
+choose: 1p=move2 2p=move1
+1p sleep_talk: たいあたり
+1p crit: 1/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 177/256 => yes
+2p accuracy: 51/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 63/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+2p accuracy: 154/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p bide_turns: 2/2 => 4
+2p accuracy: 192/256 => no
+
+turn 6
+choose: 1p=move2 2p=move4
+2p accuracy: 96/256 => yes
+2p crit: 32/256 => no
+2p damage: 2/39 => 218
+2p trap_turns: 4/4 => 6
+
+turn 7
+choose: 1p=move2 2p=move4
+2p accuracy: 242/256 => no
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+
+turn 8
+choose: 1p=move3 2p=move1
+2p accuracy: 154/256 => no

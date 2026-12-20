@@ -3,46 +3,49 @@ format: 1
 rule: normal
 
 party 1p: 2
-ミュウツー type=エスパー lv=50 sex=none hp=245 atk=62 def=92 spe=185 s_atk=98 s_def=197 moves=あまごい,ハイドロポンプ,ドリルくちばし,うらみ hidden_power=いわ/35
-ポリゴン type=ノーマル lv=50 sex=none hp=215 atk=83 def=79 spe=142 s_atk=178 s_def=86 item=まがったスプーン moves=あまごい,ハイドロポンプ,しんそく,けたぐり hidden_power=ゴースト/59
+シェルダー type=みず lv=50 sex=m hp=151 atk=192 def=122 spe=80 s_atk=194 s_def=74 item=たべのこし moves=あまごい,ハイドロポンプ,おんがえし,ダブルニードル happiness=11 hidden_power=ひこう/59
+ワニノコ type=みず lv=50 sex=m hp=259 atk=190 def=88 spe=103 s_atk=81 s_def=176 moves=あまごい,ハイドロポンプ,おいうち,すてみタックル hidden_power=ドラゴン/44
 
 party 2p: 2
-ププリン type=ノーマル lv=50 sex=m hp=245 atk=179 def=162 spe=101 s_atk=95 s_def=87 item=どくバリ moves=こらえる,トライアタック,じたばた hidden_power=ゴースト/57
-トサキント type=みず lv=50 sex=f hp=238 atk=125 def=190 spe=89 s_atk=181 s_def=143 item=まひなおしのみ moves=ピヨピヨパンチ,しびれごな,リフレクター hidden_power=かくとう/34
+ニャース type=ノーマル lv=50 sex=f hp=208 atk=61 def=157 spe=93 s_atk=151 s_def=89 moves=こうごうせい,いびき,サイコウェーブ,こころのめ hidden_power=はがね/45
+オムスター type=みず/いわ lv=50 sex=f hp=198 atk=126 def=190 spe=180 s_atk=170 s_def=107 item=メタルパウダー moves=はなびらのまい,はっぱカッター,やどりぎのタネ hidden_power=じめん/42
 
 turn 1
-choose: 1p=move1 2p=move1
-2p protect: 40/255 => yes
+choose: 1p=move1 2p=move4
 
 turn 2
 choose: 1p=move1 2p=move3
+2p psywave: 21/75 => 21
 
 turn 3
 choose: 1p=move1 2p=move1
-2p protect: 181/255 => yes
 
 turn 4
-choose: 1p=move1 2p=move3
+choose: 1p=move3 2p=move4
+1p crit: 2/256 => yes
+1p damage: 38/39 => 254
 
 turn 5
-choose: 1p=move3 2p=move2
-1p crit: 12/256 => yes
-1p damage: 34/39 => 250
-2p crit: 17/256 => yes
-2p damage: 21/39 => 237
-replace: 1p=2
+choose: 1p=move3 2p=move3
+2p psywave: 49/75 => 49
+1p crit: 178/256 => no
+1p damage: 18/39 => 234
 
 turn 6
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move2
+2p crit: 71/256 => no
+2p damage: 36/39 => 252
+2p secondary: 76/256 => yes
 
 turn 7
-choose: 1p=move3 2p=move3
-1p crit: 10/256 => yes
-1p damage: 5/39 => 221
+choose: 1p=move1 2p=move1
 
 turn 8
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 9/39 => 225
-2p secondary: 51/256 => yes
-2p confuse_turns: 4/4 => 5
+choose: 1p=move2 2p=move2
+2p crit: 21/256 => no
+2p damage: 6/39 => 222
+2p secondary: 76/256 => yes
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 39/256 => yes
+replace: 2p=2

@@ -2,61 +2,46 @@ format: 1
 # 組み合わせ: ゲンガー・のろい 対 たいあたり
 rule: normal
 
-party 1p: 3
-ゲンガー type=どく/ゴースト lv=50 sex=f hp=146 atk=169 def=83 spe=183 s_atk=184 s_def=63 moves=のろい,こうそくいどう,ずつき,にどげり hidden_power=はがね/38
-ソーナンス type=エスパー lv=50 sex=m hp=153 atk=158 def=90 spe=117 s_atk=197 s_def=104 item=おうじゃのしるし moves=のろい,こうそくいどう,まきつく,まもる hidden_power=でんき/54
-カラカラ type=じめん lv=50 sex=f hp=247 atk=172 def=140 spe=116 s_atk=173 s_def=175 item=ラッキーパンチ moves=のろい,こうそくいどう,バリアー,ほえる happiness=201 hidden_power=こおり/47
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=201 atk=109 def=101 spe=141 s_atk=177 s_def=115 item=きあいのハチマキ moves=のろい,こうそくいどう,からみつく happiness=175 hidden_power=むし/44
+アーボック type=どく lv=50 sex=f hp=239 atk=137 def=138 spe=179 s_atk=112 s_def=132 moves=のろい,こうそくいどう,かげぶんしん,ようかいえき hidden_power=はがね/47
 
 party 2p: 2
-キングラー type=みず lv=50 sex=m hp=146 atk=140 def=84 spe=179 s_atk=113 s_def=97 item=おうじゃのしるし moves=たいあたり,いわくだき,あさのひざし hidden_power=かくとう/56
-グランブル type=ノーマル lv=50 sex=f hp=208 atk=110 def=110 spe=85 s_atk=72 s_def=143 item=せんせいのツメ moves=たいあたり,つのドリル,みちづれ,フラッシュ hidden_power=ほのお/43
+ドガース type=どく lv=50 sex=m hp=257 atk=173 def=193 spe=117 s_atk=66 s_def=135 item=じしゃく moves=たいあたり,ねむる,ねごと,じごくぐるま hidden_power=いわ/54
+フーディン type=エスパー lv=50 sex=m hp=225 atk=147 def=181 spe=140 s_atk=84 s_def=117 item=じしゃく moves=たいあたり,たまなげ,つのドリル hidden_power=エスパー/52
 
 turn 1
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
-1p damage: 7/39 => 223
-1p crit: 181/256 => no
-1p damage: 19/39 => 235
-2p crit: 18/256 => no
-2p accuracy: 189/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p accuracy: 106/256 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
-2p crit: 9/256 => yes
-2p accuracy: 227/256 => yes
+2p crit: 7/256 => yes
+2p accuracy: 199/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p accuracy: 243/256 => no
+2p crit: 6/256 => yes
+2p accuracy: 98/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 2/256 => yes
-2p accuracy: 189/256 => yes
-replace: 2p=2
+2p crit: 18/256 => no
+2p accuracy: 242/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p quick_claw: 207/256 => no
-replace: 1p=2
+choose: 1p=move1 2p=switch2
 
 turn 6
-choose: 1p=move4 2p=move1
-1p protect: 178/255 => yes
-2p crit: 4/256 => yes
-2p damage: 6/39 => 222
+choose: 1p=move1 2p=move1
+2p crit: 50/256 => no
+2p accuracy: 242/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move1
-2p quick_claw: 203/256 => no
-2p crit: 16/256 => yes
-2p damage: 20/39 => 236
-2p accuracy: 220/256 => yes
+choose: 1p=move1 2p=move3
 
 turn 8
 choose: 1p=move1 2p=move1
-2p quick_claw: 43/256 => yes
-2p crit: 193/256 => no
-2p damage: 7/39 => 223
-2p accuracy: 113/256 => yes
+2p crit: 18/256 => no
+2p accuracy: 129/256 => yes

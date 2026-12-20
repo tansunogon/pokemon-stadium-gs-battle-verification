@@ -1,0 +1,81 @@
+format: 1
+# 組み合わせ: がまん・かえんぐるま 対 ふぶき・れいとうビーム
+rule: normal
+
+party 1p: 2
+マルマイン type=でんき lv=50 sex=none hp=329 atk=92 def=108 spe=129 s_atk=192 s_def=114 item=きあいのハチマキ moves=がまん,かえんぐるま,ねむる,いびき happiness=211 hidden_power=じめん/63
+ガルーラ type=ノーマル lv=50 sex=f hp=304 atk=63 def=183 spe=76 s_atk=178 s_def=92 item=じしゃく moves=がまん,かえんぐるま,おんがえし,クロスチョップ hidden_power=くさ/44
+
+party 2p: 2
+トサキント type=みず lv=50 sex=f hp=381 atk=125 def=184 spe=114 s_atk=190 s_def=137 item=どくバリ moves=ふぶき,れいとうビーム,とける,どろかけ hidden_power=ゴースト/37
+ミルタンク type=ノーマル lv=50 sex=f hp=360 atk=119 def=169 spe=92 s_atk=66 s_def=193 item=まがったスプーン moves=ふぶき,れいとうビーム,あくむ hidden_power=じめん/33
+
+turn 1
+choose: 1p=move1 2p=move1
+1p bide_turns: 1/2 => 3
+2p crit: 16/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 4/256 => yes
+2p secondary: 25/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 202/256 => no
+1p thaw: 26/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 9/256 => yes
+1p damage: 12/39 => 228
+1p secondary: 12/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p bide_turns: 2/2 => 4
+2p crit: 4/256 => yes
+2p damage: 5/39 => 221
+2p accuracy: 6/256 => yes
+2p secondary: 22/256 => yes
+1p focus_band: 118/256 => no
+replace: 1p=2
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 20/256 => no
+2p damage: 5/39 => 221
+2p secondary: 86/256 => no
+1p crit: 114/256 => no
+1p damage: 36/39 => 252
+1p secondary: 110/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 106/256 => no
+2p damage: 25/39 => 241
+2p accuracy: 140/256 => yes
+2p secondary: 13/256 => yes
+1p crit: 5/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p accuracy: 198/256 => no
+2p secondary: 4/256 => yes
+1p crit: 2/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 108/256 => no
+
+turn 8
+choose: 1p=move3 2p=move1
+2p crit: 233/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 79/256 => yes
+2p secondary: 179/256 => no
+1p crit: 16/256 => yes
+1p damage: 21/39 => 237
+replace: 2p=2

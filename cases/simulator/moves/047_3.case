@@ -2,53 +2,70 @@ format: 1
 # 技: うたう
 rule: normal
 
-party 1p: 3
-マリルリ type=みず lv=50 sex=f hp=166 atk=133 def=151 spe=85 s_atk=189 s_def=147 item=くろおび moves=うたう,あくまのキッス,にほんばれ,ホネブーメラン happiness=118 hidden_power=むし/48
-セレビィ type=くさ/エスパー lv=50 sex=none hp=216 atk=154 def=179 spe=77 s_atk=191 s_def=162 item=ながねぎ moves=うたう,かみなり,テクスチャー,クロスチョップ hidden_power=ドラゴン/62
-ユンゲラー type=エスパー lv=50 sex=m hp=252 atk=122 def=190 spe=142 s_atk=170 s_def=61 item=ピンクのリボン moves=うたう,じばく,タマゴうみ,みやぶる hidden_power=ひこう/54
+party 1p: 2
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=213 atk=138 def=90 spe=149 s_atk=130 s_def=127 moves=うたう,メガトンパンチ hidden_power=むし/64
+ミルタンク type=ノーマル lv=50 sex=f hp=141 atk=66 def=120 spe=167 s_atk=62 s_def=149 item=せんせいのツメ moves=うたう,スケッチ,なきごえ hidden_power=ほのお/35
 
 party 2p: 2
-ウパー type=みず/じめん lv=50 sex=f hp=171 atk=89 def=192 spe=102 s_atk=132 s_def=192 moves=せいちょう,トリプルキック,あまいかおり,けたぐり hidden_power=みず/42
-キングラー type=みず lv=50 sex=m hp=159 atk=176 def=92 spe=96 s_atk=172 s_def=171 item=おうじゃのしるし moves=へびにらみ,１０まんボルト,ふきとばし,はらだいこ happiness=21 hidden_power=エスパー/54
+セレビィ type=くさ/エスパー lv=50 sex=none hp=165 atk=185 def=69 spe=179 s_atk=100 s_def=183 moves=でんじは,へびにらみ,１０まんボルト,こらえる hidden_power=はがね/35
+アンノーン type=エスパー lv=50 sex=none hp=190 atk=64 def=112 spe=73 s_atk=179 s_def=126 item=おうじゃのしるし moves=ヘドロばくだん,スプーンまげ,いかり happiness=46 hidden_power=かくとう/66
 
 turn 1
-choose: 1p=move1 2p=move2
-2p accuracy: 17/256 => yes
-2p crit: 7/256 => yes
-2p damage: 17/39 => 233
-2p triple_kick: 2/3 => 2
-2p crit: 146/256 => no
-2p damage: 32/39 => 248
-1p accuracy: 141/256 => no
+choose: 1p=move2 2p=move4
+2p protect: 163/255 => yes
+1p crit: 102/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 94/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-2p crit: 17/256 => yes
-2p damage: 23/39 => 239
-2p accuracy: 229/256 => yes
-2p secondary: 97/256 => no
-1p accuracy: 114/256 => yes
-1p sleep: 11/19 => 3
+choose: 1p=move1 2p=move3
+2p crit: 212/256 => no
+2p damage: 10/39 => 226
+2p secondary: 8/256 => yes
+1p paralysis: 63/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
+choose: 1p=move2 2p=move3
+2p crit: 4/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 112/256 => no
+1p paralysis: 111/256 => no
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 184/256 => yes
+replace: 2p=2
 
 turn 4
-choose: 1p=move1 2p=move3
-1p accuracy: 92/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 205/256 => no
+1p paralysis: 5/256 => yes
 
 turn 5
-choose: 1p=move3 2p=move3
+choose: 1p=move1 2p=move1
+2p crit: 53/256 => no
+2p damage: 26/39 => 242
+2p secondary: 232/256 => no
+1p paralysis: 35/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p accuracy: 200/256 => no
+choose: 1p=move2 2p=move1
+2p crit: 2/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 21/256 => yes
+1p paralysis: 12/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
-1p accuracy: 18/256 => yes
-1p sleep: 2/19 => 2
+2p crit: 191/256 => no
+2p damage: 27/39 => 243
+2p secondary: 77/256 => no
+1p paralysis: 63/256 => yes
 
 turn 8
 choose: 1p=move1 2p=move3
-1p accuracy: 61/256 => yes
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p kings_rock: 200/256 => no
+1p paralysis: 141/256 => no
+1p accuracy: 17/256 => yes
+1p sleep: 4/19 => 2

@@ -2,52 +2,55 @@ format: 1
 # 組み合わせ: いびき・ソニックブーム 対 きしかいせい・まもる
 rule: normal
 
-party 1p: 2
-ヒメグマ type=ノーマル lv=50 sex=f hp=224 atk=114 def=109 spe=62 s_atk=160 s_def=122 item=どくけしのみ moves=いびき,ソニックブーム,ねむる,ねごと hidden_power=でんき/40
-ニドリーナ type=どく lv=50 sex=f hp=296 atk=131 def=85 spe=151 s_atk=142 s_def=177 item=きせきのタネ moves=いびき,ソニックブーム,ころがる,あまいかおり hidden_power=こおり/49
+party 1p: 3
+オクタン type=みず lv=50 sex=m hp=368 atk=182 def=136 spe=200 s_atk=149 s_def=70 item=せんせいのツメ moves=いびき,ソニックブーム,ねむる,ねごと hidden_power=あく/70
+サンダース type=でんき lv=50 sex=m hp=247 atk=122 def=183 spe=63 s_atk=99 s_def=79 item=どくバリ moves=いびき,ソニックブーム,みねうち,テレポート happiness=173 hidden_power=どく/62
+ストライク type=ひこう/むし lv=50 sex=f hp=234 atk=182 def=157 spe=179 s_atk=175 s_def=182 moves=いびき,ソニックブーム,フラッシュ,ダブルニードル hidden_power=でんき/47
 
-party 2p: 2
-ファイヤー type=ほのお/ひこう lv=50 sex=none hp=347 atk=84 def=161 spe=155 s_atk=200 s_def=166 item=きのみジュース moves=きしかいせい,まもる,つのでつく,でんじは hidden_power=くさ/48
-スピアー type=どく/むし lv=50 sex=m hp=388 atk=177 def=144 spe=80 s_atk=171 s_def=97 item=りゅうのキバ moves=きしかいせい,まもる,つつく,れんぞくパンチ hidden_power=ゴースト/69
+party 2p: 3
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=371 atk=142 def=191 spe=79 s_atk=188 s_def=198 item=きあいのハチマキ moves=きしかいせい,まもる,すいとる,みだれひっかき happiness=225 hidden_power=かくとう/63
+ゴーリキー type=かくとう lv=50 sex=f hp=214 atk=191 def=163 spe=101 s_atk=130 s_def=113 item=まがったスプーン moves=きしかいせい,まもる,バブルこうせん,ナイトヘッド hidden_power=はがね/43
+コイキング type=みず lv=50 sex=m hp=264 atk=164 def=135 spe=189 s_atk=66 s_def=173 item=ピントレンズ moves=きしかいせい,まもる,かみつく happiness=73 hidden_power=かくとう/63
 
 turn 1
 choose: 1p=move1 2p=move1
-1p crit: 9/256 => yes
-1p damage: 10/39 => 226
-1p secondary: 28/256 => yes
+1p quick_claw: 60/256 => yes
+1p crit: 75/256 => no
+1p damage: 12/39 => 228
+1p secondary: 55/256 => yes
 
 turn 2
-choose: 1p=move2 2p=move2
-2p protect: 48/255 => yes
+choose: 1p=move2 2p=move1
+1p quick_claw: 61/256 => no
+1p accuracy: 108/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 11/256 => yes
-1p damage: 35/39 => 251
-1p secondary: 114/256 => no
+choose: 1p=move2 2p=move1
+1p quick_claw: 60/256 => yes
+1p accuracy: 126/256 => yes
 
 turn 4
-choose: 1p=move2 2p=move1
-1p accuracy: 230/256 => no
+choose: 1p=move1 2p=move2
+2p protect: 104/255 => yes
+1p crit: 14/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 38/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move2
-2p protect: 124/255 => yes
-1p crit: 4/256 => yes
+2p protect: 128/255 => no
+1p crit: 1/256 => yes
 1p damage: 23/39 => 239
-1p secondary: 11/256 => yes
+1p secondary: 19/256 => yes
 
 turn 6
-choose: 1p=move2 2p=move2
-2p protect: 15/255 => yes
+choose: 1p=move3 2p=move2
+2p protect: 45/255 => yes
 
 turn 7
-choose: 1p=move1 2p=move2
-2p protect: 195/255 => no
-1p crit: 17/256 => yes
-1p damage: 8/39 => 224
-1p secondary: 77/256 => no
+choose: 1p=move2 2p=move1
+1p quick_claw: 60/256 => yes
 
 turn 8
 choose: 1p=move2 2p=move1
-1p accuracy: 231/256 => no
+1p quick_claw: 60/256 => yes

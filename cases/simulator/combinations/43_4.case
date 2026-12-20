@@ -2,38 +2,40 @@ format: 1
 # 組み合わせ: ほろびのうた 対 交代
 rule: normal
 
-party 1p: 2
-ベロリンガ type=ノーマル lv=50 sex=f hp=173 atk=72 def=178 spe=85 s_atk=75 s_def=108 item=にがいきのみ moves=ほろびのうた,はらだいこ,はがねのつばさ hidden_power=かくとう/42
-オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=161 atk=81 def=191 spe=188 s_atk=132 s_def=171 moves=ほろびのうた,まきびし,キノコのほうし,すいとる hidden_power=みず/48
+party 1p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=216 atk=78 def=179 spe=132 s_atk=114 s_def=118 item=おまもりこばん moves=ほろびのうた,かみくだく,どくのこな,アイアンテール hidden_power=かくとう/51
+トゲピー type=ノーマル lv=50 sex=m hp=156 atk=63 def=114 spe=187 s_atk=154 s_def=183 item=おうじゃのしるし moves=ほろびのうた,わたほうし hidden_power=でんき/55
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=225 atk=114 def=172 spe=65 s_atk=119 s_def=111 item=きのみジュース moves=ほろびのうた,１０まんボルト,サイコウェーブ,かげぶんしん happiness=97 hidden_power=ドラゴン/59
 
-party 2p: 3
-ポリゴン type=ノーマル lv=50 sex=none hp=199 atk=63 def=193 spe=140 s_atk=135 s_def=104 item=ながねぎ moves=テレポート,とげキャノン,なみのり,いわおとし happiness=228 hidden_power=ほのお/53
-ビードル type=どく/むし lv=50 sex=m hp=184 atk=194 def=163 spe=122 s_atk=150 s_def=66 item=じしゃく moves=テクスチャー２,じこあんじ,からにこもる,とびげり hidden_power=くさ/64
-ヤドン type=みず/エスパー lv=50 sex=f hp=195 atk=154 def=62 spe=168 s_atk=72 s_def=105 moves=なきごえ,でんじは,あてみなげ,あまえる hidden_power=ほのお/37
+party 2p: 2
+プクリン type=ノーマル lv=50 sex=f hp=251 atk=91 def=60 spe=158 s_atk=105 s_def=185 item=きあいのハチマキ moves=とっしん,たまなげ,あなをほる,どくばり hidden_power=ひこう/49
+ベトベター type=どく lv=50 sex=f hp=200 atk=97 def=184 spe=200 s_atk=151 s_def=74 item=おうじゃのしるし moves=テクスチャー,りゅうのいぶき,つるのムチ,ほのおのパンチ hidden_power=どく/37
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 247/256 => no
-2p damage: 27/39 => 243
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 31/39 => 247
+2p secondary: 76/256 => yes
 
 turn 2
-choose: 1p=move2 2p=switch3
-
-turn 3
 choose: 1p=move1 2p=switch2
 
-turn 4
+turn 3
 choose: 1p=move1 2p=switch1
+
+turn 4
+choose: 1p=move1 2p=switch2
 replace: 1p=2
 
 turn 5
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=switch1
 
 turn 6
-choose: 1p=move1 2p=switch3
+choose: 1p=move1 2p=switch2
 
 turn 7
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=switch1
 
 turn 8
-choose: 1p=move2 2p=switch2
+choose: 1p=move1 2p=switch2
+replace: 1p=3

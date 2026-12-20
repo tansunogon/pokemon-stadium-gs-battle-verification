@@ -3,54 +3,54 @@ format: 1
 rule: normal
 
 party 1p: 2
-ゴマゾウ type=じめん lv=50 sex=f hp=170 atk=74 def=153 spe=134 s_atk=114 s_def=66 item=みずたまリボン moves=とびげり,とびひざげり,こころのめ,こわいかお hidden_power=ほのお/43
-ロコン type=ほのお lv=50 sex=f hp=230 atk=144 def=177 spe=105 s_atk=125 s_def=124 item=けむりだま moves=とびげり,とびひざげり,メガホーン,リフレクター hidden_power=ほのお/32
+サンドパン type=じめん lv=50 sex=m hp=191 atk=143 def=101 spe=72 s_atk=166 s_def=131 item=まひなおしのみ moves=とびげり,とびひざげり,ふきとばし,こなゆき hidden_power=むし/69
+サンドパン type=じめん lv=50 sex=m hp=145 atk=175 def=147 spe=140 s_atk=118 s_def=159 item=きあいのハチマキ moves=とびげり,とびひざげり,やどりぎのタネ,メタルクロー happiness=178 hidden_power=でんき/65
 
 party 2p: 2
-ベトベトン type=どく lv=50 sex=f hp=154 atk=112 def=79 spe=174 s_atk=113 s_def=105 moves=カウンター,まもる,はがねのつばさ happiness=174 hidden_power=じめん/46
-ポッポ type=ノーマル/ひこう lv=50 sex=f hp=162 atk=131 def=199 spe=164 s_atk=62 s_def=159 moves=カウンター,まもる,あくむ,みがわり happiness=134 hidden_power=むし/40
+ニューラ type=こおり/あく lv=50 sex=m hp=258 atk=100 def=115 spe=69 s_atk=198 s_def=129 item=こおったきのみ moves=カウンター,まもる,メロメロ,ヨガのポーズ happiness=100 hidden_power=どく/60
+ブースター type=ほのお lv=50 sex=m hp=200 atk=125 def=90 spe=109 s_atk=175 s_def=77 item=おまもりこばん moves=カウンター,まもる,たいあたり,どくのこな hidden_power=どく/61
 
 turn 1
-choose: 1p=move1 2p=move2
-2p protect: 224/255 => yes
-1p crit: 77/256 => no
-1p damage: 4/39 => 220
+choose: 1p=move2 2p=move1
+1p crit: 8/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 74/256 => yes
+replace: 2p=2
 
 turn 2
 choose: 1p=move1 2p=move1
 1p crit: 14/256 => yes
-1p damage: 14/39 => 230
-1p accuracy: 38/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 180/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move2
-2p protect: 174/255 => yes
-1p crit: 145/256 => no
-1p damage: 3/39 => 219
+choose: 1p=move3 2p=move2
+2p protect: 45/255 => yes
 
 turn 4
-choose: 1p=move2 2p=move2
-2p protect: 199/255 => no
-1p crit: 18/256 => no
-1p damage: 12/39 => 228
-1p accuracy: 96/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 3/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 141/256 => yes
+replace: 1p=2
 
 turn 5
-choose: 1p=move3 2p=move1
+choose: 1p=move2 2p=move3
+1p crit: 38/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 230/256 => no
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 3/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move2
-2p protect: 162/255 => yes
-1p crit: 97/256 => no
-1p damage: 1/39 => 217
+2p protect: 119/255 => yes
+1p crit: 175/256 => no
+1p damage: 13/39 => 229
 
 turn 7
-choose: 1p=move2 2p=move2
-2p protect: 45/255 => yes
-1p crit: 124/256 => no
-1p damage: 33/39 => 249
-
-turn 8
-choose: 1p=move2 2p=move1
-1p crit: 137/256 => no
-1p damage: 35/39 => 251
+choose: 1p=move2 2p=move4
+1p crit: 8/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 117/256 => yes

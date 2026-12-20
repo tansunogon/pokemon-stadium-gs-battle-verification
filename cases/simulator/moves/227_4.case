@@ -3,43 +3,39 @@ format: 1
 rule: normal
 
 party 1p: 2
-サンド type=じめん lv=50 sex=f hp=193 atk=176 def=95 spe=120 s_atk=157 s_def=142 moves=アンコール,マッハパンチ,へんしん hidden_power=でんき/41
-イトマル type=どく/むし lv=50 sex=m hp=211 atk=128 def=81 spe=200 s_atk=75 s_def=190 moves=アンコール,ちいさくなる,こごえるかぜ,みらいよち hidden_power=ひこう/52
+サニーゴ type=みず/いわ lv=50 sex=f hp=235 atk=152 def=121 spe=136 s_atk=69 s_def=196 item=のろいのおふだ moves=アンコール,だましうち,かみつく,あてみなげ hidden_power=エスパー/57
+ベロリンガ type=ノーマル lv=50 sex=f hp=188 atk=115 def=157 spe=169 s_atk=65 s_def=170 moves=アンコール,ねむる,ねごと,プレゼント hidden_power=こおり/35
 
 party 2p: 2
-アリアドス type=どく/むし lv=50 sex=f hp=201 atk=182 def=110 spe=160 s_atk=93 s_def=126 item=でんきだま moves=がまん hidden_power=こおり/34
-エレキッド type=でんき lv=50 sex=m hp=251 atk=193 def=79 spe=107 s_atk=80 s_def=124 item=せんせいのツメ moves=はねる,いかり,クモのす,ひのこ happiness=120 hidden_power=エスパー/69
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=204 atk=108 def=124 spe=79 s_atk=62 s_def=117 moves=ちきゅうなげ,ちょうおんぱ,あまいかおり,りゅうのいかり hidden_power=いわ/39
+ミルタンク type=ノーマル lv=50 sex=f hp=227 atk=160 def=192 spe=134 s_atk=74 s_def=106 item=おうじゃのしるし moves=スパーク,ヘドロこうげき hidden_power=はがね/36
 
 turn 1
-choose: 1p=move1 2p=move1
-2p bide_turns: 2/2 => 4
-1p encore_turns: 3/4 => 5
+choose: 1p=move3 2p=move4
+1p crit: 219/256 => no
+1p damage: 15/39 => 231
+1p secondary: 150/256 => no
 
 turn 2
 choose: 1p=move1 2p=move1
+1p encore_turns: 2/4 => 4
 
 turn 3
-choose: 1p=move2 2p=move1
-1p crit: 55/256 => no
-1p damage: 20/39 => 236
+choose: 1p=move1 2p=move2
 
 turn 4
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move4
 
 turn 5
-choose: 1p=move3 2p=move1
-2p bide_turns: 1/2 => 3
+choose: 1p=move1 2p=move3
 
 turn 6
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-1p bide_turns: 1/2 => 3
+choose: 1p=move1 2p=move4
+1p encore_turns: 4/4 => 6
+replace: 1p=2
 
 turn 7
-choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
+choose: 1p=move1 2p=move4
 
 turn 8
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-2p bide_turns: 2/2 => 4
+choose: 1p=move2 2p=move2

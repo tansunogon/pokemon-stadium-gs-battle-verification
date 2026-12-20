@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: あばれる・はなびらのまい・げきりん 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+ヘルガー type=ほのお/あく lv=50 sex=m hp=308 atk=101 def=178 spe=151 s_atk=61 s_def=61 item=こおったきのみ moves=あばれる,はなびらのまい,げきりん,だいばくはつ hidden_power=あく/57
+ブラッキー type=あく lv=50 sex=f hp=346 atk=154 def=79 spe=96 s_atk=161 s_def=191 item=おまもりこばん moves=あばれる,はなびらのまい,げきりん,からみつく happiness=7 hidden_power=むし/39
+
+party 2p: 2
+ヤドキング type=みず/エスパー lv=50 sex=m hp=261 atk=142 def=200 spe=11 s_atk=127 s_def=127 moves=さいみんじゅつ,ねむりごな,テクスチャー２,バリアー happiness=182 hidden_power=いわ/63
+レディバ type=ひこう/むし lv=50 sex=m hp=233 atk=179 def=164 spe=10 s_atk=199 s_def=183 item=けむりだま moves=さいみんじゅつ,ねむりごな,ねむる,いびき happiness=11 hidden_power=むし/54
+
+turn 1
+choose: 1p=move2 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 27/256 => no
+1p damage: 38/39 => 254
+2p accuracy: 154/256 => no
+
+turn 2
+choose: 1p=none 2p=move2
+1p crit: 239/256 => no
+1p damage: 19/39 => 235
+2p accuracy: 192/256 => no
+
+turn 3
+choose: 1p=none 2p=move2
+1p rampage_confuse: 2/2 => 3
+1p crit: 62/256 => no
+1p damage: 4/39 => 220
+2p accuracy: 19/256 => yes
+2p sleep: 6/19 => 2
+
+turn 4
+choose: 1p=move2 2p=move1
+2p accuracy: 154/256 => no
+
+turn 5
+choose: 1p=move4 2p=move2
+2p accuracy: 212/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+1p confusion: 1/2 => yes
+2p accuracy: 50/256 => yes
+2p sleep: 15/19 => 3
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 154/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 29/256 => yes

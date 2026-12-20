@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: 持ち物なし・ねむる・ねごと・オウムがえし 対 ソーラービーム・ロケットずつき・にほんばれ
+rule: normal
+
+party 1p: 2
+サンドパン type=じめん lv=50 sex=f hp=331 atk=152 def=154 spe=93 s_atk=177 s_def=199 moves=ねむる,ねごと,オウムがえし,ダブルニードル happiness=187 hidden_power=ドラゴン/47
+トサキント type=みず lv=50 sex=m hp=315 atk=71 def=169 spe=90 s_atk=198 s_def=61 moves=ねむる,ねごと,オウムがえし,いわなだれ hidden_power=ゴースト/57
+
+party 2p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=328 atk=171 def=139 spe=116 s_atk=145 s_def=176 item=おうじゃのしるし moves=ソーラービーム,ロケットずつき,にほんばれ,プレゼント hidden_power=ひこう/56
+フシギソウ type=くさ/どく lv=50 sex=m hp=302 atk=185 def=128 spe=132 s_atk=129 s_def=94 item=せんせいのツメ moves=ソーラービーム,ロケットずつき,にほんばれ,タマゴうみ hidden_power=くさ/44
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move4 2p=none
+2p crit: 7/256 => yes
+2p damage: 19/39 => 235
+2p kings_rock: 31/256 => no
+1p secondary: 181/256 => no
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p crit: 31/256 => no
+1p damage: 11/39 => 227
+
+turn 5
+choose: 1p=move2 2p=move4
+2p accuracy: 90/256 => yes
+2p crit: 64/256 => no
+2p present: 202/256 => 120
+2p damage: 23/39 => 239
+2p kings_rock: 31/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 1/256 => yes
+2p damage: 14/39 => 230
+replace: 1p=2
+
+turn 7
+choose: 1p=move2 2p=move4
+2p accuracy: 240/256 => no
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+
+turn 8
+choose: 1p=move2 2p=move3

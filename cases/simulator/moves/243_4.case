@@ -2,54 +2,48 @@ format: 1
 # 技: ミラーコート
 rule: normal
 
-party 1p: 2
-サンダー type=でんき/ひこう lv=50 sex=none hp=200 atk=139 def=132 spe=174 s_atk=168 s_def=165 moves=ミラーコート,どろかけ,カウンター hidden_power=みず/41
-ブーバー type=ほのお lv=50 sex=m hp=231 atk=108 def=134 spe=155 s_atk=114 s_def=118 item=せんせいのツメ moves=ミラーコート,しんぴのまもり,いかりのまえば happiness=233 hidden_power=いわ/46
+party 1p: 3
+ポリゴン type=ノーマル lv=50 sex=none hp=198 atk=82 def=181 spe=88 s_atk=77 s_def=79 item=やけたきのみ moves=ミラーコート,いわなだれ,オクタンほう,いかり hidden_power=どく/37
+ヤドン type=みず/エスパー lv=50 sex=f hp=193 atk=85 def=110 spe=75 s_atk=109 s_def=178 item=おうじゃのしるし moves=ミラーコート,ロックオン hidden_power=エスパー/48
+ゴルダック type=みず lv=50 sex=f hp=234 atk=141 def=158 spe=144 s_atk=185 s_def=110 item=りゅうのウロコ moves=ミラーコート,バリアー,みだれひっかき,こうそくスピン hidden_power=むし/33
 
-party 2p: 3
-テッポウオ type=みず lv=50 sex=m hp=253 atk=68 def=115 spe=130 s_atk=94 s_def=197 item=のろいのおふだ moves=かみくだく,タマゴうみ,じしん,ねんりき happiness=163 hidden_power=エスパー/68
-ビリリダマ type=でんき lv=50 sex=none hp=231 atk=178 def=190 spe=108 s_atk=84 s_def=185 item=するどいくちばし moves=にどげり,はがねのつばさ,まわしげり,ソーラービーム hidden_power=じめん/31
-ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=162 atk=107 def=65 spe=75 s_atk=65 s_def=195 moves=スケッチ,すてみタックル,いかり,たたきつける hidden_power=むし/33
+party 2p: 2
+チョンチー type=みず/でんき lv=50 sex=m hp=158 atk=195 def=140 spe=195 s_atk=189 s_def=133 item=ラッキーパンチ moves=みだれひっかき,ドわすれ,こごえるかぜ,ねんりき hidden_power=みず/52
+マタドガス type=どく lv=50 sex=f hp=214 atk=102 def=178 spe=131 s_atk=82 s_def=144 item=きのみ moves=たたきつける,おんがえし,ゆめくい,じこあんじ hidden_power=どく/47
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 143/256 => no
-2p secondary: 162/256 => no
+choose: 1p=move1 2p=move2
 
 turn 2
-choose: 1p=move3 2p=move3
-2p crit: 136/256 => no
-2p secondary: 187/256 => no
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 26/256 => no
+replace: 2p=2
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 32/39 => 248
-2p secondary: 196/256 => no
+choose: 1p=move1 2p=move4
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 26/256 => no
-2p damage: 30/39 => 246
-2p secondary: 52/256 => no
+choose: 1p=move1 2p=move3
+2p crit: 184/256 => no
+2p damage: 7/39 => 223
 
 turn 5
-choose: 1p=move3 2p=move4
-2p crit: 5/256 => yes
-2p damage: 9/39 => 225
-2p secondary: 185/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
 
 turn 6
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-2p secondary: 51/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 4/256 => yes
+2p damage: 23/39 => 239
 
 turn 7
-choose: 1p=move3 2p=move2
+choose: 1p=move1 2p=move4
 
 turn 8
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 39/39 => 255
-2p secondary: 21/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 9/256 => yes
+2p damage: 1/39 => 217
+replace: 1p=3

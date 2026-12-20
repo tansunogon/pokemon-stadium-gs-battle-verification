@@ -2,50 +2,43 @@ format: 1
 # 組み合わせ: まきびし 対 ほえる
 rule: normal
 
-party 1p: 3
-コダック type=みず lv=50 sex=f hp=201 atk=83 def=189 spe=61 s_atk=121 s_def=171 item=せんせいのツメ moves=まきびし,ピヨピヨパンチ,げきりん,どくどく hidden_power=じめん/35
-エンテイ type=ほのお lv=50 sex=none hp=248 atk=180 def=166 spe=194 s_atk=97 s_def=61 item=きのみ moves=まきびし,とびひざげり,みねうち,からにこもる happiness=236 hidden_power=むし/31
-イーブイ type=ノーマル lv=50 sex=m hp=216 atk=77 def=185 spe=65 s_atk=119 s_def=183 item=ふしぎなきのみ moves=まきびし,せいちょう happiness=222 hidden_power=はがね/47
+party 1p: 2
+ウパー type=みず/じめん lv=50 sex=f hp=164 atk=130 def=137 spe=165 s_atk=160 s_def=169 item=たべのこし moves=まきびし,げんしのちから,みだれひっかき,あまごい happiness=98 hidden_power=いわ/46
+キュウコン type=ほのお lv=50 sex=m hp=171 atk=121 def=164 spe=87 s_atk=121 s_def=91 item=どくけしのみ moves=まきびし,きりさく,どくどく,テクスチャー happiness=105 hidden_power=こおり/66
 
 party 2p: 2
-ブーバー type=ほのお lv=50 sex=f hp=237 atk=114 def=81 spe=191 s_atk=189 s_def=113 item=ふといホネ moves=ほえる,マッハパンチ,こごえるかぜ,じこあんじ hidden_power=はがね/36
-メガニウム type=くさ lv=50 sex=m hp=209 atk=157 def=129 spe=152 s_atk=159 s_def=67 item=ぎんのこな moves=ほえる,バトンタッチ,まきびし,たいあたり hidden_power=こおり/62
+クサイハナ type=くさ/どく lv=50 sex=m hp=232 atk=123 def=87 spe=92 s_atk=77 s_def=166 item=ふしぎなきのみ moves=ほえる,ソニックブーム,ナイトヘッド,いびき hidden_power=くさ/56
+ピッピ type=ノーマル lv=50 sex=f hp=217 atk=73 def=143 spe=70 s_atk=170 s_def=123 item=みずたまリボン moves=ほえる,メガドレイン happiness=135 hidden_power=こおり/46
 
 turn 1
 choose: 1p=move1 2p=move1
-2p force_switch: 3
+2p force_switch: 2
 
 turn 2
 choose: 1p=move1 2p=move1
-2p force_switch: 2
+2p force_switch: 1
 
 turn 3
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move1
+2p force_switch: 2
 
 turn 4
 choose: 1p=move3 2p=move1
-1p crit: 17/256 => yes
-1p damage: 7/39 => 223
-2p force_switch: 3
+1p accuracy: 78/256 => yes
+2p force_switch: 1
 
 turn 5
 choose: 1p=move1 2p=move1
-2p force_switch: 1
+2p force_switch: 2
 
 turn 6
-choose: 1p=move3 2p=move1
-1p rampage_turns: 1/2 => 2
-1p crit: 164/256 => no
-1p damage: 3/39 => 219
-2p force_switch: 3
+choose: 1p=move1 2p=move1
+2p force_switch: 1
 
 turn 7
-choose: 1p=move1 2p=move3
-2p crit: 81/256 => no
-2p damage: 32/39 => 248
-2p accuracy: 52/256 => yes
-2p secondary: 99/256 => yes
+choose: 1p=move1 2p=move1
+2p force_switch: 2
 
 turn 8
 choose: 1p=move1 2p=move1
-2p force_switch: 2
+2p force_switch: 1

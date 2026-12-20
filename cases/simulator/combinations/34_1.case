@@ -3,40 +3,42 @@ format: 1
 rule: normal
 
 party 1p: 2
-ミニリュウ type=ドラゴン lv=50 sex=f hp=240 atk=155 def=124 spe=112 s_atk=173 s_def=122 item=にがいきのみ moves=ミラーコート,たつまき,あてみなげ,きゅうけつ happiness=94 hidden_power=いわ/48
-マリルリ type=みず lv=50 sex=m hp=151 atk=118 def=170 spe=66 s_atk=185 s_def=78 item=くろおび moves=ミラーコート,バトンタッチ happiness=235 hidden_power=ゴースト/62
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=205 atk=77 def=187 spe=141 s_atk=151 s_def=183 moves=ミラーコート,みやぶる,ひっさつまえば,オクタンほう hidden_power=くさ/37
+ウソッキー type=いわ lv=50 sex=f hp=171 atk=158 def=166 spe=135 s_atk=61 s_def=165 item=くろいメガネ moves=ミラーコート,こうそくスピン,はらだいこ,ひっかく happiness=43 hidden_power=くさ/46
 
 party 2p: 2
-ヤドン type=みず/エスパー lv=50 sex=m hp=209 atk=193 def=179 spe=125 s_atk=180 s_def=170 item=くろおび moves=なみのり,かみつく,ナイトヘッド hidden_power=どく/54
-フシギダネ type=くさ/どく lv=50 sex=m hp=217 atk=70 def=162 spe=144 s_atk=199 s_def=112 item=ピンクのリボン moves=なみのり,あやしいひかり,ふきとばし,だいばくはつ hidden_power=むし/39
+クサイハナ type=くさ/どく lv=50 sex=f hp=180 atk=167 def=89 spe=64 s_atk=186 s_def=145 item=せんせいのツメ moves=なみのり,スモッグ,ほのおのパンチ hidden_power=みず/47
+プクリン type=ノーマル lv=50 sex=f hp=148 atk=124 def=182 spe=61 s_atk=151 s_def=166 moves=なみのり,ちょうおんぱ,スケッチ hidden_power=かくとう/50
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 165/256 => no
-2p damage: 2/39 => 218
+2p crit: 58/256 => no
+2p damage: 35/39 => 251
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 3/39 => 219
+choose: 1p=move4 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 12/256 => yes
+2p damage: 17/39 => 233
+1p crit: 5/256 => yes
+1p damage: 30/39 => 246
+1p accuracy: 216/256 => yes
+1p secondary: 127/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-2p crit: 4/256 => yes
-2p damage: 24/39 => 240
+2p crit: 12/256 => yes
+2p damage: 9/39 => 225
+2p accuracy: 82/256 => yes
 replace: 2p=2
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 195/256 => no
-2p damage: 15/39 => 231
+2p crit: 150/256 => no
+2p damage: 18/39 => 234
+replace: 1p=2
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 66/256 => no
-2p damage: 1/39 => 217
-
-turn 6
-choose: 1p=move1 2p=move4
-2p crit: 4/256 => yes
-2p damage: 38/39 => 254
+2p crit: 193/256 => no
+2p damage: 20/39 => 236

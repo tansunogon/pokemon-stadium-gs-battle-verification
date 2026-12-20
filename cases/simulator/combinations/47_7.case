@@ -3,53 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-スピアー type=どく/むし lv=50 sex=m hp=202 atk=117 def=157 spe=107 s_atk=100 s_def=67 item=どくバリ moves=ひかりのかべ,くろいきり,ゴッドバード hidden_power=はがね/56
-ホーホー type=ノーマル/ひこう lv=50 sex=f hp=245 atk=97 def=74 spe=80 s_atk=68 s_def=150 item=ひかりのこな moves=ひかりのかべ,くろいきり,ふきとばし hidden_power=ドラゴン/34
+バタフリー type=ひこう/むし lv=50 sex=f hp=150 atk=138 def=178 spe=66 s_atk=104 s_def=138 moves=ひかりのかべ,くろいきり,ほろびのうた,ひっかく hidden_power=じめん/42
+クロバット type=どく/ひこう lv=50 sex=f hp=258 atk=70 def=173 spe=118 s_atk=186 s_def=90 item=みずたまリボン moves=ひかりのかべ,くろいきり,かみなり hidden_power=むし/31
 
-party 2p: 3
-ケンタロス type=ノーマル lv=50 sex=m hp=208 atk=182 def=111 spe=146 s_atk=74 s_def=194 item=メタルコート moves=なみのり,あまいかおり,のろい hidden_power=ほのお/37
-ゴルダック type=みず lv=50 sex=m hp=214 atk=149 def=77 spe=162 s_atk=175 s_def=81 item=きよめのおふだ moves=なみのり,からてチョップ,ソーラービーム hidden_power=いわ/54
-エビワラー type=かくとう lv=50 sex=m hp=249 atk=104 def=63 spe=112 s_atk=75 s_def=121 moves=なみのり,ホネこんぼう,ほえる,スピードスター hidden_power=いわ/64
+party 2p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=221 atk=62 def=112 spe=108 s_atk=149 s_def=113 moves=なみのり,ハサミギロチン,クラブハンマー happiness=64 hidden_power=ドラゴン/47
+カポエラー type=かくとう lv=50 sex=m hp=176 atk=105 def=121 spe=69 s_atk=188 s_def=109 item=くろいメガネ moves=なみのり,あばれる,はがねのつばさ,すてみタックル hidden_power=みず/40
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 14/256 => yes
-2p damage: 22/39 => 238
+2p crit: 81/256 => no
+2p damage: 10/39 => 226
 
 turn 2
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move1
+2p crit: 15/256 => yes
+2p damage: 10/39 => 226
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 190/256 => no
-2p damage: 3/39 => 219
+choose: 1p=move1 2p=move3
+2p crit: 102/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 216/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 82/256 => no
-2p damage: 5/39 => 221
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+replace: 1p=2
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 13/256 => yes
+2p crit: 10/256 => yes
 2p damage: 39/39 => 255
-replace: 1p=2
 
 turn 6
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 26/39 => 242
-2p accuracy: 53/256 => yes
-
-turn 7
-choose: 1p=move1 2p=move1
-2p crit: 6/256 => yes
-2p damage: 18/39 => 234
-2p accuracy: 234/256 => yes
-
-turn 8
-choose: 1p=move3 2p=move1
-2p crit: 4/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 10/256 => yes
-1p force_switch: 3
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255

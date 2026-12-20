@@ -3,52 +3,45 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=256 atk=123 def=170 spe=117 s_atk=72 s_def=70 item=ながねぎ moves=あばれる,ひっさつまえば hidden_power=ひこう/54
-モンジャラ type=くさ lv=50 sex=f hp=248 atk=72 def=99 spe=158 s_atk=197 s_def=178 item=ふといホネ moves=あばれる,つきのひかり,にほんばれ,クモのす hidden_power=ひこう/35
+パルシェン type=みず/こおり lv=50 sex=m hp=244 atk=123 def=154 spe=78 s_atk=71 s_def=109 item=きのみ moves=あばれる,すいとる,そらをとぶ,うらみ hidden_power=あく/65
+デルビル type=ほのお/あく lv=50 sex=m hp=175 atk=78 def=134 spe=190 s_atk=136 s_def=107 item=きあいのハチマキ moves=あばれる,したでなめる,へんしん,さいみんじゅつ hidden_power=でんき/55
 
 party 2p: 2
-サニーゴ type=みず/いわ lv=50 sex=f hp=215 atk=139 def=67 spe=60 s_atk=91 s_def=62 item=メタルコート moves=しんぴのまもり,ギガドレイン,ふぶき,オクタンほう happiness=165 hidden_power=みず/44
-メガニウム type=くさ lv=50 sex=m hp=245 atk=93 def=160 spe=91 s_atk=180 s_def=79 moves=しんぴのまもり,いあいぎり hidden_power=エスパー/33
+エイパム type=ノーマル lv=50 sex=m hp=187 atk=75 def=77 spe=179 s_atk=152 s_def=71 moves=しんぴのまもり,ミサイルばり,だましうち,げんしのちから happiness=105 hidden_power=でんき/59
+ワンリキー type=かくとう lv=50 sex=m hp=143 atk=101 def=85 spe=195 s_atk=176 s_def=126 moves=しんぴのまもり,えんまく,すいとる,どろぼう happiness=202 hidden_power=かくとう/47
 
 turn 1
-choose: 1p=move1 2p=move1
-1p rampage_turns: 1/2 => 2
-1p crit: 94/256 => no
-1p damage: 19/39 => 235
+choose: 1p=move4 2p=move3
+2p crit: 12/256 => yes
+2p damage: 14/39 => 230
+1p spite: 2/4 => 3
 
 turn 2
-choose: 1p=none 2p=move1
-1p rampage_confuse: 1/2 => 2
-1p crit: 18/256 => no
-1p damage: 1/39 => 217
+choose: 1p=move1 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
 
 turn 3
-choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+choose: 1p=none 2p=move3
+2p crit: 17/256 => yes
+2p damage: 6/39 => 222
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+replace: 2p=2
 
 turn 4
-choose: 1p=move1 2p=move1
-1p rampage_turns: 1/2 => 2
-1p crit: 222/256 => no
-1p damage: 35/39 => 251
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 6/256 => yes
+1p damage: 27/39 => 243
 
 turn 5
-choose: 1p=none 2p=move1
-1p rampage_confuse: 2/2 => 3
-1p crit: 17/256 => yes
-1p damage: 37/39 => 253
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
-
-turn 7
-choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
-
-turn 8
-choose: 1p=move1 2p=move1
 1p rampage_turns: 2/2 => 3
-1p crit: 1/256 => yes
-1p damage: 29/39 => 245
-replace: 2p=2
+1p crit: 86/256 => no
+1p damage: 35/39 => 251

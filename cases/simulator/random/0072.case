@@ -2,37 +2,46 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 3
-イーブイ type=ノーマル lv=100 sex=m hp=400 atk=84 def=217 spe=130 s_atk=80 s_def=282 item=きあいのハチマキ moves=でんこうせっか hidden_power=でんき/50 ppup=1
-ミュウ type=エスパー lv=30 sex=none hp=76 atk=48 def=27 spe=34 s_atk=36 s_def=28 item=みずたまリボン moves=かみくだく,どくガス happiness=113 hidden_power=じめん/31 ppup=1,0
-キマワリ type=くさ lv=30 sex=f hp=76 atk=46 def=60 spe=77 s_atk=78 s_def=21 item=まがったスプーン moves=まもる,いばる hidden_power=ドラゴン/45 ppup=3,0
+party 1p: 1
+ヤドン type=みず/エスパー lv=50 sex=m hp=101 atk=82 def=47 spe=158 s_atk=148 s_def=126 item=のろいのおふだ moves=つきのひかり,げきりん,はっぱカッター,ようかいえき hidden_power=いわ/54 ppup=0,1,3,0
 
-party 2p: 3
-ユンゲラー type=エスパー lv=30 sex=m hp=64 atk=43 def=35 spe=45 s_atk=78 s_def=68 item=けむりだま moves=ドわすれ happiness=75 hidden_power=でんき/67 pp=15
-オコリザル type=かくとう lv=30 sex=f hp=135 atk=80 def=87 spe=63 s_atk=51 s_def=59 item=とけないこおり moves=かみくだく,はさむ,ギガドレイン,リフレクター happiness=116 hidden_power=どく/38 ppup=1,0,3,0
-ドガース type=どく lv=30 sex=m hp=43 atk=79 def=44 spe=77 s_atk=45 s_def=38 item=せんせいのツメ moves=とびひざげり,ふくろだたき,にらみつける,どくガス hidden_power=でんき/61 ppup=0,1,1,0
+party 2p: 6
+ミニリュウ type=ドラゴン lv=50 sex=f hp=196 atk=54 def=32 spe=85 s_atk=104 s_def=97 item=ぎんのこな moves=あまえる,あなをほる,つきのひかり hidden_power=みず/47 ppup=0,0,1
+ヒマナッツ type=くさ lv=50 sex=m hp=144 atk=64 def=71 spe=118 s_atk=39 s_def=102 item=きせきのタネ moves=ハサミギロチン,ダブルニードル,スモッグ hidden_power=ゴースト/67 pp=0,8,10 ppup=0,0,1
+サナギラス type=じめん/いわ lv=50 sex=m hp=104 atk=37 def=133 spe=57 s_atk=159 s_def=100 item=きのみジュース moves=ホネこんぼう hidden_power=みず/56 pp=10
+ラプラス type=みず/こおり lv=50 sex=m hp=146 atk=144 def=101 spe=124 s_atk=126 s_def=136 item=まひなおしのみ moves=どくばり,ようかいえき,たいあたり happiness=236 hidden_power=いわ/59 pp=35,16,22 ppup=0,3,3
+マンキー type=かくとう lv=50 sex=f hp=152 atk=62 def=133 spe=34 s_atk=98 s_def=109 item=ピントレンズ moves=でんじほう,ホネこんぼう,かまいたち,てんしのキッス happiness=187 hidden_power=ゴースト/38 ppup=0,0,3,3
+フーディン type=エスパー lv=50 sex=f hp=158 atk=156 def=130 spe=62 s_atk=89 s_def=43 moves=つきのひかり,ロックオン,ちょうおんぱ hidden_power=じめん/47 ppup=0,0,3
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 30/256 => no
-1p damage: 32/39 => 248
-replace: 2p=2
+choose: 1p=move1 2p=switch5
 
 turn 2
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
+choose: 1p=move2 2p=move2
+1p rampage_turns: 2/2 => 3
+1p crit: 157/256 => no
 1p damage: 33/39 => 249
-2p crit: 18/256 => no
-2p damage: 16/39 => 232
-2p secondary: 2/256 => yes
+2p crit: 187/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 214/256 => yes
+2p secondary: 25/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 114/256 => no
+choose: 1p=none 2p=move2
+1p crit: 193/256 => no
 1p damage: 1/39 => 217
-replace: 2p=3
+2p crit: 27/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 1/256 => yes
+2p secondary: 25/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move3
-1p crit: 8/256 => yes
-1p damage: 17/39 => 233
+choose: 1p=none 2p=move2
+1p rampage_confuse: 1/2 => 2
+1p crit: 12/256 => yes
+1p damage: 15/39 => 231
+replace: 2p=2
+
+turn 5
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes

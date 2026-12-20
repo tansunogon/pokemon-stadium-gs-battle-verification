@@ -3,81 +3,65 @@ format: 1
 rule: normal
 
 party 1p: 3
-カメックス type=みず lv=50 sex=f hp=183 atk=200 def=78 spe=123 s_atk=130 s_def=74 item=せんせいのツメ moves=とっしん,ほえる,こわいかお,でんこうせっか hidden_power=じめん/47
-ゲンガー type=どく/ゴースト lv=50 sex=f hp=226 atk=68 def=125 spe=131 s_atk=63 s_def=174 item=けむりだま moves=とっしん,どくばり,トリプルキック happiness=48 hidden_power=ドラゴン/39
-ラッキー type=ノーマル lv=50 sex=f hp=181 atk=105 def=81 spe=150 s_atk=82 s_def=128 item=やけたきのみ moves=とっしん,いわくだき,なきごえ,あくむ happiness=248 hidden_power=くさ/38
+エビワラー type=かくとう lv=50 sex=m hp=250 atk=176 def=171 spe=85 s_atk=111 s_def=74 moves=とっしん,じたばた,なみのり,かなしばり hidden_power=いわ/58
+パラセクト type=くさ/むし lv=50 sex=m hp=234 atk=173 def=77 spe=175 s_atk=139 s_def=132 item=たべのこし moves=とっしん,からにこもる,ほのおのパンチ,ねむる hidden_power=エスパー/52
+ルギア type=ひこう/エスパー lv=50 sex=none hp=215 atk=193 def=122 spe=112 s_atk=92 s_def=85 item=きよめのおふだ moves=とっしん,げんしのちから,ずつき,トライアタック hidden_power=ほのお/47
 
-party 2p: 3
-カモネギ type=ノーマル/ひこう lv=50 sex=f hp=218 atk=185 def=62 spe=183 s_atk=188 s_def=195 item=ながねぎ moves=かげぶんしん,わたほうし,ものまね,ころがる happiness=186 hidden_power=ドラゴン/36
-ポリゴン type=ノーマル lv=50 sex=none hp=217 atk=177 def=137 spe=146 s_atk=162 s_def=182 item=ひかりのこな moves=たつまき,うらみ hidden_power=ほのお/57
-ライチュウ type=でんき lv=50 sex=m hp=144 atk=137 def=186 spe=85 s_atk=176 s_def=111 moves=ロックオン,れいとうビーム,みがわり,ボーンラッシュ happiness=225 hidden_power=ドラゴン/58
+party 2p: 2
+マンキー type=かくとう lv=50 sex=m hp=243 atk=65 def=189 spe=86 s_atk=85 s_def=70 item=せんせいのツメ moves=やどりぎのタネ hidden_power=ひこう/66
+ゼニガメ type=みず lv=50 sex=m hp=156 atk=199 def=85 spe=74 s_atk=124 s_def=196 item=きあいのハチマキ moves=ちょうおんぱ,まもる happiness=14 hidden_power=ほのお/46
 
 turn 1
-choose: 1p=move1 2p=move2
-1p quick_claw: 219/256 => no
-2p accuracy: 113/256 => yes
-1p crit: 220/256 => no
-1p damage: 4/39 => 220
-1p accuracy: 128/256 => yes
+choose: 1p=move1 2p=move1
+2p quick_claw: 4/256 => yes
+2p accuracy: 229/256 => yes
+1p crit: 7/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 61/256 => yes
 
 turn 2
-choose: 1p=move4 2p=move2
-1p crit: 3/256 => yes
-1p damage: 21/39 => 237
-2p accuracy: 217/256 => no
+choose: 1p=move2 2p=move1
+2p quick_claw: 191/256 => no
+2p accuracy: 230/256 => no
 
 turn 3
-choose: 1p=move1 2p=move4
-1p quick_claw: 144/256 => no
-2p crit: 11/256 => yes
-2p accuracy: 214/256 => yes
-2p damage: 8/39 => 224
-1p crit: 17/256 => yes
-1p damage: 35/39 => 251
-1p accuracy: 191/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move1
+2p quick_claw: 184/256 => no
+2p accuracy: 229/256 => yes
+1p crit: 32/256 => no
+1p damage: 38/39 => 254
+1p accuracy: 45/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
-1p quick_claw: 29/256 => yes
-1p crit: 13/256 => yes
-1p damage: 18/39 => 234
-1p accuracy: 195/256 => yes
-2p spite: 4/4 => 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p accuracy: 27/256 => yes
+1p crit: 27/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 216/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move2
-1p quick_claw: 61/256 => no
-2p spite: 4/4 => 5
-1p crit: 223/256 => no
-1p damage: 5/39 => 221
-1p accuracy: 183/256 => yes
+choose: 1p=move4 2p=move1
+2p quick_claw: 48/256 => yes
+2p accuracy: 229/256 => yes
+1p accuracy: 110/256 => yes
+1p disable_turns: 3/7 => 3
 
 turn 6
-choose: 1p=move1 2p=move2
-1p quick_claw: 119/256 => no
-2p spite: 1/4 => 2
-1p crit: 10/256 => yes
-1p damage: 9/39 => 225
-1p accuracy: 54/256 => yes
-replace: 2p=3
+choose: 1p=move2 2p=move1
+2p quick_claw: 65/256 => no
 
 turn 7
-choose: 1p=move1 2p=move2
-1p quick_claw: 60/256 => yes
-1p crit: 6/256 => yes
-1p damage: 24/39 => 240
-1p accuracy: 216/256 => yes
-2p crit: 17/256 => yes
-2p damage: 10/39 => 226
-2p secondary: 25/256 => yes
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+1p crit: 10/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 57/256 => yes
 replace: 1p=2
 
 turn 8
-choose: 1p=move1 2p=move2
-1p crit: 243/256 => no
-1p damage: 27/39 => 243
-1p accuracy: 217/256 => no
-2p crit: 4/256 => yes
-2p damage: 34/39 => 250
-2p secondary: 164/256 => no
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 216/256 => yes

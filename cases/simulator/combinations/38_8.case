@@ -2,45 +2,43 @@ format: 1
 # 組み合わせ: まきびし 対 ほえる
 rule: normal
 
-party 1p: 2
-キングラー type=みず lv=50 sex=f hp=216 atk=115 def=183 spe=111 s_atk=119 s_def=164 item=けむりだま moves=まきびし,クラブハンマー,かみくだく,さいみんじゅつ hidden_power=でんき/36
-フォレトス type=むし/はがね lv=50 sex=m hp=198 atk=190 def=187 spe=94 s_atk=117 s_def=77 item=くろいメガネ moves=まきびし,のしかかり,かえんほうしゃ hidden_power=どく/69
+party 1p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=184 atk=99 def=64 spe=71 s_atk=119 s_def=81 moves=まきびし,とびひざげり,メガトンキック,へんしん happiness=22 hidden_power=みず/42
+バリヤード type=エスパー lv=50 sex=f hp=158 atk=136 def=142 spe=67 s_atk=137 s_def=61 item=せんせいのツメ moves=まきびし,からみつく,あさのひざし,ふくろだたき hidden_power=ゴースト/34
+ニドキング type=どく/じめん lv=50 sex=m hp=209 atk=173 def=177 spe=197 s_atk=180 s_def=63 item=かたいいし moves=まきびし,いわなだれ,メロメロ,ヘドロばくだん hidden_power=くさ/49
 
 party 2p: 2
-ツボツボ type=むし/いわ lv=50 sex=m hp=163 atk=142 def=125 spe=64 s_atk=60 s_def=77 item=ラッキーパンチ moves=ほえる,じこあんじ,とける,ダブルニードル hidden_power=どく/57
-イワーク type=じめん/いわ lv=50 sex=m hp=142 atk=160 def=70 spe=121 s_atk=123 s_def=195 item=ふしぎなきのみ moves=ほえる,ちょうおんぱ,どくガス,しめつける happiness=2 hidden_power=はがね/65
+ベイリーフ type=くさ lv=50 sex=m hp=179 atk=130 def=190 spe=76 s_atk=90 s_def=186 item=きあいのハチマキ moves=ほえる,こらえる hidden_power=ゴースト/37
+サワムラー type=かくとう lv=50 sex=m hp=258 atk=70 def=153 spe=105 s_atk=74 s_def=111 item=メタルコート moves=ほえる,みちづれ,あくまのキッス,したでなめる hidden_power=ドラゴン/54
 
 turn 1
 choose: 1p=move1 2p=move1
-2p force_switch: 2
+2p force_switch: 3
 
 turn 2
 choose: 1p=move1 2p=move1
-2p force_switch: 1
+2p force_switch: 2
 
 turn 3
 choose: 1p=move1 2p=move1
-2p force_switch: 2
+2p force_switch: 3
 
 turn 4
 choose: 1p=move1 2p=move1
 2p force_switch: 1
 
 turn 5
-choose: 1p=move4 2p=move1
-1p accuracy: 136/256 => yes
-1p sleep: 13/19 => 3
+choose: 1p=move1 2p=move1
+2p force_switch: 2
 
 turn 6
 choose: 1p=move1 2p=move1
+2p force_switch: 1
 
 turn 7
-choose: 1p=move2 2p=move1
-1p crit: 15/256 => yes
-1p damage: 9/39 => 225
-1p accuracy: 216/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move1
+2p force_switch: 2
 
 turn 8
 choose: 1p=move1 2p=move1
-2p force_switch: 2
+2p force_switch: 1

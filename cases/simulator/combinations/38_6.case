@@ -3,19 +3,21 @@ format: 1
 rule: normal
 
 party 1p: 2
-カモネギ type=ノーマル/ひこう lv=50 sex=m hp=237 atk=144 def=146 spe=185 s_atk=174 s_def=123 item=メタルパウダー moves=まきびし,でんきショック,かみなりパンチ happiness=81 hidden_power=でんき/67
-ゴマゾウ type=じめん lv=50 sex=f hp=232 atk=77 def=114 spe=64 s_atk=82 s_def=174 moves=まきびし,だましうち,メタルクロー,でんじは hidden_power=こおり/39
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=203 atk=154 def=94 spe=178 s_atk=171 s_def=140 item=くろおび moves=まきびし,スピードスター,テレポート,からにこもる hidden_power=くさ/54
+ヤドン type=みず/エスパー lv=50 sex=f hp=189 atk=106 def=149 spe=104 s_atk=196 s_def=136 item=せんせいのツメ moves=まきびし,きゅうけつ,でんじほう,ゆびをふる hidden_power=みず/32
 
 party 2p: 2
-フシギバナ type=くさ/どく lv=50 sex=f hp=184 atk=177 def=91 spe=79 s_atk=187 s_def=181 item=にがいきのみ moves=ほえる,がまん hidden_power=むし/36
-ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=190 atk=132 def=185 spe=172 s_atk=77 s_def=78 item=せんせいのツメ moves=ほえる,サイケこうせん,ちょうおんぱ,れいとうパンチ hidden_power=ひこう/57
+カイロス type=むし lv=50 sex=f hp=187 atk=70 def=125 spe=119 s_atk=163 s_def=102 moves=ほえる,こわいかお,じわれ,くろいきり hidden_power=ドラゴン/47
+ダグトリオ type=じめん lv=50 sex=f hp=145 atk=130 def=127 spe=166 s_atk=191 s_def=144 item=こおったきのみ moves=ほえる,かみなり,しろいきり,とげキャノン hidden_power=こおり/41
 
 turn 1
 choose: 1p=move1 2p=move1
 2p force_switch: 2
 
 turn 2
-choose: 1p=move1 2p=move1
+choose: 1p=move2 2p=move1
+1p crit: 10/256 => yes
+1p damage: 31/39 => 247
 2p force_switch: 1
 
 turn 3
@@ -31,17 +33,17 @@ choose: 1p=move1 2p=move1
 2p force_switch: 2
 
 turn 6
-choose: 1p=move2 2p=move1
-1p crit: 68/256 => no
-1p damage: 21/39 => 237
-2p force_switch: 1
+choose: 1p=move3 2p=move1
+1p crit: 13/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 127/256 => yes
+1p secondary: 255/256 => yes
+2p paralysis: 51/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move2
-1p crit: 7/256 => yes
-1p damage: 24/39 => 240
-1p secondary: 26/256 => no
-2p bide_turns: 1/2 => 3
+choose: 1p=move1 2p=move1
+2p paralysis: 2/256 => yes
 
 turn 8
 choose: 1p=move1 2p=move1
+2p paralysis: 51/256 => yes

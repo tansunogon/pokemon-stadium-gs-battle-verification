@@ -2,47 +2,117 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-プリン type=ノーマル lv=30 sex=f hp=67 atk=49 def=68 spe=92 s_atk=53 s_def=62 item=きせきのみ moves=けたぐり,つるのムチ hidden_power=あく/31 ppup=3,0
+party 1p: 3
+イワーク type=じめん/いわ lv=100 sex=m hp=178 atk=129 def=252 spe=190 s_atk=311 s_def=177 item=みずたまリボン moves=いばる,なきごえ hidden_power=あく/53
+ガーディ type=ほのお lv=55 sex=m hp=81 atk=116 def=123 spe=46 s_atk=51 s_def=173 moves=トライアタック,かげぶんしん,スモッグ,どくばり hidden_power=ゴースト/59 ppup=0,0,3,0
+コクーン type=どく/むし lv=100 sex=f hp=158 atk=76 def=291 spe=79 s_atk=83 s_def=222 moves=ねんりき hidden_power=むし/34
 
-party 2p: 3
-スターミー type=みず/エスパー lv=30 sex=none hp=97 atk=80 def=20 spe=89 s_atk=99 s_def=53 item=メタルパウダー moves=あくむ,おいうち,さいみんじゅつ,たまなげ hidden_power=こおり/56 ppup=0,0,1,0
-オムスター type=みず/いわ lv=30 sex=m hp=102 atk=55 def=23 spe=68 s_atk=29 s_def=41 item=はかいのいでんし moves=ねむる,いびき,こらえる,すいとる happiness=150 hidden_power=あく/38 pp=4,4,1,9 ppup=0,0,3,3
-ムウマ type=ゴースト lv=55 sex=f hp=126 atk=106 def=160 spe=78 s_atk=61 s_def=179 item=ながねぎ moves=あくむ,タマゴうみ,けたぐり,ゆびをふる hidden_power=エスパー/34 pp=14,1,15,10 ppup=0,3,3,1
+party 2p: 1
+トゲピー type=ノーマル lv=100 sex=m hp=122 atk=148 def=296 spe=174 s_atk=281 s_def=126 item=せんせいのツメ moves=まきつく,のしかかり happiness=196 hidden_power=こおり/56
 
 turn 1
-choose: 1p=move1 2p=move2
-1p crit: 39/256 => no
-1p damage: 37/39 => 253
-1p accuracy: 247/256 => no
-1p secondary: 250/256 => no
-2p crit: 8/256 => yes
-2p damage: 23/39 => 239
+choose: 1p=move2 2p=move2
+2p quick_claw: 149/256 => no
+2p crit: 9/256 => yes
+2p damage: 36/39 => 252
+2p secondary: 191/256 => no
 
 turn 2
 choose: 1p=move2 2p=move1
-1p crit: 10/256 => yes
-1p damage: 4/39 => 220
+2p quick_claw: 61/256 => no
+2p accuracy: 168/256 => yes
+2p crit: 244/256 => no
+2p damage: 37/39 => 253
+2p trap_turns: 3/4 => 5
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 19/39 => 235
-1p accuracy: 1/256 => yes
-1p secondary: 77/256 => no
+choose: 1p=move2 2p=move1
+2p quick_claw: 10/256 => yes
+2p accuracy: 105/256 => yes
+2p crit: 2/256 => yes
+2p damage: 38/39 => 254
 
 turn 4
-choose: 1p=move1 2p=move2
-1p crit: 66/256 => no
-1p damage: 35/39 => 251
-1p accuracy: 190/256 => yes
-1p secondary: 234/256 => no
-2p crit: 18/256 => no
-2p damage: 19/39 => 235
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p accuracy: 49/256 => yes
+1p confuse_turns: 3/4 => 4
+2p confusion: 1/2 => yes
 
 turn 5
+choose: 1p=move2 2p=move1
+2p quick_claw: 227/256 => no
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 206/256 => no
+1p accuracy: 65/256 => yes
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+2p quick_claw: 61/256 => no
+2p accuracy: 215/256 => yes
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+2p trap_turns: 4/4 => 6
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p accuracy: 177/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
+
+turn 9
+choose: 1p=move2 2p=move1
+2p quick_claw: 61/256 => no
+2p accuracy: 30/256 => yes
+2p crit: 139/256 => no
+2p damage: 5/39 => 221
+
+turn 10
 choose: 1p=move2 2p=move2
-1p crit: 18/256 => no
+2p quick_claw: 160/256 => no
+2p crit: 162/256 => no
+2p damage: 25/39 => 241
+2p secondary: 56/256 => yes
+replace: 1p=2
+
+turn 11
+choose: 1p=move2 2p=move2
+2p quick_claw: 215/256 => no
+2p crit: 95/256 => no
+2p damage: 7/39 => 223
+2p secondary: 65/256 => yes
+1p paralysis: 64/256 => no
+
+turn 12
+choose: 1p=move2 2p=move2
+2p quick_claw: 52/256 => yes
+2p crit: 7/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 16/256 => yes
+2p secondary: 201/256 => no
+replace: 1p=3
+
+turn 13
+choose: 1p=move1 2p=move1
+2p quick_claw: 38/256 => yes
+2p accuracy: 214/256 => yes
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+2p trap_turns: 3/4 => 5
+1p crit: 205/256 => no
 1p damage: 15/39 => 231
-2p crit: 3/256 => yes
-2p damage: 29/39 => 245
+1p secondary: 11/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 14
+choose: 1p=move1 2p=move2
+2p quick_claw: 94/256 => no
+2p confusion: 1/2 => yes
+1p crit: 14/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 183/256 => no

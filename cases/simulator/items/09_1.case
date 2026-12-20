@@ -2,73 +2,56 @@ format: 1
 # 持ち物: やけたきのみ
 rule: normal
 
-party 1p: 2
-リザード type=ほのお lv=50 sex=m hp=201 atk=96 def=114 spe=155 s_atk=137 s_def=132 item=やけたきのみ moves=いわくだき happiness=44 hidden_power=ほのお/42
-ガルーラ type=ノーマル lv=50 sex=f hp=166 atk=149 def=84 spe=123 s_atk=158 s_def=113 item=やけたきのみ moves=スプーンまげ,１０まんボルト happiness=162 hidden_power=むし/61
+party 1p: 3
+オーダイル type=みず lv=50 sex=m hp=253 atk=103 def=134 spe=98 s_atk=121 s_def=172 item=やけたきのみ moves=しんぴのまもり,にらみつける,メタルクロー,ねごと hidden_power=みず/47
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=179 atk=73 def=169 spe=61 s_atk=146 s_def=170 item=やけたきのみ moves=ほえる,わたほうし,うたう,スケッチ hidden_power=じめん/43
+キングラー type=みず lv=50 sex=m hp=243 atk=113 def=65 spe=100 s_atk=146 s_def=65 item=やけたきのみ moves=フラッシュ,ちきゅうなげ,クラブハンマー,ヨガのポーズ hidden_power=いわ/52
 
-party 2p: 2
-ベトベトン type=どく lv=50 sex=m hp=233 atk=182 def=192 spe=81 s_atk=87 s_def=114 item=やけたきのみ moves=れいとうビーム,サイコキネシス,れんぞくぎり hidden_power=こおり/58
-ラフレシア type=くさ/どく lv=50 sex=f hp=175 atk=128 def=181 spe=64 s_atk=103 s_def=129 item=ピントレンズ moves=れいとうビーム,ねむる,ねごと,うたう hidden_power=くさ/45
+party 2p: 3
+ベトベトン type=どく lv=50 sex=m hp=171 atk=79 def=188 spe=63 s_atk=159 s_def=101 item=じしゃく moves=れいとうビーム,みきり hidden_power=ほのお/53
+カイリキー type=かくとう lv=50 sex=m hp=233 atk=196 def=143 spe=63 s_atk=62 s_def=187 moves=れいとうビーム,きあいだめ,たまなげ,かみなり hidden_power=じめん/58
+ウソッキー type=いわ lv=50 sex=f hp=195 atk=97 def=149 spe=193 s_atk=62 s_def=97 item=ひかりのこな moves=れいとうビーム,ころがる,アイアンテール,にほんばれ hidden_power=かくとう/47
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 30/39 => 246
-1p secondary: 89/256 => yes
-2p crit: 15/256 => yes
-2p damage: 10/39 => 226
-2p secondary: 26/256 => no
+choose: 1p=move2 2p=move1
+2p crit: 6/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 115/256 => no
 
 turn 2
 choose: 1p=move1 2p=move1
-1p crit: 122/256 => no
-1p damage: 39/39 => 255
-1p secondary: 128/256 => no
-2p crit: 18/256 => no
+2p crit: 249/256 => no
 2p damage: 14/39 => 230
-2p secondary: 7/256 => yes
+2p secondary: 15/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 48/256 => no
-1p damage: 9/39 => 225
-1p secondary: 59/256 => yes
-2p crit: 185/256 => no
-2p damage: 27/39 => 243
-2p secondary: 11/256 => yes
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p secondary: 46/256 => no
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 222/256 => no
-2p damage: 19/39 => 235
-2p secondary: 26/256 => no
-1p thaw: 24/256 => yes
+choose: 1p=move4 2p=move2
+2p protect: 94/255 => yes
 
 turn 5
-choose: 1p=switch2 2p=move1
-2p crit: 18/256 => no
-2p damage: 24/39 => 240
-2p secondary: 25/256 => yes
+choose: 1p=switch3 2p=move2
 
 turn 6
-choose: 1p=move1 2p=move1
-1p accuracy: 129/256 => yes
+choose: 1p=move2 2p=move1
 2p crit: 17/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 118/256 => yes
-2p secondary: 17/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 25/256 => yes
 
 turn 7
-choose: 1p=move2 2p=move2
-2p crit: 86/256 => no
-2p damage: 22/39 => 238
-2p accuracy: 192/256 => no
-2p secondary: 105/256 => no
-1p thaw: 25/256 => yes
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 256/256 => no
 
 turn 8
-choose: 1p=move2 2p=move1
-1p crit: 17/256 => yes
-1p damage: 28/39 => 244
-1p secondary: 12/256 => yes
-2p paralysis: 32/256 => yes
+choose: 1p=move3 2p=move1
+1p crit: 46/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 35/256 => yes
+replace: 2p=2

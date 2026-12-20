@@ -1,0 +1,49 @@
+format: 1
+# 組み合わせ: ねごと・れんぞくぎり 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+パウワウ type=みず lv=50 sex=f hp=260 atk=66 def=200 spe=137 s_atk=116 s_def=72 item=こおったきのみ moves=ねごと,れんぞくぎり,ハサミギロチン,ころがる hidden_power=こおり/31
+ウインディ type=ほのお lv=50 sex=m hp=332 atk=194 def=113 spe=74 s_atk=109 s_def=87 item=まがったスプーン moves=ねごと,れんぞくぎり,マグニチュード,しんぴのまもり hidden_power=エスパー/57
+
+party 2p: 3
+バルキー type=かくとう lv=50 sex=m hp=258 atk=124 def=192 spe=12 s_atk=73 s_def=172 item=おうじゃのしるし moves=さいみんじゅつ,ねむりごな,みやぶる,はたく happiness=15 hidden_power=じめん/31
+ニドクイン type=どく/じめん lv=50 sex=f hp=368 atk=146 def=70 spe=11 s_atk=69 s_def=61 item=きのみジュース moves=さいみんじゅつ,ねむりごな,こうそくスピン,からではさむ hidden_power=はがね/55
+バルキー type=かくとう lv=50 sex=m hp=343 atk=143 def=72 spe=10 s_atk=65 s_def=98 item=やけたきのみ moves=さいみんじゅつ,ねむりごな,みらいよち happiness=97 hidden_power=かくとう/56
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 68/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 153/256 => yes
+2p sleep: 11/19 => 3
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 154/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+2p accuracy: 142/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+2p accuracy: 33/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+2p accuracy: 85/256 => yes
+2p sleep: 2/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p sleep_talk: ハサミギロチン
+1p accuracy: 37/256 => yes
+replace: 2p=3
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 256/256 => no

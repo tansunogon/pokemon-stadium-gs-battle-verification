@@ -3,65 +3,26 @@ format: 1
 rule: normal
 
 party 1p: 2
-プリン type=ノーマル lv=50 sex=f hp=206 atk=63 def=70 spe=146 s_atk=163 s_def=86 moves=ネコにこばん,ちいさくなる,れんぞくパンチ,れいとうビーム happiness=93 hidden_power=いわ/34
-オーダイル type=みず lv=50 sex=m hp=143 atk=113 def=196 spe=68 s_atk=105 s_def=153 item=どくバリ moves=ネコにこばん,ほのおのパンチ,サイケこうせん,げきりん hidden_power=はがね/45
+ケーシィ type=エスパー lv=50 sex=m hp=232 atk=177 def=200 spe=187 s_atk=197 s_def=92 moves=ネコにこばん,みずでっぽう,キノコのほうし,たまなげ hidden_power=あく/31
+ゼニガメ type=みず lv=50 sex=m hp=176 atk=107 def=182 spe=70 s_atk=187 s_def=156 moves=ネコにこばん,テクスチャー,かぜおこし,わたほうし hidden_power=どく/61
 
 party 2p: 2
-ニドラン♀ type=どく lv=50 sex=f hp=240 atk=81 def=153 spe=195 s_atk=135 s_def=100 item=やけたきのみ moves=ソーラービーム,ホネブーメラン,スピードスター,ひっかく happiness=161 hidden_power=かくとう/70
-ウツドン type=くさ/どく lv=50 sex=f hp=231 atk=96 def=78 spe=166 s_atk=142 s_def=127 item=きのみ moves=サイコウェーブ happiness=31 hidden_power=エスパー/44
+ラフレシア type=くさ/どく lv=50 sex=m hp=239 atk=194 def=107 spe=174 s_atk=73 s_def=65 item=やけたきのみ moves=あばれる,ネコにこばん,じわれ,れいとうビーム hidden_power=はがね/58
+ワンリキー type=かくとう lv=50 sex=f hp=228 atk=124 def=107 spe=65 s_atk=163 s_def=103 item=ピントレンズ moves=ふきとばし,なきごえ,あくまのキッス,あまいかおり hidden_power=はがね/37
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 13/256 => yes
-1p damage: 33/39 => 249
+choose: 1p=move1 2p=move3
+1p crit: 4/256 => yes
+1p damage: 14/39 => 230
+2p accuracy: 76/256 => yes
+replace: 1p=2
 
 turn 2
-choose: 1p=switch2 2p=none
-2p crit: 17/256 => yes
-2p damage: 20/39 => 236
-replace: 1p=1
+choose: 1p=move1 2p=move3
+2p accuracy: 77/256 => no
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
 
 turn 3
-choose: 1p=move4 2p=move4
-2p crit: 132/256 => no
-2p damage: 14/39 => 230
-1p crit: 2/256 => yes
-1p damage: 38/39 => 254
-1p secondary: 49/256 => no
-
-turn 4
-choose: 1p=move1 2p=move4
-2p crit: 8/256 => yes
-2p damage: 28/39 => 244
-1p crit: 158/256 => no
-1p damage: 14/39 => 230
-
-turn 5
-choose: 1p=move1 2p=move4
-2p crit: 54/256 => no
-2p damage: 35/39 => 251
-1p crit: 17/256 => yes
-1p damage: 35/39 => 251
-
-turn 6
-choose: 1p=move4 2p=move4
-2p crit: 18/256 => no
-2p damage: 15/39 => 231
-1p crit: 10/256 => yes
-1p damage: 20/39 => 236
-1p secondary: 199/256 => no
-replace: 2p=2
-
-turn 7
-choose: 1p=move1 2p=move1
-2p psywave: 9/75 => 9
+choose: 1p=move1 2p=move3
 2p accuracy: 20/256 => yes
-1p crit: 140/256 => no
-1p damage: 27/39 => 243
-
-turn 8
-choose: 1p=move1 2p=move1
-2p psywave: 41/75 => 41
-2p accuracy: 205/256 => no
-1p crit: 245/256 => no
-1p damage: 2/39 => 218

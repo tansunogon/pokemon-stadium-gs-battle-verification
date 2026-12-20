@@ -1,0 +1,44 @@
+format: 1
+# 組み合わせ: いびき・がまん・ソーラービーム 対 じたばた
+rule: normal
+
+party 1p: 2
+マリル type=みず lv=50 sex=m hp=331 atk=76 def=61 spe=183 s_atk=186 s_def=149 item=おうごんのみ moves=いびき,がまん,ソーラービーム,にどげり hidden_power=じめん/70
+オムスター type=みず/いわ lv=50 sex=m hp=359 atk=94 def=111 spe=84 s_atk=127 s_def=120 item=メタルコート moves=いびき,がまん,ソーラービーム,ギガドレイン happiness=98 hidden_power=ひこう/42
+
+party 2p: 3
+スリープ type=エスパー lv=50 sex=f hp=383 atk=86 def=172 spe=64 s_atk=174 s_def=86 moves=じたばた,へんしん,バリアー,ふみつけ hidden_power=エスパー/46
+フシギダネ type=くさ/どく lv=50 sex=f hp=335 atk=169 def=87 spe=123 s_atk=84 s_def=74 item=きせきのタネ moves=じたばた,キノコのほうし hidden_power=どく/32
+ゼニガメ type=みず lv=50 sex=m hp=343 atk=184 def=199 spe=107 s_atk=113 s_def=100 item=せんせいのツメ moves=じたばた,なきごえ,こうごうせい hidden_power=むし/63
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=none 2p=move1
+1p crit: 12/256 => yes
+1p damage: 11/39 => 227
+
+turn 3
+choose: 1p=switch2 2p=move4
+2p crit: 3/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 160/256 => no
+
+turn 4
+choose: 1p=move2 2p=move1
+1p bide_turns: 1/2 => 3
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=none 2p=move2
+1p crit: 154/256 => no
+1p damage: 4/39 => 220

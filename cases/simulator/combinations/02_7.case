@@ -2,41 +2,39 @@ format: 1
 # 組み合わせ: ゲンガー・のろい 対 みがわり
 rule: normal
 
-party 1p: 3
-ゲンガー type=どく/ゴースト lv=50 sex=m hp=164 atk=99 def=98 spe=200 s_atk=139 s_def=126 item=おうじゃのしるし moves=のろい,こうそくいどう,ダブルニードル,アイアンテール happiness=6 hidden_power=ドラゴン/69
-クヌギダマ type=むし lv=50 sex=f hp=168 atk=110 def=115 spe=141 s_atk=107 s_def=89 item=ぎんのこな moves=のろい,こうそくいどう,つるぎのまい,ミサイルばり happiness=173 hidden_power=どく/34
-トゲピー type=ノーマル lv=50 sex=m hp=163 atk=81 def=198 spe=180 s_atk=103 s_def=169 item=おうじゃのしるし moves=のろい,こうそくいどう,なきごえ,ピヨピヨパンチ hidden_power=どく/36
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=156 atk=156 def=152 spe=64 s_atk=145 s_def=191 item=ぎんのこな moves=のろい,こうそくいどう,えんまく,ドわすれ happiness=156 hidden_power=かくとう/43
+ライチュウ type=でんき lv=50 sex=m hp=223 atk=130 def=83 spe=185 s_atk=167 s_def=83 item=きあいのハチマキ moves=のろい,こうそくいどう,ころがる,エアロブラスト happiness=25 hidden_power=エスパー/64
 
-party 2p: 2
-ウインディ type=ほのお lv=50 sex=m hp=256 atk=145 def=149 spe=108 s_atk=108 s_def=195 item=のろいのおふだ moves=みがわり,どくどく,みずでっぽう,かたくなる hidden_power=いわ/64
-サンド type=じめん lv=50 sex=f hp=223 atk=100 def=178 spe=188 s_atk=174 s_def=187 item=きあいのハチマキ moves=みがわり,どくどく,ひのこ hidden_power=いわ/39
+party 2p: 3
+フシギダネ type=くさ/どく lv=50 sex=m hp=162 atk=164 def=169 spe=157 s_atk=158 s_def=191 item=りゅうのキバ moves=みがわり,どくどく,マグニチュード,ゆめくい hidden_power=でんき/61
+サイドン type=じめん/いわ lv=50 sex=m hp=223 atk=121 def=121 spe=69 s_atk=97 s_def=85 item=ラッキーパンチ moves=みがわり,どくどく,てんしのキッス,ハサミギロチン hidden_power=でんき/62
+カブトプス type=みず/いわ lv=50 sex=m hp=221 atk=179 def=150 spe=132 s_atk=149 s_def=69 item=きあいのハチマキ moves=みがわり,どくどく,いやなおと hidden_power=はがね/69
 
 turn 1
 choose: 1p=move1 2p=move1
 
 turn 2
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move1
 
 turn 3
 choose: 1p=move1 2p=move1
-replace: 2p=2
 
 turn 4
 choose: 1p=move1 2p=move1
-replace: 1p=3
 
 turn 5
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move2
+2p accuracy: 29/256 => yes
 
 turn 6
-choose: 1p=move2 2p=move3
-2p crit: 17/256 => yes
-2p damage: 4/39 => 220
-2p secondary: 14/256 => yes
+choose: 1p=move1 2p=move1
 
 turn 7
-choose: 1p=move1 2p=move2
-2p accuracy: 75/256 => yes
+choose: 1p=move2 2p=move1
 
 turn 8
-choose: 1p=move4 2p=move1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p magnitude: 207/256 => 8
+2p damage: 15/39 => 231

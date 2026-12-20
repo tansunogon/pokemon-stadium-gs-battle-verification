@@ -1,0 +1,47 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・あやしいひかり・ねむりごな
+rule: normal
+
+party 1p: 2
+ゴース type=どく/ゴースト lv=50 sex=f hp=399 atk=196 def=191 spe=184 s_atk=123 s_def=138 item=おうじゃのしるし moves=ほえる,ふきとばし,げんしのちから,かなしばり hidden_power=くさ/41
+カポエラー type=かくとう lv=50 sex=m hp=316 atk=144 def=127 spe=117 s_atk=178 s_def=109 item=ながねぎ moves=ほえる,ふきとばし,じわれ,そらをとぶ hidden_power=どく/55
+
+party 2p: 2
+ニョロトノ type=みず lv=50 sex=f hp=320 atk=181 def=100 spe=87 s_atk=153 s_def=138 item=くろおび moves=アンコール,あやしいひかり,ねむりごな,ナイトヘッド hidden_power=あく/38
+オコリザル type=かくとう lv=50 sex=f hp=333 atk=86 def=194 spe=150 s_atk=98 s_def=149 item=まひなおしのみ moves=アンコール,あやしいひかり,ねむりごな,まきつく hidden_power=みず/41
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 45/256 => yes
+2p sleep: 16/19 => 3
+
+turn 2
+choose: 1p=move2 2p=move2
+2p confuse_turns: 3/4 => 4
+
+turn 3
+choose: 1p=move1 2p=move3
+2p accuracy: 157/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+1p confusion: 2/2 => no
+1p force_switch: 2
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 207/256 => yes
+2p crit: 18/256 => no
+1p confusion: 2/2 => no
+1p force_switch: 1
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 44/256 => yes
+2p sleep: 14/19 => 3
+
+turn 7
+choose: 1p=move1 2p=move4
+
+turn 8
+choose: 1p=move2 2p=move2

@@ -3,79 +3,64 @@ format: 1
 rule: normal
 
 party 1p: 2
-ガラガラ type=じめん lv=50 sex=m hp=176 atk=96 def=110 spe=118 s_atk=71 s_def=165 item=ふといホネ moves=ホネこんぼう,メタルクロー,つのでつく,ねむりごな hidden_power=ドラゴン/62
-ヒトカゲ type=ほのお lv=50 sex=m hp=210 atk=107 def=85 spe=160 s_atk=131 s_def=71 item=ふといホネ moves=ホネこんぼう,かげぶんしん,すなあらし,ふくろだたき hidden_power=くさ/69
+ガラガラ type=じめん lv=50 sex=f hp=245 atk=174 def=181 spe=187 s_atk=142 s_def=107 item=ふといホネ moves=ホネこんぼう,ねむる,ねごと,どくのこな hidden_power=ほのお/32
+ピィ type=ノーマル lv=50 sex=f hp=183 atk=79 def=120 spe=133 s_atk=185 s_def=185 item=ふといホネ moves=ホネこんぼう,げんしのちから,れいとうパンチ,しんそく hidden_power=どく/49
 
 party 2p: 2
-ニョロボン type=みず/かくとう lv=50 sex=m hp=179 atk=91 def=190 spe=123 s_atk=123 s_def=100 moves=はたく,ひかりのかべ,きりさく,トリプルキック hidden_power=ほのお/57
-ムウマ type=ゴースト lv=50 sex=m hp=190 atk=83 def=183 spe=134 s_atk=143 s_def=130 moves=ハサミギロチン,オーロラビーム,かいりき,ゆめくい hidden_power=みず/64
+オムスター type=みず/いわ lv=50 sex=m hp=247 atk=93 def=156 spe=149 s_atk=131 s_def=74 item=りゅうのキバ moves=ネコにこばん,わたほうし,あまごい,だいもんじ hidden_power=みず/61
+マリル type=みず lv=50 sex=f hp=233 atk=179 def=168 spe=124 s_atk=144 s_def=154 item=おうじゃのしるし moves=ちきゅうなげ,ひかりのかべ,いわなだれ hidden_power=ひこう/35
 
 turn 1
-choose: 1p=move2 2p=move3
-2p crit: 185/256 => no
-2p damage: 13/39 => 229
-1p crit: 11/256 => yes
-1p damage: 11/39 => 227
-1p accuracy: 243/256 => no
-1p secondary: 59/256 => no
+choose: 1p=move1 2p=move2
+1p crit: 126/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 121/256 => yes
+1p secondary: 24/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-2p accuracy: 230/256 => no
-2p crit: 18/256 => no
-2p damage: 23/39 => 239
-1p crit: 1/256 => yes
-1p damage: 34/39 => 250
-1p accuracy: 216/256 => yes
-1p secondary: 147/256 => no
+choose: 1p=move4 2p=move2
+1p accuracy: 192/256 => no
+2p accuracy: 72/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 193/256 => no
-1p damage: 36/39 => 252
-1p accuracy: 217/256 => no
-1p secondary: 8/256 => yes
-
-turn 4
-choose: 1p=move1 2p=move3
-2p crit: 65/256 => no
-2p damage: 22/39 => 238
-1p crit: 148/256 => no
-1p damage: 4/39 => 220
-1p accuracy: 107/256 => yes
-1p secondary: 26/256 => no
-
-turn 5
-choose: 1p=move1 2p=move2
-1p crit: 13/256 => yes
-1p damage: 12/39 => 228
-1p accuracy: 98/256 => yes
-1p secondary: 25/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 8/256 => yes
+2p damage: 4/39 => 220
+1p crit: 173/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 138/256 => yes
+1p secondary: 13/256 => yes
 replace: 2p=2
 
-turn 6
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 13/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 59/256 => yes
+1p secondary: 22/256 => yes
+
+turn 5
 choose: 1p=move1 2p=move3
-2p crit: 17/256 => yes
-2p damage: 14/39 => 230
-1p crit: 9/256 => yes
-1p damage: 32/39 => 248
-1p accuracy: 150/256 => yes
-1p secondary: 79/256 => no
+2p crit: 10/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 35/256 => yes
+2p secondary: 70/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p kings_rock: 242/256 => no
+1p crit: 15/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 217/256 => no
+1p secondary: 17/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move4
-2p crit: 40/256 => no
-2p damage: 6/39 => 222
-1p crit: 7/256 => yes
-1p damage: 25/39 => 241
-1p accuracy: 4/256 => yes
-1p secondary: 25/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 21/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 224/256 => no
+1p secondary: 2/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move3
-2p crit: 18/256 => no
-2p damage: 18/39 => 234
-1p crit: 159/256 => no
-1p damage: 36/39 => 252
-1p accuracy: 216/256 => yes
-1p secondary: 26/256 => no
+choose: 1p=move2 2p=move1
+2p kings_rock: 31/256 => no

@@ -3,45 +3,53 @@ format: 1
 rule: normal
 
 party 1p: 2
-ピッピ type=ノーマル lv=50 sex=f hp=186 atk=195 def=96 spe=153 s_atk=134 s_def=162 item=するどいくちばし moves=ほえる,ふきとばし,うらみ,のしかかり hidden_power=ドラゴン/70
-ヒメグマ type=ノーマル lv=50 sex=m hp=211 atk=67 def=91 spe=70 s_atk=200 s_def=140 item=とけないこおり moves=ほえる,ふきとばし,しんぴのまもり,こわいかお hidden_power=かくとう/67
+マンタイン type=みず/ひこう lv=50 sex=m hp=151 atk=164 def=135 spe=92 s_atk=181 s_def=97 item=りゅうのキバ moves=ほえる,ふきとばし,いあいぎり,いかり hidden_power=じめん/58
+ドガース type=どく lv=50 sex=m hp=258 atk=172 def=189 spe=132 s_atk=194 s_def=162 item=おうじゃのしるし moves=ほえる,ふきとばし,すなかけ,はらだいこ happiness=74 hidden_power=いわ/52
 
 party 2p: 2
-セレビィ type=くさ/エスパー lv=50 sex=none hp=157 atk=69 def=159 spe=179 s_atk=116 s_def=164 item=おうじゃのしるし moves=アンコール,かなしばり,うらみ,がまん happiness=194 hidden_power=むし/64
-ダグトリオ type=じめん lv=50 sex=m hp=189 atk=149 def=138 spe=96 s_atk=113 s_def=199 item=けむりだま moves=アンコール,かなしばり,うらみ,プレゼント hidden_power=でんき/54
+ハリーセン type=みず/どく lv=50 sex=f hp=153 atk=79 def=63 spe=77 s_atk=116 s_def=92 moves=アンコール,かなしばり,うらみ,ミルクのみ hidden_power=じめん/31
+コイル type=でんき/はがね lv=50 sex=none hp=257 atk=170 def=110 spe=73 s_atk=154 s_def=184 item=かたいいし moves=アンコール,かなしばり,うらみ,あてみなげ hidden_power=いわ/62
 
 turn 1
-choose: 1p=move2 2p=move3
+choose: 1p=move2 2p=move4
 1p force_switch: 2
 
 turn 2
-choose: 1p=move2 2p=move3
+choose: 1p=move2 2p=move1
 1p force_switch: 1
 
 turn 3
-choose: 1p=move2 2p=move2
-2p accuracy: 140/256 => yes
+choose: 1p=move1 2p=move1
 1p force_switch: 2
 
 turn 4
 choose: 1p=move3 2p=move2
-2p accuracy: 7/256 => yes
-2p disable_turns: 3/7 => 3
+1p crit: 121/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 242/256 => yes
+2p accuracy: 8/256 => yes
+2p disable_turns: 1/7 => 1
 
 turn 5
-choose: 1p=move1 2p=move2
-2p accuracy: 201/256 => no
-1p force_switch: 1
+choose: 1p=move2 2p=move1
+2p encore_turns: 4/4 => 6
 
 turn 6
-choose: 1p=move1 2p=move1
-1p force_switch: 2
+choose: 1p=move2 2p=move3
+1p crit: 7/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 19/256 => yes
+2p spite: 3/4 => 4
 
 turn 7
-choose: 1p=move2 2p=move2
-2p accuracy: 80/256 => yes
-1p force_switch: 1
+choose: 1p=move2 2p=move1
+1p crit: 9/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 37/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move1
-1p force_switch: 2
+choose: 1p=move1 2p=move3
+1p crit: 10/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 243/256 => no
+2p spite: 1/4 => 2

@@ -3,20 +3,31 @@ format: 1
 rule: normal
 
 party 1p: 2
-リングマ type=ノーマル lv=50 sex=m hp=178 atk=127 def=148 spe=155 s_atk=61 s_def=118 item=たべのこし moves=フラッシュ,だましうち hidden_power=いわ/59
-ルージュラ type=こおり/エスパー lv=100 sex=f hp=301 atk=64 def=159 spe=174 s_atk=203 s_def=178 item=けむりだま moves=いわなだれ,つのドリル,おうふくビンタ,サイコキネシス happiness=78 hidden_power=エスパー/58 ppup=0,0,1,0
+ヤドン type=みず/エスパー lv=50 sex=f hp=154 atk=92 def=38 spe=98 s_atk=73 s_def=100 item=おうじゃのしるし moves=ナイトヘッド hidden_power=じめん/49
+コクーン type=どく/むし lv=50 sex=f hp=225 atk=87 def=147 spe=102 s_atk=83 s_def=131 item=でんきだま moves=バブルこうせん,キノコのほうし,うたう hidden_power=ドラゴン/35 pp=9,2,4 ppup=0,1,0
 
-party 2p: 1
-ブビィ type=ほのお lv=5 sex=m hp=28 atk=30 def=30 spe=26 s_atk=14 s_def=21 item=メタルパウダー moves=にどげり,みずでっぽう hidden_power=でんき/51 ppup=3,1
+party 2p: 2
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=67 atk=57 def=76 spe=120 s_atk=98 s_def=142 item=もくたん moves=しびれごな,エアロブラスト,ヨガのポーズ,ちいさくなる hidden_power=みず/33 pp=9,0,0,16 ppup=3,0,1,0
+ムウマ type=ゴースト lv=50 sex=f hp=102 atk=151 def=155 spe=76 s_atk=95 s_def=41 item=きせきのタネ moves=こわいかお,いやなおと,とっしん,はっぱカッター happiness=56 hidden_power=ほのお/34 ppup=3,0,0,0
 
 turn 1
-choose: 1p=move1 2p=move2
-1p accuracy: 178/256 => yes
-2p crit: 18/256 => no
-2p damage: 1/39 => 217
-2p accuracy: 149/256 => yes
+choose: 1p=move1 2p=move4
+1p accuracy: 153/256 => yes
+1p kings_rock: 118/256 => no
 
 turn 2
-choose: 1p=move2 2p=move2
-1p crit: 7/256 => yes
-1p damage: 15/39 => 231
+choose: 1p=move1 2p=move1
+2p accuracy: 192/256 => no
+1p accuracy: 137/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move2
+1p kings_rock: 13/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p kings_rock: 30/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1

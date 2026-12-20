@@ -3,34 +3,68 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヤミカラス type=ひこう/あく lv=50 sex=f hp=231 atk=143 def=108 spe=132 s_atk=143 s_def=75 item=たべのこし moves=みちづれ,ちきゅうなげ,のしかかり,サイコウェーブ happiness=47 hidden_power=ほのお/32
-ピチュー type=でんき lv=50 sex=f hp=212 atk=72 def=145 spe=160 s_atk=113 s_def=182 item=まがったスプーン moves=みちづれ,ねむる,ねごと,まきつく hidden_power=みず/46
+マグマラシ type=ほのお lv=50 sex=m hp=187 atk=87 def=146 spe=166 s_atk=85 s_def=70 item=せんせいのツメ moves=みちづれ,ねむる,いびき,こころのめ hidden_power=みず/51
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=163 atk=66 def=137 spe=72 s_atk=150 s_def=86 item=かたいいし moves=みちづれ,わたほうし,ちきゅうなげ,にらみつける hidden_power=こおり/47
 
 party 2p: 2
-ニューラ type=こおり/あく lv=50 sex=m hp=163 atk=196 def=68 spe=115 s_atk=115 s_def=148 item=せんせいのツメ moves=はかいこうせん,オウムがえし,スピードスター happiness=45 hidden_power=あく/54
-ホーホー type=ノーマル/ひこう lv=50 sex=m hp=244 atk=186 def=103 spe=179 s_atk=86 s_def=100 item=せんせいのツメ moves=はかいこうせん,ハサミギロチン,ねむりごな,メタルクロー happiness=42 hidden_power=どく/58
+エビワラー type=かくとう lv=50 sex=m hp=233 atk=88 def=200 spe=159 s_atk=89 s_def=172 item=せんせいのツメ moves=はかいこうせん,かえんぐるま,まるくなる,メガトンパンチ happiness=139 hidden_power=いわ/70
+リザード type=ほのお lv=50 sex=m hp=209 atk=101 def=96 spe=161 s_atk=154 s_def=84 item=ふしぎなきのみ moves=はかいこうせん,じたばた,こなゆき,プレゼント hidden_power=ゴースト/36
 
 turn 1
-choose: 1p=move1 2p=move1
-2p quick_claw: 61/256 => no
-2p crit: 8/256 => yes
+choose: 1p=move3 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 14/256 => yes
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p secondary: 76/256 => yes
+2p crit: 196/256 => no
 2p damage: 27/39 => 243
-2p accuracy: 97/256 => yes
+2p accuracy: 161/256 => yes
 
 turn 2
 choose: 1p=move1 2p=none
-2p quick_claw: 12/256 => yes
+both claw_order: 1/2 => 1p
+1p quick_claw: 5/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move3
-2p quick_claw: 141/256 => no
-2p crit: 44/256 => no
-2p damage: 33/39 => 249
-replace: 1p=2 2p=2
+both claw_order: 2/2 => 2p
+2p quick_claw: 27/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p quick_claw: 249/256 => no
-2p crit: 17/256 => yes
+both claw_order: 2/2 => 2p
+2p quick_claw: 1/256 => yes
+2p crit: 16/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 136/256 => yes
+
+turn 5
+choose: 1p=move1 2p=none
+both claw_order: 1/2 => 1p
+1p quick_claw: 50/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 14/256 => yes
+2p crit: 213/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 250/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 61/256 => no
+2p quick_claw: 61/256 => no
+2p crit: 3/256 => yes
 2p damage: 2/39 => 218
-2p accuracy: 229/256 => yes
+2p accuracy: 92/256 => yes
+
+turn 8
+choose: 1p=move3 2p=none
+both claw_order: 1/2 => 1p
+1p quick_claw: 36/256 => yes
+1p crit: 9/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 2/256 => yes

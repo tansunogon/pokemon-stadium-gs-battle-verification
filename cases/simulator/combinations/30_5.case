@@ -3,57 +3,50 @@ format: 1
 rule: normal
 
 party 1p: 2
-カブトプス type=みず/いわ lv=50 sex=m hp=234 atk=80 def=135 spe=96 s_atk=128 s_def=132 item=こおったきのみ moves=オーロラビーム,メガトンパンチ,おんがえし,あばれる hidden_power=こおり/33
-ベロリンガ type=ノーマル lv=50 sex=m hp=163 atk=158 def=168 spe=177 s_atk=99 s_def=176 moves=オーロラビーム,のろい,タマゴばくだん,ほえる hidden_power=でんき/61
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=257 atk=62 def=78 spe=133 s_atk=128 s_def=180 moves=オーロラビーム,くろいまなざし,はかいこうせん,どろかけ happiness=110 hidden_power=ひこう/64
+ウリムー type=こおり/じめん lv=50 sex=m hp=218 atk=61 def=112 spe=62 s_atk=198 s_def=183 item=りゅうのウロコ moves=オーロラビーム,フラッシュ,しめつける,たつまき hidden_power=エスパー/59
 
 party 2p: 2
-パルシェン type=みず/こおり lv=50 sex=f hp=237 atk=146 def=155 spe=103 s_atk=106 s_def=175 item=けむりだま moves=しろいきり,フラッシュ,みずでっぽう,なみのり hidden_power=ドラゴン/40
-ゴース type=どく/ゴースト lv=50 sex=f hp=250 atk=86 def=153 spe=61 s_atk=133 s_def=171 item=もくたん moves=しろいきり,でんじほう,きしかいせい,たいあたり hidden_power=いわ/37
+ナッシー type=くさ/エスパー lv=50 sex=f hp=142 atk=193 def=136 spe=130 s_atk=173 s_def=170 item=りゅうのウロコ moves=しろいきり,みちづれ,キノコのほうし,いかり happiness=63 hidden_power=ゴースト/41
+アリゲイツ type=みず lv=50 sex=m hp=187 atk=126 def=70 spe=185 s_atk=92 s_def=158 item=とけないこおり moves=しろいきり,ほのおのうず happiness=36 hidden_power=エスパー/62
 
 turn 1
 choose: 1p=move1 2p=move1
 1p crit: 17/256 => yes
-1p damage: 21/39 => 237
-1p secondary: 19/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 160/256 => no
 
 turn 2
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 9/39 => 225
-1p secondary: 23/256 => yes
+choose: 1p=move4 2p=move3
+1p crit: 14/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 174/256 => yes
+2p sleep: 10/19 => 2
 
 turn 3
 choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 39/39 => 255
-1p secondary: 229/256 => no
 
 turn 4
 choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 24/39 => 240
-1p secondary: 198/256 => no
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 81/256 => no
-1p damage: 11/39 => 227
-1p secondary: 17/256 => yes
+1p crit: 148/256 => no
+1p damage: 2/39 => 218
+1p secondary: 249/256 => no
 
 turn 6
-choose: 1p=move2 2p=move1
-1p crit: 233/256 => no
-1p damage: 4/39 => 220
-1p accuracy: 56/256 => yes
+choose: 1p=move3 2p=move1
+1p crit: 7/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 229/256 => yes
+replace: 2p=2
 
 turn 7
-choose: 1p=move2 2p=move1
-1p crit: 126/256 => no
-1p damage: 26/39 => 242
-1p accuracy: 167/256 => yes
+choose: 1p=none 2p=move1
 
 turn 8
 choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 4/39 => 220
-1p secondary: 3/256 => yes
+1p crit: 200/256 => no
+1p damage: 10/39 => 226
+1p secondary: 13/256 => yes

@@ -2,59 +2,53 @@ format: 1
 # 技: うらみ
 rule: normal
 
-party 1p: 2
-ポッポ type=ノーマル/ひこう lv=50 sex=m hp=154 atk=151 def=197 spe=146 s_atk=139 s_def=89 moves=うらみ,こころのめ,じごくぐるま,きりさく hidden_power=ひこう/59
-クヌギダマ type=むし lv=50 sex=f hp=177 atk=81 def=181 spe=102 s_atk=129 s_def=72 item=せんせいのツメ moves=うらみ,ピヨピヨパンチ happiness=30 hidden_power=いわ/39
+party 1p: 3
+チョンチー type=みず/でんき lv=50 sex=m hp=168 atk=71 def=133 spe=78 s_atk=185 s_def=117 moves=うらみ,つのでつく,テクスチャー２,まるくなる hidden_power=かくとう/57
+エアームド type=ひこう/はがね lv=50 sex=m hp=230 atk=175 def=139 spe=65 s_atk=64 s_def=80 item=ラッキーパンチ moves=うらみ,こうごうせい,しびれごな happiness=8 hidden_power=じめん/69
+ツボツボ type=むし/いわ lv=50 sex=m hp=236 atk=70 def=200 spe=100 s_atk=78 s_def=70 item=のろいのおふだ moves=うらみ,スモッグ,へびにらみ,きあいだめ hidden_power=こおり/59
 
 party 2p: 3
-カイリキー type=かくとう lv=50 sex=m hp=163 atk=108 def=161 spe=88 s_atk=149 s_def=72 item=くろいメガネ moves=じしん,みずでっぽう happiness=64 hidden_power=かくとう/32
-リングマ type=ノーマル lv=50 sex=m hp=191 atk=80 def=106 spe=69 s_atk=60 s_def=106 item=するどいくちばし moves=しめつける,あくまのキッス,かなしばり,ヘドロこうげき happiness=241 hidden_power=かくとう/62
-カメックス type=みず lv=50 sex=m hp=180 atk=134 def=64 spe=136 s_atk=115 s_def=112 item=ラッキーパンチ moves=けたぐり,みねうち hidden_power=いわ/40
+デリバード type=こおり/ひこう lv=50 sex=m hp=178 atk=197 def=94 spe=87 s_atk=178 s_def=131 item=せんせいのツメ moves=リフレクター,しっぽをふる,みやぶる hidden_power=あく/65
+プテラ type=ひこう/いわ lv=50 sex=f hp=153 atk=65 def=170 spe=121 s_atk=176 s_def=164 moves=たいあたり,きりさく,ねんりき happiness=10 hidden_power=いわ/36
+マグマラシ type=ほのお lv=50 sex=m hp=235 atk=136 def=66 spe=83 s_atk=186 s_def=175 item=ぎんのこな moves=エアロブラスト,すなかけ,スピードスター,つつく happiness=144 hidden_power=ゴースト/69
 
 turn 1
-choose: 1p=move2 2p=move2
-2p crit: 169/256 => no
-2p damage: 27/39 => 243
+choose: 1p=move1 2p=move2
+2p quick_claw: 16/256 => yes
+1p spite: 1/4 => 2
 
 turn 2
 choose: 1p=move1 2p=move1
-1p spite: 4/4 => 5
-2p crit: 248/256 => no
-2p secondary: 67/256 => no
+2p quick_claw: 43/256 => yes
+1p spite: 1/4 => 2
 
 turn 3
-choose: 1p=move1 2p=move1
-1p spite: 3/4 => 4
-2p crit: 129/256 => no
-2p secondary: 228/256 => no
+choose: 1p=move3 2p=move3
+2p quick_claw: 14/256 => yes
+1p conversion2: ゴースト
 
 turn 4
-choose: 1p=move2 2p=move1
-2p crit: 2/256 => yes
-2p secondary: 183/256 => no
+choose: 1p=move3 2p=move2
+2p quick_claw: 61/256 => no
+1p conversion2: いわ
 
 turn 5
-choose: 1p=move1 2p=move2
-1p spite: 3/4 => 4
-2p crit: 17/256 => yes
-2p damage: 33/39 => 249
+choose: 1p=move1 2p=move1
+2p quick_claw: 17/256 => yes
+1p spite: 4/4 => 5
 
 turn 6
-choose: 1p=move1 2p=move2
-1p spite: 2/4 => 3
-2p crit: 137/256 => no
-2p damage: 23/39 => 239
+choose: 1p=move2 2p=move1
+2p quick_claw: 60/256 => yes
+1p crit: 2/256 => yes
+1p damage: 38/39 => 254
 
 turn 7
-choose: 1p=move1 2p=move2
-1p spite: 2/4 => 3
-2p crit: 159/256 => no
-2p damage: 13/39 => 229
+choose: 1p=move1 2p=move1
+2p quick_claw: 113/256 => no
+1p spite: 1/4 => 2
 
 turn 8
-choose: 1p=move4 2p=move2
-1p crit: 64/256 => yes
-1p damage: 21/39 => 237
-2p crit: 17/256 => yes
-2p damage: 16/39 => 232
-replace: 1p=2
+choose: 1p=move3 2p=move2
+2p quick_claw: 251/256 => no
+1p conversion2: はがね

@@ -3,49 +3,75 @@ format: 1
 rule: normal
 
 party 1p: 2
-ラッキー type=ノーマル lv=50 sex=f hp=217 atk=195 def=136 spe=104 s_atk=119 s_def=152 item=ラッキーパンチ moves=のしかかり,げんしのちから,にどげり happiness=158 hidden_power=いわ/70
-ドンファン type=じめん lv=50 sex=f hp=203 atk=190 def=119 spe=61 s_atk=142 s_def=69 item=ラッキーパンチ moves=のしかかり,あてみなげ,にほんばれ,とっしん happiness=154 hidden_power=ドラゴン/47
+ラッキー type=ノーマル lv=50 sex=f hp=148 atk=72 def=61 spe=114 s_atk=184 s_def=135 item=ラッキーパンチ moves=のしかかり,はたく,ほろびのうた,アンコール hidden_power=ひこう/42
+サナギラス type=じめん/いわ lv=50 sex=f hp=157 atk=180 def=110 spe=99 s_atk=169 s_def=78 item=ラッキーパンチ moves=のしかかり,だましうち,でんじは,まもる hidden_power=ゴースト/47
 
 party 2p: 2
-タッツー type=みず lv=50 sex=f hp=198 atk=186 def=108 spe=104 s_atk=192 s_def=102 item=きのみジュース moves=ふぶき,つのドリル,なみのり,じたばた hidden_power=あく/42
-ベトベター type=どく lv=50 sex=m hp=203 atk=197 def=98 spe=120 s_atk=73 s_def=167 item=どくバリ moves=かぜおこし,みきり happiness=192 hidden_power=どく/70
+ドククラゲ type=みず/どく lv=50 sex=m hp=170 atk=65 def=144 spe=62 s_atk=103 s_def=160 item=くろおび moves=いわくだき,ほえる,サイケこうせん hidden_power=くさ/66
+パルシェン type=みず/こおり lv=50 sex=m hp=192 atk=195 def=134 spe=173 s_atk=122 s_def=159 item=きあいのハチマキ moves=じしん,かみつく,ねんりき,しんそく hidden_power=くさ/51
 
 turn 1
-choose: 1p=move1 2p=move2
-both speed_tie: 1/2 => 1p
-1p crit: 158/256 => no
-1p damage: 38/39 => 254
-1p secondary: 180/256 => no
-2p accuracy: 1/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 76/256 => yes
 
 turn 2
-choose: 1p=move4 2p=move1
-2p crit: 17/256 => yes
-2p damage: 10/39 => 226
-2p accuracy: 184/256 => no
-2p secondary: 25/256 => yes
-1p crit: 220/256 => no
-1p damage: 29/39 => 245
-1p accuracy: 172/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 54/256 => yes
+1p damage: 19/39 => 235
+1p secondary: 58/256 => yes
+2p paralysis: 165/256 => no
+2p crit: 135/256 => no
+2p damage: 9/39 => 225
+2p secondary: 24/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move4
-1p crit: 133/256 => no
-1p damage: 35/39 => 251
-1p secondary: 28/256 => yes
-replace: 2p=2
+2p paralysis: 63/256 => yes
+1p crit: 3/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 39/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-1p crit: 2/256 => yes
-1p damage: 28/39 => 244
-1p secondary: 13/256 => yes
+choose: 1p=move1 2p=move3
+1p crit: 61/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 4/256 => yes
+2p focus_band: 31/256 => no
+replace: 2p=1
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 144/256 => no
-1p damage: 10/39 => 226
-1p secondary: 67/256 => yes
+1p crit: 35/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 43/256 => yes
+2p paralysis: 64/256 => no
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 118/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 56/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 50/256 => yes
+2p paralysis: 147/256 => no
+2p crit: 244/256 => no
+2p damage: 10/39 => 226
+2p secondary: 44/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 64/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 52/256 => yes
+2p paralysis: 61/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move2
+1p encore_turns: 1/4 => 3
+2p paralysis: 192/256 => no
+2p crit: 51/256 => no
+2p damage: 5/39 => 221
+2p secondary: 39/256 => yes

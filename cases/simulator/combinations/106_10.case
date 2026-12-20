@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: 持ち物なし・ねむる・ねごと・オウムがえし 対 ソーラービーム・ロケットずつき・にほんばれ
+rule: normal
+
+party 1p: 3
+バタフリー type=ひこう/むし lv=50 sex=f hp=300 atk=183 def=124 spe=183 s_atk=71 s_def=70 moves=ねむる,ねごと,オウムがえし,ふきとばし hidden_power=あく/32
+マグマラシ type=ほのお lv=50 sex=f hp=395 atk=173 def=194 spe=99 s_atk=105 s_def=115 moves=ねむる,ねごと,オウムがえし,まるくなる hidden_power=じめん/39
+サワムラー type=かくとう lv=50 sex=m hp=322 atk=190 def=64 spe=62 s_atk=196 s_def=105 moves=ねむる,ねごと,オウムがえし,ようかいえき happiness=36 hidden_power=はがね/43
+
+party 2p: 2
+ワニノコ type=みず lv=50 sex=m hp=381 atk=93 def=96 spe=102 s_atk=141 s_def=140 item=こおったきのみ moves=ソーラービーム,ロケットずつき,にほんばれ,にらみつける happiness=119 hidden_power=ゴースト/57
+ケーシィ type=エスパー lv=50 sex=m hp=366 atk=152 def=163 spe=113 s_atk=72 s_def=103 item=せんせいのツメ moves=ソーラービーム,ロケットずつき,にほんばれ,フラッシュ happiness=34 hidden_power=ドラゴン/69
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 9/256 => yes
+2p damage: 6/39 => 222
+
+turn 3
+choose: 1p=move1 2p=move2
+
+turn 4
+choose: 1p=move2 2p=none
+1p sleep_talk: ねむる
+2p crit: 47/256 => no
+2p damage: 2/39 => 218
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move2 2p=none
+1p sleep_talk: ふきとばし
+2p crit: 28/256 => no
+2p damage: 15/39 => 231
+
+turn 8
+choose: 1p=move2 2p=move4
+1p sleep_talk: ねむる

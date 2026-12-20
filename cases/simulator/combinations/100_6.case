@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: ねごと・れんぞくぎり 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=50 sex=f hp=204 atk=63 def=110 spe=145 s_atk=146 s_def=171 item=きあいのハチマキ moves=ねごと,れんぞくぎり,かえんほうしゃ,ミラーコート hidden_power=くさ/43
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=259 atk=61 def=92 spe=65 s_atk=128 s_def=88 item=はっかのみ moves=ねごと,れんぞくぎり,ヘドロこうげき happiness=45 hidden_power=いわ/61
+フーディン type=エスパー lv=50 sex=m hp=272 atk=198 def=157 spe=72 s_atk=95 s_def=88 item=もくたん moves=ねごと,れんぞくぎり,メガドレイン,のしかかり hidden_power=エスパー/32
+
+party 2p: 2
+ヤドキング type=みず/エスパー lv=50 sex=m hp=314 atk=157 def=109 spe=11 s_atk=165 s_def=181 item=せんせいのツメ moves=さいみんじゅつ,ねむりごな,くろいまなざし,１０まんボルト hidden_power=ほのお/66
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=264 atk=129 def=99 spe=10 s_atk=177 s_def=193 item=たべのこし moves=さいみんじゅつ,ねむりごな,ねむる,ねごと hidden_power=むし/43
+
+turn 1
+choose: 1p=move1 2p=move3
+2p quick_claw: 8/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p quick_claw: 180/256 => no
+1p crit: 110/256 => no
+1p accuracy: 209/256 => yes
+1p damage: 31/39 => 247
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+2p secondary: 218/256 => no
+
+turn 3
+choose: 1p=move2 2p=move2
+2p quick_claw: 135/256 => no
+1p crit: 4/256 => yes
+1p accuracy: 113/256 => yes
+1p damage: 37/39 => 253
+2p accuracy: 184/256 => yes
+2p sleep: 13/19 => 3
+
+turn 4
+choose: 1p=move2 2p=move1
+2p quick_claw: 61/256 => no
+2p accuracy: 153/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+2p quick_claw: 27/256 => yes
+2p accuracy: 66/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+2p quick_claw: 93/256 => no
+2p accuracy: 137/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p quick_claw: 148/256 => no
+2p accuracy: 4/256 => yes
+2p sleep: 4/19 => 2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 38/256 => yes
+2p accuracy: 55/256 => yes
+1p sleep_talk: ミラーコート

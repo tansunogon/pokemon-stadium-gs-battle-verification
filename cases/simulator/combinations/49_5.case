@@ -3,54 +3,50 @@ format: 1
 rule: normal
 
 party 1p: 2
-マグマラシ type=ほのお lv=50 sex=m hp=145 atk=99 def=192 spe=146 s_atk=165 s_def=175 item=ふしぎなきのみ moves=こらえる,きしかいせい,じわれ,じばく happiness=249 hidden_power=じめん/56
-ニョロゾ type=みず lv=50 sex=m hp=222 atk=186 def=87 spe=84 s_atk=179 s_def=128 item=まがったスプーン moves=こらえる,きしかいせい,くろいまなざし,ハイドロポンプ happiness=221 hidden_power=あく/65
+デンリュウ type=でんき lv=50 sex=m hp=145 atk=63 def=139 spe=74 s_atk=93 s_def=78 item=きあいのハチマキ moves=こらえる,きしかいせい,きりさく,ゴッドバード hidden_power=むし/64
+マンタイン type=みず/ひこう lv=50 sex=m hp=228 atk=121 def=73 spe=136 s_atk=99 s_def=111 item=ぎんのこな moves=こらえる,きしかいせい,かえんほうしゃ,テクスチャー happiness=106 hidden_power=どく/59
 
 party 2p: 2
-キングドラ type=みず/ドラゴン lv=50 sex=f hp=186 atk=167 def=169 spe=150 s_atk=126 s_def=151 item=せんせいのツメ moves=はかいこうせん,なきごえ,あばれる,うずしお hidden_power=でんき/31
-パラセクト type=くさ/むし lv=50 sex=f hp=181 atk=117 def=64 spe=137 s_atk=194 s_def=190 moves=はかいこうせん,サイコキネシス,れんぞくパンチ,みちづれ hidden_power=いわ/42
+マリルリ type=みず lv=50 sex=m hp=210 atk=138 def=198 spe=186 s_atk=78 s_def=87 item=ぎんのこな moves=はかいこうせん,どくガス,しろいきり,かえんほうしゃ happiness=60 hidden_power=エスパー/59
+ブースター type=ほのお lv=50 sex=m hp=188 atk=87 def=163 spe=194 s_atk=105 s_def=182 item=おうじゃのしるし moves=はかいこうせん,くろいまなざし,ボーンラッシュ,きりさく happiness=67 hidden_power=いわ/67
 
 turn 1
-choose: 1p=move1 2p=move1
-1p protect: 49/255 => yes
-2p crit: 23/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 184/256 => yes
+choose: 1p=move2 2p=move1
+2p crit: 5/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 216/256 => yes
 
 turn 2
 choose: 1p=move2 2p=none
-2p quick_claw: 56/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-1p protect: 145/255 => yes
-2p crit: 108/256 => no
-2p damage: 10/39 => 226
-2p accuracy: 96/256 => yes
+choose: 1p=move1 2p=move3
+1p protect: 50/255 => yes
 
 turn 4
-choose: 1p=move1 2p=none
-1p protect: 153/255 => no
-
-turn 5
-choose: 1p=move4 2p=move1
-2p quick_claw: 173/256 => no
+choose: 1p=move2 2p=move1
 2p crit: 89/256 => no
 2p damage: 28/39 => 244
-2p accuracy: 229/256 => yes
-replace: 1p=2
+2p accuracy: 166/256 => yes
+1p focus_band: 30/256 => yes
+
+turn 5
+choose: 1p=move1 2p=none
+1p protect: 245/255 => yes
 
 turn 6
-choose: 1p=move3 2p=none
-2p quick_claw: 186/256 => no
+choose: 1p=move1 2p=move1
+1p protect: 127/255 => yes
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 246/256 => no
 
 turn 7
-choose: 1p=move3 2p=move2
-2p quick_claw: 159/256 => no
+choose: 1p=move1 2p=move1
+1p protect: 14/255 => yes
+2p crit: 121/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 93/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move1
-2p quick_claw: 1/256 => yes
-2p crit: 109/256 => no
-2p damage: 26/39 => 242
-2p accuracy: 229/256 => yes
+choose: 1p=move4 2p=none

@@ -1,0 +1,44 @@
+format: 1
+# 組み合わせ: いびき・がまん・ソーラービーム 対 じたばた
+rule: normal
+
+party 1p: 3
+ヒトカゲ type=ほのお lv=50 sex=m hp=379 atk=97 def=100 spe=132 s_atk=114 s_def=182 moves=いびき,がまん,ソーラービーム,いばる happiness=227 hidden_power=はがね/57
+ワニノコ type=みず lv=50 sex=f hp=344 atk=159 def=95 spe=93 s_atk=105 s_def=118 item=どくけしのみ moves=いびき,がまん,ソーラービーム,いやしのすず hidden_power=じめん/43
+ビリリダマ type=でんき lv=50 sex=none hp=318 atk=94 def=85 spe=179 s_atk=139 s_def=159 item=おうじゃのしるし moves=いびき,がまん,ソーラービーム,したでなめる hidden_power=むし/59
+
+party 2p: 3
+ゴローン type=じめん/いわ lv=50 sex=f hp=368 atk=199 def=103 spe=136 s_atk=108 s_def=188 item=ひかりのこな moves=じたばた,つつく,ハサミギロチン,しっぽをふる hidden_power=むし/34
+ロコン type=ほのお lv=50 sex=f hp=389 atk=184 def=105 spe=186 s_atk=130 s_def=82 moves=じたばた,きゅうけつ hidden_power=エスパー/37
+シャワーズ type=みず lv=50 sex=m hp=378 atk=185 def=138 spe=185 s_atk=188 s_def=89 item=やけたきのみ moves=じたばた,みだれづき,オーロラビーム,かいりき happiness=235 hidden_power=じめん/62
+
+turn 1
+choose: 1p=move2 2p=move1
+1p bide_turns: 2/2 => 4
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 20/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=none 2p=move1
+1p crit: 13/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 146/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=none 2p=move3
+2p accuracy: 5/256 => yes
+replace: 1p=3

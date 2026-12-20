@@ -2,51 +2,44 @@ format: 1
 # 組み合わせ: ひかりのかべ 対 なみのり
 rule: normal
 
-party 1p: 3
-ベロリンガ type=ノーマル lv=50 sex=m hp=165 atk=129 def=148 spe=66 s_atk=101 s_def=129 item=きせきのみ moves=ひかりのかべ,くろいきり,かげぶんしん happiness=52 hidden_power=はがね/66
-ウツボット type=くさ/どく lv=50 sex=m hp=254 atk=82 def=133 spe=173 s_atk=190 s_def=184 item=きあいのハチマキ moves=ひかりのかべ,くろいきり,かげぶんしん,トリプルキック hidden_power=ゴースト/64
-トサキント type=みず lv=50 sex=m hp=208 atk=117 def=127 spe=154 s_atk=132 s_def=167 item=せんせいのツメ moves=ひかりのかべ,くろいきり,きしかいせい,すいとる hidden_power=ひこう/63
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=m hp=203 atk=71 def=129 spe=178 s_atk=119 s_def=92 item=やけたきのみ moves=ひかりのかべ,くろいきり,タマゴばくだん happiness=213 hidden_power=ほのお/53
+マタドガス type=どく lv=50 sex=f hp=156 atk=175 def=123 spe=116 s_atk=73 s_def=171 item=のろいのおふだ moves=ひかりのかべ,くろいきり,バブルこうせん,かみなりパンチ hidden_power=あく/49
 
 party 2p: 2
-アリアドス type=どく/むし lv=50 sex=m hp=173 atk=148 def=83 spe=144 s_atk=170 s_def=152 item=こおったきのみ moves=なみのり,つつく,ミルクのみ,ヘドロばくだん hidden_power=くさ/66
-ニューラ type=こおり/あく lv=50 sex=f hp=176 atk=162 def=78 spe=69 s_atk=133 s_def=184 item=かたいいし moves=なみのり,リフレクター,にどげり,たきのぼり hidden_power=でんき/41
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=182 atk=60 def=82 spe=145 s_atk=149 s_def=152 item=おうごんのみ moves=なみのり,ねごと happiness=31 hidden_power=ゴースト/40
+プテラ type=ひこう/いわ lv=50 sex=m hp=194 atk=151 def=129 spe=116 s_atk=89 s_def=187 item=おうじゃのしるし moves=なみのり,ようかいえき,きしかいせい,やつあたり hidden_power=あく/44
 
 turn 1
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move1
+2p crit: 68/256 => no
+2p damage: 20/39 => 236
 
 turn 2
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 17/39 => 233
+2p crit: 15/256 => yes
+2p damage: 4/39 => 220
+replace: 1p=2
 
 turn 3
-choose: 1p=move2 2p=move1
-2p crit: 136/256 => no
-2p damage: 30/39 => 246
+choose: 1p=move1 2p=move2
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 11/39 => 227
+2p crit: 16/256 => yes
+2p damage: 2/39 => 218
 
 turn 5
 choose: 1p=move1 2p=move1
 2p crit: 18/256 => no
-2p damage: 3/39 => 219
+2p damage: 16/39 => 232
 
 turn 6
 choose: 1p=move1 2p=move1
-2p crit: 81/256 => no
-2p damage: 20/39 => 236
+2p crit: 80/256 => no
+2p damage: 37/39 => 253
 
 turn 7
-choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
-2p damage: 37/39 => 253
-replace: 1p=3
-
-turn 8
 choose: 1p=move1 2p=move1
-1p quick_claw: 212/256 => no
-2p crit: 11/256 => yes
-2p damage: 34/39 => 250
+2p crit: 14/256 => yes
+2p damage: 11/39 => 227

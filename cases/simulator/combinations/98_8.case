@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: ころがる 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=331 atk=82 def=133 spe=115 s_atk=115 s_def=126 item=りゅうのウロコ moves=ころがる,まるくなる,ひっさつまえば,はねる hidden_power=ほのお/39
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=232 atk=104 def=163 spe=92 s_atk=95 s_def=89 item=きあいのハチマキ moves=ころがる,まるくなる,エアロブラスト,すいとる hidden_power=ドラゴン/39
+
+party 2p: 2
+フーディン type=エスパー lv=50 sex=m hp=361 atk=71 def=76 spe=10 s_atk=173 s_def=147 item=まひなおしのみ moves=さいみんじゅつ,ねむりごな,まきつく,おうふくビンタ hidden_power=エスパー/64
+シードラ type=みず lv=50 sex=m hp=377 atk=158 def=126 spe=14 s_atk=90 s_def=70 moves=さいみんじゅつ,ねむりごな,みがわり hidden_power=ゴースト/63
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 86/256 => yes
+1p damage: 21/39 => 237
+2p accuracy: 107/256 => yes
+2p sleep: 17/19 => 3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 62/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 148/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+2p accuracy: 191/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+2p accuracy: 15/256 => yes
+2p sleep: 2/19 => 2
+
+turn 6
+choose: 1p=move3 2p=move2
+2p accuracy: 191/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 45/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p accuracy: 155/256 => yes
+1p damage: 15/39 => 231
+2p accuracy: 246/256 => no

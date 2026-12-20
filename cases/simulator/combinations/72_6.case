@@ -3,40 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-メタモン type=ノーマル lv=50 sex=none hp=176 atk=96 def=188 spe=150 s_atk=71 s_def=120 item=メタルパウダー moves=はねる,でんじは,おいうち,へびにらみ happiness=61 hidden_power=ひこう/52
-ゴローニャ type=じめん/いわ lv=50 sex=f hp=206 atk=81 def=60 spe=161 s_atk=189 s_def=118 item=メタルパウダー moves=はねる,きしかいせい,メガトンキック happiness=110 hidden_power=じめん/44
+メタモン type=ノーマル lv=50 sex=none hp=205 atk=113 def=194 spe=189 s_atk=91 s_def=155 item=メタルパウダー moves=はねる,あさのひざし,みねうち,キノコのほうし hidden_power=あく/54
+ベトベトン type=どく lv=50 sex=f hp=163 atk=145 def=67 spe=147 s_atk=136 s_def=96 item=メタルパウダー moves=はねる,なみのり,まるくなる,ハイドロポンプ hidden_power=こおり/39
 
 party 2p: 2
-ゴルバット type=どく/ひこう lv=50 sex=f hp=206 atk=63 def=88 spe=116 s_atk=112 s_def=155 item=きあいのハチマキ moves=あやしいひかり,しびれごな,ひっさつまえば,こころのめ happiness=123 hidden_power=ひこう/40
-ラッキー type=ノーマル lv=50 sex=f hp=173 atk=131 def=167 spe=119 s_atk=79 s_def=130 item=どくけしのみ moves=あやしいひかり,ねむりごな,まるくなる happiness=141 hidden_power=あく/59
+イワーク type=じめん/いわ lv=50 sex=f hp=155 atk=150 def=198 spe=68 s_atk=148 s_def=89 item=りゅうのキバ moves=あやしいひかり,しんそく,ドわすれ,カウンター happiness=158 hidden_power=こおり/47
+ダグトリオ type=じめん lv=50 sex=f hp=246 atk=137 def=131 spe=173 s_atk=138 s_def=103 moves=あやしいひかり,アンコール,はなびらのまい,かみなり hidden_power=みず/40
 
 turn 1
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move1
+2p confuse_turns: 1/4 => 2
 
 turn 2
 choose: 1p=move1 2p=move1
-2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no
 
 turn 3
 choose: 1p=move1 2p=move1
-1p confusion: 2/2 => no
+2p confuse_turns: 4/4 => 5
 
 turn 4
-choose: 1p=move1 2p=move4
-1p confusion: 2/2 => no
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+1p confusion: 2/2 => no
 
 turn 6
-choose: 1p=move4 2p=move1
-1p confusion: 1/2 => yes
+choose: 1p=move1 2p=move1
+1p confusion: 2/2 => no
 
 turn 7
 choose: 1p=move1 2p=move1
-2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
 
 turn 8
 choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+2p confuse_turns: 3/4 => 4

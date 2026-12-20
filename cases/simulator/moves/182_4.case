@@ -2,46 +2,51 @@ format: 1
 # 技: まもる
 rule: normal
 
-party 1p: 3
-カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=166 atk=65 def=81 spe=113 s_atk=79 s_def=64 item=おうじゃのしるし moves=まもる,こなゆき,みがわり,じこあんじ hidden_power=ひこう/36
-ヌオー type=みず/じめん lv=50 sex=f hp=183 atk=186 def=183 spe=122 s_atk=127 s_def=138 moves=まもる,みねうち,でんこうせっか,ミルクのみ hidden_power=かくとう/36
-ベトベトン type=どく lv=50 sex=f hp=228 atk=170 def=103 spe=165 s_atk=126 s_def=67 item=じしゃく moves=まもる,はたく,からにこもる hidden_power=こおり/32
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=219 atk=148 def=148 spe=132 s_atk=158 s_def=103 item=おうじゃのしるし moves=まもる,たきのぼり,すなかけ hidden_power=いわ/51
+ハリーセン type=みず/どく lv=50 sex=f hp=256 atk=104 def=78 spe=127 s_atk=95 s_def=101 moves=まもる,のしかかり,つきのひかり,かえんほうしゃ hidden_power=エスパー/34
 
 party 2p: 2
-ピッピ type=ノーマル lv=50 sex=f hp=229 atk=84 def=154 spe=150 s_atk=78 s_def=130 moves=じこさいせい,はかいこうせん,しんぴのまもり,どくどく happiness=199 hidden_power=ドラゴン/61
-コイキング type=みず lv=50 sex=m hp=248 atk=178 def=189 spe=153 s_atk=196 s_def=71 item=きよめのおふだ moves=ハサミギロチン,トライアタック,ヨガのポーズ,りゅうのいかり hidden_power=むし/58
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=231 atk=63 def=179 spe=180 s_atk=66 s_def=158 item=するどいくちばし moves=クモのす,こらえる,ピヨピヨパンチ,かえんぐるま happiness=98 hidden_power=エスパー/51
+ツボツボ type=むし/いわ lv=50 sex=f hp=174 atk=194 def=144 spe=129 s_atk=72 s_def=182 item=せんせいのツメ moves=いわなだれ,じこあんじ hidden_power=いわ/36
 
 turn 1
-choose: 1p=move4 2p=move3
+choose: 1p=move1 2p=move1
+1p protect: 97/255 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-1p protect: 21/255 => yes
+choose: 1p=move3 2p=move2
+2p protect: 42/255 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-1p protect: 105/255 => yes
+choose: 1p=move1 2p=move2
+2p protect: 121/255 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move3
 1p protect: 10/255 => yes
+2p crit: 163/256 => no
+2p damage: 6/39 => 222
+2p secondary: 51/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move2
-1p protect: 12/255 => yes
-2p crit: 17/256 => yes
-2p damage: 32/39 => 248
+2p protect: 247/255 => yes
 
 turn 6
-choose: 1p=move1 2p=move4
-1p protect: 15/255 => yes
+choose: 1p=move2 2p=move2
+2p protect: 124/255 => yes
+1p crit: 188/256 => no
+1p damage: 10/39 => 226
+1p kings_rock: 7/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move3
-1p protect: 7/255 => yes
+choose: 1p=move1 2p=move4
+1p protect: 59/255 => yes
+2p crit: 166/256 => no
+2p damage: 15/39 => 231
+2p secondary: 210/256 => no
 
 turn 8
-choose: 1p=switch2 2p=move2
-2p crit: 18/256 => no
-2p damage: 21/39 => 237
-2p accuracy: 33/256 => yes
+choose: 1p=move1 2p=move1
+1p protect: 127/255 => yes

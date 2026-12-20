@@ -2,50 +2,53 @@ format: 1
 # 組み合わせ: バトンタッチ・みがわり 対 やどりぎのタネ
 rule: normal
 
-party 1p: 2
-レディアン type=ひこう/むし lv=50 sex=m hp=153 atk=116 def=127 spe=182 s_atk=75 s_def=194 item=はっかのみ moves=バトンタッチ,みがわり,こなゆき,さいみんじゅつ hidden_power=かくとう/70
-ウリムー type=こおり/じめん lv=50 sex=m hp=249 atk=131 def=183 spe=137 s_atk=179 s_def=96 item=ふしぎなきのみ moves=バトンタッチ,みがわり,テクスチャー,ほのおのうず hidden_power=ゴースト/68
+party 1p: 3
+プテラ type=ひこう/いわ lv=50 sex=m hp=243 atk=120 def=139 spe=177 s_atk=149 s_def=148 item=のろいのおふだ moves=バトンタッチ,みがわり,わたほうし,スモッグ hidden_power=エスパー/48
+ナッシー type=くさ/エスパー lv=50 sex=f hp=222 atk=173 def=141 spe=79 s_atk=117 s_def=101 moves=バトンタッチ,みがわり,サイコキネシス,てんしのキッス hidden_power=こおり/50
+ランターン type=みず/でんき lv=50 sex=f hp=171 atk=153 def=151 spe=120 s_atk=134 s_def=170 item=まがったスプーン moves=バトンタッチ,みがわり,ねごと,けたぐり hidden_power=エスパー/41
 
 party 2p: 2
-ヤドキング type=みず/エスパー lv=50 sex=f hp=166 atk=111 def=82 spe=122 s_atk=180 s_def=191 item=ふしぎなきのみ moves=やどりぎのタネ,メガドレイン,メガトンパンチ,ゴッドバード happiness=71 hidden_power=あく/42
-フシギソウ type=くさ/どく lv=50 sex=m hp=181 atk=141 def=82 spe=144 s_atk=146 s_def=136 moves=やどりぎのタネ,おいうち,どくガス,ロックオン hidden_power=むし/46
+キレイハナ type=くさ lv=50 sex=f hp=144 atk=104 def=94 spe=152 s_atk=98 s_def=199 moves=やどりぎのタネ,しっぽをふる,きあいだめ,けたぐり happiness=87 hidden_power=かくとう/49
+エンテイ type=ほのお lv=50 sex=none hp=177 atk=87 def=122 spe=129 s_atk=176 s_def=137 item=メタルコート moves=やどりぎのタネ,クラブハンマー,ふくろだたき,おいうち hidden_power=でんき/69
 
 turn 1
 choose: 1p=move1 2p=move1
 replace: 1p=2
-2p accuracy: 175/256 => yes
+2p accuracy: 130/256 => yes
 
 turn 2
 choose: 1p=move2 2p=move1
-2p accuracy: 122/256 => yes
+2p accuracy: 230/256 => no
 
 turn 3
 choose: 1p=move2 2p=move1
-2p accuracy: 229/256 => yes
+2p accuracy: 131/256 => yes
 
 turn 4
-choose: 1p=move4 2p=move1
-1p accuracy: 1/256 => yes
-1p crit: 17/256 => yes
-1p damage: 16/39 => 232
-1p trap_turns: 1/4 => 3
-2p accuracy: 219/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 28/256 => yes
+replace: 1p=3
 
 turn 5
-choose: 1p=move2 2p=move1
-2p accuracy: 111/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 230/256 => no
+replace: 1p=2
 
 turn 6
 choose: 1p=move1 2p=move1
+2p accuracy: 230/256 => no
 replace: 1p=1
-2p accuracy: 186/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move1
-replace: 1p=2
-2p accuracy: 230/256 => no
+choose: 1p=move1 2p=move4
+replace: 1p=3
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 214/256 => yes
 
 turn 8
-choose: 1p=move3 2p=move1
-1p conversion: 3
-2p accuracy: 10/256 => yes
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 94/256 => yes
+1p secondary: 70/256 => yes

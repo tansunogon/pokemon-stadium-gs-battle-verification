@@ -1,0 +1,64 @@
+format: 1
+# 組み合わせ: ふしぎなきのみ・れんぞくぎり 対 うらみ
+rule: normal
+
+party 1p: 3
+オーダイル type=みず lv=50 sex=m hp=310 atk=184 def=140 spe=158 s_atk=125 s_def=102 item=ふしぎなきのみ moves=れんぞくぎり,１０まんボルト,くろいきり,ホネブーメラン hidden_power=みず/59 pp=3,3,6,3
+イノムー type=こおり/じめん lv=50 sex=f hp=354 atk=163 def=196 spe=118 s_atk=89 s_def=89 item=ふしぎなきのみ moves=れんぞくぎり,はかいこうせん,つつく,ネコにこばん hidden_power=かくとう/36 pp=6,5,7,6
+ナッシー type=くさ/エスパー lv=50 sex=m hp=327 atk=115 def=159 spe=171 s_atk=75 s_def=125 item=ふしぎなきのみ moves=れんぞくぎり,スケッチ,いびき,あさのひざし hidden_power=エスパー/54 pp=4,3,3,5
+
+party 2p: 2
+コンパン type=どく/むし lv=50 sex=f hp=355 atk=167 def=61 spe=112 s_atk=188 s_def=69 moves=うらみ,エアロブラスト hidden_power=みず/50 pp=5,6
+ププリン type=ノーマル lv=50 sex=f hp=383 atk=106 def=152 spe=170 s_atk=152 s_def=113 moves=うらみ,ねむる,ねごと,メガドレイン hidden_power=ひこう/49 pp=7,6,3,7
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p accuracy: 110/256 => yes
+1p damage: 10/39 => 226
+2p spite: 3/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 210/256 => no
+1p accuracy: 170/256 => yes
+1p damage: 3/39 => 219
+2p spite: 3/4 => 4
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 120/256 => no
+1p damage: 3/39 => 219
+1p secondary: 244/256 => no
+2p spite: 3/4 => 4
+
+turn 4
+choose: 1p=move4 2p=move1
+1p accuracy: 229/256 => yes
+1p crit: 64/256 => no
+1p damage: 13/39 => 229
+1p crit: 5/256 => yes
+1p damage: 21/39 => 237
+2p spite: 4/4 => 5
+
+turn 5
+choose: 1p=move3 2p=move1
+2p spite: 1/4 => 2
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 56/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 42/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move2
+2p crit: 202/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 157/256 => yes
+
+turn 8
+choose: 1p=move1 2p=switch2
+1p crit: 37/256 => no
+1p accuracy: 160/256 => yes
+1p damage: 26/39 => 242

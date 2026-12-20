@@ -3,52 +3,52 @@ format: 1
 rule: normal
 
 party 1p: 2
-ガーディ type=ほのお lv=50 sex=m hp=183 atk=173 def=75 spe=93 s_atk=86 s_def=138 moves=すなあらし,そらをとぶ,すいとる,とげキャノン happiness=205 hidden_power=どく/52
-フーディン type=エスパー lv=50 sex=f hp=230 atk=181 def=140 spe=137 s_atk=139 s_def=121 item=まひなおしのみ moves=すなあらし,げきりん,したでなめる,とびげり hidden_power=でんき/41
+ポリゴン type=ノーマル lv=50 sex=none hp=167 atk=93 def=106 spe=74 s_atk=138 s_def=124 moves=すなあらし,かいりき,かみくだく,シャドーボール happiness=112 hidden_power=ほのお/67
+カラカラ type=じめん lv=50 sex=f hp=153 atk=167 def=174 spe=146 s_atk=182 s_def=119 item=ふしぎなきのみ moves=すなあらし,まきつく,しめつける,いやしのすず happiness=82 hidden_power=エスパー/38
 
-party 2p: 2
-マタドガス type=どく lv=50 sex=m hp=185 atk=158 def=72 spe=102 s_atk=129 s_def=115 item=おうじゃのしるし moves=あなをほる,たきのぼり hidden_power=こおり/70
-サンダー type=でんき/ひこう lv=50 sex=none hp=181 atk=93 def=155 spe=141 s_atk=84 s_def=135 item=おまもりこばん moves=あなをほる,プレゼント,じたばた,ギガドレイン happiness=6 hidden_power=どく/36
+party 2p: 3
+ワンリキー type=かくとう lv=50 sex=m hp=235 atk=107 def=143 spe=139 s_atk=63 s_def=92 item=きのみ moves=あなをほる,シャドーボール,じたばた,みらいよち happiness=93 hidden_power=くさ/53
+カラカラ type=じめん lv=50 sex=m hp=188 atk=180 def=94 spe=65 s_atk=163 s_def=148 item=くろおび moves=あなをほる,なきごえ,しびれごな,オクタンほう happiness=210 hidden_power=ひこう/70
+ウソッキー type=いわ lv=50 sex=m hp=183 atk=141 def=128 spe=65 s_atk=117 s_def=80 moves=あなをほる,みがわり,ピヨピヨパンチ,マッハパンチ hidden_power=かくとう/52
 
 turn 1
 choose: 1p=move1 2p=move1
 
 turn 2
-choose: 1p=move1 2p=none
-2p crit: 148/256 => no
-2p damage: 13/39 => 229
-2p kings_rock: 138/256 => no
+choose: 1p=move4 2p=none
+2p crit: 15/256 => yes
+2p damage: 27/39 => 243
+1p crit: 3/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 37/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
 
 turn 4
 choose: 1p=move1 2p=none
-2p crit: 4/256 => yes
-2p damage: 4/39 => 220
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
 replace: 1p=2
 
 turn 5
 choose: 1p=move1 2p=move1
 
 turn 6
-choose: 1p=move2 2p=none
-1p rampage_turns: 1/2 => 2
-1p crit: 18/256 => no
-1p damage: 2/39 => 218
-2p crit: 22/256 => no
-2p damage: 15/39 => 231
-2p kings_rock: 137/256 => no
+choose: 1p=move3 2p=none
+1p crit: 223/256 => no
+1p damage: 38/39 => 254
+2p crit: 244/256 => no
+2p damage: 14/39 => 230
 
 turn 7
-choose: 1p=none 2p=move1
-1p rampage_confuse: 1/2 => 2
-1p crit: 97/256 => no
-1p damage: 35/39 => 251
+choose: 1p=move3 2p=move1
+1p accuracy: 191/256 => yes
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p trap_turns: 3/4 => 5
 
 turn 8
 choose: 1p=move1 2p=none
-1p confusion: 2/2 => no
-2p crit: 55/256 => no
-2p damage: 32/39 => 248
-2p kings_rock: 31/256 => no
+2p crit: 12/256 => yes
+2p damage: 8/39 => 224

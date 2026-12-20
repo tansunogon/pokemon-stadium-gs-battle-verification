@@ -3,60 +3,49 @@ format: 1
 rule: normal
 
 party 1p: 3
-クラブ type=みず lv=50 sex=f hp=240 atk=187 def=156 spe=104 s_atk=184 s_def=92 item=のろいのおふだ moves=やどりぎのタネ,かいりき,くろいまなざし,とげキャノン hidden_power=こおり/40
-ゴーリキー type=かくとう lv=50 sex=m hp=157 atk=157 def=99 spe=69 s_atk=86 s_def=103 item=きのみジュース moves=やどりぎのタネ,ようかいえき,からではさむ hidden_power=ほのお/59
-パラセクト type=くさ/むし lv=50 sex=f hp=142 atk=124 def=180 spe=106 s_atk=99 s_def=197 moves=やどりぎのタネ,どくどく hidden_power=あく/48
+ベイリーフ type=くさ lv=50 sex=m hp=158 atk=69 def=113 spe=99 s_atk=66 s_def=155 item=にがいきのみ moves=やどりぎのタネ,テクスチャー２,どくのこな,どろぼう hidden_power=エスパー/50
+オドシシ type=ノーマル lv=50 sex=m hp=234 atk=183 def=89 spe=102 s_atk=133 s_def=132 item=メタルコート moves=やどりぎのタネ,れんぞくパンチ,うらみ,みねうち hidden_power=むし/53
+ベイリーフ type=くさ lv=50 sex=m hp=211 atk=126 def=101 spe=77 s_atk=195 s_def=138 moves=やどりぎのタネ,えんまく hidden_power=ドラゴン/41
 
-party 2p: 3
-キングドラ type=みず/ドラゴン lv=50 sex=m hp=181 atk=86 def=80 spe=127 s_atk=68 s_def=148 item=ふといホネ moves=ゴッドバード,キノコのほうし,ヘドロこうげき,ボーンラッシュ happiness=251 hidden_power=どく/61
-ダグトリオ type=じめん lv=50 sex=f hp=164 atk=174 def=152 spe=75 s_atk=128 s_def=136 item=ぎんのこな moves=ころがる,ヘドロばくだん,はなびらのまい,あばれる hidden_power=でんき/46
-イトマル type=どく/むし lv=50 sex=f hp=141 atk=143 def=63 spe=135 s_atk=193 s_def=138 item=ラッキーパンチ moves=こなゆき,はなびらのまい,うたう,いかりのまえば hidden_power=ドラゴン/49
+party 2p: 2
+フシギバナ type=くさ/どく lv=50 sex=m hp=214 atk=192 def=130 spe=146 s_atk=184 s_def=70 item=りゅうのウロコ moves=ものまね happiness=73 hidden_power=ドラゴン/51
+タッツー type=みず lv=50 sex=m hp=195 atk=88 def=122 spe=187 s_atk=122 s_def=69 item=きあいのハチマキ moves=れいとうパンチ hidden_power=でんき/57
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 18/256 => no
-2p damage: 16/39 => 232
-2p secondary: 76/256 => yes
-1p accuracy: 139/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 229/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-2p accuracy: 205/256 => no
-2p crit: 71/256 => no
-2p damage: 26/39 => 242
-1p accuracy: 123/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 196/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
+choose: 1p=move1 2p=move1
+2p accuracy: 23/256 => yes
+1p accuracy: 28/256 => yes
 
 turn 4
-choose: 1p=move1 2p=none
-2p crit: 10/256 => yes
-2p damage: 36/39 => 252
-2p accuracy: 159/256 => yes
-2p secondary: 181/256 => no
-1p accuracy: 145/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 142/256 => yes
+1p accuracy: 23/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move3
-2p crit: 85/256 => no
-2p damage: 25/39 => 241
-2p secondary: 71/256 => yes
-1p accuracy: 183/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 156/256 => yes
+1p accuracy: 176/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p accuracy: 53/256 => yes
+choose: 1p=move2 2p=move1
+2p accuracy: 179/256 => yes
+1p conversion2: ほのお
 
 turn 7
-choose: 1p=move1 2p=none
-2p crit: 4/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 129/256 => yes
-2p secondary: 164/256 => no
-1p accuracy: 7/256 => yes
+choose: 1p=move3 2p=move1
+2p accuracy: 194/256 => yes
+1p accuracy: 27/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move2
-1p accuracy: 193/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=struggle
+2p crit: 3/256 => yes
+2p damage: 20/39 => 236
+1p accuracy: 41/256 => yes

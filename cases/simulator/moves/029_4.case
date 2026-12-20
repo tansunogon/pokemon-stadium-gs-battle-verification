@@ -3,72 +3,65 @@ format: 1
 rule: normal
 
 party 1p: 2
-リザード type=ほのお lv=50 sex=f hp=236 atk=167 def=188 spe=99 s_atk=64 s_def=91 item=とけないこおり moves=ずつき,バブルこうせん,けたぐり,きあいだめ hidden_power=はがね/40
-ガーディ type=ほのお lv=50 sex=f hp=183 atk=88 def=129 spe=92 s_atk=81 s_def=110 item=やわらかいすな moves=ずつき,メガトンキック,ダブルニードル,あやしいひかり hidden_power=みず/32
+ニョロボン type=みず/かくとう lv=50 sex=f hp=243 atk=97 def=169 spe=161 s_atk=148 s_def=189 item=きあいのハチマキ moves=ずつき,いとをはく,こころのめ,あまいかおり hidden_power=どく/34
+ベトベトン type=どく lv=50 sex=m hp=181 atk=181 def=165 spe=111 s_atk=95 s_def=73 moves=ずつき,あばれる,かいりき,わたほうし hidden_power=こおり/54
 
 party 2p: 3
-ブビィ type=ほのお lv=50 sex=f hp=229 atk=107 def=124 spe=124 s_atk=87 s_def=132 moves=とびげり,つるのムチ happiness=232 hidden_power=くさ/32
-ルージュラ type=こおり/エスパー lv=50 sex=f hp=219 atk=167 def=139 spe=78 s_atk=189 s_def=63 item=こおったきのみ moves=やつあたり,きしかいせい,あまごい,でんこうせっか hidden_power=ほのお/46
-アンノーン type=エスパー lv=50 sex=none hp=214 atk=184 def=115 spe=102 s_atk=121 s_def=169 item=のろいのおふだ moves=のしかかり,とげキャノン,ネコにこばん,ゴッドバード hidden_power=むし/42
+ヤドン type=みず/エスパー lv=50 sex=m hp=176 atk=116 def=160 spe=95 s_atk=145 s_def=181 item=きあいのハチマキ moves=ねんりき,しめつける,けたぐり,ふきとばし hidden_power=こおり/66
+サンド type=じめん lv=50 sex=f hp=153 atk=185 def=143 spe=79 s_atk=175 s_def=195 moves=じこさいせい,はがねのつばさ,たきのぼり,スピードスター hidden_power=くさ/43
+サイドン type=じめん/いわ lv=50 sex=f hp=258 atk=119 def=76 spe=189 s_atk=183 s_def=101 item=のろいのおふだ moves=しびれごな,バリアー,はっぱカッター,でんじほう hidden_power=こおり/41
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 254/256 => no
-2p damage: 35/39 => 251
-2p accuracy: 243/256 => no
-1p crit: 134/256 => no
-1p damage: 33/39 => 249
-1p secondary: 109/256 => no
+choose: 1p=move1 2p=move4
+1p crit: 12/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 28/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-2p crit: 18/256 => no
-2p damage: 33/39 => 249
-1p crit: 17/256 => yes
-1p damage: 39/39 => 255
-1p secondary: 16/256 => yes
+choose: 1p=move1 2p=move4
+1p crit: 68/256 => no
+1p damage: 17/39 => 233
+1p secondary: 213/256 => no
+2p force_switch: 2
 
 turn 3
-choose: 1p=move1 2p=switch3
-1p crit: 4/256 => yes
-1p damage: 35/39 => 251
-1p secondary: 97/256 => no
+choose: 1p=move1 2p=move3
+1p crit: 1/256 => yes
+1p damage: 17/39 => 233
+1p secondary: 26/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
-2p crit: 18/256 => no
-2p damage: 23/39 => 239
-2p multi_hit: 4/8 => 3
-2p crit: 10/256 => yes
-2p damage: 39/39 => 255
-2p crit: 197/256 => no
-2p damage: 28/39 => 244
-1p crit: 161/256 => no
-1p damage: 14/39 => 230
-1p secondary: 77/256 => no
+choose: 1p=move3 2p=move4
+1p crit: 241/256 => no
+1p damage: 10/39 => 226
+2p force_switch: 1
 
 turn 5
 choose: 1p=move1 2p=move3
-2p crit: 17/256 => yes
-2p damage: 34/39 => 250
-1p crit: 17/256 => yes
-1p damage: 20/39 => 236
-1p secondary: 50/256 => yes
+1p crit: 255/256 => no
+1p damage: 22/39 => 238
+1p secondary: 76/256 => yes
 
 turn 6
-choose: 1p=move2 2p=move1
-2p crit: 55/256 => no
-2p damage: 23/39 => 239
-2p secondary: 76/256 => yes
-1p paralysis: 28/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 26/39 => 242
+1p secondary: 37/256 => yes
+2p focus_band: 212/256 => no
+replace: 2p=2
 
 turn 7
-choose: 1p=move1 2p=switch1
-1p paralysis: 3/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 43/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 39/39 => 255
-2p accuracy: 242/256 => yes
-1p paralysis: 60/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 100/256 => no
+1p damage: 18/39 => 234
+1p secondary: 77/256 => no
+2p crit: 133/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 196/256 => yes
+2p secondary: 26/256 => no

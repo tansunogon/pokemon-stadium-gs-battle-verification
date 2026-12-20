@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: はかいこうせん 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=f hp=223 atk=141 def=84 spe=65 s_atk=138 s_def=70 item=ひかりのこな moves=はかいこうせん,あくまのキッス,じわれ,ねむる hidden_power=こおり/46
+ヒトデマン type=みず lv=50 sex=none hp=390 atk=69 def=90 spe=181 s_atk=170 s_def=150 item=もくたん moves=はかいこうせん,はっぱカッター,あばれる hidden_power=エスパー/41
+
+party 2p: 2
+ワンリキー type=かくとう lv=50 sex=f hp=265 atk=83 def=171 spe=11 s_atk=79 s_def=111 item=やけたきのみ moves=さいみんじゅつ,ねむりごな,マグニチュード,どくばり hidden_power=あく/47
+ドガース type=どく lv=50 sex=f hp=375 atk=182 def=200 spe=12 s_atk=197 s_def=196 moves=さいみんじゅつ,ねむりごな,はらだいこ hidden_power=みず/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 138/256 => yes
+2p accuracy: 45/256 => yes
+2p sleep: 17/19 => 3
+
+turn 2
+choose: 1p=none 2p=move2
+2p accuracy: 108/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 135/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 253/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 134/256 => no
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 114/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 101/256 => yes
+2p accuracy: 172/256 => no
+
+turn 7
+choose: 1p=none 2p=move1
+2p accuracy: 71/256 => yes
+2p sleep: 16/19 => 3
+
+turn 8
+choose: 1p=move1 2p=move2
+2p accuracy: 106/256 => yes

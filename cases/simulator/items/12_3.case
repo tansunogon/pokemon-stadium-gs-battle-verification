@@ -2,75 +2,76 @@ format: 1
 # 持ち物: おうじゃのしるし
 rule: normal
 
-party 1p: 3
-サワムラー type=かくとう lv=50 sex=m hp=239 atk=170 def=173 spe=192 s_atk=88 s_def=186 item=おうじゃのしるし moves=たいあたり,つのでつく,あまいかおり,でんきショック hidden_power=くさ/46
-ニドラン♀ type=どく lv=50 sex=f hp=145 atk=101 def=108 spe=134 s_atk=176 s_def=94 item=おうじゃのしるし moves=たいあたり,じこさいせい,かいりき,かたくなる hidden_power=くさ/69
-イワーク type=じめん/いわ lv=50 sex=f hp=146 atk=66 def=93 spe=147 s_atk=67 s_def=155 item=おうじゃのしるし moves=たいあたり,ふくろだたき happiness=200 hidden_power=どく/45
+party 1p: 2
+ニョロボン type=みず/かくとう lv=50 sex=m hp=158 atk=156 def=172 spe=105 s_atk=135 s_def=93 item=おうじゃのしるし moves=たいあたり,サイコウェーブ,ちいさくなる,ふみつけ hidden_power=どく/52
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=227 atk=108 def=86 spe=76 s_atk=119 s_def=100 item=おうじゃのしるし moves=たいあたり,きりさく,こなゆき,ゴッドバード happiness=105 hidden_power=ドラゴン/61
 
-party 2p: 2
-チコリータ type=くさ lv=50 sex=m hp=199 atk=123 def=137 spe=196 s_atk=67 s_def=139 item=せんせいのツメ moves=こうそくスピン,クラブハンマー,こなゆき,でんきショック hidden_power=ひこう/41
-ワニノコ type=みず lv=50 sex=m hp=201 atk=79 def=176 spe=112 s_atk=169 s_def=130 item=ピンクのリボン moves=みきり,めざめるパワー,へんしん,じたばた hidden_power=ドラゴン/70
+party 2p: 3
+マリル type=みず lv=50 sex=m hp=190 atk=145 def=118 spe=84 s_atk=111 s_def=103 moves=おいうち,ヘドロこうげき hidden_power=エスパー/62
+パラス type=くさ/むし lv=50 sex=f hp=260 atk=121 def=169 spe=140 s_atk=121 s_def=83 moves=しろいきり,こわいかお,ゆびをふる,ふくろだたき happiness=86 hidden_power=はがね/43
+ヤドラン type=みず/エスパー lv=50 sex=m hp=192 atk=107 def=138 spe=151 s_atk=166 s_def=68 item=ふといホネ moves=ゆびをふる,みだれづき hidden_power=ひこう/59
 
 turn 1
-choose: 1p=move2 2p=move4
-2p quick_claw: 60/256 => yes
-2p crit: 17/256 => yes
-2p damage: 3/39 => 219
-2p secondary: 26/256 => no
-1p crit: 14/256 => yes
-1p damage: 15/39 => 231
-1p kings_rock: 162/256 => no
+choose: 1p=move2 2p=move2
+1p psywave: 52/75 => 52
+1p accuracy: 204/256 => yes
+1p kings_rock: 30/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-2p quick_claw: 61/256 => no
-2p crit: 151/256 => no
-2p damage: 3/39 => 219
-2p accuracy: 217/256 => no
-1p crit: 8/256 => yes
-1p damage: 28/39 => 244
-1p accuracy: 242/256 => yes
-1p kings_rock: 20/256 => yes
+choose: 1p=move4 2p=move1
+1p crit: 6/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 39/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move2
-2p quick_claw: 23/256 => yes
-2p crit: 139/256 => no
-2p damage: 20/39 => 236
-2p accuracy: 116/256 => yes
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 137/256 => no
+2p crit: 169/256 => no
+2p damage: 34/39 => 250
+2p secondary: 60/256 => yes
 
 turn 4
-choose: 1p=move4 2p=move4
-2p quick_claw: 122/256 => no
-2p crit: 14/256 => yes
-2p damage: 17/39 => 233
-2p secondary: 20/256 => yes
-1p paralysis: 49/256 => yes
+choose: 1p=move4 2p=move1
+1p crit: 18/256 => no
+1p damage: 4/39 => 220
+1p secondary: 39/256 => yes
+replace: 2p=3
 
 turn 5
-choose: 1p=move1 2p=move1
-2p quick_claw: 61/256 => no
+choose: 1p=move4 2p=move2
+2p accuracy: 85/256 => yes
 2p crit: 18/256 => no
-2p damage: 2/39 => 218
-1p paralysis: 63/256 => yes
+2p damage: 30/39 => 246
+2p multi_hit: 4/8 => 3
+2p crit: 16/256 => yes
+2p damage: 26/39 => 242
+2p crit: 209/256 => no
+2p damage: 36/39 => 252
+1p crit: 2/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 77/256 => no
 
 turn 6
-choose: 1p=move2 2p=move1
-2p quick_claw: 32/256 => yes
+choose: 1p=move3 2p=move1
+2p metronome: はたく
 2p crit: 18/256 => no
-2p damage: 5/39 => 221
-1p paralysis: 15/256 => yes
+2p damage: 10/39 => 226
 
 turn 7
-choose: 1p=move1 2p=move1
-2p quick_claw: 52/256 => yes
-2p crit: 10/256 => yes
-2p damage: 39/39 => 255
-1p paralysis: 3/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 163/256 => no
+2p crit: 255/256 => no
+2p damage: 5/39 => 221
+1p crit: 18/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 243/256 => no
 
 turn 8
-choose: 1p=move1 2p=move1
-2p quick_claw: 61/256 => no
-2p crit: 149/256 => no
-2p damage: 18/39 => 234
-1p paralysis: 39/256 => yes
+choose: 1p=move4 2p=move1
+2p metronome: なみのり
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 28/256 => yes
+replace: 1p=2

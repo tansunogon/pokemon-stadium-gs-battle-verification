@@ -3,65 +3,38 @@ format: 1
 rule: normal
 
 party 1p: 2
-チコリータ type=くさ lv=50 sex=m hp=219 atk=115 def=171 spe=159 s_atk=180 s_def=74 item=おうじゃのしるし moves=あてみなげ,つつく hidden_power=あく/46
-ニドキング type=どく/じめん lv=50 sex=m hp=217 atk=151 def=179 spe=178 s_atk=146 s_def=188 item=ピントレンズ moves=あてみなげ,かげぶんしん happiness=201 hidden_power=かくとう/44
+モルフォン type=どく/むし lv=50 sex=m hp=186 atk=128 def=195 spe=117 s_atk=93 s_def=114 moves=あてみなげ,メガドレイン,トライアタック,すてみタックル hidden_power=くさ/61
+ニドキング type=どく/じめん lv=50 sex=m hp=162 atk=196 def=108 spe=76 s_atk=180 s_def=125 moves=あてみなげ,ヨガのポーズ,ちきゅうなげ,れいとうビーム hidden_power=ゴースト/64
 
-party 2p: 2
-リングマ type=ノーマル lv=50 sex=m hp=193 atk=196 def=173 spe=155 s_atk=83 s_def=105 item=せんせいのツメ moves=ねむる,いびき,でんじは,ほのおのうず hidden_power=エスパー/53
-ヨーギラス type=じめん/いわ lv=50 sex=f hp=168 atk=66 def=107 spe=148 s_atk=124 s_def=66 item=でんきだま moves=かたくなる hidden_power=むし/41
+party 2p: 3
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=201 atk=186 def=118 spe=135 s_atk=169 s_def=172 moves=なみのり,ダブルニードル happiness=17 hidden_power=どく/49
+オムスター type=みず/いわ lv=50 sex=m hp=241 atk=154 def=69 spe=111 s_atk=164 s_def=172 item=のろいのおふだ moves=オーロラビーム,かえんほうしゃ hidden_power=あく/69
+フシギダネ type=くさ/どく lv=50 sex=m hp=228 atk=160 def=198 spe=84 s_atk=184 s_def=106 moves=みがわり,ほのおのうず hidden_power=あく/54
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 12/39 => 228
-1p kings_rock: 143/256 => no
+choose: 1p=move1 2p=move2
+2p secondary: 51/256 => yes
+2p crit: 31/256 => no
+2p damage: 33/39 => 249
+2p crit: 141/256 => no
+2p damage: 16/39 => 232
+1p crit: 146/256 => no
+1p damage: 27/39 => 243
 
 turn 2
-choose: 1p=move2 2p=move1
-2p quick_claw: 145/256 => no
+choose: 1p=move4 2p=move1
+2p crit: 15/256 => yes
+2p damage: 23/39 => 239
 1p crit: 18/256 => no
-1p damage: 37/39 => 253
-1p kings_rock: 8/256 => yes
+1p damage: 16/39 => 232
 
 turn 3
-choose: 1p=move1 2p=move4
-2p accuracy: 99/256 => yes
-2p crit: 152/256 => no
-2p damage: 15/39 => 231
-2p trap_turns: 1/4 => 3
-1p crit: 252/256 => no
-1p damage: 32/39 => 248
-1p kings_rock: 31/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 12/256 => yes
+2p damage: 19/39 => 235
+replace: 1p=2
 
 turn 4
-choose: 1p=move1 2p=move2
-2p crit: 142/256 => no
-2p damage: 21/39 => 237
-2p secondary: 51/256 => yes
-1p crit: 17/256 => yes
-1p damage: 21/39 => 237
-replace: 2p=2
-
-turn 5
-choose: 1p=move2 2p=move1
-1p crit: 18/256 => no
-1p damage: 30/39 => 246
-1p kings_rock: 30/256 => yes
-
-turn 6
-choose: 1p=move2 2p=move1
-1p crit: 109/256 => no
-1p damage: 37/39 => 253
-1p kings_rock: 14/256 => yes
-
-turn 7
 choose: 1p=move1 2p=move1
-1p crit: 10/256 => yes
-1p damage: 8/39 => 224
-1p kings_rock: 31/256 => no
-
-turn 8
-choose: 1p=move1 2p=move1
-1p crit: 239/256 => no
-1p damage: 8/39 => 224
-1p kings_rock: 51/256 => no
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232

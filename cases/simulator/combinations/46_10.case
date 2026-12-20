@@ -2,66 +2,64 @@ format: 1
 # 組み合わせ: リフレクター 対 のしかかり
 rule: normal
 
-party 1p: 3
-マグマッグ type=ほのお lv=50 sex=f hp=204 atk=89 def=112 spe=149 s_atk=198 s_def=72 item=おうじゃのしるし moves=リフレクター,かみなり,はねる,ホネブーメラン hidden_power=じめん/45
-マダツボミ type=くさ/どく lv=50 sex=m hp=152 atk=130 def=127 spe=62 s_atk=62 s_def=141 item=のろいのおふだ moves=リフレクター,じごくぐるま,つるぎのまい,スケッチ happiness=161 hidden_power=むし/57
-キングドラ type=みず/ドラゴン lv=50 sex=f hp=207 atk=170 def=160 spe=61 s_atk=193 s_def=199 item=おうじゃのしるし moves=リフレクター,こうそくいどう,あまごい hidden_power=ほのお/40
+party 1p: 2
+ゴルダック type=みず lv=50 sex=f hp=157 atk=66 def=133 spe=192 s_atk=182 s_def=85 item=きあいのハチマキ moves=リフレクター,かなしばり,がまん,かくばる hidden_power=ゴースト/41
+ポニータ type=ほのお lv=50 sex=f hp=149 atk=128 def=141 spe=136 s_atk=200 s_def=69 item=まひなおしのみ moves=リフレクター,きしかいせい,テクスチャー,どくのこな hidden_power=いわ/44
 
 party 2p: 2
-ニョロモ type=みず lv=50 sex=f hp=228 atk=180 def=189 spe=160 s_atk=171 s_def=148 moves=のしかかり,じごくぐるま,ひっかく,どろかけ happiness=146 hidden_power=あく/42
-サナギラス type=じめん/いわ lv=50 sex=m hp=241 atk=87 def=168 spe=169 s_atk=90 s_def=128 item=ラッキーパンチ moves=のしかかり,ふくろだたき,やどりぎのタネ,ゴッドバード hidden_power=こおり/60
+ニドリーナ type=どく lv=50 sex=f hp=196 atk=115 def=69 spe=71 s_atk=134 s_def=187 item=ひかりのこな moves=のしかかり,マグニチュード,うずしお,まきびし happiness=112 hidden_power=でんき/51
+プテラ type=ひこう/いわ lv=50 sex=m hp=146 atk=126 def=193 spe=91 s_atk=130 s_def=151 moves=のしかかり,かくばる,ホネこんぼう,かみくだく hidden_power=ゴースト/47
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 1/256 => yes
-2p damage: 13/39 => 229
-2p secondary: 155/256 => no
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+2p secondary: 63/256 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
-2p crit: 14/256 => yes
-2p damage: 13/39 => 229
+2p crit: 75/256 => no
+2p damage: 35/39 => 251
 2p secondary: 76/256 => yes
-replace: 1p=2
+1p paralysis: 30/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-2p crit: 165/256 => no
-2p damage: 19/39 => 235
-2p secondary: 69/256 => yes
-1p paralysis: 256/256 => no
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 112/256 => no
+1p paralysis: 22/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 27/256 => no
-2p damage: 2/39 => 218
-2p secondary: 115/256 => no
-1p paralysis: 35/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p magnitude: 109/256 => 7
+2p damage: 9/39 => 225
+1p paralysis: 63/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 235/256 => no
-2p damage: 4/39 => 220
-2p secondary: 37/256 => yes
-1p paralysis: 49/256 => yes
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 54/256 => yes
+1p focus_band: 31/256 => no
+replace: 1p=2
 
 turn 6
 choose: 1p=move1 2p=move1
-2p crit: 176/256 => no
-2p damage: 6/39 => 222
-2p secondary: 76/256 => yes
-1p paralysis: 23/256 => yes
+2p crit: 11/256 => yes
+2p damage: 1/39 => 217
+2p secondary: 62/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
-2p crit: 7/256 => yes
-2p damage: 7/39 => 223
-2p secondary: 77/256 => no
-replace: 1p=3
+2p crit: 96/256 => no
+2p damage: 11/39 => 227
+2p secondary: 76/256 => yes
 
 turn 8
 choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 16/39 => 232
-2p secondary: 52/256 => yes
-1p paralysis: 63/256 => yes
+2p crit: 6/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 173/256 => no
+1p paralysis: 49/256 => yes

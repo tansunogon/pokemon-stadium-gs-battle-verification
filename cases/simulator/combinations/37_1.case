@@ -3,32 +3,35 @@ format: 1
 rule: normal
 
 party 1p: 3
-ニドリーナ type=どく lv=50 sex=f hp=207 atk=77 def=102 spe=99 s_atk=104 s_def=102 moves=まきびし,じばく,ひっさつまえば,サイコウェーブ happiness=33 hidden_power=ほのお/47
-チコリータ type=くさ lv=50 sex=m hp=153 atk=161 def=127 spe=151 s_atk=152 s_def=193 item=ながねぎ moves=まきびし,プレゼント,アイアンテール,まきつく hidden_power=はがね/67
-マルマイン type=でんき lv=50 sex=none hp=259 atk=149 def=107 spe=196 s_atk=151 s_def=143 moves=まきびし,あまごい,したでなめる,ねんりき hidden_power=じめん/54
+ウリムー type=こおり/じめん lv=50 sex=m hp=143 atk=94 def=101 spe=121 s_atk=91 s_def=138 item=やわらかいすな moves=まきびし,あまいかおり,でんこうせっか,スケッチ hidden_power=はがね/64
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=185 atk=159 def=105 spe=117 s_atk=127 s_def=199 moves=まきびし,つのでつく,げんしのちから,とっしん happiness=74 hidden_power=あく/66
+キャタピー type=むし lv=50 sex=m hp=226 atk=184 def=150 spe=93 s_atk=158 s_def=185 item=みずたまリボン moves=まきびし,メロメロ,いばる,とっしん happiness=172 hidden_power=ゴースト/61
 
 party 2p: 2
-キュウコン type=ほのお lv=50 sex=f hp=220 atk=64 def=88 spe=79 s_atk=123 s_def=116 item=まがったスプーン moves=こらえる,たつまき,あばれる,でんこうせっか happiness=235 hidden_power=でんき/47
-ルージュラ type=こおり/エスパー lv=50 sex=f hp=160 atk=71 def=66 spe=151 s_atk=167 s_def=124 moves=ほえる,てんしのキッス,ねごと,せいちょう hidden_power=こおり/31
+イワーク type=じめん/いわ lv=50 sex=m hp=144 atk=72 def=116 spe=74 s_atk=93 s_def=114 item=せんせいのツメ moves=つるぎのまい,まるくなる,へびにらみ,プレゼント hidden_power=いわ/57
+ピカチュウ type=でんき lv=50 sex=m hp=259 atk=79 def=74 spe=181 s_atk=90 s_def=65 item=とけないこおり moves=いかりのまえば,いわおとし,しろいきり,すなあらし happiness=81 hidden_power=かくとう/57
 
 turn 1
-choose: 1p=switch2 2p=switch2
-both switch_order: 1/2 => 1p
+choose: 1p=move1 2p=switch2
 
 turn 2
-choose: 1p=move1 2p=switch1
+choose: 1p=move2 2p=switch1
 
 turn 3
 choose: 1p=move1 2p=switch2
 
 turn 4
-choose: 1p=move1 2p=switch1
+choose: 1p=move3 2p=switch1
+1p crit: 5/256 => yes
+1p damage: 24/39 => 240
 
 turn 5
-choose: 1p=move1 2p=switch2
+choose: 1p=move3 2p=switch2
+1p crit: 13/256 => yes
+1p damage: 17/39 => 233
 
 turn 6
-choose: 1p=move1 2p=switch1
+choose: 1p=move4 2p=switch1
 
 turn 7
 choose: 1p=move1 2p=switch2

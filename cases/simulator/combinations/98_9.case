@@ -1,0 +1,71 @@
+format: 1
+# 組み合わせ: ころがる 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=305 atk=71 def=69 spe=134 s_atk=183 s_def=131 item=のろいのおふだ moves=ころがる,まるくなる,かげぶんしん,みだれづき hidden_power=みず/63
+マタドガス type=どく lv=50 sex=f hp=305 atk=141 def=191 spe=198 s_atk=195 s_def=154 item=やわらかいすな moves=ころがる,まるくなる,じこさいせい,こごえるかぜ happiness=10 hidden_power=むし/42
+
+party 2p: 3
+トランセル type=むし lv=50 sex=f hp=390 atk=94 def=143 spe=14 s_atk=131 s_def=172 item=せんせいのツメ moves=さいみんじゅつ,ねむりごな,ボーンラッシュ,えんまく hidden_power=でんき/50
+ハッサム type=むし/はがね lv=50 sex=f hp=364 atk=82 def=103 spe=10 s_atk=76 s_def=188 moves=さいみんじゅつ,ねむりごな,ねむる,いびき hidden_power=どく/34
+エンテイ type=ほのお lv=50 sex=none hp=331 atk=111 def=188 spe=10 s_atk=147 s_def=111 moves=さいみんじゅつ,ねむりごな,じこあんじ,まわしげり happiness=210 hidden_power=ゴースト/46
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 37/256 => yes
+2p accuracy: 245/256 => no
+1p crit: 248/256 => no
+1p accuracy: 169/256 => yes
+1p damage: 4/39 => 220
+
+turn 2
+choose: 1p=none 2p=move1
+2p quick_claw: 61/256 => no
+1p crit: 214/256 => no
+1p accuracy: 42/256 => yes
+1p damage: 22/39 => 238
+2p accuracy: 6/256 => yes
+2p sleep: 11/19 => 3
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 168/256 => no
+2p accuracy: 1/256 => yes
+2p crit: 7/256 => yes
+2p damage: 13/39 => 229
+2p multi_hit: 8/8 => 5
+2p crit: 165/256 => no
+2p damage: 22/39 => 238
+2p crit: 110/256 => no
+2p damage: 21/39 => 237
+2p crit: 124/256 => no
+2p damage: 18/39 => 234
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 241/256 => no
+2p accuracy: 101/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 174/256 => no
+2p accuracy: 54/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+2p quick_claw: 160/256 => no
+2p accuracy: 53/256 => yes
+2p sleep: 9/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 188/256 => no
+2p accuracy: 123/256 => no
+
+turn 8
+choose: 1p=move4 2p=move1
+2p quick_claw: 109/256 => no
+2p accuracy: 92/256 => yes

@@ -2,67 +2,72 @@ format: 1
 # 技: ホネブーメラン
 rule: normal
 
-party 1p: 2
-パラセクト type=くさ/むし lv=50 sex=m hp=171 atk=173 def=200 spe=73 s_atk=155 s_def=98 item=やわらかいすな moves=ホネブーメラン,どくのこな,タマゴうみ,メガトンキック hidden_power=くさ/53
-サナギラス type=じめん/いわ lv=50 sex=m hp=153 atk=98 def=97 spe=76 s_atk=160 s_def=135 item=たべのこし moves=ホネブーメラン,ころがる,ホネこんぼう,サイコウェーブ happiness=229 hidden_power=エスパー/54
+party 1p: 3
+サンダー type=でんき/ひこう lv=50 sex=none hp=220 atk=151 def=152 spe=143 s_atk=189 s_def=136 item=おうじゃのしるし moves=ホネブーメラン,でんきショック,マッハパンチ hidden_power=ひこう/66
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=148 atk=185 def=188 spe=99 s_atk=68 s_def=155 item=きあいのハチマキ moves=ホネブーメラン,じたばた,ちょうおんぱ,いかり happiness=84 hidden_power=はがね/46
+エビワラー type=かくとう lv=50 sex=m hp=247 atk=115 def=192 spe=63 s_atk=94 s_def=99 item=くろいメガネ moves=ホネブーメラン,なみのり,スパーク hidden_power=でんき/70
 
 party 2p: 2
-クラブ type=みず lv=50 sex=m hp=215 atk=72 def=108 spe=161 s_atk=125 s_def=71 moves=ひのこ,いびき,メタルクロー hidden_power=むし/65
-イシツブテ type=じめん/いわ lv=50 sex=m hp=191 atk=78 def=162 spe=79 s_atk=100 s_def=120 item=きせきのタネ moves=ほのおのパンチ,ふきとばし,ちょうおんぱ,ねむる hidden_power=でんき/51
+マダツボミ type=くさ/どく lv=50 sex=m hp=154 atk=140 def=116 spe=155 s_atk=183 s_def=71 item=しんぴのしずく moves=みやぶる,ねごと,かみなりパンチ,ピヨピヨパンチ happiness=209 hidden_power=ひこう/59
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=218 atk=156 def=165 spe=164 s_atk=89 s_def=166 item=メタルパウダー moves=しっぽをふる hidden_power=ほのお/34
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 11/256 => yes
-2p damage: 18/39 => 234
-2p accuracy: 242/256 => yes
-2p secondary: 26/256 => no
-1p accuracy: 81/256 => yes
-1p crit: 123/256 => no
-1p damage: 14/39 => 230
-1p crit: 17/256 => yes
-1p damage: 8/39 => 224
+choose: 1p=move3 2p=move4
+1p crit: 204/256 => no
+1p damage: 12/39 => 228
+1p kings_rock: 29/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 14/39 => 230
-2p secondary: 26/256 => no
-replace: 1p=2
+choose: 1p=move1 2p=move3
+2p crit: 6/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 25/256 => yes
+1p paralysis: 131/256 => no
+1p accuracy: 170/256 => yes
+1p crit: 13/256 => yes
+1p damage: 24/39 => 240
+1p crit: 52/256 => no
+1p damage: 4/39 => 220
+1p kings_rock: 30/256 => yes
 
 turn 3
-choose: 1p=move4 2p=move2
-2p crit: 18/256 => no
-2p damage: 32/39 => 248
-2p secondary: 100/256 => no
-1p psywave: 6/75 => 6
-1p accuracy: 14/256 => yes
+choose: 1p=move2 2p=move4
+2p crit: 93/256 => no
+2p damage: 9/39 => 225
+2p secondary: 36/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
 
 turn 4
-choose: 1p=move4 2p=switch2
-1p psywave: 29/75 => 29
-1p accuracy: 119/256 => yes
+choose: 1p=move3 2p=move4
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+2p secondary: 150/256 => no
 
 turn 5
-choose: 1p=move2 2p=move2
-1p crit: 17/256 => yes
-1p accuracy: 230/256 => no
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p secondary: 25/256 => yes
+replace: 1p=2
 
 turn 6
-choose: 1p=move3 2p=move1
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-2p secondary: 22/256 => yes
-1p crit: 73/256 => no
-1p damage: 23/39 => 239
-1p accuracy: 148/256 => yes
-1p secondary: 219/256 => no
+choose: 1p=move1 2p=move3
+2p crit: 3/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 91/256 => no
+1p focus_band: 30/256 => yes
+1p accuracy: 64/256 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+replace: 2p=2
 
 turn 7
-choose: 1p=move1 2p=move3
-2p accuracy: 57/256 => yes
-2p confuse_turns: 3/4 => 4
-1p confusion: 1/2 => yes
+choose: 1p=move3 2p=move1
+1p accuracy: 141/256 => no
 
 turn 8
-choose: 1p=move1 2p=move4
-1p confusion: 1/2 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 13/256 => yes
+1p crit: 28/256 => no

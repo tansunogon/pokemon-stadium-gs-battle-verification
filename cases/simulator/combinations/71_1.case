@@ -2,46 +2,42 @@ format: 1
 # 組み合わせ: ガラガラ・ふといホネ・はねる 対 あやしいひかり
 rule: normal
 
-party 1p: 3
-ガラガラ type=じめん lv=50 sex=m hp=199 atk=171 def=106 spe=122 s_atk=181 s_def=84 item=ふといホネ moves=はねる,あわ,しろいきり,ほえる hidden_power=あく/63
-ライチュウ type=でんき lv=50 sex=m hp=153 atk=180 def=117 spe=165 s_atk=168 s_def=166 item=ふといホネ moves=はねる,たいあたり,はかいこうせん,オーロラビーム hidden_power=くさ/51
-ピジョン type=ノーマル/ひこう lv=50 sex=m hp=145 atk=98 def=124 spe=161 s_atk=141 s_def=172 item=ふといホネ moves=はねる,あなをほる,すてみタックル hidden_power=みず/51
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=242 atk=71 def=120 spe=148 s_atk=69 s_def=72 item=ふといホネ moves=はねる,スプーンまげ,みやぶる,エアロブラスト hidden_power=ほのお/37
+ギャラドス type=みず/ひこう lv=50 sex=m hp=152 atk=95 def=179 spe=176 s_atk=142 s_def=159 item=ふといホネ moves=はねる,ミサイルばり,こころのめ,やどりぎのタネ hidden_power=ゴースト/59
 
-party 2p: 3
-ルギア type=ひこう/エスパー lv=50 sex=none hp=225 atk=142 def=61 spe=159 s_atk=71 s_def=60 item=するどいくちばし moves=あやしいひかり,へんしん,ねんりき,はたく hidden_power=こおり/37
-エアームド type=ひこう/はがね lv=50 sex=f hp=168 atk=194 def=69 spe=90 s_atk=82 s_def=120 item=きあいのハチマキ moves=あやしいひかり,しんそく,たまなげ,タマゴばくだん happiness=201 hidden_power=ゴースト/42
-キャタピー type=むし lv=50 sex=f hp=140 atk=189 def=137 spe=136 s_atk=138 s_def=84 item=きあいのハチマキ moves=あやしいひかり,のしかかり,サイコウェーブ,ボーンラッシュ hidden_power=じめん/33
+party 2p: 2
+オムナイト type=みず/いわ lv=50 sex=m hp=228 atk=109 def=91 spe=90 s_atk=160 s_def=109 moves=あやしいひかり,とびひざげり,いわくだき,ひっかく hidden_power=ひこう/38
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=243 atk=130 def=68 spe=196 s_atk=99 s_def=194 item=けむりだま moves=あやしいひかり,ねむる,いびき,オクタンほう hidden_power=むし/54
 
 turn 1
 choose: 1p=move1 2p=move1
-2p confuse_turns: 4/4 => 5
-1p confusion: 1/2 => yes
+2p confuse_turns: 1/4 => 2
 
 turn 2
 choose: 1p=move1 2p=move1
-1p confusion: 2/2 => no
+1p confusion: 1/2 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+2p confuse_turns: 4/4 => 5
 
 turn 4
-choose: 1p=move1 2p=move4
-2p crit: 64/256 => no
-2p damage: 28/39 => 244
+choose: 1p=move1 2p=move1
 1p confusion: 1/2 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
 
 turn 6
 choose: 1p=move1 2p=move1
-2p confuse_turns: 2/4 => 3
-1p confusion: 1/2 => yes
+1p confusion: 2/2 => no
 
 turn 7
 choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+1p confusion: 2/2 => no
 
 turn 8
 choose: 1p=move1 2p=move1
+2p confuse_turns: 2/4 => 3

@@ -2,69 +2,58 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 3
-ゼニガメ type=みず lv=55 sex=m hp=86 atk=68 def=42 spe=33 s_atk=46 s_def=168 item=りゅうのウロコ moves=つつく,オーロラビーム hidden_power=あく/64 ppup=1,0
-パウワウ type=みず lv=55 sex=m hp=65 atk=173 def=32 spe=108 s_atk=38 s_def=89 item=しんぴのしずく moves=ねむる,いびき,かみつく,たまなげ happiness=4 hidden_power=どく/59 pp=4,11,6,12 ppup=1,0,3,1
-ワンリキー type=かくとう lv=50 sex=m hp=140 atk=93 def=154 spe=41 s_atk=89 s_def=107 item=みずたまリボン moves=メガトンキック,こわいかお,こころのめ,あまごい hidden_power=エスパー/57 ppup=0,0,1,0
+party 1p: 2
+ヒノアラシ type=ほのお lv=100 sex=m hp=243 atk=311 def=174 spe=252 s_atk=195 s_def=83 item=くろいメガネ moves=とびげり,ほのおのパンチ,かたくなる,テレポート happiness=123 hidden_power=くさ/44 ppup=3,1,0,0
+マンタイン type=みず/ひこう lv=100 sex=m hp=405 atk=306 def=234 spe=67 s_atk=244 s_def=286 item=せんせいのツメ moves=しびれごな,ちょうおんぱ,ほのおのうず,いばる happiness=197 hidden_power=じめん/64 ppup=3,0,3,3
 
-party 2p: 2
-コラッタ type=ノーマル lv=50 sex=f hp=142 atk=87 def=50 spe=124 s_atk=95 s_def=48 moves=ねむる,いびき,げんしのちから,いわおとし happiness=124 hidden_power=ほのお/46 ppup=3,1,0,1
-スピアー type=どく/むし lv=50 sex=m hp=82 atk=127 def=124 spe=72 s_atk=106 s_def=32 item=ふしぎなきのみ moves=はっぱカッター happiness=44 hidden_power=ゴースト/52
+party 2p: 6
+サナギラス type=じめん/いわ lv=100 sex=f hp=223 atk=260 def=71 spe=256 s_atk=224 s_def=119 moves=げんしのちから,ようかいえき hidden_power=かくとう/46
+ヤミカラス type=ひこう/あく lv=100 sex=m hp=136 atk=281 def=123 spe=285 s_atk=98 s_def=128 item=ラッキーパンチ moves=たたきつける,りゅうのいかり,どくのこな,くろいきり hidden_power=かくとう/52 ppup=0,1,3,0
+ガルーラ type=ノーマル lv=100 sex=f hp=295 atk=284 def=267 spe=190 s_atk=104 s_def=194 item=ラッキーパンチ moves=あまごい,せいちょう,かみつく,ばくれつパンチ hidden_power=みず/48 pp=1,26,17,2 ppup=0,1,0,1
+ノコッチ type=ノーマル lv=50 sex=m hp=125 atk=105 def=36 spe=118 s_atk=127 s_def=46 item=きあいのハチマキ moves=えんまく,こうそくスピン,ゆめくい hidden_power=かくとう/60 pp=16,5,15 ppup=3,3,1
+ドククラゲ type=みず/どく lv=5 sex=f hp=21 atk=14 def=10 spe=13 s_atk=30 s_def=10 moves=バトンタッチ,ひっかく hidden_power=みず/45 ppup=3,0
+アーボ type=どく lv=100 sex=f hp=110 atk=111 def=308 spe=269 s_atk=295 s_def=89 item=じしゃく moves=のろい,いとをはく,からてチョップ,おんがえし happiness=186 hidden_power=エスパー/50 ppup=0,0,1,1
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 20/39 => 236
-2p accuracy: 10/256 => yes
-1p crit: 17/256 => yes
-1p damage: 2/39 => 218
+choose: 1p=move4 2p=move2
+2p crit: 8/256 => yes
+2p damage: 30/39 => 246
+2p secondary: 25/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 20/39 => 236
-2p accuracy: 104/256 => yes
-replace: 1p=3
+choose: 1p=move1 2p=move1
+2p crit: 209/256 => no
+2p damage: 17/39 => 233
+2p secondary: 9/256 => yes
+replace: 1p=2
 
 turn 3
-choose: 1p=move1 2p=move2
-2p crit: 73/256 => no
-2p damage: 11/39 => 227
-2p secondary: 42/256 => yes
-1p crit: 93/256 => no
-1p damage: 2/39 => 218
-1p accuracy: 250/256 => no
+choose: 1p=move3 2p=move2
+1p quick_claw: 18/256 => yes
+1p accuracy: 149/256 => yes
+1p crit: 5/256 => yes
+1p damage: 26/39 => 242
+1p trap_turns: 3/4 => 5
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 1/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move4
-2p crit: 18/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 229/256 => yes
-1p crit: 12/256 => yes
-1p damage: 20/39 => 236
-1p accuracy: 190/256 => yes
-replace: 2p=2
+choose: 1p=move3 2p=move2
+1p quick_claw: 35/256 => yes
+1p accuracy: 70/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+2p crit: 3/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 11/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p crit: 31/256 => yes
-2p damage: 35/39 => 251
-2p accuracy: 4/256 => yes
-1p crit: 188/256 => no
-1p damage: 18/39 => 234
-1p accuracy: 96/256 => yes
-
-turn 6
-choose: 1p=move4 2p=move1
-2p crit: 65/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 238/256 => yes
-
-turn 7
-choose: 1p=move1 2p=move1
-2p crit: 64/256 => yes
-2p damage: 23/39 => 239
-2p accuracy: 58/256 => yes
-1p crit: 3/256 => yes
-1p damage: 21/39 => 237
-1p accuracy: 80/256 => yes
+choose: 1p=move3 2p=move1
+1p quick_claw: 39/256 => yes
+1p accuracy: 144/256 => yes
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+2p crit: 2/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 5/256 => yes

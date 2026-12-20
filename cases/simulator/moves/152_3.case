@@ -2,63 +2,70 @@ format: 1
 # 技: クラブハンマー
 rule: normal
 
-party 1p: 2
-ランターン type=みず/でんき lv=50 sex=m hp=230 atk=191 def=84 spe=140 s_atk=108 s_def=124 item=きのみ moves=クラブハンマー,でんじほう hidden_power=むし/68
-ニドクイン type=どく/じめん lv=50 sex=f hp=169 atk=170 def=131 spe=114 s_atk=78 s_def=188 item=けむりだま moves=クラブハンマー,プレゼント,かぜおこし happiness=177 hidden_power=あく/38
+party 1p: 3
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=150 atk=126 def=122 spe=188 s_atk=193 s_def=72 item=じしゃく moves=クラブハンマー,はらだいこ,あまいかおり,つつく hidden_power=いわ/41
+マグマラシ type=ほのお lv=50 sex=m hp=188 atk=151 def=111 spe=60 s_atk=67 s_def=93 item=ふといホネ moves=クラブハンマー,さいみんじゅつ,バリアー,あわ hidden_power=でんき/47
+クヌギダマ type=むし lv=50 sex=m hp=175 atk=133 def=185 spe=86 s_atk=122 s_def=139 moves=クラブハンマー,はらだいこ,つばさでうつ,ちいさくなる hidden_power=じめん/69
 
 party 2p: 2
-ビードル type=どく/むし lv=50 sex=m hp=223 atk=130 def=159 spe=153 s_atk=119 s_def=134 item=するどいくちばし moves=とっしん hidden_power=ゴースト/58
-キュウコン type=ほのお lv=50 sex=f hp=248 atk=79 def=105 spe=87 s_atk=135 s_def=118 item=ピンクのリボン moves=エアロブラスト hidden_power=どく/64
+ラプラス type=みず/こおり lv=50 sex=f hp=218 atk=113 def=188 spe=170 s_atk=64 s_def=141 item=せんせいのツメ moves=クロスチョップ,きりさく,１０まんボルト,ずつき hidden_power=こおり/43
+ダグトリオ type=じめん lv=50 sex=f hp=181 atk=184 def=127 spe=64 s_atk=69 s_def=104 item=おうじゃのしるし moves=まもる,ドリルくちばし,あやしいひかり,ギガドレイン happiness=125 hidden_power=こおり/39
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 54/256 => no
-2p damage: 15/39 => 231
-2p accuracy: 216/256 => yes
-1p crit: 197/256 => no
-1p damage: 29/39 => 245
-1p accuracy: 5/256 => yes
+choose: 1p=move1 2p=move4
+2p quick_claw: 238/256 => no
+1p crit: 49/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 225/256 => no
+2p crit: 14/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 76/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 227/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 132/256 => yes
-1p crit: 100/256 => no
-1p damage: 2/39 => 218
-1p accuracy: 7/256 => yes
+choose: 1p=move1 2p=move3
+2p quick_claw: 5/256 => yes
+2p crit: 127/256 => no
+2p damage: 35/39 => 251
+2p secondary: 25/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 8/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 123/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 3/256 => yes
-2p damage: 14/39 => 230
-2p accuracy: 63/256 => yes
-1p crit: 18/256 => yes
-1p damage: 16/39 => 232
-1p accuracy: 29/256 => yes
-replace: 2p=2
-
-turn 4
-choose: 1p=move1 2p=move1
-1p crit: 244/256 => no
-1p damage: 16/39 => 232
-1p accuracy: 22/256 => yes
-2p crit: 27/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 74/256 => yes
+choose: 1p=move1 2p=move4
+2p quick_claw: 105/256 => no
+2p crit: 253/256 => no
+2p damage: 12/39 => 228
+2p secondary: 71/256 => yes
 replace: 1p=2
 
+turn 4
+choose: 1p=move1 2p=switch2
+1p crit: 64/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 191/256 => yes
+
 turn 5
-choose: 1p=move1 2p=move1
-1p crit: 63/256 => yes
-1p damage: 34/39 => 250
-1p accuracy: 95/256 => yes
-2p crit: 65/256 => no
-2p damage: 39/39 => 255
-2p accuracy: 219/256 => yes
+choose: 1p=move4 2p=move2
+2p crit: 53/256 => no
+2p damage: 27/39 => 243
+2p kings_rock: 125/256 => no
+1p crit: 3/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 90/256 => no
 
 turn 6
+choose: 1p=move3 2p=move1
+2p protect: 143/255 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes
+
+turn 8
 choose: 1p=move1 2p=move1
-1p crit: 65/256 => no
-1p damage: 30/39 => 246
-1p accuracy: 216/256 => yes
+2p protect: 146/255 => yes
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225

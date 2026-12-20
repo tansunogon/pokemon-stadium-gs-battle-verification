@@ -2,47 +2,50 @@ format: 1
 # 組み合わせ: がまん 対 カウンター・ミラーコート・たいあたり
 rule: normal
 
-party 1p: 3
-ハネッコ type=くさ/ひこう lv=50 sex=f hp=350 atk=79 def=165 spe=95 s_atk=78 s_def=163 item=みずたまリボン moves=がまん,スモッグ,ダブルニードル,つきのひかり hidden_power=ゴースト/31
-ブラッキー type=あく lv=50 sex=m hp=208 atk=79 def=73 spe=94 s_atk=65 s_def=84 item=せんせいのツメ moves=がまん,くろいまなざし,かまいたち,スプーンまげ hidden_power=じめん/59
-ビリリダマ type=でんき lv=50 sex=none hp=263 atk=79 def=112 spe=130 s_atk=171 s_def=107 item=おまもりこばん moves=がまん,いとをはく,エアロブラスト,からではさむ hidden_power=ほのお/57
+party 1p: 2
+ププリン type=ノーマル lv=50 sex=m hp=274 atk=85 def=93 spe=136 s_atk=154 s_def=142 item=どくけしのみ moves=がまん,すいとる,まもる,やどりぎのタネ hidden_power=くさ/55
+ニドラン♂ type=どく lv=50 sex=m hp=203 atk=170 def=108 spe=174 s_atk=96 s_def=66 item=きのみ moves=がまん,とげキャノン,いたみわけ,かまいたち happiness=79 hidden_power=ひこう/70
 
-party 2p: 3
-ゴースト type=どく/ゴースト lv=50 sex=f hp=289 atk=174 def=121 spe=159 s_atk=106 s_def=151 item=せんせいのツメ moves=カウンター,ミラーコート,たいあたり,ハサミギロチン hidden_power=くさ/31
-ポニータ type=ほのお lv=50 sex=f hp=322 atk=152 def=180 spe=114 s_atk=75 s_def=109 item=くろおび moves=カウンター,ミラーコート,たいあたり,ねむる hidden_power=くさ/34
-ガルーラ type=ノーマル lv=50 sex=f hp=233 atk=190 def=200 spe=118 s_atk=177 s_def=178 item=こおったきのみ moves=カウンター,ミラーコート,たいあたり,かみなり hidden_power=どく/68
+party 2p: 2
+モルフォン type=どく/むし lv=50 sex=m hp=382 atk=188 def=126 spe=190 s_atk=147 s_def=132 item=おまもりこばん moves=カウンター,ミラーコート,たいあたり,わたほうし happiness=152 hidden_power=くさ/70
+ニドリーノ type=どく lv=50 sex=m hp=345 atk=114 def=161 spe=85 s_atk=76 s_def=165 item=ぎんのこな moves=カウンター,ミラーコート,たいあたり,みちづれ hidden_power=むし/57
 
 turn 1
-choose: 1p=move1 2p=move2
-1p bide_turns: 2/2 => 4
-
-turn 2
-choose: 1p=move3 2p=move2
-
-turn 3
 choose: 1p=move1 2p=move3
-2p quick_claw: 60/256 => yes
-2p crit: 54/256 => no
-2p damage: 8/39 => 224
-2p accuracy: 206/256 => yes
-
-turn 4
-choose: 1p=move3 2p=move3
-2p quick_claw: 60/256 => yes
-2p crit: 17/256 => yes
-2p damage: 18/39 => 234
-2p accuracy: 243/256 => no
-
-turn 5
-choose: 1p=move1 2p=move2
+2p crit: 9/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 246/256 => no
 1p bide_turns: 1/2 => 3
 
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move4
+2p accuracy: 84/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 3/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 208/256 => yes
+1p bide_turns: 1/2 => 3
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 176/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 212/256 => yes
+
 turn 6
-choose: 1p=move4 2p=move2
+choose: 1p=move3 2p=move3
+2p crit: 15/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 19/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
+1p bide_turns: 1/2 => 3
 
 turn 8
-choose: 1p=move1 2p=move1
-1p bide_turns: 1/2 => 3
+choose: 1p=move1 2p=move2

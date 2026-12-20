@@ -3,70 +3,46 @@ format: 1
 rule: normal
 
 party 1p: 2
-メリープ type=でんき lv=50 sex=m hp=194 atk=67 def=93 spe=129 s_atk=133 s_def=144 item=せんせいのツメ moves=あまえる,からではさむ,ホネこんぼう,げんしのちから happiness=1 hidden_power=どく/68
-マンキー type=かくとう lv=50 sex=f hp=244 atk=61 def=109 spe=63 s_atk=91 s_def=170 item=おうじゃのしるし moves=あまえる,まきびし hidden_power=ひこう/39
+コダック type=みず lv=50 sex=m hp=224 atk=175 def=164 spe=187 s_atk=168 s_def=66 item=にがいきのみ moves=あまえる,あばれる,まわしげり hidden_power=エスパー/55
+オーダイル type=みず lv=50 sex=m hp=224 atk=149 def=121 spe=199 s_atk=182 s_def=154 moves=あまえる,ハサミギロチン,オーロラビーム,アンコール happiness=12 hidden_power=はがね/56
 
 party 2p: 2
-リングマ type=ノーマル lv=50 sex=m hp=158 atk=183 def=161 spe=135 s_atk=83 s_def=125 item=ひかりのこな moves=いあいぎり,オーロラビーム hidden_power=むし/66
-コラッタ type=ノーマル lv=50 sex=m hp=157 atk=183 def=92 spe=109 s_atk=97 s_def=141 moves=メガドレイン,でんきショック,トライアタック hidden_power=ほのお/70
+アーボック type=どく lv=50 sex=m hp=146 atk=119 def=153 spe=117 s_atk=143 s_def=88 item=かたいいし moves=じばく,みやぶる,にどげり,たつまき hidden_power=ほのお/61
+ベトベター type=どく lv=50 sex=m hp=250 atk=199 def=72 spe=77 s_atk=163 s_def=75 moves=からではさむ,かみなりパンチ,れんぞくぎり,からみつく hidden_power=むし/69
 
 turn 1
-choose: 1p=move1 2p=move2
-1p quick_claw: 60/256 => yes
-1p accuracy: 59/256 => yes
-2p crit: 17/256 => yes
-2p damage: 8/39 => 224
-2p secondary: 51/256 => no
+choose: 1p=move2 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+2p crit: 213/256 => no
+2p damage: 1/39 => 217
+replace: 2p=2
 
 turn 2
-choose: 1p=move1 2p=move2
-1p quick_claw: 215/256 => no
-2p crit: 4/256 => yes
-2p damage: 3/39 => 219
-2p secondary: 25/256 => yes
-1p accuracy: 233/256 => yes
+choose: 1p=none 2p=move2
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p secondary: 254/256 => no
+replace: 1p=2
 
 turn 3
 choose: 1p=move1 2p=move1
-1p quick_claw: 2/256 => yes
-1p accuracy: 219/256 => yes
-2p crit: 124/256 => no
-2p damage: 36/39 => 252
-2p accuracy: 83/256 => yes
+2p accuracy: 156/256 => yes
+2p crit: 8/256 => yes
+2p damage: 16/39 => 232
+2p trap_turns: 4/4 => 6
 
 turn 4
-choose: 1p=move1 2p=move1
-1p quick_claw: 34/256 => yes
-1p accuracy: 160/256 => yes
-2p crit: 9/256 => yes
-2p damage: 12/39 => 228
-2p accuracy: 43/256 => yes
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+2p secondary: 26/256 => no
 
 turn 5
 choose: 1p=move1 2p=move2
-1p quick_claw: 47/256 => yes
-1p accuracy: 210/256 => yes
-2p crit: 124/256 => no
-2p damage: 28/39 => 244
-2p secondary: 175/256 => no
-replace: 1p=2
-
-turn 6
-choose: 1p=move1 2p=move2
-2p crit: 10/256 => yes
-2p damage: 26/39 => 242
-2p secondary: 4/256 => yes
-1p accuracy: 117/256 => yes
-
-turn 7
-choose: 1p=move2 2p=move2
-2p crit: 118/256 => no
-2p damage: 9/39 => 225
-2p secondary: 58/256 => no
-
-turn 8
-choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 1/39 => 217
-2p accuracy: 243/256 => no
-1p accuracy: 131/256 => yes
+2p crit: 15/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 45/256 => no

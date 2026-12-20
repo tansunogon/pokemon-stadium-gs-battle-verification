@@ -2,61 +2,72 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 2
-スイクン type=みず lv=55 sex=none hp=240 atk=66 def=110 spe=128 s_atk=133 s_def=35 item=はっかのみ moves=こなゆき,ボーンラッシュ,じしん,つのドリル happiness=156 hidden_power=くさ/47 ppup=1,0,0,3
-ハガネール type=じめん/はがね lv=55 sex=m hp=237 atk=85 def=99 spe=172 s_atk=111 s_def=40 moves=サイコキネシス,しびれごな,くろいまなざし,ねむりごな hidden_power=でんき/70 pp=5,18,4,4 ppup=3,0,3,0
+party 1p: 1
+カメール type=みず lv=30 sex=m hp=51 atk=26 def=35 spe=65 s_atk=79 s_def=32 item=せんせいのツメ moves=みきり hidden_power=どく/70 ppup=1
 
 party 2p: 3
-ホウオウ type=ほのお/ひこう lv=55 sex=none hp=80 atk=60 def=142 spe=136 s_atk=147 s_def=99 item=せんせいのツメ moves=あてみなげ hidden_power=ゴースト/59
-モルフォン type=どく/むし lv=55 sex=f hp=197 atk=48 def=173 spe=169 s_atk=143 s_def=68 item=せんせいのツメ moves=かげぶんしん hidden_power=こおり/42 pp=2 ppup=3
-オタチ type=ノーマル lv=55 sex=m hp=238 atk=110 def=124 spe=138 s_atk=77 s_def=138 moves=メガトンキック,かくばる,あばれる,ようかいえき hidden_power=あく/59 pp=4,26,16,1 ppup=3,0,0,3
+マリルリ type=みず lv=30 sex=m hp=98 atk=86 def=58 spe=88 s_atk=82 s_def=58 item=みずたまリボン moves=マグニチュード,あさのひざし,こころのめ hidden_power=あく/65 ppup=0,0,3
+スリープ type=エスパー lv=30 sex=f hp=128 atk=31 def=46 spe=49 s_atk=69 s_def=32 item=はっかのみ moves=うたう,１０まんボルト happiness=122 hidden_power=でんき/39
+ニドリーノ type=どく lv=30 sex=m hp=140 atk=24 def=30 spe=47 s_atk=57 s_def=104 item=ふしぎなきのみ moves=ようかいえき,とびげり,にほんばれ,のしかかり hidden_power=くさ/51
 
 turn 1
-choose: 1p=move4 2p=move1
-1p accuracy: 76/256 => yes
-replace: 2p=3
+choose: 1p=move1 2p=move3
+1p protect: 35/255 => yes
 
 turn 2
-choose: 1p=move4 2p=move2
-1p accuracy: 7/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move1
+1p protect: 13/255 => yes
+2p crit: 147/256 => no
+2p magnitude: 109/256 => 7
+2p damage: 3/39 => 219
 
 turn 3
-choose: 1p=move4 2p=move1
-2p quick_claw: 21/256 => yes
-1p accuracy: 155/256 => no
+choose: 1p=move1 2p=move2
+1p protect: 85/255 => no
 
 turn 4
 choose: 1p=move1 2p=move1
-2p quick_claw: 11/256 => yes
-1p crit: 11/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 36/256 => yes
-1p secondary: 146/256 => no
+1p protect: 45/255 => yes
+2p crit: 6/256 => yes
+2p magnitude: 181/256 => 8
+2p damage: 12/39 => 228
 
 turn 5
-choose: 1p=move3 2p=struggle
-2p quick_claw: 110/256 => no
-2p crit: 17/256 => yes
-2p damage: 19/39 => 235
-1p crit: 78/256 => no
-1p damage: 39/39 => 255
-1p accuracy: 154/256 => no
-1p secondary: 5/256 => no
+choose: 1p=move1 2p=move1
+1p protect: 127/255 => yes
+2p crit: 58/256 => no
+2p magnitude: 165/256 => 7
+2p damage: 35/39 => 251
 
 turn 6
-choose: 1p=move1 2p=struggle
-2p quick_claw: 62/256 => no
-2p crit: 221/256 => no
-2p damage: 36/39 => 252
-1p crit: 2/256 => yes
-1p damage: 24/39 => 240
-1p accuracy: 161/256 => no
-1p secondary: 134/256 => no
+choose: 1p=struggle 2p=move2
+1p quick_claw: 60/256 => yes
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
 
 turn 7
-choose: 1p=move4 2p=struggle
-2p quick_claw: 61/256 => no
-2p crit: 18/256 => no
-2p damage: 2/39 => 218
-1p accuracy: 28/256 => yes
+choose: 1p=struggle 2p=move3
+1p quick_claw: 17/256 => yes
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+
+turn 8
+choose: 1p=struggle 2p=move2
+1p quick_claw: 72/256 => no
+1p crit: 13/256 => yes
+1p damage: 29/39 => 245
+
+turn 9
+choose: 1p=struggle 2p=move3
+1p quick_claw: 61/256 => no
+1p crit: 144/256 => no
+1p damage: 26/39 => 242
+
+turn 10
+choose: 1p=struggle 2p=move1
+1p quick_claw: 14/256 => yes
+1p crit: 83/256 => no
+1p damage: 39/39 => 255
+2p crit: 17/256 => yes
+2p magnitude: 241/256 => 9
+2p damage: 4/39 => 220

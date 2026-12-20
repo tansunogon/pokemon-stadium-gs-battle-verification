@@ -3,110 +3,96 @@ format: 1
 rule: normal
 
 party 1p: 1
-メタモン type=ノーマル lv=50 sex=none hp=199 atk=55 def=132 spe=129 s_atk=34 s_def=83 item=くろいメガネ moves=きゅうけつ,りゅうのいかり happiness=29 hidden_power=むし/62 pp=2,3 ppup=3,0
+パラス type=くさ/むし lv=100 sex=m hp=158 atk=246 def=205 spe=232 s_atk=219 s_def=202 item=きせきのタネ moves=ようかいえき,だましうち,マグニチュード,たいあたり hidden_power=こおり/54 ppup=0,0,0,1
 
-party 2p: 3
-デンリュウ type=でんき lv=50 sex=m hp=150 atk=120 def=142 spe=122 s_atk=46 s_def=49 moves=ねむる,ねごと,ねむりごな,こうそくスピン hidden_power=いわ/59 ppup=0,0,0,1
-マグマラシ type=ほのお lv=100 sex=m hp=198 atk=270 def=174 spe=154 s_atk=146 s_def=137 item=まひなおしのみ moves=なみのり,アイアンテール,あわ,ひのこ hidden_power=でんき/57 ppup=0,0,3,3
-スピアー type=どく/むし lv=100 sex=f hp=423 atk=95 def=182 spe=264 s_atk=262 s_def=191 item=せんせいのツメ moves=れんぞくぎり,ミサイルばり,はなびらのまい,ほろびのうた hidden_power=はがね/41 ppup=3,0,0,0
+party 2p: 2
+ニドキング type=どく/じめん lv=100 sex=m hp=241 atk=173 def=310 spe=221 s_atk=237 s_def=184 item=ピンクのリボン moves=ミルクのみ,いやしのすず,じごくぐるま,したでなめる hidden_power=くさ/67 ppup=0,0,0,1
+ニューラ type=こおり/あく lv=50 sex=f hp=132 atk=134 def=122 spe=165 s_atk=138 s_def=45 item=せんせいのツメ moves=かみなり,こなゆき,きしかいせい hidden_power=くさ/46 pp=1,13,1 ppup=1,0,1
 
 turn 1
-choose: 1p=move1 2p=move4
-1p crit: 5/256 => yes
-1p damage: 9/39 => 225
-2p crit: 13/256 => yes
-2p damage: 11/39 => 227
+choose: 1p=move1 2p=move2
+1p crit: 10/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 53/256 => no
 
 turn 2
-choose: 1p=move2 2p=move1
+choose: 1p=move2 2p=move4
+1p crit: 106/256 => no
+1p damage: 10/39 => 226
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 6/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move2
-2p sleep_talk: ねむる
+choose: 1p=move3 2p=move4
+2p crit: 50/256 => no
+2p damage: 2/39 => 218
+2p secondary: 191/256 => no
+1p paralysis: 12/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move3
-1p crit: 11/256 => yes
-1p damage: 13/39 => 229
+choose: 1p=move2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 149/256 => yes
+1p paralysis: 2/256 => yes
 
 turn 5
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
+1p paralysis: 64/256 => no
+1p crit: 14/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 10/256 => yes
 
 turn 6
-choose: 1p=struggle 2p=move3
-1p crit: 7/256 => yes
-1p damage: 32/39 => 248
-2p accuracy: 68/256 => yes
-2p sleep: 9/19 => 2
+choose: 1p=move1 2p=move1
+1p paralysis: 199/256 => no
+1p crit: 253/256 => no
+1p damage: 22/39 => 238
+1p secondary: 60/256 => no
 
 turn 7
-choose: 1p=struggle 2p=move4
-2p crit: 15/256 => yes
-2p damage: 13/39 => 229
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p secondary: 25/256 => yes
+1p paralysis: 40/256 => yes
 
 turn 8
-choose: 1p=struggle 2p=move1
+choose: 1p=move3 2p=move4
+2p crit: 176/256 => no
+2p damage: 37/39 => 253
+2p secondary: 152/256 => no
+1p paralysis: 2/256 => yes
 
 turn 9
-choose: 1p=struggle 2p=move4
-1p crit: 18/256 => no
-1p damage: 37/39 => 253
+choose: 1p=move2 2p=move2
+1p paralysis: 9/256 => yes
 
 turn 10
-choose: 1p=struggle 2p=move3
-1p crit: 18/256 => no
-1p damage: 23/39 => 239
+choose: 1p=move3 2p=move4
+2p crit: 18/256 => no
+2p damage: 25/39 => 241
+2p secondary: 26/256 => yes
+1p paralysis: 54/256 => yes
 
 turn 11
-choose: 1p=struggle 2p=move3
-1p crit: 235/256 => no
-1p damage: 31/39 => 247
-2p accuracy: 11/256 => yes
-2p sleep: 12/19 => 3
+choose: 1p=move1 2p=move2
+1p paralysis: 1/256 => yes
 
 turn 12
-choose: 1p=struggle 2p=move1
+choose: 1p=move3 2p=move1
+1p paralysis: 225/256 => no
+1p crit: 18/256 => no
+1p magnitude: 143/256 => 7
+1p damage: 38/39 => 254
 
 turn 13
-choose: 1p=struggle 2p=move2
-2p sleep_talk: ねむりごな
-2p accuracy: 96/256 => yes
+choose: 1p=move1 2p=move2
+1p paralysis: 47/256 => yes
 
 turn 14
-choose: 1p=struggle 2p=move2
-2p sleep_talk: ねむりごな
-2p accuracy: 191/256 => yes
-
-turn 15
-choose: 1p=struggle 2p=move1
-1p crit: 6/256 => yes
-1p damage: 16/39 => 232
-
-turn 16
-choose: 1p=struggle 2p=move4
-1p crit: 10/256 => yes
-1p damage: 1/39 => 217
-
-turn 17
-choose: 1p=struggle 2p=move3
-1p crit: 224/256 => no
-1p damage: 32/39 => 248
-
-turn 18
-choose: 1p=struggle 2p=switch2
-1p crit: 12/256 => yes
-1p damage: 27/39 => 243
-
-turn 19
-choose: 1p=struggle 2p=move2
-2p crit: 201/256 => no
-2p damage: 1/39 => 217
-2p accuracy: 102/256 => yes
-2p secondary: 172/256 => no
-1p crit: 18/256 => no
-1p damage: 23/39 => 239
-
-turn 20
-choose: 1p=struggle 2p=move1
-2p crit: 47/256 => no
-2p damage: 18/39 => 234
+choose: 1p=move4 2p=move3
+2p crit: 108/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 53/256 => yes

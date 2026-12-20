@@ -3,46 +3,48 @@ format: 1
 rule: normal
 
 party 1p: 2
-ゴースト type=どく/ゴースト lv=50 sex=f hp=193 atk=182 def=92 spe=168 s_atk=93 s_def=145 item=はっかのみ moves=ひかりのかべ,くろいきり,げきりん,カウンター hidden_power=みず/32
-オムナイト type=みず/いわ lv=50 sex=m hp=155 atk=166 def=129 spe=179 s_atk=74 s_def=178 item=おうじゃのしるし moves=ひかりのかべ,くろいきり,しろいきり,かなしばり hidden_power=みず/64
+プテラ type=ひこう/いわ lv=50 sex=m hp=153 atk=62 def=119 spe=168 s_atk=149 s_def=197 item=ピントレンズ moves=ひかりのかべ,くろいきり,ロケットずつき hidden_power=ひこう/36
+キュウコン type=ほのお lv=50 sex=m hp=203 atk=191 def=166 spe=145 s_atk=108 s_def=93 moves=ひかりのかべ,くろいきり,スケッチ,オーロラビーム hidden_power=みず/67
 
 party 2p: 2
-リングマ type=ノーマル lv=50 sex=f hp=242 atk=76 def=103 spe=168 s_atk=132 s_def=122 moves=なみのり,たいあたり,リフレクター,へんしん hidden_power=あく/34
-オオタチ type=ノーマル lv=50 sex=f hp=199 atk=176 def=130 spe=63 s_atk=167 s_def=72 moves=なみのり,せいなるほのお,したでなめる,かみなりパンチ hidden_power=ゴースト/47
+イトマル type=どく/むし lv=50 sex=m hp=221 atk=92 def=79 spe=159 s_atk=115 s_def=108 item=おうじゃのしるし moves=なみのり,こわいかお,れんぞくぎり,うたう hidden_power=はがね/54
+ベイリーフ type=くさ lv=50 sex=m hp=250 atk=146 def=152 spe=156 s_atk=179 s_def=134 item=せんせいのツメ moves=なみのり,ほのおのパンチ,どろかけ,じたばた hidden_power=ゴースト/41
 
 turn 1
 choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
-2p crit: 3/256 => yes
-2p damage: 1/39 => 217
+2p crit: 10/256 => yes
+2p damage: 4/39 => 220
+2p kings_rock: 173/256 => no
 
 turn 2
-choose: 1p=move1 2p=move3
-both speed_tie: 1/2 => 1p
+choose: 1p=move1 2p=move1
+2p crit: 241/256 => no
+2p damage: 24/39 => 240
+2p kings_rock: 6/256 => yes
 
 turn 3
-choose: 1p=move4 2p=move1
-2p crit: 13/256 => yes
-2p damage: 32/39 => 248
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+replace: 1p=2
 
 turn 4
 choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-2p crit: 17/256 => yes
-2p damage: 23/39 => 239
-replace: 1p=2
+2p crit: 217/256 => no
+2p damage: 22/39 => 238
+2p kings_rock: 1/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-2p crit: 12/256 => yes
-2p damage: 9/39 => 225
+choose: 1p=move1 2p=move2
+2p accuracy: 230/256 => no
 
 turn 6
 choose: 1p=move1 2p=move1
-2p crit: 9/256 => yes
-2p damage: 35/39 => 251
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p kings_rock: 30/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
 2p crit: 15/256 => yes
-2p damage: 12/39 => 228
+2p damage: 8/39 => 224

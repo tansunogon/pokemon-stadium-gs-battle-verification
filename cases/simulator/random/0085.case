@@ -2,33 +2,137 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 6
-ブーバー type=ほのお lv=50 sex=m hp=64 atk=93 def=120 spe=137 s_atk=106 s_def=60 item=じしゃく moves=ネコにこばん,からにこもる,ひっさつまえば,みがわり happiness=13 hidden_power=どく/42 ppup=3,3,0,0
-カラカラ type=じめん lv=30 sex=f hp=144 atk=23 def=82 spe=39 s_atk=40 s_def=30 item=おうじゃのしるし moves=みだれづき hidden_power=ほのお/46 ppup=1
-ドーブル type=ノーマル lv=30 sex=m hp=114 atk=85 def=52 spe=98 s_atk=35 s_def=93 item=おうじゃのしるし moves=しんぴのまもり,じしん hidden_power=いわ/65 ppup=0,3
-コイル type=でんき/はがね lv=30 sex=none hp=142 atk=72 def=51 spe=85 s_atk=29 s_def=35 item=せんせいのツメ moves=どくガス,ひっさつまえば,いあいぎり,からてチョップ hidden_power=かくとう/36 pp=38,15,3,20 ppup=3,3,0,1
-ルギア type=ひこう/エスパー lv=30 sex=none hp=117 atk=46 def=57 spe=38 s_atk=28 s_def=83 item=きあいのハチマキ moves=にほんばれ,れんぞくパンチ hidden_power=いわ/41 ppup=1,3
-エイパム type=ノーマル lv=30 sex=m hp=140 atk=38 def=70 spe=43 s_atk=64 s_def=43 item=のろいのおふだ moves=のしかかり,いやなおと,げんしのちから,だましうち hidden_power=ゴースト/69 ppup=0,3,0,0
+party 1p: 3
+キングラー type=みず lv=100 sex=f hp=218 atk=208 def=59 spe=89 s_atk=220 s_def=314 moves=ダブルニードル,かまいたち hidden_power=ひこう/32
+ノコッチ type=ノーマル lv=100 sex=f hp=270 atk=264 def=268 spe=299 s_atk=246 s_def=138 item=きあいのハチマキ moves=からではさむ,かまいたち,クモのす,みきり hidden_power=はがね/35 ppup=0,0,1,0
+エレブー type=でんき lv=100 sex=m hp=237 atk=206 def=259 spe=132 s_atk=266 s_def=227 item=もくたん moves=メガトンパンチ hidden_power=ひこう/68 pp=18 ppup=1
 
-party 2p: 1
-テッポウオ type=みず lv=30 sex=f hp=71 atk=88 def=89 spe=23 s_atk=74 s_def=102 item=まひなおしのみ moves=テレポート,オウムがえし hidden_power=ひこう/39 pp=3,8 ppup=0,1
+party 2p: 6
+アズマオウ type=みず lv=100 sex=m hp=115 atk=192 def=304 spe=219 s_atk=162 s_def=205 item=おうじゃのしるし moves=アイアンテール hidden_power=じめん/64 ppup=1
+ハピナス type=ノーマル lv=100 sex=f hp=167 atk=291 def=88 spe=263 s_atk=253 s_def=231 item=ピンクのリボン moves=テクスチャー２,まきびし,やつあたり,こころのめ hidden_power=ドラゴン/68
+キングラー type=みず lv=100 sex=m hp=157 atk=241 def=80 spe=133 s_atk=126 s_def=192 item=ぎんのこな moves=しんそく,のろい,みきり,ゴッドバード hidden_power=くさ/59 pp=4,10,2,4 ppup=0,1,1,0
+エンテイ type=ほのお lv=100 sex=none hp=424 atk=308 def=120 spe=276 s_atk=151 s_def=300 item=ながねぎ moves=メロメロ,あくむ,じわれ,ずつき hidden_power=くさ/70 ppup=3,1,0,0
+ポリゴン type=ノーマル lv=100 sex=none hp=186 atk=109 def=209 spe=85 s_atk=174 s_def=161 item=もくたん moves=こなゆき,トリプルキック,にどげり happiness=171 hidden_power=みず/54 ppup=0,1,1
+ニューラ type=こおり/あく lv=100 sex=m hp=260 atk=252 def=311 spe=252 s_atk=191 s_def=269 item=やけたきのみ moves=メガトンパンチ,クモのす,サイコウェーブ,どくのこな happiness=124 hidden_power=どく/57 ppup=3,3,1,3
 
 turn 1
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+2p accuracy: 104/256 => yes
+replace: 1p=3
 
 turn 2
-choose: 1p=move4 2p=move2
+choose: 1p=move1 2p=move1
+2p crit: 43/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 191/256 => yes
+2p secondary: 27/256 => yes
+1p crit: 4/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 232/256 => no
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 94/256 => no
-1p damage: 32/39 => 248
-2p crit: 197/256 => no
-2p damage: 24/39 => 240
+choose: 1p=move1 2p=move1
+2p crit: 172/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 168/256 => yes
+2p secondary: 77/256 => no
+1p crit: 15/256 => yes
+1p damage: 34/39 => 250
+1p accuracy: 216/256 => yes
 
 turn 4
+choose: 1p=move1 2p=move1
+2p crit: 1/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 99/256 => yes
+2p secondary: 76/256 => yes
+1p crit: 3/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 219/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 9/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 130/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move4 2p=move1
+1p protect: 16/255 => yes
+2p crit: 74/256 => no
+2p damage: 32/39 => 248
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 12/256 => yes
+1p crit: 10/256 => yes
+1p damage: 30/39 => 246
+replace: 2p=5
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 166/256 => yes
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+1p trap_turns: 3/4 => 5
+2p crit: 13/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 16/256 => yes
+
+turn 9
+choose: 1p=move4 2p=move3
+2p crit: 12/256 => yes
+2p damage: 3/39 => 219
+2p crit: 2/256 => yes
+2p damage: 32/39 => 248
+1p thaw: 25/256 => yes
+
+turn 10
 choose: 1p=move3 2p=move2
-1p crit: 7/256 => yes
-1p damage: 2/39 => 218
-1p accuracy: 72/256 => yes
-1p secondary: 15/256 => yes
+2p accuracy: 17/256 => yes
+2p crit: 252/256 => no
+2p damage: 23/39 => 239
+2p triple_kick: 2/3 => 2
+2p crit: 8/256 => yes
+2p damage: 14/39 => 230
+
+turn 11
+choose: 1p=move4 2p=move3
+1p protect: 45/255 => yes
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+
+turn 12
+choose: 1p=move4 2p=move1
+1p protect: 122/255 => yes
+2p crit: 41/256 => no
+2p damage: 5/39 => 221
+2p secondary: 25/256 => yes
+
+turn 13
+choose: 1p=move4 2p=move2
+1p protect: 8/255 => yes
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+
+turn 14
+choose: 1p=move1 2p=move3
+1p accuracy: 70/256 => yes
+1p crit: 9/256 => yes
+1p damage: 18/39 => 234
+1p trap_turns: 4/4 => 6
+2p crit: 52/256 => no
+2p damage: 2/39 => 218
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+
+turn 15
+choose: 1p=move2 2p=move3
+2p crit: 209/256 => no
+2p damage: 14/39 => 230
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+1p focus_band: 173/256 => no

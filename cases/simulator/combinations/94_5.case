@@ -3,41 +3,44 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヤドキング type=みず/エスパー lv=50 sex=m hp=53 atk=164 def=97 spe=156 s_atk=128 s_def=89 item=とけないこおり moves=まきびし,サイコウェーブ,てんしのキッス,しんそく hidden_power=みず/51
-ニドリーナ type=どく lv=50 sex=f hp=21 atk=129 def=99 spe=88 s_atk=162 s_def=171 item=ピントレンズ moves=まきびし,どくばり,はがねのつばさ,ハイドロポンプ happiness=109 hidden_power=こおり/68
+ヒトカゲ type=ほのお lv=50 sex=m hp=69 atk=121 def=159 spe=68 s_atk=96 s_def=82 moves=まきびし,いたみわけ,にらみつける hidden_power=ひこう/45
+シャワーズ type=みず lv=50 sex=f hp=67 atk=87 def=159 spe=74 s_atk=126 s_def=111 moves=まきびし,サイケこうせん,テレポート,からではさむ hidden_power=いわ/32
 
-party 2p: 3
-イノムー type=こおり/じめん lv=50 sex=m hp=40 atk=156 def=179 spe=110 s_atk=78 s_def=86 item=ぎんのこな moves=メガトンパンチ happiness=25 hidden_power=かくとう/69
-サンダー type=でんき/ひこう lv=50 sex=none hp=77 atk=198 def=177 spe=62 s_atk=188 s_def=137 moves=タマゴばくだん happiness=153 hidden_power=あく/61
-ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=23 atk=96 def=103 spe=189 s_atk=90 s_def=154 item=もくたん moves=あてみなげ,ボーンラッシュ,たいあたり,トライアタック hidden_power=ほのお/70
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=54 atk=107 def=173 spe=83 s_atk=159 s_def=125 item=おうじゃのしるし moves=かみつく,からてチョップ,なきごえ,でんきショック hidden_power=でんき/39
+イシツブテ type=じめん/いわ lv=50 sex=f hp=37 atk=105 def=155 spe=128 s_atk=143 s_def=78 item=おうごんのみ moves=ばくれつパンチ happiness=145 hidden_power=かくとう/50
 
 turn 1
 choose: 1p=move1 2p=switch2
 
 turn 2
-choose: 1p=move1 2p=switch3
+choose: 1p=move1 2p=switch1
 
 turn 3
-choose: 1p=move2 2p=switch1
-1p psywave: 21/75 => 21
-1p accuracy: 76/256 => yes
+choose: 1p=move1 2p=switch2
 
 turn 4
-choose: 1p=move1 2p=switch3
+choose: 1p=move2 2p=switch1
 
 turn 5
 choose: 1p=move2 2p=switch2
-1p psywave: 15/75 => 15
-1p accuracy: 189/256 => yes
 
 turn 6
-choose: 1p=move1 2p=switch3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 111/256 => yes
+2p secondary: 139/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+replace: 1p=2
 
 turn 7
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 164/256 => no
+2p secondary: 118/256 => yes
 
 turn 8
-choose: 1p=move2 2p=switch1
-1p psywave: 36/75 => 36
-1p accuracy: 116/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=switch1

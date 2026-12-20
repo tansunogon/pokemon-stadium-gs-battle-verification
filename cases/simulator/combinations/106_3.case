@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: 持ち物なし・ねむる・ねごと・オウムがえし 対 ソーラービーム・ロケットずつき・にほんばれ
+rule: normal
+
+party 1p: 2
+ニドリーノ type=どく lv=50 sex=m hp=378 atk=126 def=188 spe=121 s_atk=136 s_def=64 moves=ねむる,ねごと,オウムがえし,りゅうのいぶき happiness=242 hidden_power=こおり/41
+コダック type=みず lv=50 sex=m hp=323 atk=160 def=105 spe=167 s_atk=63 s_def=97 moves=ねむる,ねごと,オウムがえし,メタルクロー hidden_power=どく/62
+
+party 2p: 2
+アーボック type=どく lv=50 sex=f hp=374 atk=151 def=102 spe=71 s_atk=61 s_def=132 item=するどいくちばし moves=ソーラービーム,ロケットずつき,にほんばれ,くろいきり hidden_power=みず/42
+フシギバナ type=くさ/どく lv=50 sex=m hp=375 atk=129 def=148 spe=139 s_atk=81 s_def=66 item=とけないこおり moves=ソーラービーム,ロケットずつき,にほんばれ,なきごえ hidden_power=いわ/32
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move2
+
+turn 3
+choose: 1p=move3 2p=none
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+
+turn 4
+choose: 1p=none 2p=move2
+1p crit: 127/256 => no
+1p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move2 2p=none
+2p crit: 41/256 => no
+2p damage: 38/39 => 254
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=none 2p=move2
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+
+turn 8
+choose: 1p=move2 2p=none
+2p crit: 18/256 => no
+2p damage: 23/39 => 239

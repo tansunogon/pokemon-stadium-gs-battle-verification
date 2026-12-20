@@ -3,54 +3,54 @@ format: 1
 rule: normal
 
 party 1p: 2
-ゲンガー type=どく/ゴースト lv=50 sex=m hp=195 atk=83 def=104 spe=180 s_atk=124 s_def=180 moves=のろい,こうそくいどう,ピヨピヨパンチ,かげぶんしん hidden_power=みず/60
-ミルタンク type=ノーマル lv=50 sex=f hp=234 atk=170 def=80 spe=163 s_atk=150 s_def=182 item=ふといホネ moves=のろい,こうそくいどう,しんぴのまもり,れんぞくぎり happiness=56 hidden_power=みず/64
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=195 atk=135 def=112 spe=105 s_atk=131 s_def=80 item=きあいのハチマキ moves=のろい,こうそくいどう,あくまのキッス,へんしん hidden_power=かくとう/41
+エイパム type=ノーマル lv=50 sex=m hp=244 atk=157 def=137 spe=100 s_atk=67 s_def=197 moves=のろい,こうそくいどう,じこさいせい hidden_power=むし/56
 
-party 2p: 2
-デンリュウ type=でんき lv=50 sex=f hp=191 atk=136 def=170 spe=71 s_atk=192 s_def=121 item=おうじゃのしるし moves=たいあたり,オーロラビーム happiness=68 hidden_power=むし/46
-ハガネール type=じめん/はがね lv=50 sex=m hp=158 atk=72 def=86 spe=120 s_atk=152 s_def=114 item=のろいのおふだ moves=たいあたり,こごえるかぜ,ばくれつパンチ,いかりのまえば hidden_power=みず/55
+party 2p: 3
+ニョロトノ type=みず lv=50 sex=m hp=255 atk=192 def=103 spe=155 s_atk=85 s_def=106 item=ぎんのこな moves=たいあたり,フラッシュ,たたきつける,げきりん happiness=245 hidden_power=エスパー/54
+ヒトカゲ type=ほのお lv=50 sex=m hp=212 atk=119 def=90 spe=124 s_atk=165 s_def=114 item=メタルパウダー moves=たいあたり,からてチョップ,いかり,どろかけ hidden_power=こおり/45
+デルビル type=ほのお/あく lv=50 sex=f hp=259 atk=131 def=93 spe=170 s_atk=108 s_def=132 item=りゅうのキバ moves=たいあたり,キノコのほうし,あわ,ひっさつまえば hidden_power=かくとう/49
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 189/256 => no
-2p accuracy: 3/256 => yes
+2p crit: 10/256 => yes
+2p accuracy: 177/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 3/256 => yes
-2p accuracy: 242/256 => yes
+choose: 1p=move1 2p=move4
+2p rampage_turns: 1/2 => 2
+2p crit: 146/256 => no
+2p damage: 6/39 => 222
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 8/256 => yes
-2p accuracy: 11/256 => yes
+choose: 1p=move2 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 171/256 => no
+2p damage: 17/39 => 233
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 1/256 => yes
-2p accuracy: 243/256 => no
+2p confusion: 1/2 => yes
 
 turn 5
-choose: 1p=move2 2p=move1
-2p crit: 16/256 => yes
-2p accuracy: 36/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move4
+2p rampage_turns: 1/2 => 2
+2p crit: 11/256 => yes
+2p damage: 35/39 => 251
+1p focus_band: 9/256 => yes
+replace: 2p=3
 
 turn 6
-choose: 1p=move1 2p=move1
-2p crit: 254/256 => no
-2p accuracy: 148/256 => yes
+choose: 1p=move2 2p=move1
+2p crit: 130/256 => no
+2p accuracy: 177/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move2
-2p crit: 7/256 => yes
-2p damage: 7/39 => 223
-2p accuracy: 214/256 => yes
-2p secondary: 256/256 => no
+choose: 1p=move1 2p=move1
 replace: 1p=2
 
 turn 8
 choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 7/39 => 223
-2p accuracy: 243/256 => no
+2p crit: 15/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 104/256 => yes

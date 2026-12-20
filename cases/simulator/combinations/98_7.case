@@ -1,0 +1,55 @@
+format: 1
+# 組み合わせ: ころがる 対 さいみんじゅつ・ねむりごな
+rule: normal
+
+party 1p: 2
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=361 atk=83 def=71 spe=111 s_atk=141 s_def=147 item=きよめのおふだ moves=ころがる,まるくなる,みだれひっかき,こらえる happiness=224 hidden_power=エスパー/31
+ギャロップ type=ほのお lv=50 sex=m hp=393 atk=91 def=92 spe=173 s_atk=127 s_def=178 item=おうじゃのしるし moves=ころがる,まるくなる,げきりん,てんしのキッス hidden_power=じめん/62
+
+party 2p: 3
+エーフィ type=エスパー lv=50 sex=f hp=337 atk=83 def=184 spe=12 s_atk=149 s_def=71 item=おうじゃのしるし moves=さいみんじゅつ,ねむりごな,ハイドロポンプ,まもる hidden_power=じめん/32
+デルビル type=ほのお/あく lv=50 sex=m hp=312 atk=198 def=96 spe=10 s_atk=126 s_def=90 item=りゅうのキバ moves=さいみんじゅつ,ねむりごな,バトンタッチ,げんしのちから hidden_power=どく/58
+バクフーン type=ほのお lv=50 sex=m hp=379 atk=114 def=150 spe=11 s_atk=119 s_def=134 item=きあいのハチマキ moves=さいみんじゅつ,ねむりごな,マグニチュード,なみのり happiness=169 hidden_power=くさ/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 13/256 => yes
+1p accuracy: 202/256 => yes
+1p damage: 17/39 => 233
+2p accuracy: 138/256 => yes
+2p sleep: 8/19 => 2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 41/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 6/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 2/256 => yes
+1p accuracy: 54/256 => yes
+1p damage: 24/39 => 240
+2p accuracy: 253/256 => no
+
+turn 5
+choose: 1p=none 2p=move2
+1p crit: 73/256 => no
+1p accuracy: 167/256 => yes
+1p damage: 24/39 => 240
+2p accuracy: 81/256 => yes
+2p sleep: 13/19 => 3
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 70/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 25/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p accuracy: 180/256 => yes

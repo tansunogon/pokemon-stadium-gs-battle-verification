@@ -3,88 +3,76 @@ format: 1
 rule: normal
 
 party 1p: 3
-ベトベトン type=どく lv=55 sex=m hp=209 atk=72 def=46 spe=158 s_atk=159 s_def=35 item=にがいきのみ moves=つつく,いとをはく,ばくれつパンチ,へびにらみ hidden_power=こおり/67 pp=17,33,0,0 ppup=1,0,0,3
-ピクシー type=ノーマル lv=30 sex=f hp=82 atk=43 def=58 spe=50 s_atk=91 s_def=89 item=ぎんのこな moves=キノコのほうし happiness=35 hidden_power=ひこう/46
-ランターン type=みず/でんき lv=55 sex=m hp=231 atk=163 def=108 spe=66 s_atk=123 s_def=40 item=ながねぎ moves=サイコウェーブ,あくむ hidden_power=みず/54
+リザードン type=ほのお/ひこう lv=30 sex=m hp=125 atk=80 def=59 spe=86 s_atk=48 s_def=82 moves=ねんりき,とげキャノン hidden_power=はがね/66 ppup=1,1
+ウリムー type=こおり/じめん lv=30 sex=m hp=91 atk=32 def=49 spe=97 s_atk=47 s_def=88 item=とけないこおり moves=やどりぎのタネ,りゅうのいかり,ホネこんぼう,つるのムチ happiness=224 hidden_power=ほのお/59 pp=1,5,15,2 ppup=1,0,0,1
+ホーホー type=ノーマル/ひこう lv=30 sex=f hp=77 atk=33 def=75 spe=88 s_atk=72 s_def=64 item=たべのこし moves=じばく,かまいたち,かぜおこし,しんそく hidden_power=どく/36 ppup=1,3,0,3
 
 party 2p: 1
-サンダース type=でんき lv=55 sex=m hp=151 atk=150 def=95 spe=112 s_atk=146 s_def=61 moves=ねむりごな,こごえるかぜ,エアロブラスト,うらみ happiness=183 hidden_power=くさ/49 ppup=1,1,3,0
+ゴローニャ type=じめん/いわ lv=30 sex=f hp=76 atk=38 def=92 spe=55 s_atk=65 s_def=34 moves=ちきゅうなげ,しっぽをふる,オーロラビーム,のしかかり happiness=95 hidden_power=エスパー/31 ppup=3,3,1,0
 
 turn 1
-choose: 1p=move1 2p=move2
-1p crit: 17/256 => yes
-1p damage: 34/39 => 250
-2p crit: 17/256 => yes
-2p damage: 18/39 => 234
-2p accuracy: 242/256 => yes
-2p secondary: 154/256 => yes
+choose: 1p=move2 2p=move3
+1p crit: 248/256 => no
+1p damage: 3/39 => 219
+1p multi_hit: 1/8 => 2
+1p crit: 13/256 => yes
+1p damage: 27/39 => 243
+2p crit: 13/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 8/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
-2p crit: 242/256 => no
-2p damage: 12/39 => 228
-2p accuracy: 240/256 => yes
-2p secondary: 255/256 => yes
-replace: 1p=2
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p multi_hit: 1/8 => 2
+1p crit: 249/256 => no
+1p damage: 7/39 => 223
 
 turn 3
-choose: 1p=move1 2p=move4
-1p sleep: 9/19 => 2
+choose: 1p=move1 2p=move3
+1p crit: 181/256 => no
+1p damage: 22/39 => 238
+1p secondary: 18/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move4
+1p crit: 30/256 => no
+1p damage: 22/39 => 238
+1p secondary: 252/256 => no
+2p crit: 8/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 63/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move4
+choose: 1p=move2 2p=move1
+1p paralysis: 252/256 => no
+1p crit: 9/256 => yes
+1p damage: 39/39 => 255
+1p multi_hit: 6/8 => 3
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+1p crit: 7/256 => yes
+1p damage: 17/39 => 233
 
 turn 6
-choose: 1p=move1 2p=move1
-2p accuracy: 3/256 => yes
-2p sleep: 3/19 => 2
-
-turn 7
-choose: 1p=move1 2p=move3
-2p crit: 39/256 => yes
-2p damage: 19/39 => 235
-2p accuracy: 242/256 => yes
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 43/256 => yes
 replace: 1p=3
 
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 11/256 => yes
+1p damage: 5/39 => 221
+
 turn 8
-choose: 1p=move2 2p=move3
-2p crit: 56/256 => yes
-2p damage: 20/39 => 236
-2p accuracy: 14/256 => yes
+choose: 1p=switch2 2p=move2
 
 turn 9
-choose: 1p=move2 2p=move3
-2p crit: 53/256 => yes
-2p damage: 2/39 => 218
-2p accuracy: 180/256 => yes
-
-turn 10
-choose: 1p=move2 2p=move4
-2p spite: 3/4 => 4
-
-turn 11
-choose: 1p=move2 2p=move3
-2p crit: 32/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 219/256 => yes
-
-turn 12
-choose: 1p=move1 2p=move4
-2p spite: 1/4 => 2
-1p psywave: 61/82 => 61
-1p accuracy: 195/256 => yes
-
-turn 13
-choose: 1p=move1 2p=move1
-2p accuracy: 153/256 => yes
-2p sleep: 2/19 => 2
-
-turn 14
-choose: 1p=move2 2p=move2
-2p crit: 17/256 => yes
-2p damage: 35/39 => 251
-2p accuracy: 116/256 => yes
-2p secondary: 256/256 => no
+choose: 1p=move4 2p=move4
+1p crit: 159/256 => no
+1p damage: 10/39 => 226

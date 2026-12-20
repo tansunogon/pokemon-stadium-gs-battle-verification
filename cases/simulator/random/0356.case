@@ -2,79 +2,229 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 6
-カモネギ type=ノーマル/ひこう lv=50 sex=f hp=101 atk=152 def=65 spe=78 s_atk=124 s_def=155 item=たべのこし moves=たいあたり,こごえるかぜ,バブルこうせん,とげキャノン hidden_power=どく/47 ppup=1,0,3,0
-ペルシアン type=ノーマル lv=50 sex=f hp=102 atk=144 def=73 spe=160 s_atk=98 s_def=108 item=こおったきのみ moves=みちづれ,メガドレイン,かくばる,バブルこうせん hidden_power=ひこう/34 ppup=0,1,3,0
-ゴローニャ type=じめん/いわ lv=50 sex=m hp=182 atk=151 def=33 spe=110 s_atk=137 s_def=46 item=きあいのハチマキ moves=くろいまなざし,あさのひざし,どろかけ,ひかりのかべ hidden_power=むし/69 ppup=1,3,0,3
-ライコウ type=でんき lv=50 sex=none hp=88 atk=161 def=42 spe=97 s_atk=47 s_def=144 item=せんせいのツメ moves=どろかけ hidden_power=みず/41 ppup=3
-レディバ type=ひこう/むし lv=50 sex=m hp=177 atk=155 def=139 spe=65 s_atk=30 s_def=33 item=じしゃく moves=ちきゅうなげ,じしん,いわおとし,かえんほうしゃ happiness=168 hidden_power=むし/56 ppup=0,1,0,0
-ズバット type=どく/ひこう lv=50 sex=m hp=160 atk=123 def=76 spe=95 s_atk=124 s_def=62 moves=マグニチュード,タマゴうみ,りゅうのいかり,メガドレイン hidden_power=はがね/56
+party 1p: 3
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=162 atk=96 def=69 spe=112 s_atk=81 s_def=157 moves=やどりぎのタネ,しっぽをふる,スプーンまげ,ナイトヘッド happiness=87 hidden_power=いわ/37 ppup=0,3,0,0
+ヌオー type=みず/じめん lv=50 sex=m hp=107 atk=78 def=85 spe=150 s_atk=44 s_def=49 moves=だましうち,みきり,しんそく happiness=155 hidden_power=かくとう/54 ppup=0,3,0
+ヒトカゲ type=ほのお lv=50 sex=m hp=168 atk=70 def=52 spe=116 s_atk=152 s_def=135 item=おうじゃのしるし moves=ほのおのうず,スモッグ hidden_power=ゴースト/67 ppup=0,1
 
-party 2p: 3
-ヒトデマン type=みず lv=50 sex=none hp=60 atk=93 def=121 spe=134 s_atk=140 s_def=61 item=おうじゃのしるし moves=ロケットずつき,ギガドレイン,ナイトヘッド,ようかいえき happiness=130 hidden_power=くさ/54 ppup=0,1,0,3
-コイキング type=みず lv=50 sex=f hp=219 atk=137 def=112 spe=71 s_atk=90 s_def=132 item=やわらかいすな moves=メガホーン,みねうち,はなびらのまい,せいちょう hidden_power=みず/32 pp=5,40,9,21 ppup=1,3,0,1
-サンド type=じめん lv=50 sex=m hp=165 atk=94 def=31 spe=57 s_atk=75 s_def=90 item=かたいいし moves=いわくだき,クロスチョップ,まきびし hidden_power=でんき/68
+party 2p: 6
+コクーン type=どく/むし lv=50 sex=f hp=142 atk=38 def=75 spe=91 s_atk=125 s_def=70 moves=ほのおのうず hidden_power=いわ/39 pp=13
+ニョロゾ type=みず lv=50 sex=f hp=128 atk=161 def=155 spe=126 s_atk=99 s_def=165 item=ひかりのこな moves=ほえる,トリプルキック hidden_power=どく/32 ppup=3,0
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=203 atk=109 def=99 spe=70 s_atk=61 s_def=45 item=おうじゃのしるし moves=はっぱカッター,こらえる,タマゴうみ,くろいまなざし hidden_power=こおり/68 ppup=0,1,0,1
+パルシェン type=みず/こおり lv=50 sex=f hp=186 atk=132 def=126 spe=111 s_atk=152 s_def=77 item=みずたまリボン moves=おうふくビンタ,とびひざげり,ドリルくちばし happiness=234 hidden_power=くさ/43 ppup=0,1,0
+ペルシアン type=ノーマル lv=50 sex=f hp=103 atk=77 def=76 spe=154 s_atk=146 s_def=42 item=ピンクのリボン moves=じばく,いやなおと,マグニチュード,わたほうし happiness=165 hidden_power=くさ/34 ppup=0,3,1,0
+フシギダネ type=くさ/どく lv=50 sex=m hp=102 atk=45 def=96 spe=83 s_atk=48 s_def=109 moves=サイコウェーブ,こうそくスピン,ダブルニードル,じこあんじ hidden_power=じめん/46 ppup=3,0,0,0
 
 turn 1
-choose: 1p=move2 2p=move3
-1p crit: 18/256 => no
-1p damage: 15/39 => 231
-1p accuracy: 30/256 => yes
-1p secondary: 255/256 => yes
+choose: 1p=move4 2p=move1
+2p accuracy: 38/256 => yes
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p trap_turns: 2/4 => 4
 
 turn 2
 choose: 1p=move3 2p=move1
-1p crit: 17/256 => yes
-1p damage: 5/39 => 221
-1p secondary: 3/256 => yes
-replace: 2p=3
+1p accuracy: 204/256 => yes
+2p accuracy: 118/256 => yes
+2p crit: 248/256 => no
+2p damage: 15/39 => 231
 
 turn 3
 choose: 1p=move1 2p=move1
-1p crit: 7/256 => yes
-1p damage: 39/39 => 255
-1p accuracy: 131/256 => yes
-replace: 2p=2
+1p accuracy: 230/256 => no
+2p accuracy: 74/256 => yes
+2p crit: 125/256 => no
+2p damage: 7/39 => 223
 
 turn 4
-choose: 1p=move1 2p=move2
-1p crit: 3/256 => yes
-1p damage: 30/39 => 246
-1p accuracy: 16/256 => yes
-2p crit: 17/256 => yes
-2p damage: 5/39 => 221
+choose: 1p=move1 2p=move1
+1p accuracy: 86/256 => yes
+2p accuracy: 135/256 => no
+2p crit: 241/256 => no
+2p damage: 14/39 => 230
 
 turn 5
-choose: 1p=move3 2p=move2
-1p crit: 9/256 => yes
-1p damage: 34/39 => 250
-1p secondary: 133/256 => no
-2p crit: 240/256 => no
-2p damage: 33/39 => 249
+choose: 1p=move2 2p=move1
+2p accuracy: 115/256 => yes
+2p crit: 10/256 => yes
+2p damage: 4/39 => 220
+2p trap_turns: 4/4 => 6
 
 turn 6
-choose: 1p=move4 2p=move2
-1p crit: 2/256 => yes
-1p damage: 1/39 => 217
-1p multi_hit: 6/8 => 3
-1p crit: 42/256 => no
-1p damage: 7/39 => 223
-1p crit: 17/256 => yes
-1p damage: 23/39 => 239
-2p crit: 1/256 => yes
-2p damage: 15/39 => 231
+choose: 1p=move1 2p=move1
+1p accuracy: 228/256 => yes
+2p accuracy: 133/256 => yes
+2p crit: 5/256 => yes
+2p damage: 11/39 => 227
 
 turn 7
-choose: 1p=move4 2p=move2
-1p crit: 247/256 => no
-1p damage: 16/39 => 232
-1p multi_hit: 1/8 => 2
-1p crit: 4/256 => yes
-1p damage: 24/39 => 240
-2p crit: 224/256 => no
-2p damage: 30/39 => 246
+choose: 1p=move1 2p=switch4
+1p accuracy: 242/256 => no
 
 turn 8
-choose: 1p=move4 2p=move3
-1p crit: 14/256 => yes
+choose: 1p=move3 2p=move2
+1p accuracy: 72/256 => yes
+2p crit: 11/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 222/256 => no
+
+turn 9
+choose: 1p=move3 2p=move1
+1p accuracy: 230/256 => no
+2p accuracy: 251/256 => no
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+
+turn 10
+choose: 1p=move4 2p=move2
+2p crit: 81/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 172/256 => no
+
+turn 11
+choose: 1p=move2 2p=move1
+2p accuracy: 68/256 => yes
+2p crit: 7/256 => yes
+2p damage: 4/39 => 220
+2p multi_hit: 1/8 => 2
+2p crit: 11/256 => yes
+2p damage: 10/39 => 226
+
+turn 12
+choose: 1p=move3 2p=move1
+1p accuracy: 224/256 => no
+2p accuracy: 119/256 => yes
+2p crit: 118/256 => no
+2p damage: 17/39 => 233
+2p multi_hit: 5/8 => 3
+2p crit: 172/256 => no
+2p damage: 27/39 => 243
+2p crit: 164/256 => no
+2p damage: 32/39 => 248
+
+turn 13
+choose: 1p=move4 2p=move2
+2p crit: 39/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 193/256 => no
+
+turn 14
+choose: 1p=move2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+2p accuracy: 48/256 => yes
+replace: 1p=3
+
+turn 15
+choose: 1p=move1 2p=move3
+1p accuracy: 6/256 => yes
+1p crit: 16/256 => yes
+1p damage: 36/39 => 252
+1p trap_turns: 1/4 => 3
+2p crit: 11/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 112/256 => yes
+
+turn 16
+choose: 1p=move1 2p=move1
+1p accuracy: 150/256 => yes
+1p crit: 69/256 => no
+1p damage: 21/39 => 237
+2p accuracy: 224/256 => no
+2p crit: 2/256 => yes
+2p damage: 21/39 => 237
+replace: 2p=2
+
+turn 17
+choose: 1p=move1 2p=move1
+1p accuracy: 68/256 => yes
+1p crit: 18/256 => no
+1p damage: 15/39 => 231
+1p trap_turns: 2/4 => 4
+2p force_switch: 2
+
+turn 18
+choose: 1p=move2 2p=move2
+1p protect: 112/255 => yes
+2p crit: 14/256 => yes
+2p damage: 6/39 => 222
+
+turn 19
+choose: 1p=move1 2p=move1
+1p crit: 148/256 => no
+1p damage: 24/39 => 240
+2p force_switch: 3
+
+turn 20
+choose: 1p=move2 2p=move1
+1p crit: 6/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 159/256 => no
+1p secondary: 39/256 => yes
+2p force_switch: 2
+
+turn 21
+choose: 1p=move2 2p=move1
+1p protect: 109/255 => yes
+
+turn 22
+choose: 1p=move3 2p=move2
+1p crit: 23/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 175/256 => yes
+2p accuracy: 53/256 => yes
+2p crit: 250/256 => no
+2p damage: 37/39 => 253
+2p triple_kick: 1/3 => 1
+
+turn 23
+choose: 1p=move2 2p=move1
+1p protect: 132/255 => yes
+
+turn 24
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
 1p damage: 13/39 => 229
+2p force_switch: 3
+
+turn 25
+choose: 1p=move2 2p=move1
+1p crit: 142/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 70/256 => yes
+1p secondary: 48/256 => yes
+2p force_switch: 2
+
+turn 26
+choose: 1p=switch3 2p=move2
+2p accuracy: 117/256 => yes
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+replace: 1p=2
+
+turn 27
+choose: 1p=move2 2p=move1
+1p protect: 17/255 => yes
+
+turn 28
+choose: 1p=move2 2p=move2
+1p protect: 128/255 => no
+2p accuracy: 189/256 => yes
+2p crit: 2/256 => yes
+2p damage: 38/39 => 254
+2p triple_kick: 2/3 => 2
+2p crit: 1/256 => yes
+2p damage: 26/39 => 242
+
+turn 29
+choose: 1p=move1 2p=move2
+1p crit: 4/256 => yes
+1p damage: 29/39 => 245
+2p accuracy: 177/256 => yes
+2p crit: 139/256 => no
+2p damage: 22/39 => 238
+2p triple_kick: 3/3 => 3
+2p crit: 1/256 => yes
+2p damage: 10/39 => 226
+2p crit: 5/256 => yes
+2p damage: 39/39 => 255

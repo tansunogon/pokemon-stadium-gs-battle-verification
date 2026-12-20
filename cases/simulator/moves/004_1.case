@@ -3,62 +3,107 @@ format: 1
 rule: normal
 
 party 1p: 2
-デリバード type=こおり/ひこう lv=50 sex=m hp=237 atk=77 def=95 spe=178 s_atk=151 s_def=133 item=ふしぎなきのみ moves=れんぞくパンチ,たきのぼり,どくどく,みだれひっかき hidden_power=くさ/56
-イノムー type=こおり/じめん lv=50 sex=m hp=147 atk=142 def=85 spe=101 s_atk=123 s_def=78 item=きのみジュース moves=れんぞくパンチ,こわいかお hidden_power=ゴースト/59
+ニドリーナ type=どく lv=50 sex=f hp=235 atk=108 def=74 spe=112 s_atk=77 s_def=184 item=けむりだま moves=れんぞくパンチ,トリプルキック,あまいかおり,かぜおこし happiness=44 hidden_power=ゴースト/66
+バルキー type=かくとう lv=50 sex=m hp=220 atk=108 def=109 spe=126 s_atk=130 s_def=182 item=まがったスプーン moves=れんぞくパンチ,ふくろだたき hidden_power=いわ/64
 
-party 2p: 3
-ハネッコ type=くさ/ひこう lv=50 sex=f hp=145 atk=184 def=193 spe=190 s_atk=87 s_def=82 moves=そらをとぶ,ふみつけ,つるのムチ,ちょうおんぱ hidden_power=はがね/44
-ルージュラ type=こおり/エスパー lv=50 sex=f hp=147 atk=120 def=79 spe=146 s_atk=177 s_def=142 item=せんせいのツメ moves=メガトンパンチ happiness=124 hidden_power=じめん/67
-ゲンガー type=どく/ゴースト lv=50 sex=f hp=157 atk=101 def=189 spe=130 s_atk=100 s_def=70 item=きあいのハチマキ moves=シャドーボール,じしん,みねうち hidden_power=どく/31
+party 2p: 2
+ウインディ type=ほのお lv=50 sex=m hp=165 atk=67 def=200 spe=99 s_atk=104 s_def=161 item=おうじゃのしるし moves=たつまき,きりさく,ようかいえき,はなびらのまい hidden_power=ドラゴン/64
+サイホーン type=じめん/いわ lv=50 sex=f hp=227 atk=83 def=62 spe=128 s_atk=84 s_def=155 item=おうじゃのしるし moves=かぜおこし,くろいまなざし,いあいぎり,かえんほうしゃ hidden_power=むし/48
 
 turn 1
-choose: 1p=move3 2p=move2
-2p crit: 12/256 => yes
-2p damage: 32/39 => 248
-2p secondary: 47/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 198/256 => yes
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p multi_hit: 6/8 => 3
+1p crit: 230/256 => no
+1p damage: 4/39 => 220
+1p crit: 1/256 => yes
+1p damage: 35/39 => 251
+2p crit: 203/256 => no
+2p damage: 37/39 => 253
+2p secondary: 48/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 26/39 => 242
+choose: 1p=move4 2p=move4
+1p crit: 229/256 => no
+1p damage: 16/39 => 232
+2p rampage_turns: 2/2 => 3
+2p crit: 16/256 => yes
+2p damage: 37/39 => 253
+2p kings_rock: 186/256 => no
 
 turn 3
-choose: 1p=move3 2p=none
-2p crit: 17/256 => yes
-2p damage: 20/39 => 236
-2p accuracy: 153/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=none
+1p accuracy: 2/256 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p multi_hit: 7/8 => 4
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p crit: 99/256 => no
+1p damage: 13/39 => 229
+2p crit: 13/256 => yes
+2p damage: 15/39 => 231
+2p kings_rock: 231/256 => no
 
 turn 4
-choose: 1p=move1 2p=move4
-2p accuracy: 140/256 => yes
-2p confuse_turns: 3/4 => 4
-1p confusion: 2/2 => no
-1p accuracy: 88/256 => yes
-1p crit: 19/256 => no
-1p damage: 30/39 => 246
-1p multi_hit: 8/8 => 5
-1p crit: 67/256 => no
+choose: 1p=move1 2p=none
+1p accuracy: 1/256 => yes
+1p crit: 39/256 => no
+1p damage: 17/39 => 233
+1p multi_hit: 1/8 => 2
+1p crit: 17/256 => yes
 1p damage: 5/39 => 221
-1p crit: 75/256 => no
-1p damage: 13/39 => 229
-1p crit: 7/256 => yes
-1p damage: 10/39 => 226
-1p crit: 5/256 => yes
-1p damage: 29/39 => 245
+2p rampage_confuse: 2/2 => 3
+2p crit: 212/256 => no
+2p damage: 35/39 => 251
+2p kings_rock: 4/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move2
-2p crit: 182/256 => no
-2p damage: 9/39 => 225
-2p secondary: 76/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 254/256 => no
+1p crit: 226/256 => no
+1p damage: 22/39 => 238
+2p confusion: 1/2 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
+choose: 1p=move4 2p=move1
+1p crit: 2/256 => yes
+1p damage: 31/39 => 247
+2p confusion: 1/2 => yes
 
 turn 7
-choose: 1p=move1 2p=none
-2p crit: 7/256 => yes
-2p damage: 1/39 => 217
-2p accuracy: 147/256 => yes
+choose: 1p=move1 2p=move2
+1p accuracy: 84/256 => yes
+1p crit: 255/256 => no
+1p damage: 7/39 => 223
+1p multi_hit: 7/8 => 4
+1p crit: 2/256 => yes
+1p damage: 20/39 => 236
+1p crit: 1/256 => yes
+1p damage: 12/39 => 228
+1p crit: 199/256 => no
+1p damage: 37/39 => 253
+2p crit: 65/256 => no
+2p damage: 15/39 => 231
+2p kings_rock: 30/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p accuracy: 216/256 => yes
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+1p multi_hit: 7/8 => 4
+1p crit: 31/256 => no
+1p damage: 3/39 => 219
+1p crit: 171/256 => no
+1p damage: 32/39 => 248
+1p crit: 18/256 => no
+1p damage: 33/39 => 249
+2p rampage_turns: 1/2 => 2
+2p crit: 3/256 => yes
+2p damage: 6/39 => 222
+2p kings_rock: 31/256 => no

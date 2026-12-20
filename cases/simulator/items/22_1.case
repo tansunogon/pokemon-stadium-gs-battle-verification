@@ -2,64 +2,59 @@ format: 1
 # 持ち物: ピンクのリボン
 rule: normal
 
-party 1p: 3
-フリーザー type=こおり/ひこう lv=50 sex=none hp=168 atk=99 def=197 spe=148 s_atk=111 s_def=116 item=ピンクのリボン moves=のしかかり,リフレクター hidden_power=かくとう/55
-マンタイン type=みず/ひこう lv=50 sex=f hp=259 atk=96 def=93 spe=70 s_atk=123 s_def=83 item=ピンクのリボン moves=のしかかり,かえんほうしゃ,げきりん,どろぼう hidden_power=ドラゴン/37
-ピジョット type=ノーマル/ひこう lv=50 sex=m hp=240 atk=130 def=197 spe=182 s_atk=84 s_def=192 item=ピンクのリボン moves=のしかかり,サイコキネシス hidden_power=ゴースト/51
+party 1p: 2
+アーボック type=どく lv=50 sex=f hp=190 atk=119 def=191 spe=180 s_atk=115 s_def=142 item=ピンクのリボン moves=のしかかり,どくどく happiness=58 hidden_power=じめん/48
+ツボツボ type=むし/いわ lv=50 sex=m hp=205 atk=137 def=125 spe=106 s_atk=131 s_def=66 item=ピンクのリボン moves=のしかかり,つばさでうつ,じこさいせい,わたほうし hidden_power=ゴースト/66
 
-party 2p: 3
-サニーゴ type=みず/いわ lv=50 sex=f hp=175 atk=102 def=100 spe=140 s_atk=140 s_def=133 item=きあいのハチマキ moves=ずつき,ほえる,つるぎのまい,やつあたり happiness=71 hidden_power=でんき/69
-ユンゲラー type=エスパー lv=50 sex=m hp=176 atk=70 def=60 spe=154 s_atk=106 s_def=143 item=メタルパウダー moves=メガホーン,サイケこうせん hidden_power=はがね/63
-ピィ type=ノーマル lv=50 sex=m hp=186 atk=158 def=127 spe=98 s_atk=156 s_def=76 item=せんせいのツメ moves=ねんりき,トリプルキック,れんぞくパンチ,ちきゅうなげ hidden_power=ドラゴン/62
+party 2p: 2
+ソーナンス type=エスパー lv=50 sex=m hp=150 atk=98 def=193 spe=197 s_atk=110 s_def=92 item=けむりだま moves=ネコにこばん,そらをとぶ,ばくれつパンチ,こうごうせい hidden_power=ドラゴン/66
+ゴマゾウ type=じめん lv=50 sex=f hp=188 atk=163 def=128 spe=71 s_atk=104 s_def=187 item=やわらかいすな moves=あてみなげ,テクスチャー,かげぶんしん,スケッチ hidden_power=みず/46
 
 turn 1
-choose: 1p=move1 2p=move4
-1p crit: 42/256 => no
-1p damage: 24/39 => 240
-1p secondary: 177/256 => no
-2p crit: 106/256 => no
-2p damage: 35/39 => 251
+choose: 1p=move2 2p=move4
+1p accuracy: 46/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move3
-1p crit: 9/256 => yes
-1p damage: 26/39 => 242
-1p secondary: 255/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 239/256 => no
+2p damage: 7/39 => 223
+1p crit: 14/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 210/256 => no
 
 turn 3
-choose: 1p=move1 2p=move3
-1p crit: 68/256 => no
-1p damage: 25/39 => 241
-1p secondary: 76/256 => yes
-2p paralysis: 64/256 => no
+choose: 1p=move1 2p=move4
+1p crit: 14/256 => yes
+1p damage: 12/39 => 228
+1p secondary: 96/256 => no
 
 turn 4
-choose: 1p=move1 2p=move3
-1p crit: 17/256 => yes
-1p damage: 36/39 => 252
-1p secondary: 36/256 => yes
-2p paralysis: 219/256 => no
+choose: 1p=move2 2p=move4
+1p accuracy: 216/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 32/39 => 248
-1p secondary: 52/256 => yes
-2p paralysis: 1/256 => yes
+2p crit: 3/256 => yes
+2p damage: 12/39 => 228
+1p crit: 9/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 47/256 => yes
 
 turn 6
 choose: 1p=move1 2p=move3
-1p crit: 18/256 => no
-1p damage: 27/39 => 243
-1p secondary: 43/256 => yes
-2p focus_band: 9/256 => yes
-2p paralysis: 63/256 => yes
+2p crit: 29/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 100/256 => yes
+2p secondary: 254/256 => yes
+2p confuse_turns: 3/4 => 4
+replace: 2p=2
 
 turn 7
-choose: 1p=move2 2p=move4
-2p paralysis: 10/256 => yes
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p conversion: 4
 
 turn 8
-choose: 1p=move2 2p=move2
-2p paralysis: 64/256 => no
-2p force_switch: 3
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p conversion: 1

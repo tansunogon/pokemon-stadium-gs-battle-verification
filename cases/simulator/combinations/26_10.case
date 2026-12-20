@@ -3,81 +3,70 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヒマナッツ type=くさ lv=50 sex=f hp=221 atk=143 def=89 spe=65 s_atk=128 s_def=154 item=かたいいし moves=れいとうビーム,せいちょう,どろぼう,へんしん hidden_power=どく/46
-ドガース type=どく lv=50 sex=f hp=224 atk=98 def=71 spe=133 s_atk=106 s_def=160 item=きせきのタネ moves=れいとうビーム,だいばくはつ,こうごうせい,カウンター happiness=84 hidden_power=でんき/41
+マルマイン type=でんき lv=50 sex=none hp=249 atk=129 def=145 spe=128 s_atk=186 s_def=142 item=メタルパウダー moves=れいとうビーム,どろぼう,にらみつける,からにこもる hidden_power=くさ/64
+サナギラス type=じめん/いわ lv=50 sex=m hp=247 atk=129 def=108 spe=196 s_atk=196 s_def=148 item=かたいいし moves=れいとうビーム,こうそくいどう,かいりき,ナイトヘッド happiness=204 hidden_power=こおり/52
 
-party 2p: 3
-ナッシー type=くさ/エスパー lv=50 sex=m hp=179 atk=169 def=101 spe=101 s_atk=104 s_def=99 item=くろいメガネ moves=かえんぐるま,ダブルニードル,いわなだれ,かなしばり hidden_power=いわ/59
-ミニリュウ type=ドラゴン lv=50 sex=m hp=141 atk=82 def=180 spe=114 s_atk=72 s_def=147 item=きあいのハチマキ moves=かえんぐるま,まきつく,だましうち,おんがえし happiness=238 hidden_power=じめん/67
-エーフィ type=エスパー lv=50 sex=m hp=209 atk=96 def=169 spe=156 s_atk=163 s_def=109 item=きのみジュース moves=かえんぐるま,ドわすれ,いわおとし,ピヨピヨパンチ hidden_power=こおり/62
+party 2p: 2
+レディバ type=ひこう/むし lv=50 sex=m hp=248 atk=196 def=102 spe=121 s_atk=88 s_def=126 item=まがったスプーン moves=かえんぐるま,はかいこうせん,ねんりき,サイコウェーブ hidden_power=かくとう/54
+エビワラー type=かくとう lv=50 sex=m hp=182 atk=113 def=139 spe=120 s_atk=164 s_def=86 item=ピンクのリボン moves=かえんぐるま,メガトンパンチ,あやしいひかり,でんきショック hidden_power=はがね/62
 
 turn 1
-choose: 1p=move4 2p=move1
-2p crit: 215/256 => no
-2p damage: 5/39 => 221
-2p secondary: 6/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 156/256 => no
+1p damage: 8/39 => 224
+1p secondary: 60/256 => no
+2p crit: 62/256 => no
+2p damage: 31/39 => 247
+2p secondary: 182/256 => no
 
 turn 2
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-1p crit: 18/256 => no
-1p damage: 8/39 => 224
-1p secondary: 51/256 => no
-2p crit: 18/256 => no
-2p damage: 39/39 => 255
-2p secondary: 38/256 => no
+choose: 1p=move4 2p=move1
+2p crit: 12/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 26/256 => no
 
 turn 3
-choose: 1p=move1 2p=move4
-both speed_tie: 1/2 => 1p
-1p crit: 33/256 => no
-1p damage: 31/39 => 247
-1p secondary: 96/256 => no
-2p accuracy: 21/256 => yes
-2p disable_turns: 7/7 => 7
+choose: 1p=move2 2p=move1
+1p crit: 8/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 216/256 => yes
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 5/256 => yes
 
 turn 4
-choose: 1p=move4 2p=move1
-both speed_tie: 1/2 => 1p
-1p accuracy: 190/256 => no
-2p crit: 7/256 => yes
-2p damage: 28/39 => 244
-2p secondary: 195/256 => no
-replace: 1p=2
-
-turn 5
 choose: 1p=move1 2p=move1
 1p crit: 17/256 => yes
-1p damage: 26/39 => 242
-1p secondary: 25/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 170/256 => no
 replace: 2p=2
 
+turn 5
+choose: 1p=move4 2p=move1
+2p crit: 213/256 => no
+2p damage: 17/39 => 233
+2p secondary: 234/256 => no
+
 turn 6
-choose: 1p=move1 2p=move1
-1p crit: 15/256 => yes
-1p damage: 13/39 => 229
-1p secondary: 94/256 => no
-2p crit: 58/256 => no
-2p damage: 5/39 => 221
-2p secondary: 24/256 => yes
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+1p secondary: 29/256 => no
+2p crit: 12/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 25/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move2
-1p crit: 18/256 => no
-1p damage: 1/39 => 217
-1p secondary: 256/256 => no
-2p focus_band: 30/256 => yes
-2p accuracy: 216/256 => yes
-2p crit: 200/256 => no
-2p damage: 37/39 => 253
-2p trap_turns: 4/4 => 6
+choose: 1p=move1 2p=move1
+1p crit: 220/256 => no
+1p damage: 11/39 => 227
+1p secondary: 37/256 => no
+2p crit: 253/256 => no
+2p damage: 9/39 => 225
+2p secondary: 99/256 => no
 
 turn 8
 choose: 1p=move1 2p=move1
-1p crit: 54/256 => no
-1p damage: 5/39 => 221
-1p secondary: 25/256 => yes
-2p focus_band: 30/256 => yes
-2p crit: 18/256 => no
-2p damage: 29/39 => 245
-2p secondary: 214/256 => no
+1p crit: 11/256 => yes
+1p damage: 12/39 => 228
+1p secondary: 38/256 => no

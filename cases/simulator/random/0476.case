@@ -3,25 +3,48 @@ format: 1
 rule: normal
 
 party 1p: 2
-ウツボット type=くさ/どく lv=100 sex=f hp=219 atk=232 def=77 spe=216 s_atk=291 s_def=150 item=きあいのハチマキ moves=なみのり,かえんぐるま,げきりん happiness=51 hidden_power=あく/47 ppup=0,3,0
-ゴーリキー type=かくとう lv=100 sex=m hp=366 atk=285 def=181 spe=184 s_atk=189 s_def=118 item=りゅうのキバ moves=けたぐり,バリアー hidden_power=じめん/52
+コイル type=でんき/はがね lv=5 sex=none hp=17 atk=14 def=24 spe=27 s_atk=12 s_def=21 moves=あばれる,きりさく,ハサミギロチン,かえんほうしゃ hidden_power=エスパー/66 pp=17,2,5,11 ppup=3,0,0,1
+スピアー type=どく/むし lv=5 sex=f hp=22 atk=9 def=20 spe=12 s_atk=10 s_def=11 item=きせきのみ moves=ナイトヘッド hidden_power=あく/44 pp=12
 
-party 2p: 2
-エアームド type=ひこう/はがね lv=100 sex=f hp=231 atk=242 def=230 spe=147 s_atk=116 s_def=135 item=ふといホネ moves=みきり,プレゼント,いたみわけ,ホネこんぼう happiness=205 hidden_power=エスパー/36 ppup=3,1,0,3
-アリゲイツ type=みず lv=100 sex=m hp=164 atk=208 def=199 spe=242 s_atk=230 s_def=59 item=でんきだま moves=タマゴうみ,サイコキネシス,ちきゅうなげ,いとをはく happiness=67 hidden_power=ほのお/46 ppup=3,0,1,1
+party 2p: 1
+オムスター type=みず/いわ lv=5 sex=m hp=38 atk=22 def=19 spe=21 s_atk=18 s_def=13 item=ふしぎなきのみ moves=あわ,にらみつける,こなゆき,ボーンラッシュ happiness=12 hidden_power=ドラゴン/63 pp=5,3,17,4 ppup=3,3,0,3
 
 turn 1
-choose: 1p=move2 2p=move2
-1p crit: 17/256 => yes
-1p damage: 2/39 => 218
-1p secondary: 11/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move4
+1p rampage_turns: 2/2 => 3
+1p crit: 4/256 => yes
+1p damage: 1/39 => 217
+2p accuracy: 43/256 => yes
+2p crit: 10/256 => yes
+2p damage: 13/39 => 229
+2p multi_hit: 7/8 => 4
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+replace: 1p=2
 
 turn 2
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p secondary: 19/256 => yes
+
+turn 3
 choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 66/256 => no
+2p damage: 38/39 => 254
+2p secondary: 12/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 5/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 154/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 21/256 => no
 2p damage: 20/39 => 236
-2p secondary: 8/256 => yes
-1p focus_band: 30/256 => yes
-1p crit: 223/256 => no
-1p damage: 9/39 => 225
+2p secondary: 239/256 => no

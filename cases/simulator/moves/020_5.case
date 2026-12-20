@@ -2,61 +2,52 @@ format: 1
 # 技: しめつける
 rule: normal
 
-party 1p: 2
-ベトベトン type=どく lv=50 sex=m hp=151 atk=92 def=69 spe=198 s_atk=124 s_def=94 moves=しめつける,スプーンまげ,あわ,ロックオン happiness=109 hidden_power=エスパー/66
-オオタチ type=ノーマル lv=50 sex=f hp=237 atk=129 def=157 spe=127 s_atk=200 s_def=63 item=ながねぎ moves=しめつける,ねむる,いびき,つきのひかり hidden_power=かくとう/44
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=m hp=216 atk=125 def=86 spe=184 s_atk=162 s_def=123 item=ふといホネ moves=しめつける,ネコにこばん,せいちょう hidden_power=いわ/45
+エビワラー type=かくとう lv=50 sex=m hp=183 atk=188 def=191 spe=115 s_atk=189 s_def=197 item=ひかりのこな moves=しめつける,おうふくビンタ,まわしげり,やつあたり hidden_power=でんき/63
+ゼニガメ type=みず lv=50 sex=m hp=202 atk=96 def=197 spe=89 s_atk=144 s_def=63 item=きよめのおふだ moves=しめつける,クモのす,アイアンテール,かくばる hidden_power=あく/44
 
 party 2p: 2
-グランブル type=ノーマル lv=50 sex=f hp=186 atk=160 def=123 spe=114 s_atk=163 s_def=193 item=まひなおしのみ moves=へびにらみ,あくむ,リフレクター,タマゴばくだん hidden_power=どく/36
-スイクン type=みず lv=50 sex=none hp=156 atk=63 def=191 spe=123 s_atk=89 s_def=126 item=りゅうのキバ moves=みだれづき,おんがえし,だいもんじ,かたくなる happiness=226 hidden_power=くさ/63
+ゴース type=どく/ゴースト lv=50 sex=f hp=218 atk=96 def=117 spe=153 s_atk=145 s_def=113 item=まがったスプーン moves=みずでっぽう,はっぱカッター,じわれ,だいもんじ hidden_power=でんき/46
+プクリン type=ノーマル lv=50 sex=f hp=221 atk=98 def=94 spe=190 s_atk=123 s_def=81 item=きせきのタネ moves=あまごい,ころがる happiness=9 hidden_power=むし/36
 
 turn 1
-choose: 1p=move3 2p=move1
-1p crit: 45/256 => no
-1p damage: 32/39 => 248
-1p secondary: 25/256 => yes
-2p accuracy: 71/256 => yes
+choose: 1p=move1 2p=move3
+1p accuracy: 77/256 => yes
+1p crit: 32/256 => no
+2p accuracy: 73/256 => yes
+replace: 1p=3
 
 turn 2
-choose: 1p=move2 2p=move2
-1p paralysis: 37/256 => yes
-
-turn 3
-choose: 1p=move2 2p=move4
-2p crit: 51/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 161/256 => yes
-1p paralysis: 250/256 => no
-1p accuracy: 184/256 => yes
-
-turn 4
-choose: 1p=move1 2p=move4
-2p crit: 113/256 => no
-2p damage: 2/39 => 218
-2p accuracy: 22/256 => yes
+choose: 1p=move1 2p=move3
+2p accuracy: 9/256 => yes
 replace: 1p=2
 
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 30/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 99/256 => yes
+1p accuracy: 121/256 => yes
+1p crit: 3/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 31/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 15/256 => yes
+1p accuracy: 192/256 => no
+1p crit: 18/256 => no
+
 turn 5
-choose: 1p=move2 2p=move4
-2p crit: 17/256 => yes
-2p damage: 26/39 => 242
-2p accuracy: 74/256 => yes
+choose: 1p=move1 2p=move4
+2p crit: 11/256 => yes
+2p damage: 3/39 => 219
+2p accuracy: 143/256 => yes
+2p secondary: 25/256 => yes
+1p accuracy: 109/256 => yes
+1p crit: 14/256 => yes
 
 turn 6
-choose: 1p=move1 2p=switch2
-1p accuracy: 192/256 => no
-1p crit: 236/256 => no
-1p damage: 34/39 => 250
-
-turn 7
-choose: 1p=move1 2p=move4
-1p accuracy: 169/256 => yes
-1p crit: 18/256 => no
-1p damage: 2/39 => 218
-1p trap_turns: 4/4 => 6
-
-turn 8
-choose: 1p=move1 2p=move4
-1p accuracy: 249/256 => no
-1p crit: 241/256 => no
-1p damage: 28/39 => 244
+choose: 1p=move1 2p=move3
+2p accuracy: 47/256 => yes

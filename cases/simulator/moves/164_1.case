@@ -2,36 +2,47 @@ format: 1
 # 技: みがわり
 rule: normal
 
-party 1p: 2
-キングドラ type=みず/ドラゴン lv=50 sex=m hp=207 atk=188 def=113 spe=131 s_atk=194 s_def=145 item=ふといホネ moves=みがわり,どくどく,とびひざげり,どくばり happiness=186 hidden_power=エスパー/69
-スリープ type=エスパー lv=50 sex=f hp=144 atk=142 def=75 spe=92 s_atk=128 s_def=115 moves=みがわり,どくどく,まきつく,からにこもる hidden_power=いわ/40
+party 1p: 3
+ジュゴン type=みず/こおり lv=50 sex=m hp=173 atk=120 def=124 spe=174 s_atk=123 s_def=70 item=ピンクのリボン moves=みがわり,どくどく,フラッシュ,みだれづき happiness=77 hidden_power=でんき/52
+ウソッキー type=いわ lv=50 sex=m hp=163 atk=132 def=122 spe=104 s_atk=139 s_def=170 item=きあいのハチマキ moves=みがわり,どくどく,げんしのちから,こうそくスピン happiness=29 hidden_power=こおり/68
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=239 atk=77 def=96 spe=175 s_atk=188 s_def=129 item=のろいのおふだ moves=みがわり,どくどく,メガトンパンチ,ふくろだたき happiness=150 hidden_power=むし/51
 
 party 2p: 2
-ソーナンス type=エスパー lv=50 sex=m hp=181 atk=67 def=125 spe=70 s_atk=191 s_def=163 item=するどいくちばし moves=ほろびのうた,こなゆき,しろいきり,にほんばれ hidden_power=くさ/59
-エーフィ type=エスパー lv=50 sex=m hp=160 atk=152 def=79 spe=142 s_atk=99 s_def=147 item=けむりだま moves=なみのり,テレポート,みらいよち,シャドーボール happiness=202 hidden_power=ひこう/44
+イーブイ type=ノーマル lv=50 sex=f hp=197 atk=154 def=73 spe=103 s_atk=191 s_def=123 item=りゅうのキバ moves=はたく,こわいかお,れいとうパンチ,タマゴうみ happiness=247 hidden_power=ゴースト/44
+サンドパン type=じめん lv=50 sex=m hp=228 atk=148 def=189 spe=199 s_atk=103 s_def=190 item=はっかのみ moves=いわおとし,ちょうおんぱ,みだれづき,きゅうけつ hidden_power=みず/55
 
 turn 1
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move4
 
 turn 2
-choose: 1p=move1 2p=move2
-2p crit: 6/256 => yes
-2p damage: 19/39 => 235
+choose: 1p=move1 2p=move1
+2p crit: 112/256 => no
+2p damage: 39/39 => 255
 
 turn 3
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
 
 turn 4
-choose: 1p=move4 2p=move4
-2p crit: 17/256 => yes
-2p damage: 11/39 => 227
-1p crit: 30/256 => no
-1p damage: 16/39 => 232
-1p secondary: 3/256 => yes
-replace: 1p=2
+choose: 1p=move2 2p=move1
+1p accuracy: 227/256 => no
+2p crit: 245/256 => no
+2p damage: 32/39 => 248
 
 turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 230/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+1p accuracy: 174/256 => yes
+
+turn 7
 choose: 1p=move1 2p=move4
-2p crit: 210/256 => no
-2p damage: 36/39 => 252
-2p secondary: 143/256 => no
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 12/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 201/256 => no

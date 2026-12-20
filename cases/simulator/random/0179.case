@@ -2,47 +2,76 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-ハネッコ type=くさ/ひこう lv=50 sex=m hp=111 atk=34 def=33 spe=144 s_atk=138 s_def=57 item=きあいのハチマキ moves=ふぶき,かみなりパンチ,ずつき,からではさむ hidden_power=くさ/59 ppup=0,0,3,1
+party 1p: 2
+ランターン type=みず/でんき lv=50 sex=f hp=172 atk=160 def=44 spe=35 s_atk=79 s_def=33 item=くろおび moves=つのドリル,ふみつけ,こうそくスピン,どくのこな hidden_power=ゴースト/32 pp=3,1,32,7 ppup=0,3,1,3
+ピィ type=ノーマル lv=50 sex=f hp=129 atk=49 def=77 spe=59 s_atk=71 s_def=84 item=まひなおしのみ moves=エアロブラスト,ダブルニードル,じしん,うずしお hidden_power=ひこう/37 pp=3,9,7,4 ppup=0,3,0,0
 
-party 2p: 1
-ゴローニャ type=じめん/いわ lv=50 sex=m hp=96 atk=130 def=118 spe=127 s_atk=130 s_def=46 item=みずたまリボン moves=きしかいせい hidden_power=いわ/56
+party 2p: 3
+チコリータ type=くさ lv=5 sex=m hp=23 atk=12 def=9 spe=17 s_atk=21 s_def=26 item=みずたまリボン moves=だましうち happiness=33 hidden_power=でんき/52 ppup=3
+コクーン type=どく/むし lv=50 sex=f hp=120 atk=64 def=48 spe=73 s_atk=97 s_def=128 item=りゅうのウロコ moves=みきり,バリアー,こうそくいどう,りゅうのいかり hidden_power=くさ/37 ppup=0,3,0,0
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=139 atk=60 def=48 spe=59 s_atk=155 s_def=108 item=たべのこし moves=ちょうおんぱ,メロメロ,つつく,だましうち happiness=107 hidden_power=ドラゴン/61 ppup=0,0,0,1
 
 turn 1
-choose: 1p=move4 2p=move1
-1p accuracy: 192/256 => no
-1p crit: 1/256 => yes
-1p damage: 2/39 => 218
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p secondary: 42/256 => yes
+replace: 2p=2
 
 turn 2
-choose: 1p=move2 2p=move1
-1p crit: 18/256 => no
-1p secondary: 26/256 => no
+choose: 1p=move1 2p=move3
+1p accuracy: 45/256 => yes
+replace: 2p=3
 
 turn 3
-choose: 1p=move3 2p=move1
-1p crit: 17/256 => yes
-1p damage: 34/39 => 250
-1p secondary: 230/256 => no
+choose: 1p=move1 2p=move1
+2p accuracy: 85/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
 
 turn 4
-choose: 1p=move2 2p=move1
-1p crit: 9/256 => yes
-1p secondary: 46/256 => no
+choose: 1p=move3 2p=move4
+2p crit: 13/256 => yes
+2p damage: 25/39 => 241
+replace: 1p=2
 
 turn 5
-choose: 1p=move2 2p=move1
-1p crit: 164/256 => no
-1p secondary: 253/256 => no
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p
+2p crit: 13/256 => yes
+2p damage: 8/39 => 224
+1p accuracy: 167/256 => yes
+1p crit: 210/256 => no
+1p damage: 21/39 => 237
+1p trap_turns: 1/4 => 3
 
 turn 6
-choose: 1p=move2 2p=move1
-1p crit: 177/256 => no
-1p secondary: 9/256 => yes
+choose: 1p=move4 2p=move2
+both speed_tie: 1/2 => 1p
+1p accuracy: 179/256 => no
+1p crit: 8/256 => yes
+1p damage: 23/39 => 239
 
 turn 7
-choose: 1p=move1 2p=move1
-1p crit: 244/256 => no
-1p damage: 36/39 => 252
-1p accuracy: 176/256 => yes
-1p secondary: 25/256 => yes
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p accuracy: 215/256 => no
+1p attract: 1/2 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+both speed_tie: 2/2 => 2p
+1p attract: 1/2 => yes
+
+turn 9
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+1p attract: 1/2 => yes
+2p crit: 122/256 => no
+2p damage: 13/39 => 229
+
+turn 10
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p
+2p crit: 150/256 => no
+2p damage: 1/39 => 217

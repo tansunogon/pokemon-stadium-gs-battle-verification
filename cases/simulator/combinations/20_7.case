@@ -3,41 +3,44 @@ format: 1
 rule: normal
 
 party 1p: 2
-ニドラン♂ type=どく lv=50 sex=m hp=212 atk=105 def=112 spe=148 s_atk=116 s_def=178 item=きせきのタネ moves=マグニチュード,バトンタッチ,あまいかおり,こうそくスピン happiness=110 hidden_power=くさ/46
-メガニウム type=くさ lv=50 sex=f hp=210 atk=144 def=78 spe=102 s_atk=148 s_def=100 item=きよめのおふだ moves=マグニチュード,きあいだめ hidden_power=ひこう/37
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=228 atk=135 def=174 spe=154 s_atk=70 s_def=100 item=おうじゃのしるし moves=マグニチュード,みやぶる,こなゆき,バリアー hidden_power=くさ/47
+ゴースト type=どく/ゴースト lv=50 sex=f hp=140 atk=80 def=136 spe=141 s_atk=77 s_def=174 item=やけたきのみ moves=マグニチュード,げんしのちから,ものまね,からてチョップ hidden_power=いわ/32
 
 party 2p: 2
-ブルー type=ノーマル lv=50 sex=f hp=164 atk=62 def=98 spe=172 s_atk=141 s_def=158 moves=あなをほる,いやなおと,のろい,みきり happiness=41 hidden_power=ゴースト/39
-マグマラシ type=ほのお lv=50 sex=m hp=197 atk=171 def=91 spe=120 s_atk=131 s_def=84 item=どくバリ moves=あなをほる,つつく hidden_power=エスパー/34
+ヒトデマン type=みず lv=50 sex=none hp=176 atk=63 def=96 spe=159 s_atk=136 s_def=113 item=まがったスプーン moves=あなをほる,ミラーコート,しんそく,れいとうビーム hidden_power=かくとう/68
+ブーバー type=ほのお lv=50 sex=m hp=141 atk=120 def=138 spe=148 s_atk=129 s_def=183 item=けむりだま moves=あなをほる,いわなだれ,たつまき,バリアー hidden_power=ひこう/57
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p magnitude: 144/256 => 7
-1p damage: 15/39 => 231
+choose: 1p=move1 2p=move2
+1p crit: 9/256 => yes
+1p magnitude: 54/256 => 6
+1p damage: 29/39 => 245
+1p kings_rock: 1/256 => yes
 
 turn 2
-choose: 1p=switch2 2p=none
-2p crit: 3/256 => yes
-2p damage: 5/39 => 221
+choose: 1p=move1 2p=move1
+1p crit: 247/256 => no
+1p magnitude: 54/256 => 6
+1p damage: 25/39 => 241
+1p kings_rock: 31/256 => no
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p magnitude: 59/256 => 6
-1p damage: 35/39 => 251
-
-turn 4
 choose: 1p=move1 2p=none
-2p crit: 13/256 => yes
-2p damage: 15/39 => 231
-1p crit: 18/256 => no
-1p magnitude: 144/256 => 7
-1p damage: 35/39 => 251
+2p crit: 18/256 => no
+1p crit: 15/256 => yes
+1p magnitude: 150/256 => 7
+1p damage: 8/39 => 224
 replace: 2p=2
 
-turn 5
+turn 4
 choose: 1p=move1 2p=move1
-1p crit: 9/256 => yes
-1p magnitude: 103/256 => 7
-1p damage: 5/39 => 221
+1p crit: 15/256 => yes
+1p magnitude: 134/256 => 7
+1p damage: 39/39 => 255
+1p kings_rock: 133/256 => no
+
+turn 5
+choose: 1p=move1 2p=none
+1p crit: 177/256 => no
+1p magnitude: 222/256 => 9
+1p damage: 35/39 => 251

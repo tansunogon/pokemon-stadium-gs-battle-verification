@@ -3,50 +3,42 @@ format: 1
 rule: normal
 
 party 1p: 2
-キュウコン type=ほのお lv=50 sex=f hp=243 atk=161 def=164 spe=70 s_atk=149 s_def=122 moves=やどりぎのタネ,クラブハンマー,つきのひかり,あさのひざし happiness=179 hidden_power=くさ/42
-ユンゲラー type=エスパー lv=50 sex=m hp=160 atk=87 def=161 spe=147 s_atk=107 s_def=80 item=りゅうのキバ moves=やどりぎのタネ,だいもんじ,テクスチャー２,つばさでうつ hidden_power=みず/58
+ズバット type=どく/ひこう lv=50 sex=f hp=216 atk=165 def=97 spe=144 s_atk=169 s_def=157 item=こおったきのみ moves=やどりぎのタネ,でんじは,トリプルキック,バトンタッチ hidden_power=ほのお/44
+パルシェン type=みず/こおり lv=50 sex=m hp=207 atk=145 def=162 spe=192 s_atk=163 s_def=117 item=にがいきのみ moves=やどりぎのタネ,ゆびをふる,ヨガのポーズ,ふくろだたき hidden_power=こおり/54
 
 party 2p: 2
-ヘルガー type=ほのお/あく lv=50 sex=f hp=241 atk=86 def=119 spe=167 s_atk=168 s_def=175 item=かたいいし moves=どくどく,サイコキネシス,ふぶき,ずつき happiness=165 hidden_power=はがね/49
-オクタン type=みず lv=50 sex=f hp=201 atk=135 def=193 spe=199 s_atk=159 s_def=125 item=せんせいのツメ moves=どくどく,からではさむ,きゅうけつ,でんじほう hidden_power=じめん/31
+ウツドン type=くさ/どく lv=50 sex=m hp=202 atk=124 def=79 spe=75 s_atk=81 s_def=90 item=ラッキーパンチ moves=どくどく,あまいかおり,あばれる,みだれづき hidden_power=はがね/60
+ヒノアラシ type=ほのお lv=50 sex=m hp=196 atk=81 def=137 spe=68 s_atk=89 s_def=162 item=のろいのおふだ moves=どくどく,たまなげ,いわくだき,すいとる happiness=155 hidden_power=あく/69
 
 turn 1
-choose: 1p=move1 2p=move3
-2p crit: 11/256 => yes
-2p damage: 28/39 => 244
-2p accuracy: 102/256 => yes
-2p secondary: 4/256 => yes
+choose: 1p=move4 2p=move2
+replace: 1p=2
 
 turn 2
 choose: 1p=move1 2p=move1
-2p accuracy: 217/256 => no
-1p thaw: 77/256 => no
+1p accuracy: 229/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-2p accuracy: 183/256 => yes
-1p thaw: 24/256 => yes
+choose: 1p=move1 2p=move2
+1p accuracy: 107/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p accuracy: 176/256 => yes
-1p accuracy: 50/256 => yes
+1p accuracy: 255/256 => no
 
 turn 5
 choose: 1p=move1 2p=move1
-2p accuracy: 157/256 => yes
-1p accuracy: 229/256 => yes
+1p accuracy: 205/256 => yes
 
 turn 6
-choose: 1p=move3 2p=move1
-2p accuracy: 68/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 164/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move1
-2p accuracy: 234/256 => no
-1p accuracy: 205/256 => yes
+1p accuracy: 81/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-2p accuracy: 124/256 => yes
-1p accuracy: 221/256 => yes
+choose: 1p=move1 2p=move4
+1p accuracy: 84/256 => yes
+replace: 1p=1

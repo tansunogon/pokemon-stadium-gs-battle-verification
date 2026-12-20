@@ -2,72 +2,89 @@ format: 1
 # 技: れんぞくパンチ
 rule: normal
 
-party 1p: 3
-ホウオウ type=ほのお/ひこう lv=50 sex=none hp=177 atk=83 def=126 spe=177 s_atk=183 s_def=150 item=みずたまリボン moves=れんぞくパンチ,ふくろだたき,メガホーン,ちきゅうなげ happiness=140 hidden_power=みず/41
-コイル type=でんき/はがね lv=50 sex=none hp=239 atk=109 def=114 spe=196 s_atk=170 s_def=93 moves=れんぞくパンチ,ちょうおんぱ,すなかけ,タマゴうみ hidden_power=どく/41
-イシツブテ type=じめん/いわ lv=50 sex=m hp=193 atk=142 def=65 spe=72 s_atk=164 s_def=185 item=おうごんのみ moves=れんぞくパンチ,しめつける,れいとうビーム,ふきとばし hidden_power=むし/54
+party 1p: 2
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=246 atk=124 def=132 spe=184 s_atk=196 s_def=189 item=きよめのおふだ moves=れんぞくパンチ,バリアー,みがわり,タマゴばくだん hidden_power=くさ/64
+パラセクト type=くさ/むし lv=50 sex=m hp=166 atk=198 def=73 spe=144 s_atk=159 s_def=191 moves=れんぞくパンチ,さいみんじゅつ,つるのムチ,はなびらのまい hidden_power=むし/56
 
 party 2p: 2
-カモネギ type=ノーマル/ひこう lv=50 sex=f hp=191 atk=184 def=115 spe=200 s_atk=188 s_def=140 item=メタルパウダー moves=まわしげり,ピヨピヨパンチ,なみのり,バトンタッチ hidden_power=エスパー/37
-ネイティ type=ひこう/エスパー lv=50 sex=m hp=169 atk=129 def=158 spe=116 s_atk=98 s_def=180 moves=ソニックブーム,わたほうし,まわしげり,どろかけ hidden_power=むし/56
+カメックス type=みず lv=50 sex=m hp=244 atk=115 def=143 spe=79 s_atk=122 s_def=196 item=もくたん moves=どくガス happiness=156 hidden_power=でんき/51
+ミルタンク type=ノーマル lv=50 sex=f hp=212 atk=68 def=151 spe=162 s_atk=70 s_def=108 item=やけたきのみ moves=あまごい happiness=193 hidden_power=エスパー/53
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 6/256 => yes
-2p damage: 33/39 => 249
-2p accuracy: 216/256 => yes
-2p secondary: 201/256 => no
-1p accuracy: 136/256 => yes
-1p crit: 18/256 => no
-1p damage: 25/39 => 241
-1p multi_hit: 5/8 => 3
-1p crit: 14/256 => yes
-1p damage: 12/39 => 228
-1p crit: 10/256 => yes
-1p damage: 3/39 => 219
-
-turn 2
-choose: 1p=move3 2p=move3
-2p crit: 235/256 => no
-2p damage: 21/39 => 237
-1p crit: 18/256 => no
-1p damage: 31/39 => 247
-1p accuracy: 216/256 => yes
-
-turn 3
-choose: 1p=move1 2p=move4
-replace: 2p=2
-1p accuracy: 101/256 => yes
-1p crit: 118/256 => no
-1p damage: 32/39 => 248
-1p multi_hit: 6/8 => 3
-1p crit: 73/256 => no
-1p damage: 30/39 => 246
-1p crit: 18/256 => no
-1p damage: 15/39 => 231
-
-turn 4
-choose: 1p=move3 2p=move1
+1p accuracy: 215/256 => yes
 1p crit: 17/256 => yes
 1p damage: 39/39 => 255
-1p accuracy: 248/256 => no
-2p accuracy: 230/256 => no
+1p multi_hit: 1/8 => 2
+1p crit: 27/256 => no
+1p damage: 5/39 => 221
+2p accuracy: 78/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 130/256 => yes
+1p crit: 134/256 => no
+1p damage: 8/39 => 224
+1p multi_hit: 8/8 => 5
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p crit: 1/256 => yes
+1p damage: 7/39 => 223
+1p crit: 184/256 => no
+1p damage: 17/39 => 233
+1p crit: 227/256 => no
+1p damage: 38/39 => 254
+2p accuracy: 246/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 9/256 => yes
+1p crit: 126/256 => no
+1p damage: 32/39 => 248
+1p multi_hit: 1/8 => 2
+1p crit: 191/256 => no
+1p damage: 39/39 => 255
+2p accuracy: 75/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 211/256 => yes
+1p crit: 73/256 => no
+1p damage: 28/39 => 244
+1p multi_hit: 8/8 => 5
+1p crit: 8/256 => yes
+1p damage: 7/39 => 223
+1p crit: 18/256 => no
+1p damage: 7/39 => 223
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238
+1p crit: 18/256 => no
+1p damage: 38/39 => 254
+2p accuracy: 122/256 => yes
 
 turn 5
-choose: 1p=move4 2p=move2
-2p accuracy: 115/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 231/256 => no
+1p crit: 76/256 => no
+1p damage: 10/39 => 226
+2p accuracy: 140/256 => yes
 
 turn 6
-choose: 1p=move4 2p=move4
-2p crit: 18/256 => no
-2p secondary: 101/256 => yes
+choose: 1p=move4 2p=move1
+1p crit: 12/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 165/256 => yes
+2p accuracy: 140/256 => yes
 
 turn 7
-choose: 1p=move4 2p=move4
-2p crit: 186/256 => no
-2p secondary: 200/256 => yes
+choose: 1p=move4 2p=move1
+1p crit: 16/256 => yes
+1p damage: 7/39 => 223
+1p accuracy: 123/256 => yes
+replace: 2p=2
 
 turn 8
-choose: 1p=move4 2p=move1
-2p accuracy: 52/256 => yes
-replace: 2p=1
+choose: 1p=move1 2p=move1
+1p accuracy: 218/256 => no
+1p crit: 18/256 => no
+1p damage: 2/39 => 218
