@@ -1,0 +1,179 @@
+# 検証の結果
+
+- 日時: 2026-12-20 22:23 +0900
+- 実行ファイル: `pokemon-stadium-gs-battle-sim/build/battle_sim`
+- 実行ファイルのあるリポジトリのコミット: d6740ef
+- 一致率: **93.11%**（2178 / 2339）
+
+| ディレクトリ | 一致 | ケース | 一致率 |
+|---|--:|--:|--:|
+| `real_battle/arranged/` | 83 | 84 | 98.80% |
+| `real_battle/natural/` | 5 | 5 | 100.00% |
+| `simulator/combinations/` | 263 | 275 | 95.63% |
+| `simulator/items/` | 214 | 225 | 95.11% |
+| `simulator/moves/` | 1158 | 1250 | 92.64% |
+| `simulator/random/` | 455 | 500 | 91.00% |
+
+## 一致しなかったケース
+
+- `cases/real_battle/arranged/attack_turn2.case` — エラー。終了コード 1: 6: わるあがき は覚えられません
+- `cases/simulator/combinations/07_2.case` — 出力の違い。16 行目: 正解 `  1p ピカチュウ hp=129/187 item=でんきだま pp=14,15,10,15 stages=def-1` / 出力 `  1p ピカチュウ hp=129/187 item=でんきだま pp=14,15,10,15`
+- `cases/simulator/combinations/10_3.case` — 出力の違い。27 行目: 正解 `  1p カラカラ hp=195/252 item=ふといホネ pp=8,20 stages=def-1` / 出力 `  1p カラカラ hp=195/252 item=ふといホネ pp=8,20`
+- `cases/simulator/combinations/15_4.case` — エラー。終了コード 1: 34: 警告: 使われなかった乱数です: both speed_tie / 43: 必要な乱数がありません: both speed_tie: n/2
+- `cases/simulator/combinations/24_1.case` — 出力の違い。97 行目: 正解 `  2p ベロリンガ hp=138/242 item=やけたきのみ pp=7,30,15,35 stages=atk+3,def+3,spe-3` / 出力 `  2p ベロリンガ hp=139/242 item=やけたきのみ pp=7,30,15,35 stages=atk+3,def+3,spe-3`
+- `cases/simulator/combinations/24_2.case` — 出力の違い。42 行目: 正解 `  2p ゴース hp=88/184 item=きあいのハチマキ pp=7,30,4` / 出力 `  2p ゴース hp=89/184 item=きあいのハチマキ pp=7,30,4`
+- `cases/simulator/combinations/24_4.case` — 出力の違い。50 行目: 正解 `  2p ムウマ hp=51/213 status=どく pp=7,29,20,10 stages=spe+2` / 出力 `  2p ムウマ hp=52/213 status=どく pp=7,29,20,10 stages=spe+2`
+- `cases/simulator/combinations/24_5.case` — 出力の違い。28 行目: 正解 `  2p ニョロゾ hp=184/224 item=きあいのハチマキ pp=8,30,10 stages=atk+2,def+2,spe-2` / 出力 `  2p ニョロゾ hp=186/224 item=きあいのハチマキ pp=8,30,10 stages=atk+2,def+2,spe-2`
+- `cases/simulator/combinations/45_2.case` — 出力の違い。75 行目: 正解 `  2p ピチュー hp=167/188 pp=35,33,15,10 stages=def-1` / 出力 `  2p ピチュー hp=167/188 pp=35,33,15,10 stages=def-2`
+- `cases/simulator/combinations/54_1.case` — 出力の違い。8 行目: 正解 `  1p ハッサム hp=255/255 item=せんせいのツメ pp=9,20,20,40` / 出力 `  1p ハッサム hp=255/255 item=せんせいのツメ pp=5,20,20,40 moves=スケッチ,さいみんじゅつ,たたきつける,わたほうし`
+- `cases/simulator/combinations/54_2.case` — エラー。終了コード 1: 53: 1p の行動は選べません: PP がありません
+- `cases/simulator/combinations/54_3.case` — 出力の違い。16 行目: 正解 `  1p ブースター hp=255/255 item=せんせいのツメ pp=8,10,15,20` / 出力 `  1p ブースター hp=255/255 item=せんせいのツメ pp=5,10,15,20 moves=スケッチ,かまいたち,１０まんボルト,ソニックブーム`
+- `cases/simulator/combinations/54_5.case` — 出力の違い。16 行目: 正解 `  1p ヒトデマン hp=250/250 pp=8,10,10,20` / 出力 `  1p ヒトデマン hp=250/250 pp=5,10,10,20 moves=スケッチ,ねむる,ねごと,ちきゅうなげ`
+- `cases/simulator/items/01_1.case` — 出力の違い。6 行目: 正解 `  2p プクリン hp=132/154 pp=35,40,30 stages=def-1` / 出力 `  2p プクリン hp=132/154 pp=35,40,30`
+- `cases/simulator/items/02_1.case` — エラー。終了コード 1: 13: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/items/09_3.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/items/20_5.case` — 出力の違い。38 行目: 正解 `  1p ゴマゾウ hp=219/231 item=くろおび pp=5,7,5,15 stages=def-2` / 出力 `  1p ゴマゾウ hp=219/231 item=くろおび pp=5,7,5,15 stages=def-1`
+- `cases/simulator/items/30_1.case` — エラー。終了コード 1: 13: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/items/35_3.case` — エラー。終了コード 1: 46: 警告: 使われなかった乱数です: 2p protect / 50: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/items/36_1.case` — 出力の違い。50 行目: 正解 `  2p ムウマ hp=80/220 item=どくけしのみ pp=10,14,18,9 stages=def-1` / 出力 `  2p ムウマ hp=80/220 item=どくけしのみ pp=10,14,18,9 stages=def-2`
+- `cases/simulator/items/36_3.case` — 出力の違い。31 行目: 正解 `  2p ガルーラ hp=78/214 item=のろいのおふだ pp=5,15 stages=def-1` / 出力 `  2p ガルーラ hp=78/214 item=のろいのおふだ pp=5,15`
+- `cases/simulator/items/36_5.case` — 出力の違い。34 行目: 正解 `  2p サイホーン hp=138/229 item=きあいのハチマキ pp=25,20,19,20` / 出力 `  2p サイホーン hp=138/229 item=きあいのハチマキ pp=25,20,19,20 stages=def-1`
+- `cases/simulator/items/42_4.case` — 出力の違い。20 行目: 正解 `  2p レアコイル hp=109/162 pp=23,1,15,10` / 出力 `  2p レアコイル hp=125/162 pp=23,1,15,10`
+- `cases/simulator/items/43_2.case` — エラー。終了コード 1: 49: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/002_1.case` — 出力の違い。39 行目: 正解 `  2p ドククラゲ hp=218/246 pp=12 stages=def-1` / 出力 `  2p ドククラゲ hp=218/246 pp=12`
+- `cases/simulator/moves/010_2.case` — エラー。終了コード 1: 34: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/011_1.case` — 出力の違い。107 行目: 正解 `  1p マルマイン hp=111/212 item=みずたまリボン pp=27,4,30,20` / 出力 `  1p マルマイン hp=111/212 item=みずたまリボン pp=27,4,30,20 stages=def-1`
+- `cases/simulator/moves/011_2.case` — 出力の違い。6 行目: 正解 `  2p レディアン hp=133/162 item=おうじゃのしるし pp=5,15,15,15 stages=def-1` / 出力 `  2p レディアン hp=133/162 item=おうじゃのしるし pp=5,15,15,15`
+- `cases/simulator/moves/012_3.case` — エラー。終了コード 1: 31: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/014_1.case` — エラー。終了コード 1: 32: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/014_3.case` — 出力の違い。61 行目: 正解 `  1p シャワーズ hp=167/254 pp=28,20 stages=atk+4,def-1` / 出力 `  1p シャワーズ hp=167/254 pp=28,20 stages=atk+4`
+- `cases/simulator/moves/019_5.case` — 出力の違い。90 行目: 正解 `  1p マタドガス hp=225/238 item=まひなおしのみ pp=14,15,15,5 stages=def-1` / 出力 `  1p マタドガス hp=225/238 item=まひなおしのみ pp=14,15,15,5 stages=def-2`
+- `cases/simulator/moves/020_1.case` — 出力の違い。17 行目: 正解 `  2p ベイリーフ hp=151/197 item=ぎんのこな pp=5,14` / 出力 `  2p ベイリーフ hp=151/197 item=ぎんのこな pp=5,14 stages=def-1`
+- `cases/simulator/moves/020_5.case` — 出力の違い。19 行目: 正解 `  1p エビワラー hp=107/230 item=おうじゃのしるし pp=20,4,25,5 stages=def-1 moves=しめつける,アンコール,とびげり,ギガドレイン` / 出力 `  1p エビワラー hp=107/230 item=おうじゃのしるし pp=20,4,25,5 moves=しめつける,アンコール,とびげり,ギガドレイン`
+- `cases/simulator/moves/023_3.case` — 出力の違い。66 行目: 正解 `  1p カイリュー hp=178/219 item=きあいのハチマキ pp=15,20,40,24 stages=def-1` / 出力 `  1p カイリュー hp=178/219 item=きあいのハチマキ pp=15,20,40,24`
+- `cases/simulator/moves/027_1.case` — 出力の違い。82 行目: 正解 `  1p ベロリンガ hp=179/200 item=もくたん pp=11,24,15,30` / 出力 `  1p ベロリンガ hp=180/200 item=もくたん pp=11,24,15,30`
+- `cases/simulator/moves/027_5.case` — 出力の違い。77 行目: 正解 `  1p カイリキー hp=119/163 item=ピントレンズ pp=13,20,10` / 出力 `  1p カイリキー hp=119/163 item=ピントレンズ pp=13,20,10 stages=def-1`
+- `cases/simulator/moves/043_5.case` — エラー。終了コード 1: 19: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/049_5.case` — 出力の違い。28 行目: 正解 `  2p サナギラス hp=197/243 pp=34,15,39,20 stages=def-1,s_atk+1` / 出力 `  2p サナギラス hp=197/243 pp=34,15,39,20 stages=def-2,s_atk+1`
+- `cases/simulator/moves/051_1.case` — エラー。終了コード 1: 64: 必要な replace がありません: 2p
+- `cases/simulator/moves/051_2.case` — 出力の違い。92 行目: 正解 `  2p トランセル hp=156/224 item=ひかりのこな pp=19,35,5,20` / 出力 `  2p トランセル hp=156/224 item=ひかりのこな pp=19,35,5,20 stages=def-1`
+- `cases/simulator/moves/051_3.case` — 出力の違い。20 行目: 正解 `  2p カモネギ hp=71/244 item=せんせいのツメ pp=0,24` / 出力 `  2p カモネギ hp=71/244 item=せんせいのツメ pp=0,24 stages=def-1`
+- `cases/simulator/moves/051_4.case` — エラー。終了コード 1: 61: 必要な replace がありません: 2p
+- `cases/simulator/moves/051_5.case` — 出力の違い。20 行目: 正解 `  2p ラフレシア hp=161/214 item=おうごんのみ pp=39,10,29,10 stages=def-1` / 出力 `  2p ラフレシア hp=161/214 item=おうごんのみ pp=39,10,29,10`
+- `cases/simulator/moves/059_2.case` — エラー。終了コード 1: 34: 警告: 使われなかった乱数です: 2p protect / 63: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/059_3.case` — エラー。終了コード 1: 67: 必要な乱数がありません: 1p focus_band: n/256
+- `cases/simulator/moves/062_3.case` — エラー。終了コード 1: 86: 使われない replace です
+- `cases/simulator/moves/063_3.case` — 出力の違い。87 行目: 正解 `  1p バタフリー hp=106/152 pp=1,9,5,15 stages=def-1` / 出力 `  1p バタフリー hp=106/152 pp=1,9,5,15`
+- `cases/simulator/moves/070_2.case` — 出力の違い。27 行目: 正解 `  1p エレキッド hp=105/184 item=ながねぎ pp=15,18 stages=acc-1` / 出力 `  1p エレキッド hp=105/184 item=ながねぎ pp=15,18 stages=def-1,acc-1`
+- `cases/simulator/moves/073_1.case` — 出力の違い。38 行目: 正解 `  1p ニドラン♀ hp=192/224 pp=10,9,13,15 stages=def-1` / 出力 `  1p ニドラン♀ hp=192/224 pp=10,9,13,15 stages=def-2`
+- `cases/simulator/moves/074_3.case` — 出力の違い。6 行目: 正解 `  2p コイル hp=168/226 pp=20,15,10,35` / 出力 `  2p コイル hp=168/226 pp=20,15,10,35 stages=def-1`
+- `cases/simulator/moves/079_3.case` — エラー。終了コード 1: 27: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/084_3.case` — 出力の違い。21 行目: 正解 `  2p サニーゴ hp=24/148 item=きあいのハチマキ pp=5,25,20,1 stages=def-1` / 出力 `  2p サニーゴ hp=24/148 item=きあいのハチマキ pp=5,25,20,1`
+- `cases/simulator/moves/090_1.case` — 出力の違い。19 行目: 正解 `  1p ゴローニャ hp=194/214 item=きあいのハチマキ pp=4` / 出力 `  1p ゴローニャ hp=195/214 item=きあいのハチマキ pp=4`
+- `cases/simulator/moves/093_5.case` — 出力の違い。19 行目: 正解 `  1p ピィ hp=42/152 item=やけたきのみ pp=23,40,5,5 stages=def-1` / 出力 `  1p ピィ hp=42/152 item=やけたきのみ pp=23,40,5,5`
+- `cases/simulator/moves/097_1.case` — 出力の違い。17 行目: 正解 `  2p グライガー hp=164/209 pp=25,10,14,35 stages=def-1` / 出力 `  2p グライガー hp=164/209 pp=25,10,14,35`
+- `cases/simulator/moves/097_3.case` — エラー。終了コード 1: 67: 使われない replace です
+- `cases/simulator/moves/097_4.case` — 出力の違い。19 行目: 正解 `  1p サナギラス hp=153/241 pp=28,20,10 stages=def-1,spe+2` / 出力 `  1p サナギラス hp=153/241 pp=28,20,10 stages=spe+2`
+- `cases/simulator/moves/099_3.case` — 出力の違い。77 行目: 正解 `  2p ゴーリキー hp=157/218 item=おうじゃのしるし pp=39,23,3,5` / 出力 `  2p ゴーリキー hp=158/218 item=おうじゃのしるし pp=39,23,3,5`
+- `cases/simulator/moves/099_5.case` — 出力の違い。104 行目: 正解 `  2p チョンチー hp=64/178 item=きあいのハチマキ pp=18,17` / 出力 `  2p チョンチー hp=65/178 item=きあいのハチマキ pp=18,17`
+- `cases/simulator/moves/102_1.case` — エラー。終了コード 1: 46: 必要な乱数がありません: 2p conversion2: タイプ
+- `cases/simulator/moves/102_3.case` — 出力の違い。30 行目: 正解 `  1p ホウオウ hp=80/202 status=こおり item=きのみ pp=9,40,15,15 stages=def-1` / 出力 `  1p ホウオウ hp=80/202 status=こおり item=きのみ pp=9,40,15,15`
+- `cases/simulator/moves/103_1.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/103_2.case` — エラー。終了コード 1: 13: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/113_1.case` — エラー。終了コード 1: 32: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/113_5.case` — 出力の違い。34 行目: 正解 `  2p トゲピー hp=154/158 item=おまもりこばん pp=13 stages=def-1` / 出力 `  2p トゲピー hp=154/158 item=おまもりこばん pp=13`
+- `cases/simulator/moves/115_1.case` — 出力の違い。60 行目: 正解 `  1p ニョロボン hp=104/238 item=どくけしのみ pp=17,40,9,5 stages=atk+6,def-1` / 出力 `  1p ニョロボン hp=104/238 item=どくけしのみ pp=17,40,9,5 stages=atk+6`
+- `cases/simulator/moves/116_4.case` — 出力の違い。100 行目: 正解 `  1p サイドン hp=18/232 item=けむりだま pp=29,30,4,9` / 出力 `  1p サイドン hp=17/232 item=けむりだま pp=29,30,4,9`
+- `cases/simulator/moves/123_5.case` — 出力の違い。38 行目: 正解 `  1p ドガース hp=142/249 status=こおり pp=19,39,10,20 stages=def-1,acc-1` / 出力 `  1p ドガース hp=142/249 status=こおり pp=19,39,10,20 stages=acc-1`
+- `cases/simulator/moves/124_5.case` — 出力の違い。41 行目: 正解 `  1p コイキング hp=103/152 pp=19,19,8` / 出力 `  1p コイキング hp=105/152 pp=19,19,8`
+- `cases/simulator/moves/127_1.case` — 出力の違い。74 行目: 正解 `  2p バクフーン hp=142/154 pp=20,25,40,25 stages=atk+2` / 出力 `  2p バクフーン hp=142/154 pp=20,25,40,25 stages=atk+2,def-1`
+- `cases/simulator/moves/128_4.case` — 出力の違い。63 行目: 正解 `  1p メタモン hp=86/150 item=きあいのハチマキ pp=7,4,15` / 出力 `  1p メタモン hp=87/150 item=きあいのハチマキ pp=7,4,15`
+- `cases/simulator/moves/134_5.case` — 出力の違い。86 行目: 正解 `  1p ヤンヤンマ hp=191/196 pp=15,1,10,20` / 出力 `  1p ヤンヤンマ hp=192/196 pp=15,1,10,20`
+- `cases/simulator/moves/141_3.case` — 出力の違い。27 行目: 正解 `  1p ライコウ hp=87/197 pp=13,15,20,10 stages=def-2` / 出力 `  1p ライコウ hp=87/197 pp=13,15,20,10 stages=def-3`
+- `cases/simulator/moves/142_2.case` — 出力の違い。83 行目: 正解 `  2p カラカラ hp=216/258 item=メタルコート pp=20,19,19,17 stages=s_def+2` / 出力 `  2p カラカラ hp=216/258 item=メタルコート pp=20,19,19,17 stages=def-1,s_def+2`
+- `cases/simulator/moves/144_1.case` — 出力の違い。30 行目: 正解 `  1p ナッシー hp=68/150 status=ねむり pp=5,5,5,5 types=ほのお moves=ねむりごな,ようかいえき,のしかかり,あくまのキッス` / 出力 `  1p ナッシー hp=68/150 status=ねむり pp=5,5,5,5 stages=def-1 types=ほのお moves=ねむりごな,ようかいえき,のしかかり,あくまのキッス`
+- `cases/simulator/moves/146_1.case` — 出力の違い。64 行目: 正解 `  2p サイドン hp=48/148 item=のろいのおふだ pp=3,5,5,30` / 出力 `  2p サイドン hp=48/148 item=のろいのおふだ pp=3,5,5,30 stages=def-1`
+- `cases/simulator/moves/147_5.case` — エラー。終了コード 1: 15: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/153_2.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/moves/157_3.case` — エラー。終了コード 1: 40: 必要な replace がありません: 1p
+- `cases/simulator/moves/158_5.case` — エラー。終了コード 1: 51: 使われない replace です
+- `cases/simulator/moves/162_2.case` — 出力の違い。39 行目: 正解 `  2p ビードル hp=29/155 status=まひ item=きあいのハチマキ pp=14,10,30,5 stages=def-1` / 出力 `  2p ビードル hp=29/155 status=まひ item=きあいのハチマキ pp=14,10,30,5`
+- `cases/simulator/moves/170_5.case` — 出力の違い。17 行目: 正解 `  2p サイドン hp=154/154 item=せんせいのツメ pp=10,20,9,20` / 出力 `  2p サイドン hp=153/154 item=せんせいのツメ pp=10,20,9,20`
+- `cases/simulator/moves/171_3.case` — 出力の違い。60 行目: 正解 `  1p リザード hp=94/194 status=まひ item=メタルパウダー pp=12,15,5` / 出力 `  1p リザード hp=94/194 status=まひ item=メタルパウダー pp=12,15,5 stages=def-1`
+- `cases/simulator/moves/175_5.case` — 出力の違い。5 行目: 正解 `  1p ズバット hp=214/225 item=せんせいのツメ pp=15,15,10,20` / 出力 `  1p ズバット hp=214/225 item=せんせいのツメ pp=15,15,10,20 stages=def-1`
+- `cases/simulator/moves/176_2.case` — 出力の違い。41 行目: 正解 `  1p ピィ hp=218/218 pp=26,10,40,25 types=はがね` / 出力 `  1p ピィ hp=217/218 pp=26,10,40,25 types=はがね`
+- `cases/simulator/moves/176_5.case` — 出力の違い。61 行目: 正解 `  1p フリーザー hp=251/260 item=ながねぎ pp=29,29` / 出力 `  1p フリーザー hp=252/260 item=ながねぎ pp=29,29`
+- `cases/simulator/moves/186_2.case` — 出力の違い。31 行目: 正解 `  2p ナゾノクサ hp=22/141 item=どくバリ pp=18` / 出力 `  2p ナゾノクサ hp=22/141 item=どくバリ pp=18 stages=def-1`
+- `cases/simulator/moves/187_3.case` — 出力の違い。8 行目: 正解 `  1p ナゾノクサ hp=93/198 item=おまもりこばん pp=9,5,15,30 stages=atk+6,def-1` / 出力 `  1p ナゾノクサ hp=93/198 item=おまもりこばん pp=9,5,15,30 stages=atk+6`
+- `cases/simulator/moves/189_4.case` — 出力の違い。19 行目: 正解 `  1p エイパム hp=60/219 item=たべのこし pp=8,5,25,20` / 出力 `  1p エイパム hp=60/219 item=たべのこし pp=8,5,25,20 stages=def-1`
+- `cases/simulator/moves/190_1.case` — 出力の違い。68 行目: 正解 `after 2p` / 出力 `after 1p`
+- `cases/simulator/moves/192_2.case` — 出力の違い。6 行目: 正解 `  2p ミルタンク hp=175/199 item=どくけしのみ pp=10,15` / 出力 `  2p ミルタンク hp=175/199 item=どくけしのみ pp=10,15 stages=def-1`
+- `cases/simulator/moves/193_2.case` — 出力の違い。5 行目: 正解 `  1p ウツボット hp=171/201 pp=40,15,20,5 stages=def-1` / 出力 `  1p ウツボット hp=171/201 pp=40,15,20,5`
+- `cases/simulator/moves/200_3.case` — 出力の違い。101 行目: 正解 `  1p サニーゴ hp=149/169 item=けむりだま pp=15,29,15,25` / 出力 `  1p サニーゴ hp=148/169 item=けむりだま pp=15,29,15,25`
+- `cases/simulator/moves/202_1.case` — 出力の違い。18 行目: 正解 `  1p ペルシアン hp=101/154 item=みずたまリボン pp=5,25` / 出力 `  1p ペルシアン hp=101/154 item=みずたまリボン pp=5,25 stages=def-1`
+- `cases/simulator/moves/207_2.case` — 出力の違い。78 行目: 正解 `  1p フォレトス hp=144/205 pp=13,30,5,20 stages=def-1` / 出力 `  1p フォレトス hp=144/205 pp=13,30,5,20`
+- `cases/simulator/moves/210_1.case` — 出力の違い。31 行目: 正解 `  2p ニドラン♂ hp=238/252 status=ねむり item=ぎんのこな pp=10,19` / 出力 `  2p ニドラン♂ hp=239/252 status=ねむり item=ぎんのこな pp=10,19`
+- `cases/simulator/moves/210_2.case` — 出力の違い。17 行目: 正解 `  2p ブビィ hp=208/215 item=はっかのみ pp=9,10,40,20` / 出力 `  2p ブビィ hp=209/215 item=はっかのみ pp=9,10,40,20`
+- `cases/simulator/moves/210_3.case` — 出力の違い。75 行目: 正解 `  2p カブトプス hp=206/216 pp=7,40,34,37` / 出力 `  2p カブトプス hp=207/216 pp=7,40,34,37`
+- `cases/simulator/moves/210_5.case` — 出力の違い。61 行目: 正解 `  2p ホウオウ hp=213/218 item=りゅうのキバ pp=10,9,9,20` / 出力 `  2p ホウオウ hp=214/218 item=りゅうのキバ pp=10,9,9,20`
+- `cases/simulator/moves/213_4.case` — 出力の違い。6 行目: 正解 `  2p ブルー hp=87/178 item=まがったスプーン pp=20,10,30,20` / 出力 `  2p ブルー hp=87/178 item=まがったスプーン pp=20,10,30,20 stages=def-1`
+- `cases/simulator/moves/218_1.case` — 出力の違い。20 行目: 正解 `  2p ヨーギラス hp=249/249 item=せんせいのツメ pp=19,15,20,19` / 出力 `  2p ヨーギラス hp=248/249 item=せんせいのツメ pp=19,15,20,19`
+- `cases/simulator/moves/218_4.case` — エラー。終了コード 1: 13: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/218_5.case` — エラー。終了コード 1: 19: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/moves/229_5.case` — 出力の違い。90 行目: 正解 `  1p カメックス hp=1/230 status=まひ item=きあいのハチマキ pp=38,30,10 stages=def-1` / 出力 `  1p カメックス hp=1/230 status=まひ item=きあいのハチマキ pp=38,30,10`
+- `cases/simulator/moves/231_1.case` — エラー。終了コード 1: 51: 必要な replace がありません: 2p
+- `cases/simulator/moves/231_2.case` — 出力の違い。20 行目: 正解 `  2p スピアー hp=33/216 item=きあいのハチマキ pp=9,20,14,20` / 出力 `  2p スピアー hp=33/216 item=きあいのハチマキ pp=9,20,14,20 stages=def-1`
+- `cases/simulator/moves/231_5.case` — 出力の違い。20 行目: 正解 `  2p ヒノアラシ hp=136/147 pp=9,10,29,15 stages=atk+2` / 出力 `  2p ヒノアラシ hp=136/147 pp=9,10,29,15 stages=atk+2,def-1`
+- `cases/simulator/moves/232_3.case` — 出力の違い。50 行目: 正解 `  1p ムチュール hp=48/160 item=おまもりこばん pp=31,10,30,10 stages=atk+2,def-1` / 出力 `  1p ムチュール hp=48/160 item=おまもりこばん pp=31,10,30,10 stages=atk+2`
+- `cases/simulator/moves/244_2.case` — 出力の違い。99 行目: 正解 `  1p カメール hp=20/152 item=にがいきのみ pp=8,30,19,35 stages=def-1,eva+1` / 出力 `  1p カメール hp=20/152 item=にがいきのみ pp=8,30,19,35 stages=eva+1`
+- `cases/simulator/moves/246_4.case` — 出力の違い。69 行目: 正解 `  1p ブビィ hp=100/182 item=でんきだま pp=0,5,19,15 stages=atk+1,spe+1,s_atk+1,s_def+1,acc-1` / 出力 `  1p ブビィ hp=100/182 item=でんきだま pp=0,5,19,15 stages=atk+1,def+1,spe+1,s_atk+1,s_def+1,acc-1`
+- `cases/simulator/moves/249_1.case` — 出力の違い。17 行目: 正解 `  2p ニドクイン hp=217/243 item=こおったきのみ pp=15,15,34 stages=def-1` / 出力 `  2p ニドクイン hp=217/243 item=こおったきのみ pp=15,15,34`
+- `cases/simulator/moves/249_2.case` — 出力の違い。6 行目: 正解 `  2p ハピナス hp=213/229 item=ピントレンズ pp=15,20,20,5` / 出力 `  2p ハピナス hp=213/229 item=ピントレンズ pp=15,20,20,5 stages=def-1`
+- `cases/simulator/moves/249_4.case` — エラー。終了コード 1: 41: 使われない replace です
+- `cases/simulator/moves/249_5.case` — 出力の違い。42 行目: 正解 `  2p デリバード hp=155/171 item=どくバリ pp=10,20,13,13 stages=def-1` / 出力 `  2p デリバード hp=155/171 item=どくバリ pp=10,20,13,13`
+- `cases/simulator/moves/251_3.case` — エラー。終了コード 1: 43: 警告: 使われなかった乱数です: 2p kings_rock / 60: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0007.case` — エラー。終了コード 1: 43: 警告: 使われなかった乱数です: 1p protect / 116: 警告: 使われなかった乱数です: 1p focus_band / 173: 警告: 使われなかった乱数です: 2p focus_band / 175: 決着したあとにターンが残っています
+- `cases/simulator/random/0023.case` — エラー。終了コード 1: 55: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0024.case` — 出力の違い。409 行目: 正解 `  1p ヘラクロス hp=12/122 item=たべのこし pp=8,27,19,33 stages=atk+2,def+2` / 出力 `  1p ヘラクロス hp=12/122 item=たべのこし pp=8,27,19,33 stages=atk+2,def+1`
+- `cases/simulator/random/0039.case` — 出力の違い。459 行目: 正解 `  1p ガラガラ hp=182/204 item=せんせいのツメ pp=39,14,17,18` / 出力 `  1p ガラガラ hp=184/204 item=せんせいのツメ pp=39,14,17,18`
+- `cases/simulator/random/0053.case` — エラー。終了コード 1: 153: 決着したあとにターンが残っています
+- `cases/simulator/random/0068.case` — エラー。終了コード 1: 122: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0077.case` — エラー。終了コード 1: 24: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0085.case` — 出力の違い。350 行目: 正解 `  2p ランターン hp=202/233 status=ねむり item=どくバリ pp=6,7,4,11 stages=def-1` / 出力 `  2p ランターン hp=202/233 status=ねむり item=どくバリ pp=6,7,4,11 stages=def-2`
+- `cases/simulator/random/0108.case` — 出力の違い。455 行目: 正解 `  1p ハリーセン hp=179/193 item=おうじゃのしるし pp=5 stages=def-1` / 出力 `  1p ハリーセン hp=179/193 item=おうじゃのしるし pp=5`
+- `cases/simulator/random/0120.case` — 出力の違い。77 行目: 正解 `  2p キャタピー hp=94/215 item=きせきのみ pp=4,5,7,16 stages=def-1` / 出力 `  2p キャタピー hp=94/215 item=きせきのみ pp=4,5,7,16`
+- `cases/simulator/random/0141.case` — エラー。終了コード 1: 36: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0144.case` — 出力の違い。279 行目: 正解 `  1p ドーブル hp=128/191 item=おうじゃのしるし pp=0,9,5,16` / 出力 `  1p ドーブル hp=128/191 item=おうじゃのしるし pp=0,9,5,16 stages=def-1`
+- `cases/simulator/random/0151.case` — エラー。終了コード 1: 120: 必要な乱数がありません: 1p accuracy: n/256
+- `cases/simulator/random/0199.case` — 出力の違い。132 行目: 正解 `  1p プリン hp=95/131 item=きあいのハチマキ pp=30,5,15,5` / 出力 `  1p プリン hp=95/131 item=きあいのハチマキ pp=30,5,15,5 stages=def-1`
+- `cases/simulator/random/0203.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0210.case` — エラー。終了コード 1: 22: 必要な乱数がありません: 1p kings_rock: n/256
+- `cases/simulator/random/0235.case` — エラー。終了コード 1: 141: 必要な乱数がありません: 1p crit: n/256
+- `cases/simulator/random/0237.case` — エラー。終了コード 1: 18: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0253.case` — エラー。終了コード 1: 115: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0257.case` — 出力の違い。97 行目: 正解 `  2p ヒトデマン hp=64/83 status=やけど item=せんせいのツメ pp=3,10,10,20 stages=def-1` / 出力 `  2p ヒトデマン hp=64/83 status=やけど item=せんせいのツメ pp=3,10,10,20`
+- `cases/simulator/random/0263.case` — 出力の違い。275 行目: 正解 `  1p モンジャラ hp=308/406 item=きあいのハチマキ pp=8,8,9,3` / 出力 `  1p モンジャラ hp=308/406 item=きあいのハチマキ pp=8,8,9,3 stages=def-1`
+- `cases/simulator/random/0268.case` — エラー。終了コード 1: 56: 必要な乱数がありません: 1p focus_band: n/256
+- `cases/simulator/random/0278.case` — エラー。終了コード 1: 127: 必要な乱数がありません: 1p encore_turns: n/4
+- `cases/simulator/random/0284.case` — エラー。終了コード 1: 110: 必要な replace がありません: 2p
+- `cases/simulator/random/0320.case` — 出力の違い。170 行目: 正解 `  1p オムスター hp=21/153 item=ひかりのこな pp=21,0,0,5 stages=atk+2,def-1` / 出力 `  1p オムスター hp=21/153 item=ひかりのこな pp=21,0,0,5 stages=atk+2`
+- `cases/simulator/random/0322.case` — エラー。終了コード 1: 127: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0324.case` — エラー。終了コード 1: 16: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0325.case` — 出力の違い。174 行目: 正解 `  2p バリヤード hp=44/418 item=やわらかいすな pp=27,7 stages=def+5,spe-5` / 出力 `  2p バリヤード hp=44/418 item=やわらかいすな pp=27,7 stages=def+4,spe-5`
+- `cases/simulator/random/0326.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0331.case` — エラー。終了コード 1: 87: 警告: 使われなかった乱数です: 2p kings_rock / 89: 決着したあとにターンが残っています
+- `cases/simulator/random/0337.case` — 出力の違い。493 行目: 正解 `  2p オタチ hp=54/91 item=きあいのハチマキ pp=7,6,8,16` / 出力 `  2p オタチ hp=54/91 item=きあいのハチマキ pp=7,6,8,16 stages=def-1`
+- `cases/simulator/random/0340.case` — 出力の違い。205 行目: 正解 `  1p ゴローニャ hp=134/200 item=けむりだま pp=10,20,14,9 stages=def-1` / 出力 `  1p ゴローニャ hp=134/200 item=けむりだま pp=10,20,14,9`
+- `cases/simulator/random/0353.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0354.case` — 出力の違い。54 行目: 正解 `  1p ハガネール hp=1/133 item=きあいのハチマキ pp=10,9,5,25 stages=def-2` / 出力 `  1p ハガネール hp=1/133 item=きあいのハチマキ pp=10,9,5,25 stages=def-3`
+- `cases/simulator/random/0378.case` — エラー。終了コード 1: 72: 使われない replace です
+- `cases/simulator/random/0382.case` — 出力の違い。72 行目: 正解 `  1p マタドガス hp=7/25 item=ふしぎなきのみ pp=3,16 stages=def-2` / 出力 `  1p マタドガス hp=7/25 item=ふしぎなきのみ pp=3,16 stages=def-1`
+- `cases/simulator/random/0385.case` — エラー。終了コード 1: 138: 必要な replace がありません: 2p
+- `cases/simulator/random/0405.case` — エラー。終了コード 1: 40: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0417.case` — 出力の違い。176 行目: 正解 `  1p ピッピ hp=64/86 item=せんせいのツメ pp=10,15,8,40` / 出力 `  1p ピッピ hp=65/86 item=せんせいのツメ pp=10,15,8,40`
+- `cases/simulator/random/0454.case` — エラー。終了コード 1: 97: 必要な乱数がありません: 2p crit: n/256
+- `cases/simulator/random/0457.case` — エラー。終了コード 1: 14: 必要な乱数がありません: 2p damage: n/39
+- `cases/simulator/random/0481.case` — 出力の違い。8 行目: 正解 `  1p パラス hp=80/88 item=ひかりのこな pp=11,10,14,8 stages=def-1` / 出力 `  1p パラス hp=80/88 item=ひかりのこな pp=11,10,14,8`
+- `cases/simulator/random/0487.case` — 出力の違い。52 行目: 正解 `  1p ディグダ hp=19/42 pp=19,19,37,30` / 出力 `  1p ディグダ hp=19/42 pp=19,19,37,30 stages=def-1`
+- `cases/simulator/random/0492.case` — エラー。終了コード 1: 30: 必要な乱数がありません: 1p damage: n/39
+- `cases/simulator/random/0496.case` — 出力の違い。269 行目: 正解 `  1p ナッシー hp=76/136 pp=20,15,28,25 types=でんき` / 出力 `  1p ナッシー hp=76/136 pp=20,15,28,25 stages=def-1 types=でんき`
