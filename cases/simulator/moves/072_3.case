@@ -1,0 +1,64 @@
+format: 1
+# 技: メガドレイン
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=241 atk=81 def=161 spe=113 s_atk=120 s_def=128 item=たべのこし moves=メガドレイン,あやしいひかり,スピードスター,たまなげ happiness=38 hidden_power=くさ/43
+マグマッグ type=ほのお lv=50 sex=m hp=217 atk=191 def=126 spe=188 s_atk=175 s_def=97 item=ピントレンズ moves=メガドレイン,のしかかり,こうそくいどう,どろかけ happiness=71 hidden_power=エスパー/66
+
+party 2p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=172 atk=94 def=86 spe=112 s_atk=82 s_def=119 item=きあいのハチマキ moves=わたほうし,メガトンパンチ,かたくなる,こなゆき hidden_power=かくとう/62
+ワニノコ type=みず lv=50 sex=m hp=221 atk=123 def=167 spe=134 s_atk=95 s_def=86 item=やけたきのみ moves=おうふくビンタ,たつまき,れいとうビーム,あなをほる hidden_power=じめん/67
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 12/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 85/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 197/256 => no
+1p damage: 17/39 => 233
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+2p crit: 220/256 => no
+2p damage: 11/39 => 227
+2p secondary: 169/256 => no
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move2 2p=move1
+1p confuse_turns: 3/4 => 4
+2p confusion: 2/2 => no
+2p accuracy: 177/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+1p crit: 155/256 => no
+1p damage: 3/39 => 219
+
+turn 8
+choose: 1p=move1 2p=move1
+2p confusion: 2/2 => no
+2p accuracy: 73/256 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232

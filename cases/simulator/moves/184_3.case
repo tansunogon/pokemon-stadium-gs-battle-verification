@@ -1,0 +1,51 @@
+format: 1
+# 技: こわいかお
+rule: normal
+
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=235 atk=94 def=67 spe=60 s_atk=103 s_def=151 moves=こわいかお,ゆびをふる hidden_power=みず/49
+ゴルダック type=みず lv=50 sex=f hp=191 atk=161 def=77 spe=153 s_atk=159 s_def=182 item=かたいいし moves=こわいかお,みやぶる,あわ hidden_power=じめん/49
+
+party 2p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=194 atk=82 def=199 spe=131 s_atk=61 s_def=170 item=メタルコート moves=ねむる,いびき,けたぐり,スプーンまげ hidden_power=ドラゴン/37
+サニーゴ type=みず/いわ lv=50 sex=f hp=163 atk=190 def=141 spe=168 s_atk=74 s_def=112 item=おうじゃのしるし moves=きりさく,うらみ,ねんりき,げんしのちから hidden_power=こおり/46
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 144/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 102/256 => no
+2p accuracy: 47/256 => yes
+2p secondary: 77/256 => no
+1p accuracy: 206/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+1p metronome: きゅうけつ
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+2p accuracy: 205/256 => no
+
+turn 4
+choose: 1p=move2 2p=move4
+1p metronome: はねる
+2p accuracy: 110/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p metronome: しろいきり
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 172/256 => no
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 68/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p accuracy: 211/256 => no
+2p accuracy: 39/256 => yes

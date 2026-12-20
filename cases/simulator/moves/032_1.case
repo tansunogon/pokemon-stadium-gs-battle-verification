@@ -1,0 +1,46 @@
+format: 1
+# 技: つのドリル
+rule: normal
+
+party 1p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=146 atk=67 def=124 spe=80 s_atk=115 s_def=74 item=きせきのタネ moves=つのドリル,でんきショック,だましうち,みやぶる hidden_power=あく/39
+サイドン type=じめん/いわ lv=50 sex=f hp=190 atk=161 def=79 spe=66 s_atk=152 s_def=100 moves=つのドリル,スパーク,バリアー hidden_power=ひこう/42
+
+party 2p: 2
+ドククラゲ type=みず/どく lv=50 sex=m hp=233 atk=192 def=148 spe=153 s_atk=102 s_def=76 item=ふといホネ moves=どろぼう,きゅうけつ,ほろびのうた,いばる hidden_power=じめん/67
+メノクラゲ type=みず/どく lv=50 sex=f hp=212 atk=182 def=183 spe=68 s_atk=164 s_def=165 item=きせきのタネ moves=ナイトヘッド,かみなり hidden_power=エスパー/35
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 233/256 => no
+2p damage: 26/39 => 242
+1p accuracy: 103/256 => no
+
+turn 2
+choose: 1p=switch2 2p=move2
+2p crit: 244/256 => no
+2p damage: 14/39 => 230
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+2p secondary: 118/256 => yes
+1p accuracy: 27/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move2
+2p crit: 81/256 => no
+2p accuracy: 85/256 => yes
+2p secondary: 1/256 => yes
+1p crit: 119/256 => no
+1p damage: 24/39 => 240
+1p secondary: 159/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 136/256 => no
+2p accuracy: 106/256 => yes
+2p secondary: 211/256 => no
+1p accuracy: 52/256 => yes

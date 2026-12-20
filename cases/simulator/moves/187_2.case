@@ -1,0 +1,54 @@
+format: 1
+# 技: はらだいこ
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=193 atk=83 def=144 spe=136 s_atk=62 s_def=86 moves=はらだいこ,じこあんじ,いわなだれ,メガドレイン hidden_power=みず/49
+イノムー type=こおり/じめん lv=50 sex=m hp=199 atk=70 def=97 spe=162 s_atk=138 s_def=139 item=ふしぎなきのみ moves=はらだいこ,いとをはく hidden_power=ひこう/57
+
+party 2p: 2
+ハガネール type=じめん/はがね lv=50 sex=f hp=246 atk=171 def=111 spe=107 s_atk=161 s_def=107 item=きあいのハチマキ moves=なみのり,ねむる,かなしばり,やどりぎのタネ happiness=249 hidden_power=みず/33
+ニドラン♀ type=どく lv=50 sex=f hp=240 atk=60 def=64 spe=198 s_atk=80 s_def=186 moves=まわしげり happiness=121 hidden_power=こおり/50
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 140/256 => yes
+2p disable_turns: 7/7 => 7
+
+turn 2
+choose: 1p=move4 2p=move4
+1p crit: 214/256 => no
+1p damage: 11/39 => 227
+2p accuracy: 230/256 => no
+
+turn 3
+choose: 1p=move3 2p=move3
+1p crit: 1/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 196/256 => yes
+1p secondary: 235/256 => no
+2p accuracy: 40/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 66/256 => yes
+1p secondary: 17/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 222/256 => yes
+1p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move3
+2p accuracy: 8/256 => yes

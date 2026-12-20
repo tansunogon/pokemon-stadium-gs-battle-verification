@@ -1,0 +1,63 @@
+format: 1
+# 持ち物: もくたん
+rule: normal
+
+party 1p: 2
+ハリーセン type=みず/どく lv=50 sex=f hp=150 atk=177 def=146 spe=199 s_atk=107 s_def=178 item=もくたん moves=かえんほうしゃ,れいとうパンチ,みだれひっかき,どくガス hidden_power=どく/39
+ベトベター type=どく lv=50 sex=m hp=209 atk=193 def=107 spe=103 s_atk=89 s_def=165 item=もくたん moves=かえんほうしゃ,だましうち happiness=98 hidden_power=みず/58
+
+party 2p: 3
+コイキング type=みず lv=50 sex=m hp=159 atk=63 def=154 spe=142 s_atk=145 s_def=182 item=おうじゃのしるし moves=はらだいこ,きりさく,ほろびのうた,ねむりごな hidden_power=エスパー/59
+タマタマ type=くさ/エスパー lv=50 sex=m hp=141 atk=100 def=174 spe=160 s_atk=113 s_def=169 item=やけたきのみ moves=かえんほうしゃ,サイコウェーブ,きりさく,あさのひざし happiness=208 hidden_power=こおり/69
+シードラ type=みず lv=50 sex=f hp=257 atk=135 def=185 spe=177 s_atk=67 s_def=128 item=やわらかいすな moves=みだれひっかき,あなをほる,オーロラビーム,ひかりのかべ hidden_power=ゴースト/44
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 54/256 => no
+1p damage: 23/39 => 239
+1p secondary: 15/256 => yes
+2p accuracy: 79/256 => yes
+2p sleep: 8/19 => 2
+
+turn 2
+choose: 1p=move4 2p=move3
+
+turn 3
+choose: 1p=move3 2p=move2
+2p crit: 65/256 => no
+2p damage: 23/39 => 239
+2p kings_rock: 188/256 => no
+
+turn 4
+choose: 1p=move2 2p=move4
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 31/256 => no
+2p accuracy: 192/256 => no
+
+turn 5
+choose: 1p=move2 2p=move4
+1p crit: 7/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 187/256 => no
+2p accuracy: 254/256 => no
+replace: 1p=2 2p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+1p secondary: 52/256 => no
+
+turn 7
+choose: 1p=move2 2p=none
+2p crit: 10/256 => yes
+2p damage: 28/39 => 244
+1p crit: 152/256 => no
+1p damage: 35/39 => 251
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 65/256 => no
+1p damage: 7/39 => 223
+1p secondary: 25/256 => yes

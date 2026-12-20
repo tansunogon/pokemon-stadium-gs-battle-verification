@@ -1,0 +1,57 @@
+format: 1
+# 持ち物: きせきのみ
+rule: normal
+
+party 1p: 2
+ナッシー type=くさ/エスパー lv=50 sex=m hp=141 atk=90 def=61 spe=97 s_atk=192 s_def=128 item=きせきのみ moves=いわなだれ,たたきつける,あくまのキッス,こらえる hidden_power=どく/51
+アリアドス type=どく/むし lv=50 sex=f hp=171 atk=95 def=101 spe=162 s_atk=60 s_def=172 item=きせきのみ moves=ロケットずつき,ホネこんぼう hidden_power=エスパー/36
+
+party 2p: 2
+ポリゴン type=ノーマル lv=50 sex=none hp=260 atk=61 def=150 spe=84 s_atk=192 s_def=79 item=りゅうのキバ moves=どくどく,なきごえ,いわおとし,だいもんじ hidden_power=でんき/32
+ペルシアン type=ノーマル lv=50 sex=m hp=202 atk=178 def=61 spe=157 s_atk=60 s_def=100 item=ぎんのこな moves=どくどく,アイアンテール,キノコのほうし,からみつく hidden_power=くさ/67
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p accuracy: 38/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 170/256 => yes
+1p secondary: 98/256 => no
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+2p accuracy: 20/256 => yes
+2p secondary: 76/256 => yes
+2p secondary: 28/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p sleep: 17/19 => 3
+
+turn 5
+choose: 1p=none 2p=move1
+1p crit: 73/256 => no
+1p damage: 34/39 => 250
+2p accuracy: 207/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 141/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 216/256 => yes
+1p secondary: 21/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 128/256 => yes
+
+turn 8
+choose: 1p=none 2p=move1
+1p crit: 133/256 => no
+1p damage: 27/39 => 243
+replace: 2p=1

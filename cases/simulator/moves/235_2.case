@@ -1,0 +1,43 @@
+format: 1
+# 技: こうごうせい
+rule: normal
+
+party 1p: 3
+ニョロモ type=みず lv=50 sex=m hp=255 atk=150 def=103 spe=185 s_atk=169 s_def=170 item=まがったスプーン moves=こうごうせい,にほんばれ,うずしお,まるくなる happiness=218 hidden_power=あく/68
+スターミー type=みず/エスパー lv=50 sex=none hp=240 atk=165 def=119 spe=105 s_atk=154 s_def=65 item=くろおび moves=こうごうせい,にほんばれ,でんきショック,きりさく hidden_power=こおり/69
+ニドキング type=どく/じめん lv=50 sex=m hp=155 atk=91 def=90 spe=119 s_atk=173 s_def=105 item=ラッキーパンチ moves=こうごうせい,にほんばれ,りゅうのいぶき,すなあらし hidden_power=こおり/34
+
+party 2p: 2
+ゴーリキー type=かくとう lv=50 sex=m hp=180 atk=93 def=130 spe=133 s_atk=74 s_def=179 item=ふといホネ moves=ねむる,いびき,きあいだめ,タマゴうみ hidden_power=ひこう/65
+クサイハナ type=くさ/どく lv=50 sex=f hp=210 atk=185 def=99 spe=117 s_atk=197 s_def=73 item=にがいきのみ moves=おんがえし,はっぱカッター hidden_power=じめん/32
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 6/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 123/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 40/256 => yes
+1p crit: 250/256 => no
+1p damage: 20/39 => 236
+1p trap_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move4
+
+turn 7
+choose: 1p=move1 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3

@@ -1,0 +1,61 @@
+format: 1
+# 技: しめつける
+rule: normal
+
+party 1p: 2
+エビワラー type=かくとう lv=50 sex=m hp=230 atk=189 def=69 spe=122 s_atk=167 s_def=79 item=おうじゃのしるし moves=しめつける,アンコール,とびげり,ものまね hidden_power=じめん/67
+ヒマナッツ type=くさ lv=50 sex=m hp=159 atk=200 def=175 spe=167 s_atk=182 s_def=99 item=くろおび moves=しめつける,じこさいせい hidden_power=くさ/67
+
+party 2p: 2
+クラブ type=みず lv=50 sex=f hp=156 atk=134 def=190 spe=86 s_atk=94 s_def=72 item=はかいのいでんし moves=いわくだき,ナイトヘッド,ギガドレイン,ミサイルばり happiness=254 hidden_power=じめん/47
+サイドン type=じめん/いわ lv=50 sex=f hp=199 atk=98 def=145 spe=91 s_atk=112 s_def=109 item=くろおび moves=ギガドレイン,オウムがえし,じばく,ねむりごな hidden_power=あく/41
+
+turn 1
+choose: 1p=move2 2p=move3
+2p confuse_turns: 1/4 => 2
+2p confusion: 2/2 => no
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 1/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 212/256 => no
+2p secondary: 46/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 103/256 => yes
+1p crit: 14/256 => yes
+1p damage: 32/39 => 248
+1p trap_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move2 2p=move4
+1p encore_turns: 2/4 => 4
+
+turn 5
+choose: 1p=move2 2p=move1
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 9/256 => yes
+1p crit: 12/256 => yes
+1p damage: 22/39 => 238
+1p trap_turns: 4/4 => 6
+
+turn 7
+choose: 1p=move1 2p=move2
+1p accuracy: 174/256 => yes
+1p crit: 5/256 => yes
+1p damage: 10/39 => 226
+
+turn 8
+choose: 1p=move1 2p=move3
+1p accuracy: 72/256 => yes
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242

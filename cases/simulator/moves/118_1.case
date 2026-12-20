@@ -1,0 +1,77 @@
+format: 1
+# 技: ゆびをふる
+rule: normal
+
+party 1p: 2
+ハガネール type=じめん/はがね lv=50 sex=m hp=226 atk=96 def=179 spe=107 s_atk=134 s_def=166 item=ピントレンズ moves=ゆびをふる,ほのおのうず,やつあたり,つつく happiness=47 hidden_power=じめん/54
+ゴーリキー type=かくとう lv=50 sex=f hp=242 atk=132 def=145 spe=189 s_atk=114 s_def=74 item=はかいのいでんし moves=ゆびをふる,あさのひざし,ロケットずつき hidden_power=こおり/41
+
+party 2p: 2
+カイリキー type=かくとう lv=50 sex=m hp=205 atk=164 def=60 spe=176 s_atk=124 s_def=123 item=おまもりこばん moves=いやなおと,へんしん happiness=68 hidden_power=はがね/70
+イトマル type=どく/むし lv=50 sex=m hp=249 atk=63 def=67 spe=146 s_atk=146 s_def=200 item=ぎんのこな moves=いわくだき,おうふくビンタ,ダブルニードル,ヨガのポーズ hidden_power=エスパー/52
+
+turn 1
+choose: 1p=move1 2p=move2
+1p metronome: はなびらのまい
+1p rampage_turns: 1/2 => 2
+1p crit: 32/256 => yes
+1p damage: 6/39 => 222
+
+turn 2
+choose: 1p=none 2p=move1
+both speed_tie: 1/2 => 1p
+1p rampage_confuse: 2/2 => 3
+1p crit: 28/256 => yes
+1p damage: 30/39 => 246
+2p metronome: ロケットずつき
+
+turn 3
+choose: 1p=move3 2p=none
+both speed_tie: 1/2 => 1p
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p confusion: 2/2 => no
+1p metronome: へびにらみ
+1p accuracy: 192/256 => no
+2p crit: 15/256 => yes
+2p damage: 33/39 => 249
+
+turn 5
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p metronome: こうそくスピン
+1p crit: 167/256 => no
+1p damage: 19/39 => 235
+2p crit: 254/256 => no
+2p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+1p accuracy: 179/256 => no
+1p crit: 32/256 => yes
+1p damage: 13/39 => 229
+2p accuracy: 155/256 => yes
+2p crit: 10/256 => yes
+2p damage: 31/39 => 247
+2p trap_turns: 3/4 => 5
+
+turn 7
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+1p metronome: そらをとぶ
+2p crit: 78/256 => no
+2p damage: 17/39 => 233
+
+turn 8
+choose: 1p=none 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 33/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 55/256 => yes
+2p metronome: はらだいこ

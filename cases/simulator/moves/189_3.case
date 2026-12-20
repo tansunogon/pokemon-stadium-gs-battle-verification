@@ -1,0 +1,67 @@
+format: 1
+# 技: どろかけ
+rule: normal
+
+party 1p: 2
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=227 atk=75 def=142 spe=78 s_atk=185 s_def=62 item=ラッキーパンチ moves=どろかけ,トライアタック,けたぐり,どくガス hidden_power=かくとう/36
+カイロス type=むし lv=50 sex=m hp=252 atk=149 def=94 spe=63 s_atk=178 s_def=129 moves=どろかけ,いわくだき,まるくなる,なきごえ happiness=247 hidden_power=こおり/56
+
+party 2p: 2
+ヤドラン type=みず/エスパー lv=50 sex=f hp=212 atk=125 def=115 spe=197 s_atk=196 s_def=159 moves=メガホーン,ひのこ,テクスチャー hidden_power=むし/32
+ウソッキー type=いわ lv=50 sex=m hp=151 atk=182 def=142 spe=103 s_atk=123 s_def=103 item=まがったスプーン moves=はさむ,けたぐり,れんぞくパンチ hidden_power=ほのお/62
+
+turn 1
+choose: 1p=move1 2p=move3
+2p conversion: 2
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p secondary: 256/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p conversion: 1
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+1p secondary: 222/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move3
+2p conversion: 2
+1p accuracy: 122/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p conversion: 1
+1p crit: 91/256 => no
+1p damage: 12/39 => 228
+1p secondary: 193/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 171/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 154/256 => no
+2p secondary: 25/256 => yes
+1p crit: 1/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 253/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p conversion: 3
+1p crit: 12/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 52/256 => no
+
+turn 7
+choose: 1p=move3 2p=move3
+2p conversion: 2
+1p crit: 4/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 54/256 => yes
+1p secondary: 65/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p conversion: 3
+replace: 2p=2

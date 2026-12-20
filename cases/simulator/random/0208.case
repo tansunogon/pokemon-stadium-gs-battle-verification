@@ -1,0 +1,44 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ラプラス type=みず/こおり lv=50 sex=f hp=149 atk=106 def=117 spe=98 s_atk=78 s_def=45 item=まがったスプーン moves=はたく hidden_power=あく/46 pp=30
+
+party 2p: 3
+ウパー type=みず/じめん lv=50 sex=f hp=95 atk=128 def=148 spe=119 s_atk=130 s_def=108 item=みずたまリボン moves=ほのおのうず,からではさむ,みちづれ,あさのひざし happiness=111 hidden_power=あく/47 ppup=1,0,3,0
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=200 atk=63 def=133 spe=67 s_atk=61 s_def=125 item=きあいのハチマキ moves=とっしん,はさむ hidden_power=みず/64
+ゴルダック type=みず lv=50 sex=m hp=165 atk=159 def=59 spe=70 s_atk=108 s_def=148 item=くろおび moves=いわくだき,にほんばれ,つつく,みずでっぽう happiness=51 hidden_power=あく/56 ppup=0,0,1,1
+
+turn 1
+choose: 1p=move1 2p=move2
+2p accuracy: 190/256 => yes
+2p crit: 5/256 => yes
+2p damage: 15/39 => 231
+2p trap_turns: 3/4 => 5
+1p crit: 8/256 => yes
+1p damage: 25/39 => 241
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 13/256 => yes
+1p damage: 14/39 => 230
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 136/256 => no
+1p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 183/256 => no
+2p crit: 42/256 => no
+2p damage: 39/39 => 255
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 83/256 => yes
+2p crit: 7/256 => yes
+2p damage: 34/39 => 250

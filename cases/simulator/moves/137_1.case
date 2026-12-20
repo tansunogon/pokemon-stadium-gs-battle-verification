@@ -1,0 +1,51 @@
+format: 1
+# 技: へびにらみ
+rule: normal
+
+party 1p: 2
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=204 atk=192 def=193 spe=107 s_atk=130 s_def=179 item=きせきのみ moves=へびにらみ,まきつく,ちいさくなる,はねる hidden_power=どく/45
+ツボツボ type=むし/いわ lv=50 sex=m hp=241 atk=146 def=70 spe=193 s_atk=142 s_def=130 moves=へびにらみ,たきのぼり,へんしん,サイケこうせん happiness=155 hidden_power=むし/70
+
+party 2p: 2
+ウツドン type=くさ/どく lv=50 sex=f hp=198 atk=127 def=127 spe=131 s_atk=136 s_def=197 moves=ちきゅうなげ,まきびし,うらみ,つるぎのまい hidden_power=かくとう/37
+ゴローン type=じめん/いわ lv=50 sex=f hp=236 atk=152 def=155 spe=116 s_atk=106 s_def=162 item=とけないこおり moves=とげキャノン,はたく,かぜおこし,アイアンテール hidden_power=かくとう/47
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 148/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move2
+2p paralysis: 22/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+1p accuracy: 180/256 => yes
+2p paralysis: 8/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p accuracy: 7/256 => yes
+2p paralysis: 80/256 => no
+2p spite: 3/4 => 4
+
+turn 5
+choose: 1p=move1 2p=move4
+1p accuracy: 16/256 => yes
+2p paralysis: 154/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+1p accuracy: 192/256 => no
+2p paralysis: 64/256 => no
+2p spite: 2/4 => 3
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 227/256 => no
+2p paralysis: 52/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 41/256 => yes
+2p paralysis: 51/256 => yes

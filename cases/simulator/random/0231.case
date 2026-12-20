@@ -1,0 +1,56 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ブラッキー type=あく lv=50 sex=m hp=126 atk=45 def=112 spe=95 s_atk=140 s_def=70 moves=トリプルキック,かみつく,うたう,ひっさつまえば hidden_power=じめん/66 ppup=0,0,3,1
+
+party 2p: 3
+メタモン type=ノーマル lv=5 sex=none hp=49 atk=25 def=27 spe=12 s_atk=16 s_def=25 item=せんせいのツメ moves=バトンタッチ,おうふくビンタ hidden_power=ほのお/49 pp=20,1 ppup=0,3
+ゴローン type=じめん/いわ lv=5 sex=f hp=16 atk=29 def=20 spe=10 s_atk=24 s_def=13 moves=げきりん,オーロラビーム hidden_power=ドラゴン/43
+オタチ type=ノーマル lv=5 sex=f hp=25 atk=20 def=19 spe=9 s_atk=21 s_def=28 item=どくバリ moves=でんこうせっか,ミルクのみ,キノコのほうし,ギガドレイン hidden_power=こおり/36 ppup=1,3,3,0
+
+turn 1
+choose: 1p=move4 2p=move1
+2p quick_claw: 193/256 => no
+1p crit: 51/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 165/256 => yes
+1p secondary: 136/256 => no
+replace: 2p=3
+
+turn 2
+choose: 1p=move3 2p=move3
+1p accuracy: 118/256 => yes
+1p sleep: 6/19 => 2
+
+turn 3
+choose: 1p=move3 2p=move2
+1p accuracy: 182/256 => no
+
+turn 4
+choose: 1p=move4 2p=move1
+2p crit: 140/256 => no
+2p damage: 18/39 => 234
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 230/256 => no
+1p secondary: 81/256 => no
+
+turn 5
+choose: 1p=move3 2p=move2
+1p accuracy: 206/256 => no
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 2/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 20/256 => yes
+1p secondary: 96/256 => no
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 16/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 210/256 => no

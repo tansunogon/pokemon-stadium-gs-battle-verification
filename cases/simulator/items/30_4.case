@@ -1,0 +1,67 @@
+format: 1
+# 持ち物: ふといホネ
+rule: normal
+
+party 1p: 3
+プクリン type=ノーマル lv=50 sex=f hp=148 atk=96 def=133 spe=97 s_atk=92 s_def=192 item=ふといホネ moves=ハサミギロチン,タマゴばくだん,バリアー hidden_power=こおり/31
+エレブー type=でんき lv=50 sex=m hp=242 atk=110 def=108 spe=66 s_atk=89 s_def=113 item=ふといホネ moves=すなかけ,メガドレイン,つばさでうつ hidden_power=ゴースト/66
+プクリン type=ノーマル lv=50 sex=f hp=182 atk=173 def=130 spe=117 s_atk=78 s_def=199 item=ふといホネ moves=テクスチャー２,ちいさくなる,あばれる hidden_power=かくとう/37
+
+party 2p: 3
+フォレトス type=むし/はがね lv=50 sex=m hp=260 atk=183 def=187 spe=145 s_atk=90 s_def=124 item=きあいのハチマキ moves=とびげり hidden_power=むし/56
+ミュウツー type=エスパー lv=50 sex=none hp=168 atk=116 def=63 spe=132 s_atk=138 s_def=194 item=きせきのみ moves=どくガス,じわれ,みねうち,ナイトヘッド hidden_power=くさ/54
+ポリゴン type=ノーマル lv=50 sex=none hp=202 atk=133 def=76 spe=136 s_atk=73 s_def=119 item=くろおび moves=きゅうけつ,フラッシュ,まるくなる hidden_power=かくとう/41
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 15/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 254/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 213/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 31/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 197/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 23/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+2p crit: 242/256 => no
+2p damage: 37/39 => 253
+2p accuracy: 112/256 => yes
+1p crit: 157/256 => no
+1p damage: 15/39 => 231
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 190/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 20/256 => yes
+1p crit: 16/256 => yes
+1p damage: 20/39 => 236
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 88/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 9/256 => yes
+replace: 1p=3
+
+turn 8
+choose: 1p=move2 2p=move1
+2p crit: 202/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 26/256 => yes

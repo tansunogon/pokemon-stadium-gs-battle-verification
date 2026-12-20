@@ -1,0 +1,33 @@
+format: 1
+# 組み合わせ: カモネギ・ながねぎ・つばさでうつ 対 なし
+rule: normal
+
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=219 atk=184 def=174 spe=154 s_atk=146 s_def=193 item=ながねぎ moves=つばさでうつ,あさのひざし,じこさいせい,いたみわけ hidden_power=ひこう/64
+リザード type=ほのお lv=50 sex=f hp=173 atk=184 def=198 spe=86 s_atk=118 s_def=191 item=ながねぎ moves=つばさでうつ,こころのめ,きゅうけつ,ちょうおんぱ hidden_power=じめん/41
+
+party 2p: 2
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=206 atk=175 def=174 spe=197 s_atk=92 s_def=190 item=きあいのハチマキ moves=めざめるパワー,こなゆき,サイコウェーブ,てんしのキッス hidden_power=ひこう/34
+ウパー type=みず/じめん lv=50 sex=f hp=210 atk=171 def=97 spe=74 s_atk=92 s_def=172 item=ピントレンズ moves=いかりのまえば,からみつく,ホネブーメラン,すなかけ hidden_power=みず/44
+
+turn 1
+choose: 1p=move1 2p=move3
+2p psywave: 19/75 => 19
+2p accuracy: 31/256 => yes
+1p crit: 59/256 => yes
+1p damage: 36/39 => 252
+2p focus_band: 57/256 => no
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 64/256 => yes
+1p damage: 38/39 => 254
+2p crit: 6/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 15/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 65/256 => no
+1p damage: 7/39 => 223

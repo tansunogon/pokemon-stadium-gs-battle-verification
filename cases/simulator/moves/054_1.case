@@ -1,0 +1,66 @@
+format: 1
+# 技: しろいきり
+rule: normal
+
+party 1p: 3
+ルギア type=ひこう/エスパー lv=50 sex=none hp=247 atk=99 def=96 spe=60 s_atk=172 s_def=121 item=はっかのみ moves=しろいきり,けたぐり,こわいかお,リフレクター hidden_power=でんき/57
+イワーク type=じめん/いわ lv=50 sex=m hp=245 atk=136 def=83 spe=106 s_atk=67 s_def=118 item=くろおび moves=しろいきり,かげぶんしん,オーロラビーム hidden_power=こおり/63
+キングラー type=みず lv=50 sex=f hp=217 atk=161 def=78 spe=112 s_atk=198 s_def=61 item=メタルパウダー moves=しろいきり,テレポート,どろかけ,ひのこ hidden_power=みず/42
+
+party 2p: 2
+ピチュー type=でんき lv=50 sex=f hp=166 atk=196 def=161 spe=134 s_atk=94 s_def=82 item=にがいきのみ moves=プレゼント,からてチョップ happiness=224 hidden_power=どく/46
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=152 atk=89 def=60 spe=175 s_atk=117 s_def=158 item=きあいのハチマキ moves=かたくなる,ゆびをふる,たまなげ,あばれる hidden_power=エスパー/66
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 160/256 => no
+2p damage: 4/39 => 220
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 105/256 => yes
+2p crit: 4/256 => yes
+2p present: 166/256 => 80
+2p damage: 17/39 => 233
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 64/256 => yes
+2p damage: 13/39 => 229
+1p crit: 62/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 99/256 => yes
+1p secondary: 210/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 158/256 => yes
+2p crit: 180/256 => no
+2p present: 189/256 => 120
+2p damage: 6/39 => 222
+replace: 1p=3
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 194/256 => no
+2p damage: 29/39 => 245
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 35/256 => yes
+2p damage: 16/39 => 232
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 229/256 => yes
+2p crit: 16/256 => yes
+2p present: 192/256 => 120
+2p damage: 21/39 => 237
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 84/256 => yes
+2p crit: 110/256 => no
+2p present: 118/256 => 80
+2p damage: 27/39 => 243

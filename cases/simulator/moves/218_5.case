@@ -1,0 +1,56 @@
+format: 1
+# 技: やつあたり
+rule: normal
+
+party 1p: 2
+ヌオー type=みず/じめん lv=50 sex=f hp=224 atk=149 def=199 spe=138 s_atk=99 s_def=192 item=きあいのハチマキ moves=やつあたり,ねむりごな,たたきつける,ずつき hidden_power=みず/49
+キャタピー type=むし lv=50 sex=f hp=230 atk=87 def=192 spe=142 s_atk=65 s_def=85 item=やけたきのみ moves=やつあたり,だいばくはつ,かみなりパンチ,あまいかおり happiness=216 hidden_power=いわ/47
+
+party 2p: 2
+メリープ type=でんき lv=50 sex=m hp=187 atk=200 def=91 spe=143 s_atk=103 s_def=119 moves=やどりぎのタネ,かぜおこし,つのドリル,スパーク hidden_power=こおり/52
+ニョロゾ type=みず lv=50 sex=m hp=167 atk=121 def=87 spe=149 s_atk=193 s_def=69 item=じしゃく moves=ミサイルばり,はかいこうせん hidden_power=いわ/61
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 196/256 => no
+2p secondary: 35/256 => yes
+1p accuracy: 192/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p accuracy: 201/256 => no
+1p crit: 98/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+1p crit: 60/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 71/256 => yes
+1p focus_band: 17/256 => yes
+1p crit: 184/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 29/256 => yes
+1p crit: 156/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move4 2p=move1
+2p accuracy: 87/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+
+turn 8
+choose: 1p=move2 2p=move2
+2p crit: 3/256 => yes
+2p damage: 1/39 => 217
+1p crit: 94/256 => no
+1p damage: 3/39 => 219

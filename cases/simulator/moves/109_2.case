@@ -1,0 +1,60 @@
+format: 1
+# 技: あやしいひかり
+rule: normal
+
+party 1p: 2
+ゴルダック type=みず lv=50 sex=m hp=238 atk=185 def=167 spe=99 s_atk=131 s_def=179 item=はかいのいでんし moves=あやしいひかり,マグニチュード,とける,ミサイルばり happiness=248 hidden_power=いわ/54
+ブビィ type=ほのお lv=50 sex=m hp=202 atk=196 def=91 spe=158 s_atk=130 s_def=192 moves=あやしいひかり,キノコのほうし,れんぞくぎり,カウンター hidden_power=ひこう/66
+
+party 2p: 2
+ポニータ type=ほのお lv=50 sex=f hp=174 atk=137 def=122 spe=101 s_atk=195 s_def=109 moves=ダブルニードル,ハサミギロチン,すなかけ,キノコのほうし hidden_power=ドラゴン/47
+ビリリダマ type=でんき lv=50 sex=none hp=230 atk=81 def=110 spe=66 s_atk=153 s_def=197 moves=みきり,だいもんじ,ちょうおんぱ hidden_power=いわ/69
+
+turn 1
+choose: 1p=move1 2p=move1
+1p confuse_turns: 4/4 => 5
+2p secondary: 45/256 => yes
+2p crit: 18/256 => no
+2p damage: 25/39 => 241
+2p crit: 119/256 => no
+2p damage: 29/39 => 245
+1p confusion: 2/2 => no
+1p confuse_turns: 4/4 => 5
+
+turn 2
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+2p confusion: 1/2 => yes
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move2 2p=move3
+2p confusion: 2/2 => no
+1p confusion: 2/2 => no
+1p crit: 108/256 => no
+1p magnitude: 90/256 => 6
+1p damage: 16/39 => 232
+1p accuracy: 191/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 109/256 => yes
+1p confuse_turns: 2/4 => 3
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move3
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p confusion: 1/2 => yes

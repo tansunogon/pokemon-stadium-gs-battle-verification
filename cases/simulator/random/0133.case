@@ -1,0 +1,33 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+スターミー type=みず/エスパー lv=50 sex=none hp=162 atk=72 def=93 spe=66 s_atk=102 s_def=63 moves=なきごえ,こらえる,かなしばり hidden_power=くさ/69 ppup=0,1,0
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=f hp=83 atk=42 def=32 spe=160 s_atk=85 s_def=71 item=くろおび moves=なみのり,うずしお,メガドレイン,スプーンまげ hidden_power=ドラゴン/41 pp=11,7,9,1 ppup=0,3,0,1
+キュウコン type=ほのお lv=50 sex=f hp=189 atk=50 def=160 spe=102 s_atk=162 s_def=116 item=きよめのおふだ moves=ふきとばし,アイアンテール,にらみつける,ほのおのパンチ hidden_power=こおり/37 ppup=3,0,1,3
+
+turn 1
+choose: 1p=move2 2p=move4
+1p protect: 88/255 => yes
+2p accuracy: 205/256 => no
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 8/256 => yes
+2p damage: 12/39 => 228
+1p accuracy: 99/256 => yes
+1p disable_turns: 4/7 => 4
+
+turn 3
+choose: 1p=move2 2p=move3
+1p protect: 76/255 => yes
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+
+turn 4
+choose: 1p=move3 2p=move3
+2p crit: 250/256 => no
+2p damage: 1/39 => 217

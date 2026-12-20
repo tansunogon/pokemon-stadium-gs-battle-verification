@@ -1,0 +1,53 @@
+format: 1
+# 技: りゅうのいかり
+rule: normal
+
+party 1p: 2
+メノクラゲ type=みず/どく lv=50 sex=f hp=244 atk=148 def=93 spe=193 s_atk=82 s_def=178 item=きよめのおふだ moves=りゅうのいかり,たきのぼり,みやぶる,ひっさつまえば happiness=98 hidden_power=エスパー/44
+イーブイ type=ノーマル lv=50 sex=m hp=166 atk=136 def=118 spe=155 s_atk=70 s_def=119 item=きよめのおふだ moves=りゅうのいかり,あばれる,こなゆき happiness=189 hidden_power=ゴースト/62
+
+party 2p: 2
+モルフォン type=どく/むし lv=50 sex=m hp=226 atk=134 def=95 spe=185 s_atk=147 s_def=160 item=こおったきのみ moves=バブルこうせん,みきり,がまん,ねんりき happiness=198 hidden_power=どく/64
+カポエラー type=かくとう lv=50 sex=m hp=256 atk=194 def=81 spe=101 s_atk=193 s_def=168 item=せんせいのツメ moves=とっしん,のろい,からみつく,クラブハンマー happiness=220 hidden_power=ドラゴン/37
+
+turn 1
+choose: 1p=move1 2p=move3
+2p bide_turns: 1/2 => 3
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 11/256 => yes
+1p damage: 14/39 => 230
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 14/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 15/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p bide_turns: 1/2 => 3
+
+turn 6
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move3
+2p quick_claw: 60/256 => yes
+2p crit: 14/256 => yes
+2p damage: 1/39 => 217
+2p secondary: 25/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+2p quick_claw: 214/256 => no
+2p crit: 56/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 147/256 => yes

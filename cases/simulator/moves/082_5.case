@@ -1,0 +1,69 @@
+format: 1
+# 技: りゅうのいかり
+rule: normal
+
+party 1p: 2
+タッツー type=みず lv=50 sex=m hp=175 atk=197 def=110 spe=98 s_atk=147 s_def=139 item=きのみジュース moves=りゅうのいかり,どくのこな,しんそく happiness=176 hidden_power=かくとう/59
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=144 atk=168 def=111 spe=168 s_atk=194 s_def=104 item=にがいきのみ moves=りゅうのいかり,ねむる,いびき,とげキャノン hidden_power=でんき/36
+
+party 2p: 3
+ベトベター type=どく lv=50 sex=m hp=245 atk=195 def=133 spe=130 s_atk=118 s_def=164 item=きのみ moves=こなゆき,いばる,ピヨピヨパンチ,たまなげ hidden_power=あく/57
+オオタチ type=ノーマル lv=50 sex=m hp=159 atk=117 def=112 spe=105 s_atk=67 s_def=163 item=とけないこおり moves=ホネブーメラン,バトンタッチ,はさむ hidden_power=みず/61
+ゴローン type=じめん/いわ lv=50 sex=m hp=251 atk=185 def=132 spe=141 s_atk=113 s_def=118 item=くろおび moves=リフレクター,キノコのほうし,れいとうパンチ,こなゆき happiness=213 hidden_power=じめん/56
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 104/256 => no
+2p damage: 34/39 => 250
+2p secondary: 2/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 149/256 => yes
+2p confuse_turns: 3/4 => 4
+1p thaw: 27/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 235/256 => no
+2p damage: 37/39 => 253
+2p secondary: 203/256 => no
+1p thaw: 26/256 => no
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 111/256 => no
+2p damage: 22/39 => 238
+2p secondary: 19/256 => yes
+1p thaw: 25/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+2p accuracy: 212/256 => yes
+2p crit: 16/256 => yes
+2p damage: 27/39 => 243
+2p multi_hit: 7/8 => 4
+2p crit: 209/256 => no
+2p damage: 20/39 => 236
+2p crit: 4/256 => yes
+2p damage: 6/39 => 222
+2p crit: 15/256 => yes
+2p damage: 8/39 => 224
+1p confusion: 2/2 => no
+1p accuracy: 171/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+2p accuracy: 229/256 => yes
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+2p accuracy: 197/256 => yes
+2p crit: 4/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move2
+2p accuracy: 238/256 => no

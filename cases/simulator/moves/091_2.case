@@ -1,0 +1,58 @@
+format: 1
+# 技: あなをほる
+rule: normal
+
+party 1p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=246 atk=196 def=160 spe=71 s_atk=84 s_def=144 item=みずたまリボン moves=あなをほる,とびげり,じごくぐるま,みちづれ hidden_power=いわ/65
+キマワリ type=くさ lv=50 sex=f hp=211 atk=193 def=76 spe=179 s_atk=192 s_def=81 item=きのみジュース moves=あなをほる,どろぼう,げんしのちから,ロックオン hidden_power=くさ/46
+セレビィ type=くさ/エスパー lv=50 sex=none hp=153 atk=129 def=105 spe=108 s_atk=163 s_def=71 item=ふといホネ moves=あなをほる,みずでっぽう,ほのおのパンチ,メガホーン hidden_power=あく/57
+
+party 2p: 3
+サンドパン type=じめん lv=50 sex=f hp=162 atk=159 def=103 spe=97 s_atk=194 s_def=200 item=かたいいし moves=まもる,ソニックブーム,ドリルくちばし,しめつける hidden_power=ひこう/35
+アーボック type=どく lv=50 sex=f hp=157 atk=63 def=77 spe=119 s_atk=91 s_def=72 item=まひなおしのみ moves=こごえるかぜ,みだれづき,はっぱカッター hidden_power=ゴースト/37
+キュウコン type=ほのお lv=50 sex=f hp=243 atk=163 def=169 spe=176 s_atk=116 s_def=92 item=おうじゃのしるし moves=ピヨピヨパンチ,あさのひざし,どくガス hidden_power=どく/61
+
+turn 1
+choose: 1p=move3 2p=move2
+2p accuracy: 199/256 => yes
+1p crit: 62/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 52/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 36/256 => yes
+
+turn 3
+choose: 1p=none 2p=move4
+2p crit: 31/256 => no
+2p damage: 21/39 => 237
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 230/256 => no
+
+turn 5
+choose: 1p=none 2p=move4
+2p crit: 15/256 => yes
+2p damage: 38/39 => 254
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 139/256 => yes
+
+turn 7
+choose: 1p=none 2p=move1
+2p crit: 11/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 54/256 => no
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+
+turn 8
+choose: 1p=move1 2p=move2

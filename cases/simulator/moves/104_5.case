@@ -1,0 +1,34 @@
+format: 1
+# 技: かげぶんしん
+rule: normal
+
+party 1p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=152 atk=133 def=176 spe=118 s_atk=165 s_def=77 item=ラッキーパンチ moves=かげぶんしん,おんがえし,じわれ hidden_power=かくとう/37
+フシギソウ type=くさ/どく lv=50 sex=m hp=258 atk=83 def=60 spe=89 s_atk=126 s_def=83 item=ふといホネ moves=かげぶんしん,きしかいせい,ものまね,みだれづき happiness=194 hidden_power=ほのお/64
+ゴーリキー type=かくとう lv=50 sex=m hp=197 atk=75 def=140 spe=147 s_atk=154 s_def=83 item=せんせいのツメ moves=かげぶんしん,かいりき,あさのひざし,ゆめくい hidden_power=じめん/66
+
+party 2p: 2
+ツボツボ type=むし/いわ lv=50 sex=m hp=194 atk=157 def=73 spe=89 s_atk=78 s_def=88 item=やけたきのみ moves=ハイドロポンプ,スモッグ,ヨガのポーズ,きあいだめ happiness=35 hidden_power=みず/66
+フーディン type=エスパー lv=50 sex=m hp=209 atk=62 def=189 spe=69 s_atk=171 s_def=191 item=きよめのおふだ moves=ホネブーメラン,スプーンまげ,バリアー,トライアタック hidden_power=いわ/44
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move3 2p=move4
+1p accuracy: 77/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 33/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 122/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 10/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 48/256 => yes

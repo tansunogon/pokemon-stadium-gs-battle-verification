@@ -1,0 +1,66 @@
+format: 1
+# 技: そらをとぶ
+rule: normal
+
+party 1p: 2
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=218 atk=143 def=162 spe=74 s_atk=108 s_def=120 item=メタルコート moves=そらをとぶ,タマゴばくだん,いびき,いあいぎり hidden_power=でんき/59
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=251 atk=195 def=99 spe=110 s_atk=70 s_def=119 item=しんぴのしずく moves=そらをとぶ,こうごうせい,はっぱカッター,いやなおと happiness=23 hidden_power=エスパー/36
+
+party 2p: 2
+スリープ type=エスパー lv=50 sex=f hp=223 atk=75 def=185 spe=173 s_atk=69 s_def=140 item=くろおび moves=あばれる,しんそく,こうそくいどう,まわしげり hidden_power=ゴースト/37
+プリン type=ノーマル lv=50 sex=m hp=197 atk=64 def=87 spe=88 s_atk=156 s_def=142 item=まがったスプーン moves=オーロラビーム,げきりん,でんじは,れいとうビーム hidden_power=どく/54
+
+turn 1
+choose: 1p=move3 2p=move2
+2p crit: 149/256 => no
+2p damage: 17/39 => 233
+1p crit: 98/256 => no
+1p damage: 15/39 => 231
+1p secondary: 62/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 15/256 => yes
+2p damage: 26/39 => 242
+
+turn 3
+choose: 1p=none 2p=move2
+2p crit: 9/256 => yes
+2p damage: 25/39 => 241
+1p crit: 200/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 203/256 => no
+2p damage: 31/39 => 247
+2p accuracy: 216/256 => yes
+2p secondary: 72/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 209/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 4/256 => yes
+2p secondary: 77/256 => no
+
+turn 6
+choose: 1p=none 2p=move2
+2p crit: 165/256 => no
+2p damage: 23/39 => 239
+1p crit: 222/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 242/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move3
+1p crit: 103/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 59/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 2/256 => yes
+2p damage: 27/39 => 243

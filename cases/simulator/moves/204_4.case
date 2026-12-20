@@ -1,0 +1,64 @@
+format: 1
+# 技: あまえる
+rule: normal
+
+party 1p: 3
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=172 atk=98 def=141 spe=180 s_atk=130 s_def=127 item=りゅうのキバ moves=あまえる,ちきゅうなげ,１０まんボルト,ヘドロこうげき hidden_power=くさ/49
+ブルー type=ノーマル lv=50 sex=f hp=204 atk=163 def=66 spe=77 s_atk=98 s_def=143 item=きせきのみ moves=あまえる,ちょうおんぱ happiness=247 hidden_power=みず/44
+メガニウム type=くさ lv=50 sex=m hp=244 atk=121 def=172 spe=84 s_atk=172 s_def=117 item=きせきのタネ moves=あまえる,いわくだき,ずつき hidden_power=こおり/38
+
+party 2p: 3
+クサイハナ type=くさ/どく lv=50 sex=m hp=244 atk=109 def=178 spe=84 s_atk=190 s_def=90 item=おまもりこばん moves=りゅうのいかり,あてみなげ,どろぼう,スプーンまげ hidden_power=あく/68
+ガーディ type=ほのお lv=50 sex=f hp=212 atk=93 def=184 spe=177 s_atk=125 s_def=83 item=ふといホネ moves=いわなだれ,ロックオン,いわくだき,せいなるほのお hidden_power=ほのお/34
+トランセル type=むし lv=50 sex=f hp=148 atk=88 def=67 spe=115 s_atk=101 s_def=173 item=きあいのハチマキ moves=にらみつける happiness=135 hidden_power=ドラゴン/37
+
+turn 1
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+1p secondary: 48/256 => yes
+2p crit: 162/256 => no
+2p damage: 38/39 => 254
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 110/256 => no
+2p damage: 20/39 => 236
+2p secondary: 256/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 103/256 => no
+2p damage: 39/39 => 255
+2p secondary: 201/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 58/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 249/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 211/256 => no
+1p secondary: 76/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+1p crit: 11/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 255/256 => no
+1p secondary: 6/256 => yes
+2p accuracy: 204/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p accuracy: 234/256 => no
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+replace: 1p=3

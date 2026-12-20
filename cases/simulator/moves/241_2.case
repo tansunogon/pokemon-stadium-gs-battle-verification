@@ -1,0 +1,47 @@
+format: 1
+# 技: にほんばれ
+rule: normal
+
+party 1p: 2
+ブースター type=ほのお lv=50 sex=m hp=187 atk=137 def=153 spe=182 s_atk=103 s_def=200 moves=にほんばれ,ソーラービーム,はらだいこ,あくむ hidden_power=あく/64
+フリーザー type=こおり/ひこう lv=50 sex=none hp=157 atk=80 def=91 spe=180 s_atk=189 s_def=180 moves=にほんばれ,ソーラービーム,からにこもる,つるのムチ hidden_power=かくとう/36
+
+party 2p: 3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=162 atk=162 def=173 spe=60 s_atk=165 s_def=94 moves=いかり,れいとうビーム,りゅうのいかり,おんがえし happiness=137 hidden_power=いわ/37
+ベイリーフ type=くさ lv=50 sex=m hp=166 atk=176 def=163 spe=67 s_atk=71 s_def=196 item=じしゃく moves=ずつき,めざめるパワー,てんしのキッス,つばさでうつ hidden_power=じめん/31
+テッポウオ type=みず lv=50 sex=m hp=186 atk=73 def=83 spe=171 s_atk=117 s_def=97 moves=げんしのちから,かえんぐるま hidden_power=ひこう/67
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move4 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 88/256 => no
+2p damage: 13/39 => 229
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 35/256 => no
+2p damage: 1/39 => 217
+2p secondary: 25/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+
+turn 7
+choose: 1p=move4 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 53/256 => no
+2p damage: 24/39 => 240
+2p secondary: 25/256 => yes

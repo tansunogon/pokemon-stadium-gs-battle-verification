@@ -1,0 +1,125 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+エーフィ type=エスパー lv=50 sex=f hp=173 atk=76 def=151 spe=77 s_atk=122 s_def=147 moves=すなあらし,みらいよち,せいちょう,クモのす happiness=172 hidden_power=いわ/36 ppup=1,0,0,0
+ニョロゾ type=みず lv=50 sex=m hp=108 atk=48 def=36 spe=38 s_atk=105 s_def=104 item=じしゃく moves=みやぶる,すなあらし,てんしのキッス,ふみつけ hidden_power=あく/59 ppup=3,0,0,0
+
+party 2p: 6
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=191 atk=74 def=109 spe=43 s_atk=49 s_def=30 item=せんせいのツメ moves=いばる,あまごい happiness=221 hidden_power=みず/39 ppup=0,3
+ストライク type=ひこう/むし lv=50 sex=m hp=225 atk=121 def=136 spe=93 s_atk=46 s_def=66 item=せんせいのツメ moves=バトンタッチ,おいうち,つるぎのまい,にどげり happiness=52 hidden_power=みず/58 ppup=0,1,0,0
+フシギダネ type=くさ/どく lv=50 sex=m hp=120 atk=33 def=101 spe=119 s_atk=63 s_def=137 item=おうごんのみ moves=からではさむ,みずでっぽう,みだれづき happiness=74 hidden_power=ほのお/62 pp=1,7,15 ppup=0,1,0
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=109 atk=82 def=80 spe=85 s_atk=41 s_def=61 item=するどいくちばし moves=みがわり,クラブハンマー,マグニチュード,つるのムチ hidden_power=くさ/52
+セレビィ type=くさ/エスパー lv=50 sex=none hp=140 atk=91 def=127 spe=87 s_atk=147 s_def=124 item=ピントレンズ moves=いびき,でんじは,はなびらのまい,メガトンパンチ happiness=192 hidden_power=ひこう/65
+スリーパー type=エスパー lv=50 sex=f hp=193 atk=103 def=127 spe=50 s_atk=139 s_def=71 item=じしゃく moves=ネコにこばん,ヨガのポーズ,いばる happiness=80 hidden_power=エスパー/49 pp=11,23,5 ppup=3,0,0
+
+turn 1
+choose: 1p=move2 2p=move2
+2p quick_claw: 206/256 => no
+
+turn 2
+choose: 1p=move3 2p=move1
+2p quick_claw: 241/256 => no
+2p accuracy: 91/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p confusion: 1/2 => yes
+1p future_damage: 6/39 => 222
+1p future_accuracy: 45/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+2p quick_claw: 1/256 => yes
+1p confusion: 2/2 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 250/256 => no
+replace: 2p=4
+1p confusion: 2/2 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+2p crit: 212/256 => no
+2p damage: 1/39 => 217
+1p confusion: 2/2 => no
+
+turn 7
+choose: 1p=move2 2p=move4
+2p crit: 39/256 => no
+2p damage: 3/39 => 219
+
+turn 8
+choose: 1p=move2 2p=move4
+2p crit: 144/256 => no
+2p damage: 17/39 => 233
+
+turn 9
+choose: 1p=move2 2p=switch2
+1p future_damage: 30/39 => 246
+1p future_accuracy: 127/256 => yes
+replace: 2p=4
+
+turn 10
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 16/39 => 232
+
+turn 11
+choose: 1p=move3 2p=move1
+
+turn 12
+choose: 1p=move1 2p=move2
+2p crit: 71/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 132/256 => yes
+1p future_damage: 24/39 => 240
+1p future_accuracy: 34/256 => yes
+
+turn 13
+choose: 1p=move4 2p=move2
+2p crit: 238/256 => no
+2p damage: 6/39 => 222
+2p accuracy: 6/256 => yes
+replace: 1p=2
+
+turn 14
+choose: 1p=move2 2p=move4
+2p crit: 13/256 => yes
+2p damage: 32/39 => 248
+replace: 2p=1
+
+turn 15
+choose: 1p=move3 2p=move1
+2p quick_claw: 61/256 => no
+2p accuracy: 230/256 => no
+1p accuracy: 187/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 16
+choose: 1p=move4 2p=move2
+2p quick_claw: 35/256 => yes
+2p confusion: 2/2 => no
+1p crit: 62/256 => no
+1p damage: 9/39 => 225
+1p secondary: 201/256 => no
+
+turn 17
+choose: 1p=move1 2p=move1
+2p quick_claw: 38/256 => yes
+2p confusion: 2/2 => no
+2p accuracy: 167/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 18
+choose: 1p=move1 2p=move2
+2p quick_claw: 132/256 => no
+2p confusion: 2/2 => no
+1p confusion: 2/2 => no
+
+turn 19
+choose: 1p=move2 2p=switch5

@@ -1,0 +1,66 @@
+format: 1
+# 技: ゴッドバード
+rule: normal
+
+party 1p: 3
+マルマイン type=でんき lv=50 sex=none hp=244 atk=110 def=133 spe=124 s_atk=60 s_def=188 item=りゅうのキバ moves=ゴッドバード,れいとうパンチ happiness=160 hidden_power=ドラゴン/66
+サニーゴ type=みず/いわ lv=50 sex=f hp=240 atk=178 def=68 spe=129 s_atk=132 s_def=102 item=おうじゃのしるし moves=ゴッドバード,ずつき,くろいきり hidden_power=でんき/38
+ポリゴン type=ノーマル lv=50 sex=none hp=164 atk=131 def=82 spe=90 s_atk=193 s_def=172 item=りゅうのウロコ moves=ゴッドバード,ふぶき,しろいきり,あわ happiness=183 hidden_power=ドラゴン/67
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=m hp=231 atk=156 def=148 spe=165 s_atk=102 s_def=87 moves=かえんほうしゃ,メガホーン,みねうち,かいりき hidden_power=こおり/66
+ポニータ type=ほのお lv=50 sex=m hp=236 atk=108 def=124 spe=111 s_atk=148 s_def=75 item=はっかのみ moves=タマゴばくだん happiness=164 hidden_power=こおり/58
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 217/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 54/256 => yes
+
+turn 2
+choose: 1p=none 2p=move2
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 216/256 => yes
+1p crit: 243/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 9/256 => yes
+1p secondary: 228/256 => no
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 5/256 => yes
+2p damage: 11/39 => 227
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+1p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p thaw: 26/256 => no
+
+turn 5
+choose: 1p=none 2p=move4
+1p crit: 80/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 58/256 => yes
+1p secondary: 56/256 => no
+2p thaw: 25/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 12/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 217/256 => no
+
+turn 8
+choose: 1p=none 2p=move4
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+replace: 1p=2

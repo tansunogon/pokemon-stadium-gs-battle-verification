@@ -1,0 +1,68 @@
+format: 1
+# 技: メガトンパンチ
+rule: normal
+
+party 1p: 3
+キレイハナ type=くさ lv=50 sex=f hp=258 atk=197 def=153 spe=70 s_atk=167 s_def=152 moves=メガトンパンチ,おいうち,そらをとぶ,でんこうせっか hidden_power=こおり/31
+ニャース type=ノーマル lv=50 sex=m hp=159 atk=127 def=96 spe=83 s_atk=81 s_def=186 item=きせきのみ moves=メガトンパンチ,はらだいこ,みねうち,ハイドロポンプ happiness=74 hidden_power=かくとう/61
+バリヤード type=エスパー lv=50 sex=m hp=181 atk=78 def=83 spe=162 s_atk=193 s_def=139 item=おうじゃのしるし moves=メガトンパンチ,だいばくはつ,のろい,なみのり hidden_power=どく/54
+
+party 2p: 2
+ヤドラン type=みず/エスパー lv=50 sex=f hp=193 atk=130 def=125 spe=99 s_atk=99 s_def=198 item=きのみジュース moves=まるくなる,てんしのキッス,ふくろだたき,ソーラービーム hidden_power=でんき/47
+ウツドン type=くさ/どく lv=50 sex=f hp=154 atk=161 def=177 spe=76 s_atk=138 s_def=107 item=のろいのおふだ moves=あくむ hidden_power=ドラゴン/39
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 8/39 => 224
+1p accuracy: 216/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move3
+1p crit: 7/256 => yes
+1p damage: 8/39 => 224
+2p crit: 33/256 => no
+2p damage: 28/39 => 244
+2p crit: 254/256 => no
+2p damage: 13/39 => 229
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 194/256 => no
+1p damage: 7/39 => 223
+2p crit: 210/256 => no
+2p damage: 7/39 => 223
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 217/256 => no
+
+turn 5
+choose: 1p=move1 2p=none
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+1p crit: 179/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 216/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 216/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 2/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 53/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+1p crit: 98/256 => no
+1p damage: 8/39 => 224

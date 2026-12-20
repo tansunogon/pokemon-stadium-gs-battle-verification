@@ -1,0 +1,53 @@
+format: 1
+# 技: みがわり
+rule: normal
+
+party 1p: 2
+ガーディ type=ほのお lv=50 sex=m hp=146 atk=100 def=100 spe=145 s_atk=101 s_def=88 item=おうじゃのしるし moves=みがわり,どくどく,あわ,ロックオン hidden_power=じめん/66
+ビリリダマ type=でんき lv=50 sex=none hp=176 atk=114 def=91 spe=182 s_atk=90 s_def=110 item=どくバリ moves=みがわり,どくどく,あやしいひかり,こうそくスピン hidden_power=むし/34
+
+party 2p: 2
+ウツドン type=くさ/どく lv=50 sex=m hp=173 atk=97 def=161 spe=138 s_atk=133 s_def=154 moves=ハイドロポンプ,いやなおと,スケッチ,あてみなげ happiness=64 hidden_power=じめん/70
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=160 atk=104 def=115 spe=185 s_atk=178 s_def=75 item=のろいのおふだ moves=つのドリル,かみくだく,どろかけ,やどりぎのタネ hidden_power=でんき/38
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 16/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 123/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 152/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 234/256 => no
+2p damage: 23/39 => 239
+
+turn 5
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 205/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 154/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+2p crit: 1/256 => yes
+2p damage: 28/39 => 244
+
+turn 8
+choose: 1p=move4 2p=move1
+2p crit: 131/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 35/256 => yes
+replace: 1p=2

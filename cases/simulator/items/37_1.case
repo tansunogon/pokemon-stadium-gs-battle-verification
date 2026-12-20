@@ -1,0 +1,62 @@
+format: 1
+# 持ち物: りゅうのキバ
+rule: normal
+
+party 1p: 3
+アズマオウ type=みず lv=50 sex=m hp=155 atk=152 def=135 spe=118 s_atk=151 s_def=65 item=りゅうのキバ moves=りゅうのいぶき,テクスチャー,たたきつける,ずつき hidden_power=かくとう/67
+ウリムー type=こおり/じめん lv=50 sex=f hp=205 atk=124 def=60 spe=153 s_atk=152 s_def=108 item=りゅうのキバ moves=りゅうのいぶき,きゅうけつ,スプーンまげ hidden_power=こおり/35
+ルギア type=ひこう/エスパー lv=50 sex=none hp=259 atk=108 def=132 spe=91 s_atk=111 s_def=121 item=りゅうのキバ moves=りゅうのいぶき,メガドレイン,サイコウェーブ,あなをほる hidden_power=じめん/34
+
+party 2p: 2
+チコリータ type=くさ lv=50 sex=m hp=231 atk=118 def=105 spe=160 s_atk=180 s_def=101 item=やけたきのみ moves=はがねのつばさ,あまいかおり,ソーラービーム,かえんぐるま hidden_power=ドラゴン/49
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=208 atk=130 def=139 spe=68 s_atk=196 s_def=102 item=ピンクのリボン moves=いたみわけ,メガドレイン,ヘドロこうげき,ゆびをふる hidden_power=こおり/47
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 214/256 => no
+2p damage: 17/39 => 233
+2p secondary: 227/256 => no
+1p crit: 13/256 => yes
+1p damage: 35/39 => 251
+1p accuracy: 150/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 2/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 77/256 => no
+1p crit: 2/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 125/256 => no
+
+turn 3
+choose: 1p=move4 2p=move2
+1p crit: 127/256 => no
+1p damage: 20/39 => 236
+1p secondary: 43/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 233/256 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=move4 2p=move2
+1p crit: 3/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 42/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 7/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 76/256 => yes
+2p paralysis: 18/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 5/256 => yes
+1p damage: 38/39 => 254
+1p secondary: 52/256 => yes

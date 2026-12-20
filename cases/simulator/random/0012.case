@@ -1,0 +1,85 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+サンドパン type=じめん lv=55 sex=f hp=135 atk=126 def=81 spe=98 s_atk=167 s_def=62 item=こおったきのみ moves=うずしお,リフレクター,メロメロ,ボーンラッシュ hidden_power=エスパー/48
+ソーナンス type=エスパー lv=55 sex=f hp=225 atk=176 def=142 spe=60 s_atk=84 s_def=72 moves=まきびし,フラッシュ,じこさいせい,じしん happiness=32 hidden_power=どく/49 ppup=1,0,0,3
+ニョロゾ type=みず lv=30 sex=f hp=43 atk=99 def=21 spe=67 s_atk=99 s_def=31 moves=ふきとばし,とげキャノン,ふくろだたき happiness=204 hidden_power=ひこう/31 pp=14,11,7 ppup=3,0,1
+
+party 2p: 3
+サンドパン type=じめん lv=55 sex=f hp=106 atk=178 def=122 spe=139 s_atk=63 s_def=180 item=けむりだま moves=プレゼント,いたみわけ,れんぞくパンチ,リフレクター hidden_power=くさ/42 ppup=0,3,3,0
+オタチ type=ノーマル lv=55 sex=m hp=110 atk=40 def=136 spe=126 s_atk=52 s_def=167 item=たべのこし moves=きしかいせい,ヘドロばくだん,はねる,はっぱカッター hidden_power=いわ/52 ppup=1,0,0,0
+キレイハナ type=くさ lv=55 sex=m hp=161 atk=38 def=142 spe=160 s_atk=135 s_def=36 moves=ミサイルばり,ねんりき,じばく,かみつく hidden_power=こおり/62 ppup=3,0,0,0
+
+turn 1
+choose: 1p=move1 2p=move4
+1p accuracy: 135/256 => yes
+1p crit: 134/256 => no
+1p damage: 36/39 => 252
+1p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 4/256 => yes
+1p crit: 10/256 => yes
+1p damage: 15/39 => 231
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 193/256 => yes
+2p crit: 189/256 => no
+2p present: 157/256 => 80
+2p damage: 32/39 => 248
+
+turn 4
+choose: 1p=move1 2p=move2
+1p accuracy: 178/256 => yes
+1p crit: 8/256 => yes
+1p damage: 19/39 => 235
+
+turn 5
+choose: 1p=move2 2p=move1
+2p accuracy: 52/256 => yes
+2p crit: 202/256 => no
+2p present: 186/256 => 120
+2p damage: 13/39 => 229
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move3
+2p accuracy: 132/256 => yes
+2p crit: 1/256 => yes
+2p damage: 22/39 => 238
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move3
+2p accuracy: 246/256 => no
+2p crit: 6/256 => yes
+2p damage: 5/39 => 221
+1p crit: 52/256 => no
+1p damage: 6/39 => 222
+1p secondary: 154/256 => no
+replace: 2p=2
+
+turn 8
+choose: 1p=move4 2p=move3
+1p crit: 5/256 => yes
+1p damage: 8/39 => 224
+1p secondary: 57/256 => no
+replace: 2p=3
+
+turn 9
+choose: 1p=move3 2p=move1
+2p accuracy: 165/256 => yes
+2p crit: 49/256 => no
+2p damage: 25/39 => 241
+2p multi_hit: 1/8 => 2
+2p crit: 150/256 => no
+2p damage: 8/39 => 224
+
+turn 10
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251

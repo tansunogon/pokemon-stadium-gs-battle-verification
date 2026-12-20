@@ -1,0 +1,70 @@
+format: 1
+# 技: まもる
+rule: normal
+
+party 1p: 3
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=156 atk=115 def=162 spe=106 s_atk=96 s_def=198 item=ふといホネ moves=まもる,アンコール,いばる,ギガドレイン happiness=216 hidden_power=こおり/47
+コラッタ type=ノーマル lv=50 sex=m hp=257 atk=75 def=67 spe=116 s_atk=178 s_def=69 item=まがったスプーン moves=まもる,からではさむ,こうごうせい,すてみタックル happiness=152 hidden_power=くさ/69
+マルマイン type=でんき lv=50 sex=none hp=213 atk=73 def=72 spe=155 s_atk=143 s_def=146 moves=まもる,はかいこうせん,からではさむ,ハサミギロチン hidden_power=みず/36
+
+party 2p: 2
+イシツブテ type=じめん/いわ lv=50 sex=m hp=225 atk=162 def=186 spe=121 s_atk=151 s_def=143 item=もくたん moves=ふぶき,まきつく,かいりき,トリプルキック hidden_power=いわ/69
+ベイリーフ type=くさ lv=50 sex=f hp=190 atk=81 def=140 spe=197 s_atk=197 s_def=129 item=どくバリ moves=ねむる,ねごと,かみなり,ドわすれ hidden_power=かくとう/42
+
+turn 1
+choose: 1p=move1 2p=move1
+1p protect: 215/255 => yes
+2p crit: 15/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 15/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p protect: 31/255 => yes
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+2p secondary: 6/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+2p accuracy: 149/256 => yes
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p triple_kick: 2/3 => 2
+2p crit: 8/256 => yes
+2p damage: 38/39 => 254
+1p encore_turns: 4/4 => 6
+
+turn 4
+choose: 1p=move1 2p=move4
+1p protect: 213/255 => yes
+2p crit: 90/256 => no
+
+turn 5
+choose: 1p=move2 2p=move4
+2p accuracy: 34/256 => yes
+2p crit: 18/256 => no
+2p triple_kick: 1/3 => 1
+
+turn 6
+choose: 1p=move3 2p=move1
+2p accuracy: 193/256 => yes
+2p crit: 4/256 => yes
+2p damage: 36/39 => 252
+2p triple_kick: 3/3 => 3
+2p crit: 30/256 => no
+2p damage: 39/39 => 255
+2p crit: 16/256 => yes
+2p damage: 11/39 => 227
+1p accuracy: 172/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 7
+choose: 1p=move1 2p=move4
+1p protect: 230/255 => yes
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p protect: 57/255 => yes
+2p confusion: 1/2 => yes

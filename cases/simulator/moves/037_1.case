@@ -1,0 +1,57 @@
+format: 1
+# 技: あばれる
+rule: normal
+
+party 1p: 2
+ニョロボン type=みず/かくとう lv=50 sex=f hp=211 atk=94 def=144 spe=76 s_atk=164 s_def=171 item=メタルパウダー moves=あばれる,でんこうせっか,バトンタッチ,アンコール happiness=219 hidden_power=こおり/47
+ムチュール type=こおり/エスパー lv=50 sex=f hp=154 atk=117 def=145 spe=150 s_atk=105 s_def=62 moves=あばれる,ねむる,ねごと,サイコキネシス hidden_power=でんき/39
+
+party 2p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=211 atk=133 def=125 spe=122 s_atk=160 s_def=105 moves=こなゆき,ころがる,ちいさくなる,プレゼント happiness=193 hidden_power=むし/34
+マリル type=みず lv=50 sex=f hp=160 atk=74 def=102 spe=194 s_atk=106 s_def=193 item=きのみジュース moves=うずしお hidden_power=こおり/41
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=214 atk=115 def=153 spe=93 s_atk=178 s_def=196 item=メタルコート moves=とっしん,サイケこうせん,つつく happiness=159 hidden_power=はがね/36
+
+turn 1
+choose: 1p=move4 2p=move3
+1p accuracy: 92/256 => yes
+1p encore_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move4 2p=move4
+1p accuracy: 221/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 10/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 49/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p rampage_turns: 1/2 => 2
+1p accuracy: 110/256 => no
+1p crit: 39/256 => no
+1p damage: 5/39 => 221
+
+turn 5
+choose: 1p=none 2p=move4
+1p rampage_confuse: 2/2 => 3
+1p accuracy: 31/256 => yes
+1p crit: 1/256 => yes
+1p damage: 36/39 => 252
+
+turn 6
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 222/256 => no
+2p damage: 1/39 => 217
+2p secondary: 23/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 197/256 => no
+2p accuracy: 249/256 => no
+1p thaw: 25/256 => yes

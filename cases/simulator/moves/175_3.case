@@ -1,0 +1,42 @@
+format: 1
+# 技: じたばた
+rule: normal
+
+party 1p: 2
+スピアー type=どく/むし lv=50 sex=m hp=219 atk=116 def=168 spe=67 s_atk=89 s_def=142 item=にがいきのみ moves=じたばた,たまなげ,リフレクター,ネコにこばん happiness=158 hidden_power=いわ/69
+サイドン type=じめん/いわ lv=50 sex=m hp=241 atk=108 def=122 spe=91 s_atk=162 s_def=81 item=くろいメガネ moves=じたばた,からてチョップ,いとをはく,こうそくいどう hidden_power=じめん/67
+
+party 2p: 2
+フリーザー type=こおり/ひこう lv=50 sex=none hp=162 atk=73 def=70 spe=190 s_atk=172 s_def=155 item=せんせいのツメ moves=たきのぼり hidden_power=ほのお/69
+ブースター type=ほのお lv=50 sex=m hp=244 atk=158 def=132 spe=65 s_atk=92 s_def=200 item=きのみ moves=いやしのすず,ギガドレイン,つるのムチ,タマゴばくだん hidden_power=ドラゴン/39
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p crit: 11/256 => yes
+2p damage: 2/39 => 218
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 175/256 => no
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 42/256 => no
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move2 2p=move1
+2p quick_claw: 61/256 => no
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 113/256 => no
+2p crit: 59/256 => no
+2p damage: 15/39 => 231

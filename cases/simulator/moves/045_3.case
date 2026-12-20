@@ -1,0 +1,64 @@
+format: 1
+# 技: なきごえ
+rule: normal
+
+party 1p: 2
+アンノーン type=エスパー lv=50 sex=none hp=148 atk=167 def=192 spe=183 s_atk=194 s_def=69 item=きあいのハチマキ moves=なきごえ,きゅうけつ,ねんりき,だいばくはつ hidden_power=でんき/51
+ウインディ type=ほのお lv=50 sex=f hp=152 atk=69 def=79 spe=86 s_atk=71 s_def=64 item=きせきのみ moves=なきごえ,プレゼント,うたう,しんそく hidden_power=はがね/39
+
+party 2p: 2
+ブルー type=ノーマル lv=50 sex=f hp=155 atk=74 def=60 spe=146 s_atk=120 s_def=125 item=しんぴのしずく moves=たまなげ,スモッグ,だいばくはつ,にどげり hidden_power=くさ/46
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=144 atk=126 def=167 spe=65 s_atk=94 s_def=167 item=でんきだま moves=しめつける,クモのす,はさむ,りゅうのいぶき hidden_power=ゴースト/49
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+replace: 2p=2
+
+turn 2
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p secondary: 24/256 => yes
+2p crit: 139/256 => no
+2p damage: 35/39 => 251
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 6/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 229/256 => no
+1p focus_band: 208/256 => no
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move2
+1p accuracy: 229/256 => yes
+1p crit: 15/256 => yes
+1p present: 131/256 => 80
+1p damage: 13/39 => 229
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 144/256 => yes
+2p crit: 17/256 => yes
+2p damage: 31/39 => 247
+2p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 230/256 => no
+1p crit: 17/256 => yes
+1p damage: 4/39 => 220
+2p accuracy: 67/256 => yes
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 238/256 => no
+2p damage: 28/39 => 244
+2p secondary: 76/256 => yes

@@ -1,0 +1,33 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ニドリーナ type=どく lv=100 sex=f hp=336 atk=155 def=183 spe=55 s_atk=143 s_def=78 item=するどいくちばし moves=かえんほうしゃ hidden_power=でんき/39
+
+party 2p: 2
+マリルリ type=みず lv=100 sex=m hp=320 atk=221 def=134 spe=121 s_atk=135 s_def=311 item=するどいくちばし moves=マグニチュード,トライアタック hidden_power=みず/70 ppup=1,0
+エアームド type=ひこう/はがね lv=100 sex=m hp=320 atk=123 def=177 spe=314 s_atk=148 s_def=299 moves=こごえるかぜ,カウンター happiness=105 hidden_power=ひこう/59 ppup=0,3
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 11/256 => yes
+2p damage: 2/39 => 218
+2p secondary: 51/256 => yes
+2p tri_attack: こおり
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 6/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 103/256 => no
+2p tri_attack: やけど
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 14/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 5/256 => yes
+2p magnitude: 58/256 => 6
+2p damage: 32/39 => 248

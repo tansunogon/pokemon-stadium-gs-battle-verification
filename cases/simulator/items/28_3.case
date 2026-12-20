@@ -1,0 +1,85 @@
+format: 1
+# 持ち物: のろいのおふだ
+rule: normal
+
+party 1p: 3
+ラプラス type=みず/こおり lv=50 sex=f hp=238 atk=61 def=78 spe=125 s_atk=193 s_def=97 item=のろいのおふだ moves=シャドーボール,とげキャノン,からではさむ,たまなげ happiness=143 hidden_power=ゴースト/40
+ブーバー type=ほのお lv=50 sex=m hp=228 atk=183 def=73 spe=93 s_atk=141 s_def=75 item=のろいのおふだ moves=シャドーボール,のろい hidden_power=エスパー/70
+セレビィ type=くさ/エスパー lv=50 sex=none hp=141 atk=178 def=199 spe=189 s_atk=166 s_def=115 item=のろいのおふだ moves=シャドーボール,ねむる,ねごと,マッハパンチ hidden_power=くさ/49
+
+party 2p: 2
+チョンチー type=みず/でんき lv=50 sex=m hp=171 atk=131 def=79 spe=64 s_atk=71 s_def=142 item=ながねぎ moves=すなあらし,のろい,くろいまなざし,ほのおのうず hidden_power=こおり/55
+マダツボミ type=くさ/どく lv=50 sex=m hp=227 atk=77 def=156 spe=98 s_atk=193 s_def=95 item=やわらかいすな moves=とっしん,くろいまなざし,だいもんじ,ネコにこばん happiness=149 hidden_power=かくとう/69
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 41/256 => no
+1p damage: 36/39 => 252
+1p secondary: 51/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move4
+1p accuracy: 97/256 => yes
+1p crit: 18/256 => no
+1p damage: 17/39 => 233
+1p multi_hit: 5/8 => 3
+1p crit: 12/256 => yes
+1p damage: 16/39 => 232
+1p crit: 2/256 => yes
+1p damage: 37/39 => 253
+2p accuracy: 136/256 => yes
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+2p trap_turns: 3/4 => 5
+
+turn 3
+choose: 1p=move3 2p=switch2
+1p accuracy: 187/256 => yes
+1p crit: 4/256 => yes
+1p damage: 26/39 => 242
+1p trap_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move4 2p=move1
+1p accuracy: 32/256 => yes
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p multi_hit: 2/8 => 2
+1p crit: 16/256 => yes
+1p damage: 13/39 => 229
+2p crit: 144/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 168/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 22/256 => yes
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move4 2p=move4
+1p accuracy: 217/256 => no
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+2p crit: 6/256 => yes
+2p damage: 28/39 => 244
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 14/256 => yes
+1p damage: 33/39 => 249
+1p secondary: 15/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+1p accuracy: 191/256 => yes
+1p crit: 12/256 => yes
+1p damage: 15/39 => 231
+1p trap_turns: 2/4 => 4
+2p crit: 37/256 => no
+2p damage: 6/39 => 222
+2p accuracy: 92/256 => yes
+replace: 2p=1

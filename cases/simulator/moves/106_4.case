@@ -1,0 +1,64 @@
+format: 1
+# 技: かたくなる
+rule: normal
+
+party 1p: 3
+パラス type=くさ/むし lv=50 sex=f hp=248 atk=66 def=71 spe=96 s_atk=198 s_def=69 item=おうじゃのしるし moves=かたくなる,はさむ,つきのひかり,テレポート happiness=36 hidden_power=ひこう/47
+アンノーン type=エスパー lv=50 sex=none hp=218 atk=66 def=185 spe=91 s_atk=177 s_def=182 moves=かたくなる,あくまのキッス,つきのひかり,りゅうのいぶき hidden_power=ほのお/32
+ミニリュウ type=ドラゴン lv=50 sex=f hp=208 atk=71 def=126 spe=64 s_atk=197 s_def=172 item=せんせいのツメ moves=かたくなる,ひっかく,こうそくスピン,なきごえ happiness=117 hidden_power=ほのお/31
+
+party 2p: 2
+マタドガス type=どく lv=50 sex=f hp=208 atk=200 def=114 spe=150 s_atk=109 s_def=189 moves=ハイドロポンプ,りゅうのいかり,ヘドロこうげき,ホネブーメラン happiness=203 hidden_power=ひこう/46
+ピィ type=ノーマル lv=50 sex=f hp=241 atk=111 def=195 spe=134 s_atk=190 s_def=115 item=まひなおしのみ moves=ねむる,でんこうせっか,ふぶき,かたくなる hidden_power=どく/41
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 76/256 => yes
+replace: 1p=3
+
+turn 3
+choose: 1p=move1 2p=move4
+1p quick_claw: 38/256 => yes
+2p accuracy: 78/256 => yes
+2p crit: 11/256 => yes
+2p damage: 17/39 => 233
+2p crit: 15/256 => yes
+2p damage: 30/39 => 246
+
+turn 4
+choose: 1p=move2 2p=move2
+1p quick_claw: 18/256 => yes
+1p crit: 12/256 => yes
+1p damage: 28/39 => 244
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 171/256 => no
+2p crit: 2/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 157/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p quick_claw: 216/256 => no
+2p crit: 4/256 => yes
+2p damage: 23/39 => 239
+2p accuracy: 29/256 => yes
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 8/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 15/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 14/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 205/256 => no

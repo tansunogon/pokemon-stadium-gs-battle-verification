@@ -1,0 +1,68 @@
+format: 1
+# 技: たたきつける
+rule: normal
+
+party 1p: 3
+ディグダ type=じめん lv=50 sex=f hp=154 atk=71 def=186 spe=90 s_atk=108 s_def=93 item=やけたきのみ moves=たたきつける,クロスチョップ,とっしん,オウムがえし happiness=214 hidden_power=はがね/39
+ヌオー type=みず/じめん lv=50 sex=f hp=161 atk=62 def=118 spe=154 s_atk=173 s_def=168 item=ふといホネ moves=たたきつける,にどげり,とびひざげり,ナイトヘッド hidden_power=ひこう/49
+マンキー type=かくとう lv=50 sex=m hp=190 atk=174 def=147 spe=176 s_atk=85 s_def=144 item=おうじゃのしるし moves=たたきつける,ひっかく happiness=251 hidden_power=ゴースト/59
+
+party 2p: 3
+ププリン type=ノーマル lv=50 sex=f hp=226 atk=119 def=194 spe=183 s_atk=93 s_def=147 item=きあいのハチマキ moves=ばくれつパンチ,こわいかお,あまいかおり,ミラーコート hidden_power=くさ/47
+レアコイル type=でんき/はがね lv=50 sex=none hp=220 atk=182 def=151 spe=165 s_atk=65 s_def=124 item=するどいくちばし moves=キノコのほうし,メガホーン,けたぐり,かいりき happiness=122 hidden_power=どく/62
+グライガー type=じめん/ひこう lv=50 sex=f hp=192 atk=130 def=119 spe=177 s_atk=198 s_def=78 moves=メガトンパンチ happiness=47 hidden_power=あく/31
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 14/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 192/256 => no
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 6/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 216/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 154/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 40/256 => yes
+2p secondary: 192/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 222/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 75/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 99/256 => yes
+2p secondary: 256/256 => no
+1p crit: 160/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 253/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 7/256 => yes
+1p damage: 35/39 => 251
+1p accuracy: 114/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 106/256 => yes
+2p secondary: 138/256 => yes
+replace: 1p=2

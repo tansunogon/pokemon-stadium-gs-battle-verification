@@ -1,0 +1,67 @@
+format: 1
+# 技: みきり
+rule: normal
+
+party 1p: 2
+マンキー type=かくとう lv=50 sex=m hp=184 atk=200 def=80 spe=65 s_atk=200 s_def=88 item=おうじゃのしるし moves=みきり,すてみタックル,フラッシュ,がまん hidden_power=こおり/53
+ビリリダマ type=でんき lv=50 sex=none hp=150 atk=198 def=143 spe=129 s_atk=93 s_def=75 item=はかいのいでんし moves=みきり,こころのめ,いかりのまえば,テクスチャー２ hidden_power=ゴースト/56
+
+party 2p: 2
+コンパン type=どく/むし lv=50 sex=f hp=250 atk=126 def=91 spe=124 s_atk=108 s_def=63 item=くろおび moves=つばさでうつ,わたほうし,あまえる,ヘドロこうげき hidden_power=ドラゴン/34
+キマワリ type=くさ lv=50 sex=f hp=229 atk=151 def=164 spe=110 s_atk=98 s_def=104 item=せんせいのツメ moves=バトンタッチ,あやしいひかり,たつまき,プレゼント hidden_power=じめん/44
+
+turn 1
+choose: 1p=move2 2p=move2
+2p accuracy: 121/256 => yes
+1p crit: 239/256 => no
+1p damage: 32/39 => 248
+1p kings_rock: 17/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 14/256 => yes
+1p damage: 19/39 => 235
+replace: 2p=2
+
+turn 3
+choose: 1p=move4 2p=move4
+2p quick_claw: 61/256 => no
+2p accuracy: 124/256 => yes
+2p crit: 11/256 => yes
+2p present: 21/256 => 40
+2p damage: 14/39 => 230
+1p bide_turns: 1/2 => 3
+
+turn 4
+choose: 1p=move3 2p=move3
+2p quick_claw: 231/256 => no
+2p crit: 65/256 => no
+2p damage: 31/39 => 247
+2p secondary: 165/256 => no
+
+turn 5
+choose: 1p=move1 2p=move3
+2p quick_claw: 220/256 => no
+2p crit: 11/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 182/256 => no
+1p kings_rock: 152/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+1p protect: 236/255 => yes
+2p crit: 210/256 => no
+2p damage: 35/39 => 251
+2p secondary: 157/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p protect: 99/255 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+2p quick_claw: 28/256 => yes
+2p crit: 15/256 => yes
+2p damage: 35/39 => 251
+2p secondary: 60/256 => no
+replace: 1p=2

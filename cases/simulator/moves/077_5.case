@@ -1,0 +1,48 @@
+format: 1
+# 技: どくのこな
+rule: normal
+
+party 1p: 2
+ミニリュウ type=ドラゴン lv=50 sex=f hp=235 atk=103 def=199 spe=109 s_atk=187 s_def=77 moves=どくのこな,ふみつけ,ねむりごな,こころのめ hidden_power=くさ/32
+パウワウ type=みず lv=50 sex=f hp=165 atk=161 def=199 spe=119 s_atk=195 s_def=102 item=するどいくちばし moves=どくのこな,やどりぎのタネ,いわくだき,はがねのつばさ hidden_power=でんき/35
+
+party 2p: 2
+ポリゴン type=ノーマル lv=50 sex=none hp=140 atk=90 def=105 spe=167 s_atk=113 s_def=65 item=おうじゃのしるし moves=ものまね,ひっかく hidden_power=ドラゴン/61
+メリープ type=でんき lv=50 sex=f hp=172 atk=160 def=175 spe=78 s_atk=68 s_def=150 item=にがいきのみ moves=ひっかく,ほろびのうた,タマゴばくだん,きゅうけつ hidden_power=いわ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 164/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 77/256 => no
+2p damage: 33/39 => 249
+2p kings_rock: 10/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 203/256 => no
+
+turn 4
+choose: 1p=move3 2p=move1
+2p accuracy: 184/256 => yes
+1p accuracy: 42/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 11/256 => yes
+1p accuracy: 192/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 42/256 => yes
+1p accuracy: 218/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 148/256 => yes
+1p accuracy: 140/256 => yes
+
+turn 8
+choose: 1p=move4 2p=switch2

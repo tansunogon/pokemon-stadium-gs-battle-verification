@@ -1,0 +1,104 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+トゲピー type=ノーマル lv=5 sex=m hp=18 atk=30 def=13 spe=19 s_atk=21 s_def=19 item=しんぴのしずく moves=ねむる,ねごと,スパーク,ひっかく happiness=219 hidden_power=でんき/32 ppup=1,0,0,0
+マタドガス type=どく lv=5 sex=f hp=40 atk=8 def=11 spe=8 s_atk=22 s_def=12 item=おうじゃのしるし moves=ねむる,いびき,めざめるパワー,ソーラービーム hidden_power=むし/31
+ズバット type=どく/ひこう lv=5 sex=m hp=44 atk=30 def=27 spe=19 s_atk=14 s_def=27 item=こおったきのみ moves=ゴッドバード,プレゼント,まきつく,スパーク hidden_power=でんき/66 pp=5,8,15,1 ppup=3,0,0,0
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=55 sex=m hp=71 atk=118 def=37 spe=36 s_atk=95 s_def=49 item=おうじゃのしるし moves=あわ,ねんりき,すなかけ,はっぱカッター hidden_power=ドラゴン/33 ppup=1,3,3,0
+ズバット type=どく/ひこう lv=5 sex=f hp=16 atk=22 def=26 spe=11 s_atk=12 s_def=19 item=おうじゃのしるし moves=こうごうせい,おうふくビンタ,みがわり,オクタンほう hidden_power=どく/46 ppup=1,0,1,0
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 12/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 31/256 => yes
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p paralysis: 198/256 => no
+2p crit: 54/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 173/256 => yes
+replace: 1p=3
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 229/256 => yes
+1p crit: 256/256 => no
+1p present: 116/256 => 80
+1p damage: 11/39 => 227
+2p paralysis: 62/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 157/256 => yes
+1p crit: 12/256 => yes
+1p damage: 2/39 => 218
+1p trap_turns: 3/4 => 5
+2p paralysis: 16/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 19/256 => yes
+1p crit: 15/256 => yes
+1p damage: 5/39 => 221
+2p paralysis: 64/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=none 2p=move4
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 78/256 => yes
+1p secondary: 94/256 => no
+2p paralysis: 206/256 => no
+2p crit: 39/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 118/256 => yes
+2p kings_rock: 24/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+1p accuracy: 71/256 => yes
+1p crit: 18/256 => no
+1p present: 63/256 => 40
+1p damage: 13/39 => 229
+2p paralysis: 15/256 => yes
+
+turn 9
+choose: 1p=move1 2p=move1
+2p paralysis: 64/256 => no
+2p crit: 82/256 => no
+2p damage: 25/39 => 241
+2p secondary: 29/256 => no
+replace: 1p=2
+
+turn 10
+choose: 1p=move3 2p=move3
+2p paralysis: 178/256 => no
+1p crit: 39/256 => no
+1p accuracy: 76/256 => yes
+1p kings_rock: 28/256 => yes
+
+turn 11
+choose: 1p=move2 2p=move4
+2p paralysis: 9/256 => yes
+1p crit: 16/256 => yes
+1p damage: 13/39 => 229
+1p accuracy: 191/256 => yes
+1p secondary: 52/256 => yes
+
+turn 12
+choose: 1p=move2 2p=move4
+2p paralysis: 64/256 => no
+2p crit: 23/256 => yes
+2p damage: 9/39 => 225
+2p accuracy: 174/256 => yes

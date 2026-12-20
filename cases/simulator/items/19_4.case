@@ -1,0 +1,35 @@
+format: 1
+# 持ち物: まがったスプーン
+rule: normal
+
+party 1p: 2
+ニドキング type=どく/じめん lv=50 sex=m hp=155 atk=190 def=165 spe=105 s_atk=121 s_def=66 item=まがったスプーン moves=サイコキネシス,メガトンキック,てんしのキッス happiness=51 hidden_power=ドラゴン/55
+オムスター type=みず/いわ lv=50 sex=m hp=158 atk=176 def=73 spe=154 s_atk=146 s_def=142 item=まがったスプーン moves=サイコキネシス,じしん,ミラーコート,タマゴうみ happiness=62 hidden_power=エスパー/55
+
+party 2p: 2
+ガラガラ type=じめん lv=50 sex=m hp=207 atk=85 def=163 spe=176 s_atk=83 s_def=64 item=もくたん moves=こうそくスピン,はたく,きしかいせい hidden_power=いわ/63
+カブトプス type=みず/いわ lv=50 sex=m hp=144 atk=84 def=162 spe=145 s_atk=69 s_def=200 item=ピントレンズ moves=じばく,ロックオン hidden_power=あく/55
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 10/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 24/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 5/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 24/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 3/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 11/256 => yes
+2p damage: 34/39 => 250

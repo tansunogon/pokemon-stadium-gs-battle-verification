@@ -1,0 +1,51 @@
+format: 1
+# 技: しんそく
+rule: normal
+
+party 1p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=176 atk=104 def=99 spe=141 s_atk=84 s_def=172 item=ぎんのこな moves=しんそく,にほんばれ,ひのこ,みがわり hidden_power=ゴースト/70
+コダック type=みず lv=50 sex=m hp=180 atk=185 def=86 spe=120 s_atk=153 s_def=168 item=きよめのおふだ moves=しんそく,みやぶる,ころがる happiness=179 hidden_power=でんき/59
+モココ type=でんき lv=50 sex=f hp=251 atk=116 def=90 spe=74 s_atk=160 s_def=89 moves=しんそく,かみなりパンチ,ヘドロこうげき,メロメロ hidden_power=エスパー/49
+
+party 2p: 3
+ゴローン type=じめん/いわ lv=50 sex=m hp=201 atk=82 def=165 spe=184 s_atk=169 s_def=77 item=やけたきのみ moves=じこあんじ,ちいさくなる,にほんばれ,かくばる happiness=145 hidden_power=むし/68
+ビードル type=どく/むし lv=50 sex=m hp=143 atk=188 def=81 spe=195 s_atk=137 s_def=126 item=ピンクのリボン moves=あまえる,かみくだく,なみのり,きしかいせい happiness=27 hidden_power=くさ/66
+パラス type=くさ/むし lv=50 sex=f hp=190 atk=193 def=182 spe=155 s_atk=193 s_def=153 moves=メガトンキック hidden_power=くさ/37
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 3/256 => yes
+1p damage: 28/39 => 244
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 24/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 28/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 3/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 17/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 163/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 57/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=move2 2p=move1

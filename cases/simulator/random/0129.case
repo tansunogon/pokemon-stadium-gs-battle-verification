@@ -1,0 +1,20 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+サンド type=じめん lv=50 sex=f hp=114 atk=162 def=135 spe=85 s_atk=99 s_def=134 item=せんせいのツメ moves=ヨガのポーズ hidden_power=じめん/37 pp=35
+
+party 2p: 2
+キャタピー type=むし lv=50 sex=f hp=94 atk=165 def=159 spe=91 s_atk=156 s_def=144 item=たべのこし moves=とげキャノン,きりさく,ばくれつパンチ happiness=249 hidden_power=ひこう/43 pp=10,19,5 ppup=3,0,1
+キレイハナ type=くさ lv=50 sex=f hp=107 atk=159 def=124 spe=135 s_atk=144 s_def=83 item=にがいきのみ moves=みきり,いかりのまえば,ねむる hidden_power=くさ/49 ppup=0,1,1
+
+turn 1
+choose: 1p=move1 2p=move3
+1p quick_claw: 61/256 => no
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 69/256 => yes
+2p secondary: 31/256 => yes
+2p confuse_turns: 3/4 => 4
+1p confusion: 1/2 => yes

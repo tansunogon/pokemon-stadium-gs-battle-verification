@@ -1,0 +1,65 @@
+format: 1
+# 技: いやなおと
+rule: normal
+
+party 1p: 2
+サンダー type=でんき/ひこう lv=50 sex=none hp=165 atk=153 def=132 spe=92 s_atk=69 s_def=162 item=きせきのみ moves=いやなおと,やつあたり hidden_power=でんき/55
+クヌギダマ type=むし lv=50 sex=f hp=232 atk=168 def=77 spe=78 s_atk=190 s_def=182 item=かたいいし moves=いやなおと,ねごと,どくばり,ゆめくい happiness=205 hidden_power=むし/47
+
+party 2p: 2
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=152 atk=121 def=141 spe=184 s_atk=90 s_def=76 moves=いあいぎり,はさむ,オクタンほう,ピヨピヨパンチ hidden_power=どく/54
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=175 atk=177 def=169 spe=178 s_atk=136 s_def=131 item=きのみジュース moves=だましうち,あくむ,はかいこうせん,でんこうせっか happiness=199 hidden_power=みず/39
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+1p crit: 224/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 240/256 => no
+2p damage: 23/39 => 239
+1p crit: 146/256 => no
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 130/256 => no
+2p damage: 11/39 => 227
+1p crit: 8/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 46/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 242/256 => yes
+1p accuracy: 101/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 12/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 21/256 => yes
+2p secondary: 35/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 243/256 => no
+1p accuracy: 217/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 224/256 => yes
+1p accuracy: 45/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 57/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 222/256 => yes
+1p accuracy: 48/256 => yes

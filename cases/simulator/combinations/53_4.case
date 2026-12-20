@@ -1,0 +1,44 @@
+format: 1
+# 組み合わせ: へんしん 対 へんしん
+rule: normal
+
+party 1p: 2
+カラカラ type=じめん lv=50 sex=f hp=213 atk=90 def=107 spe=83 s_atk=196 s_def=199 item=どくけしのみ moves=へんしん,バブルこうせん,あまいかおり,すいとる hidden_power=くさ/31
+サナギラス type=じめん/いわ lv=50 sex=f hp=159 atk=140 def=101 spe=80 s_atk=82 s_def=128 moves=へんしん,ひっかく,いやしのすず,まきびし happiness=221 hidden_power=くさ/31
+
+party 2p: 2
+ゼニガメ type=みず lv=50 sex=m hp=238 atk=165 def=164 spe=133 s_atk=163 s_def=184 moves=へんしん,あなをほる,きしかいせい,ひっさつまえば happiness=119 hidden_power=こおり/64
+エアームド type=ひこう/はがね lv=50 sex=m hp=241 atk=174 def=88 spe=101 s_atk=199 s_def=117 item=おうじゃのしるし moves=へんしん,じごくぐるま,ギガドレイン,トリプルキック hidden_power=どく/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 6
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+2p crit: 120/256 => no
+2p damage: 1/39 => 217
+2p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p

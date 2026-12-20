@@ -1,0 +1,55 @@
+format: 1
+# 技: つのドリル
+rule: normal
+
+party 1p: 2
+オーダイル type=みず lv=50 sex=m hp=200 atk=141 def=120 spe=182 s_atk=60 s_def=80 item=もくたん moves=つのドリル,みだれひっかき,ねごと,だいばくはつ hidden_power=いわ/61
+ウツドン type=くさ/どく lv=50 sex=m hp=221 atk=113 def=172 spe=150 s_atk=109 s_def=132 item=まひなおしのみ moves=つのドリル,ちきゅうなげ,クラブハンマー hidden_power=くさ/52
+
+party 2p: 3
+フシギソウ type=くさ/どく lv=50 sex=m hp=253 atk=195 def=79 spe=180 s_atk=172 s_def=84 item=はっかのみ moves=きしかいせい,でんじは,かみつく,はねる hidden_power=ゴースト/52
+ポッポ type=ノーマル/ひこう lv=50 sex=m hp=147 atk=161 def=121 spe=62 s_atk=109 s_def=60 item=しんぴのしずく moves=とびげり,メガドレイン,かくばる,ギガドレイン happiness=47 hidden_power=ゴースト/57
+ダグトリオ type=じめん lv=50 sex=f hp=208 atk=136 def=194 spe=159 s_atk=150 s_def=159 item=おうじゃのしるし moves=サイコキネシス,りゅうのいかり,かげぶんしん,こうそくスピン happiness=27 hidden_power=ほのお/49
+
+turn 1
+choose: 1p=move4 2p=switch3
+1p crit: 223/256 => no
+1p damage: 17/39 => 233
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=move2
+2p kings_rock: 114/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p accuracy: 116/256 => no
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 8/256 => yes
+2p damage: 11/39 => 227
+2p kings_rock: 31/256 => no
+1p accuracy: 57/256 => yes
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 76/256 => no
+2p damage: 21/39 => 237
+2p secondary: 76/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 4/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 49/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 16/256 => yes
+2p damage: 32/39 => 248
+2p secondary: 60/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1

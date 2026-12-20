@@ -1,0 +1,36 @@
+format: 1
+# 持ち物: はかいのいでんし
+rule: normal
+
+party 1p: 2
+ドーブル type=ノーマル lv=50 sex=m hp=177 atk=119 def=66 spe=142 s_atk=66 s_def=126 item=はかいのいでんし moves=サイコキネシス,マグニチュード,フラッシュ,アンコール hidden_power=でんき/54
+カイロス type=むし lv=50 sex=m hp=187 atk=85 def=83 spe=170 s_atk=117 s_def=162 item=はかいのいでんし moves=れいとうパンチ,ねむりごな,オウムがえし,テクスチャー happiness=138 hidden_power=こおり/55
+
+party 2p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=162 atk=149 def=192 spe=193 s_atk=124 s_def=72 moves=くろいきり happiness=154 hidden_power=エスパー/62
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=232 atk=192 def=74 spe=136 s_atk=161 s_def=178 moves=のしかかり hidden_power=くさ/46
+
+turn 1
+choose: 1p=move1 2p=move1
+1p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 2
+choose: 1p=move4 2p=switch2
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+1p confusion: 1/2 => yes
+2p crit: 15/256 => yes
+2p damage: 27/39 => 243
+2p secondary: 9/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p confuse_turns: 3/4 => 4
+1p confusion: 1/2 => yes
+2p crit: 9/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 237/256 => no

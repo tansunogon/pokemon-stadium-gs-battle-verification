@@ -1,0 +1,45 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+メリープ type=でんき lv=55 sex=f hp=146 atk=176 def=70 spe=35 s_atk=98 s_def=135 item=ふしぎなきのみ moves=ねむる,ねごと,ゆびをふる,がまん hidden_power=くさ/49 ppup=3,0,0,0
+
+party 2p: 2
+ゴルダック type=みず lv=55 sex=f hp=234 atk=47 def=152 spe=164 s_atk=102 s_def=87 item=どくけしのみ moves=オクタンほう,わたほうし,へんしん,しろいきり hidden_power=じめん/39 pp=6,20,9,11
+ゴローニャ type=じめん/いわ lv=55 sex=m hp=68 atk=80 def=62 spe=125 s_atk=169 s_def=71 item=おうじゃのしるし moves=しろいきり,メガドレイン,かまいたち,ホネブーメラン hidden_power=エスパー/61 ppup=0,3,0,0
+
+turn 1
+choose: 1p=move2 2p=move2
+2p accuracy: 232/256 => no
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 217/256 => no
+2p secondary: 13/256 => yes
+1p bide_turns: 2/2 => 4
+
+turn 3
+choose: 1p=move4 2p=move3
+
+turn 4
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+2p bide_turns: 2/2 => 4
+
+turn 5
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=move3 2p=move2
+both speed_tie: 2/2 => 2p
+1p metronome: ソーラービーム
+
+turn 7
+choose: 1p=none 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249

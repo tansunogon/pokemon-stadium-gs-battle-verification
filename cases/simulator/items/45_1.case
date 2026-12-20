@@ -1,0 +1,80 @@
+format: 1
+# 持ち物: おうごんのみ
+rule: normal
+
+party 1p: 2
+フシギダネ type=くさ/どく lv=50 sex=m hp=145 atk=168 def=179 spe=135 s_atk=192 s_def=171 item=おうごんのみ moves=ねむる,いびき,みきり,まきつく happiness=84 hidden_power=あく/64
+ジュゴン type=みず/こおり lv=50 sex=m hp=209 atk=138 def=64 spe=199 s_atk=189 s_def=96 item=おうごんのみ moves=おいうち,おんがえし,ひっかく,ねごと hidden_power=くさ/70
+
+party 2p: 2
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=185 atk=70 def=178 spe=64 s_atk=182 s_def=182 item=けむりだま moves=のしかかり,どろかけ,いやなおと happiness=172 hidden_power=ゴースト/42
+モンジャラ type=くさ lv=50 sex=f hp=191 atk=131 def=100 spe=69 s_atk=83 s_def=64 item=りゅうのキバ moves=のしかかり,ちょうおんぱ,ロケットずつき,そらをとぶ hidden_power=いわ/41
+
+turn 1
+choose: 1p=move4 2p=move1
+1p accuracy: 216/256 => yes
+1p crit: 204/256 => no
+1p damage: 16/39 => 232
+1p trap_turns: 1/4 => 3
+2p crit: 6/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 161/256 => no
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 76/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move1
+2p crit: 103/256 => no
+2p damage: 3/39 => 219
+2p secondary: 114/256 => no
+1p paralysis: 180/256 => no
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p secondary: 12/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 159/256 => no
+2p damage: 37/39 => 253
+2p secondary: 76/256 => yes
+1p paralysis: 103/256 => no
+1p crit: 116/256 => no
+1p damage: 23/39 => 239
+1p secondary: 14/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+2p crit: 4/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 75/256 => yes
+1p paralysis: 197/256 => no
+1p crit: 252/256 => no
+1p damage: 8/39 => 224
+1p secondary: 199/256 => no
+
+turn 6
+choose: 1p=move2 2p=move3
+2p accuracy: 114/256 => yes
+1p paralysis: 58/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+2p crit: 154/256 => no
+2p damage: 18/39 => 234
+2p secondary: 67/256 => yes
+1p paralysis: 44/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+1p paralysis: 64/256 => no
+1p protect: 199/255 => yes
+2p crit: 10/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 255/256 => yes

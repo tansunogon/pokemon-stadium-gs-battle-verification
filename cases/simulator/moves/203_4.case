@@ -1,0 +1,45 @@
+format: 1
+# 技: こらえる
+rule: normal
+
+party 1p: 2
+ミニリュウ type=ドラゴン lv=50 sex=m hp=158 atk=75 def=148 spe=135 s_atk=186 s_def=102 item=はっかのみ moves=こらえる,きしかいせい,ヘドロこうげき,あなをほる hidden_power=むし/57
+コイル type=でんき/はがね lv=50 sex=none hp=222 atk=146 def=127 spe=70 s_atk=179 s_def=94 item=せんせいのツメ moves=こらえる,きしかいせい,じこあんじ,つばさでうつ happiness=238 hidden_power=いわ/31
+
+party 2p: 2
+ベトベター type=どく lv=50 sex=f hp=163 atk=110 def=155 spe=177 s_atk=149 s_def=82 item=きのみジュース moves=あまいかおり hidden_power=くさ/31
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=258 atk=87 def=176 spe=148 s_atk=114 s_def=191 item=するどいくちばし moves=こごえるかぜ,ホネブーメラン,どくのこな,でんじは hidden_power=ゴースト/62
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 25/256 => no
+1p damage: 1/39 => 217
+1p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p protect: 43/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p protect: 28/255 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p protect: 67/255 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p protect: 127/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p protect: 103/255 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=none 2p=move1
+1p crit: 130/256 => no
+1p damage: 7/39 => 223

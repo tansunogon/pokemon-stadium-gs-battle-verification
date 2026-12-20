@@ -1,0 +1,75 @@
+format: 1
+# 技: バリアー
+rule: normal
+
+party 1p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=150 atk=155 def=167 spe=134 s_atk=139 s_def=186 item=せんせいのツメ moves=バリアー,ようかいえき,アンコール,かみつく happiness=34 hidden_power=ひこう/39
+ニドリーナ type=どく lv=50 sex=f hp=250 atk=113 def=70 spe=184 s_atk=65 s_def=156 item=ながねぎ moves=バリアー,ボーンラッシュ happiness=127 hidden_power=どく/63
+
+party 2p: 3
+ププリン type=ノーマル lv=50 sex=f hp=233 atk=70 def=199 spe=120 s_atk=150 s_def=75 item=どくバリ moves=まるくなる,あまいかおり,いわなだれ,かげぶんしん hidden_power=あく/34
+ライチュウ type=でんき lv=50 sex=f hp=214 atk=80 def=117 spe=151 s_atk=188 s_def=61 item=きせきのタネ moves=ふぶき,ちょうおんぱ,ドわすれ hidden_power=くさ/42
+ウツボット type=くさ/どく lv=50 sex=f hp=201 atk=127 def=96 spe=126 s_atk=131 s_def=132 item=はっかのみ moves=ねむる,いかり,いとをはく,だましうち hidden_power=ひこう/34
+
+turn 1
+choose: 1p=move1 2p=move3
+1p quick_claw: 141/256 => no
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 41/256 => yes
+2p secondary: 35/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+1p quick_claw: 31/256 => yes
+2p crit: 7/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 50/256 => yes
+2p secondary: 151/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch3
+
+turn 4
+choose: 1p=move2 2p=move4
+1p accuracy: 217/256 => no
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 7/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+1p accuracy: 169/256 => yes
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+1p multi_hit: 6/8 => 3
+1p crit: 16/256 => yes
+1p damage: 36/39 => 252
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+
+turn 8
+choose: 1p=move2 2p=move4
+2p crit: 82/256 => no
+2p damage: 10/39 => 226
+1p accuracy: 160/256 => yes
+1p crit: 221/256 => no
+1p damage: 16/39 => 232
+1p multi_hit: 4/8 => 3
+1p crit: 27/256 => no
+1p damage: 3/39 => 219
+1p crit: 229/256 => no
+1p damage: 2/39 => 218

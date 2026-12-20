@@ -1,0 +1,76 @@
+format: 1
+# 組み合わせ: ガラガラ・ふといホネ・ホネこんぼう 対 なし
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=m hp=195 atk=164 def=184 spe=156 s_atk=135 s_def=67 item=ふといホネ moves=ホネこんぼう,アンコール,たつまき,エアロブラスト hidden_power=かくとう/70
+ディグダ type=じめん lv=50 sex=f hp=246 atk=182 def=189 spe=126 s_atk=174 s_def=144 item=ふといホネ moves=ホネこんぼう,いわくだき,オウムがえし,くろいきり happiness=35 hidden_power=エスパー/43
+
+party 2p: 3
+カメール type=みず lv=50 sex=m hp=209 atk=73 def=193 spe=64 s_atk=198 s_def=135 item=まがったスプーン moves=からてチョップ,ダブルニードル,テクスチャー２,スプーンまげ hidden_power=エスパー/37
+オオタチ type=ノーマル lv=50 sex=m hp=158 atk=178 def=128 spe=69 s_atk=116 s_def=72 item=せんせいのツメ moves=みねうち,いわくだき,こうそくいどう,スピードスター hidden_power=ゴースト/69
+カメックス type=みず lv=50 sex=m hp=231 atk=89 def=66 spe=155 s_atk=186 s_def=97 item=しんぴのしずく moves=あまえる,いたみわけ,かげぶんしん,にらみつける hidden_power=じめん/63
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 9/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 211/256 => yes
+1p secondary: 15/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 5/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 63/256 => yes
+1p secondary: 25/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 66/256 => no
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 91/256 => yes
+1p secondary: 150/256 => no
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+
+turn 4
+choose: 1p=move1 2p=move4
+2p quick_claw: 25/256 => yes
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+1p crit: 2/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 256/256 => no
+1p secondary: 179/256 => no
+
+turn 5
+choose: 1p=move2 2p=move3
+2p quick_claw: 43/256 => yes
+1p encore_turns: 4/4 => 6
+
+turn 6
+choose: 1p=move1 2p=move3
+2p quick_claw: 222/256 => no
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 217/256 => no
+1p secondary: 20/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p quick_claw: 61/256 => no
+1p crit: 9/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 87/256 => yes
+1p secondary: 140/256 => no
+replace: 2p=3
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 216/256 => yes
+1p secondary: 25/256 => yes

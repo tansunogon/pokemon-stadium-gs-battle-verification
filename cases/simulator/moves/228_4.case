@@ -1,0 +1,69 @@
+format: 1
+# 技: おいうち
+rule: normal
+
+party 1p: 3
+カメール type=みず lv=50 sex=f hp=167 atk=185 def=77 spe=135 s_atk=146 s_def=84 item=きあいのハチマキ moves=おいうち,どろぼう hidden_power=どく/49
+ランターン type=みず/でんき lv=50 sex=f hp=211 atk=73 def=190 spe=134 s_atk=141 s_def=129 item=こおったきのみ moves=おいうち,ホネこんぼう happiness=99 hidden_power=じめん/31
+ポリゴン type=ノーマル lv=50 sex=none hp=193 atk=198 def=98 spe=166 s_atk=98 s_def=132 item=きあいのハチマキ moves=おいうち,ずつき hidden_power=みず/66
+
+party 2p: 2
+ハピナス type=ノーマル lv=50 sex=f hp=238 atk=162 def=69 spe=85 s_atk=118 s_def=188 item=けむりだま moves=ひっかく,かみなりパンチ,したでなめる,つきのひかり hidden_power=エスパー/69
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=196 atk=66 def=168 spe=122 s_atk=138 s_def=170 moves=ねむる,いびき,バリアー,しろいきり happiness=233 hidden_power=でんき/49
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 207/256 => yes
+2p crit: 215/256 => no
+2p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 158/256 => no
+1p damage: 19/39 => 235
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 115/256 => no
+1p damage: 27/39 => 243
+2p crit: 10/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 49/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 19/256 => yes
+1p focus_band: 115/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 190/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 141/256 => yes
+1p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 11/39 => 227
+2p crit: 2/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 240/256 => no
+
+turn 8
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p secondary: 77/256 => no

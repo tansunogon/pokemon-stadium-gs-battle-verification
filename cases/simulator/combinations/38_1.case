@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: まきびし 対 ほえる
+rule: normal
+
+party 1p: 2
+イノムー type=こおり/じめん lv=50 sex=f hp=209 atk=97 def=154 spe=138 s_atk=173 s_def=78 moves=まきびし,みちづれ,せいなるほのお hidden_power=いわ/46
+アリアドス type=どく/むし lv=50 sex=m hp=180 atk=145 def=127 spe=161 s_atk=138 s_def=180 moves=まきびし,つつく,ねごと,みちづれ hidden_power=ほのお/64
+
+party 2p: 2
+ゴルバット type=どく/ひこう lv=50 sex=m hp=234 atk=124 def=171 spe=169 s_atk=114 s_def=146 item=りゅうのキバ moves=ほえる,げきりん,どろぼう,まもる hidden_power=ほのお/65
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=148 atk=122 def=159 spe=70 s_atk=161 s_def=113 item=どくけしのみ moves=ほえる,ふくろだたき,きりさく,ドリルくちばし happiness=99 hidden_power=ひこう/51
+
+turn 1
+choose: 1p=move1 2p=move1
+2p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p protect: 54/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 185/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p force_switch: 1
+
+turn 5
+choose: 1p=move1 2p=move1
+2p force_switch: 2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p force_switch: 1
+
+turn 7
+choose: 1p=move1 2p=move1
+2p force_switch: 2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p force_switch: 1

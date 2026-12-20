@@ -1,0 +1,71 @@
+format: 1
+# 組み合わせ: メタモン・メタルパウダー・へんしん 対 のしかかり
+rule: normal
+
+party 1p: 2
+メタモン type=ノーマル lv=50 sex=none hp=141 atk=138 def=156 spe=196 s_atk=158 s_def=165 item=メタルパウダー moves=へんしん,ホネこんぼう,こなゆき,はらだいこ hidden_power=でんき/60
+ラッタ type=ノーマル lv=50 sex=f hp=246 atk=75 def=170 spe=158 s_atk=72 s_def=189 item=メタルパウダー moves=へんしん,でんきショック,まわしげり,ひのこ hidden_power=ほのお/39
+
+party 2p: 3
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=197 atk=114 def=92 spe=82 s_atk=148 s_def=177 item=にがいきのみ moves=のしかかり,じわれ hidden_power=ゴースト/34
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=140 atk=126 def=155 spe=152 s_atk=97 s_def=156 moves=のしかかり,ちきゅうなげ,ゴッドバード,ギガドレイン hidden_power=みず/34
+クサイハナ type=くさ/どく lv=50 sex=f hp=163 atk=145 def=153 spe=171 s_atk=189 s_def=185 item=せんせいのツメ moves=のしかかり,そらをとぶ,キノコのほうし,ふぶき happiness=75 hidden_power=むし/32
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 47/256 => no
+1p damage: 26/39 => 242
+1p secondary: 207/256 => no
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p secondary: 43/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 143/256 => no
+2p damage: 7/39 => 223
+2p secondary: 179/256 => no
+1p paralysis: 6/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 6/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 197/256 => no
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 57/256 => no
+2p damage: 37/39 => 253
+2p secondary: 5/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 220/256 => no
+2p damage: 19/39 => 235
+2p secondary: 91/256 => no
+1p paralysis: 26/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 161/256 => no
+2p damage: 7/39 => 223
+2p secondary: 5/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+1p secondary: 10/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p paralysis: 122/256 => no
+2p crit: 4/256 => yes
+2p damage: 12/39 => 228
+2p secondary: 57/256 => yes
+1p paralysis: 64/256 => no

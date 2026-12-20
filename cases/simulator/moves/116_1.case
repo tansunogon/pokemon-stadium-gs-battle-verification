@@ -1,0 +1,70 @@
+format: 1
+# 技: きあいだめ
+rule: normal
+
+party 1p: 2
+ミニリュウ type=ドラゴン lv=50 sex=f hp=196 atk=91 def=176 spe=117 s_atk=128 s_def=108 item=きあいのハチマキ moves=きあいだめ,ふきとばし,はなびらのまい,メガトンキック hidden_power=はがね/39
+セレビィ type=くさ/エスパー lv=50 sex=none hp=206 atk=172 def=111 spe=195 s_atk=75 s_def=136 item=とけないこおり moves=きあいだめ,まわしげり,いやなおと,すなかけ hidden_power=みず/41
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=252 atk=177 def=162 spe=198 s_atk=195 s_def=115 item=きあいのハチマキ moves=ドわすれ,からみつく hidden_power=ドラゴン/40
+レアコイル type=でんき/はがね lv=50 sex=none hp=165 atk=153 def=169 spe=128 s_atk=72 s_def=185 item=きせきのタネ moves=かいりき,けたぐり,じわれ,からではさむ happiness=132 hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 7/256 => yes
+1p rampage_turns: 1/2 => 2
+1p crit: 211/256 => no
+1p damage: 23/39 => 239
+
+turn 2
+choose: 1p=none 2p=switch2
+1p rampage_confuse: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 21/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 205/256 => yes
+2p secondary: 77/256 => no
+1p confusion: 2/2 => no
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 179/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 90/256 => yes
+2p secondary: 47/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+2p crit: 9/256 => yes
+2p damage: 38/39 => 254
+1p rampage_turns: 2/2 => 3
+1p crit: 26/256 => yes
+1p damage: 21/39 => 237
+
+turn 6
+choose: 1p=none 2p=move1
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+1p crit: 96/256 => no
+1p damage: 30/39 => 246
+
+turn 7
+choose: 1p=none 2p=move2
+2p crit: 169/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 71/256 => yes
+2p secondary: 65/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 134/256 => yes
+2p crit: 31/256 => no
+2p damage: 6/39 => 222
+2p trap_turns: 1/4 => 3

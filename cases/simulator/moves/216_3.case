@@ -1,0 +1,66 @@
+format: 1
+# 技: おんがえし
+rule: normal
+
+party 1p: 2
+カブトプス type=みず/いわ lv=50 sex=f hp=199 atk=166 def=114 spe=93 s_atk=97 s_def=144 item=はかいのいでんし moves=おんがえし,サイケこうせん hidden_power=かくとう/37
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=158 atk=153 def=95 spe=159 s_atk=128 s_def=161 moves=おんがえし,でんこうせっか,ちいさくなる,つきのひかり hidden_power=こおり/44
+
+party 2p: 2
+バタフリー type=ひこう/むし lv=50 sex=m hp=143 atk=89 def=107 spe=138 s_atk=120 s_def=158 item=きあいのハチマキ moves=いたみわけ,ドリルくちばし,ほのおのパンチ,いかりのまえば hidden_power=こおり/51
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=148 atk=129 def=157 spe=81 s_atk=74 s_def=81 item=おうじゃのしるし moves=オウムがえし,どろぼう hidden_power=みず/57
+
+turn 1
+choose: 1p=move2 2p=move1
+1p confuse_turns: 1/4 => 2
+1p confusion: 2/2 => no
+1p crit: 120/256 => no
+1p damage: 28/39 => 244
+1p secondary: 26/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 15/256 => yes
+2p damage: 39/39 => 255
+2p secondary: 25/256 => yes
+1p crit: 13/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 57/256 => no
+1p damage: 39/39 => 255
+1p secondary: 25/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p confusion: 1/2 => yes
+1p crit: 6/256 => yes
+1p damage: 35/39 => 251
+2p focus_band: 5/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 80/256 => no
+2p damage: 14/39 => 230
+1p crit: 60/256 => no
+1p damage: 30/39 => 246
+1p secondary: 22/256 => yes
+2p focus_band: 1/256 => yes
+1p confuse_turns: 4/4 => 5
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 121/256 => no
+1p damage: 1/39 => 217
+2p focus_band: 226/256 => no
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 22/39 => 238
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254

@@ -1,0 +1,55 @@
+format: 1
+# 技: やどりぎのタネ
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=50 sex=m hp=254 atk=116 def=121 spe=91 s_atk=178 s_def=139 item=ながねぎ moves=やどりぎのタネ,とける,ばくれつパンチ,つのでつく hidden_power=ドラゴン/53
+ヤドキング type=みず/エスパー lv=50 sex=m hp=193 atk=111 def=139 spe=167 s_atk=194 s_def=170 item=おうごんのみ moves=やどりぎのタネ,かなしばり hidden_power=ほのお/64
+
+party 2p: 2
+サニーゴ type=みず/いわ lv=50 sex=f hp=246 atk=95 def=115 spe=180 s_atk=185 s_def=196 moves=サイコキネシス,あまごい hidden_power=あく/36
+パルシェン type=みず/こおり lv=50 sex=f hp=214 atk=85 def=200 spe=138 s_atk=102 s_def=92 item=メタルコート moves=メガトンパンチ,したでなめる,からみつく,みちづれ hidden_power=じめん/37
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+2p secondary: 175/256 => no
+1p accuracy: 214/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 166/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 230/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+1p accuracy: 229/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 2/256 => yes
+2p damage: 19/39 => 235
+2p secondary: 19/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 127/256 => yes
+1p secondary: 256/256 => no
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 11/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 71/256 => yes
+1p accuracy: 17/256 => yes

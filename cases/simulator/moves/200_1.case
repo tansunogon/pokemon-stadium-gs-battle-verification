@@ -1,0 +1,57 @@
+format: 1
+# 技: げきりん
+rule: normal
+
+party 1p: 2
+オドシシ type=ノーマル lv=50 sex=m hp=173 atk=185 def=199 spe=111 s_atk=80 s_def=157 item=のろいのおふだ moves=げきりん,ヨガのポーズ,みずでっぽう,へびにらみ hidden_power=かくとう/64
+メノクラゲ type=みず/どく lv=50 sex=f hp=215 atk=159 def=99 spe=163 s_atk=72 s_def=79 item=ながねぎ moves=げきりん,ひっかく,ふぶき,うたう hidden_power=ドラゴン/50
+
+party 2p: 2
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=179 atk=65 def=101 spe=180 s_atk=131 s_def=133 item=おうじゃのしるし moves=かまいたち,ソニックブーム,ひかりのかべ,ソーラービーム hidden_power=ドラゴン/36
+ウリムー type=こおり/じめん lv=50 sex=f hp=164 atk=91 def=143 spe=137 s_atk=188 s_def=117 item=きあいのハチマキ moves=のろい,オーロラビーム hidden_power=むし/34
+
+turn 1
+choose: 1p=move4 2p=move3
+1p accuracy: 192/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=none 2p=none
+2p crit: 9/256 => yes
+2p damage: 35/39 => 251
+2p kings_rock: 12/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+1p crit: 232/256 => no
+1p damage: 10/39 => 226
+
+turn 5
+choose: 1p=move1 2p=move3
+1p rampage_turns: 2/2 => 3
+1p crit: 5/256 => yes
+1p damage: 13/39 => 229
+
+turn 6
+choose: 1p=none 2p=move3
+1p crit: 28/256 => no
+1p damage: 6/39 => 222
+
+turn 7
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 196/256 => no
+1p damage: 31/39 => 247
+
+turn 8
+choose: 1p=move2 2p=none
+2p crit: 7/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 53/256 => yes
+2p kings_rock: 131/256 => no
+1p confusion: 1/2 => yes

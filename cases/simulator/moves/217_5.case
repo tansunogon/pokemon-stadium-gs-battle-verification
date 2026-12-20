@@ -1,0 +1,88 @@
+format: 1
+# 技: プレゼント
+rule: normal
+
+party 1p: 3
+マタドガス type=どく lv=50 sex=m hp=218 atk=63 def=154 spe=75 s_atk=190 s_def=75 item=せんせいのツメ moves=プレゼント,かいりき,すなかけ,いばる hidden_power=ほのお/52
+マグマッグ type=ほのお lv=50 sex=m hp=184 atk=180 def=107 spe=146 s_atk=82 s_def=103 item=おうじゃのしるし moves=プレゼント,じばく,サイコキネシス,ひかりのかべ happiness=65 hidden_power=いわ/65
+バンギラス type=いわ/あく lv=50 sex=m hp=170 atk=159 def=120 spe=144 s_atk=103 s_def=124 item=のろいのおふだ moves=プレゼント,けたぐり,タマゴばくだん,テレポート happiness=214 hidden_power=こおり/70
+
+party 2p: 2
+トランセル type=むし lv=50 sex=f hp=217 atk=102 def=165 spe=104 s_atk=111 s_def=190 item=けむりだま moves=どくばり,トライアタック,こらえる,トリプルキック hidden_power=あく/45
+フォレトス type=むし/はがね lv=50 sex=m hp=207 atk=90 def=185 spe=144 s_atk=176 s_def=180 moves=こごえるかぜ,テクスチャー,タマゴうみ,にどげり hidden_power=でんき/59
+
+turn 1
+choose: 1p=move2 2p=move1
+1p quick_claw: 60/256 => yes
+1p crit: 170/256 => no
+1p damage: 20/39 => 236
+2p crit: 25/256 => no
+2p damage: 21/39 => 237
+2p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move4
+1p quick_claw: 197/256 => no
+2p accuracy: 180/256 => yes
+2p crit: 6/256 => yes
+2p damage: 1/39 => 217
+2p triple_kick: 3/3 => 3
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+2p crit: 13/256 => yes
+2p damage: 12/39 => 228
+1p accuracy: 33/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p quick_claw: 10/256 => yes
+1p accuracy: 150/256 => yes
+2p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p quick_claw: 196/256 => no
+2p crit: 198/256 => no
+2p damage: 24/39 => 240
+2p secondary: 132/256 => no
+1p accuracy: 229/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 69/256 => no
+2p confusion: 1/2 => yes
+1p accuracy: 161/256 => yes
+1p crit: 17/256 => yes
+1p present: 120/256 => 80
+1p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move1 2p=move1
+1p quick_claw: 57/256 => yes
+1p accuracy: 172/256 => yes
+1p crit: 68/256 => no
+1p present: 88/256 => 40
+1p damage: 39/39 => 255
+2p crit: 18/256 => no
+2p damage: 10/39 => 226
+2p secondary: 76/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 34/256 => yes
+1p accuracy: 229/256 => yes
+1p crit: 13/256 => yes
+1p present: 18/256 => 40
+1p damage: 7/39 => 223
+2p crit: 13/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p protect: 170/255 => yes
+1p accuracy: 180/256 => yes
+1p crit: 18/256 => no
+1p present: 209/256 => heal

@@ -1,0 +1,101 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+バルキー type=かくとう lv=30 sex=m hp=62 atk=31 def=73 spe=44 s_atk=37 s_def=100 item=りゅうのキバ moves=おんがえし,ボーンラッシュ,みだれひっかき happiness=56 hidden_power=どく/66 ppup=1,0,1
+
+party 2p: 3
+ブーバー type=ほのお lv=30 sex=m hp=135 atk=28 def=46 spe=62 s_atk=56 s_def=31 item=きあいのハチマキ moves=にらみつける,アンコール,くろいまなざし,キノコのほうし happiness=80 hidden_power=こおり/33 ppup=1,0,0,3
+エレキッド type=でんき lv=30 sex=m hp=76 atk=57 def=49 spe=47 s_atk=58 s_def=99 item=くろおび moves=とびひざげり hidden_power=みず/66 pp=2
+ナッシー type=くさ/エスパー lv=30 sex=f hp=139 atk=82 def=67 spe=102 s_atk=72 s_def=53 item=せんせいのツメ moves=ねむる,いびき,ものまね,あやしいひかり hidden_power=ゴースト/40 pp=1,0,0,7 ppup=3,0,1,0
+
+turn 1
+choose: 1p=move1 2p=move4
+2p sleep: 4/19 => 2
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move2
+1p accuracy: 16/256 => yes
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+1p multi_hit: 8/8 => 5
+1p crit: 244/256 => no
+1p damage: 25/39 => 241
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+1p crit: 12/256 => yes
+1p damage: 11/39 => 227
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 204/256 => yes
+1p crit: 162/256 => no
+1p damage: 20/39 => 236
+1p multi_hit: 4/8 => 3
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p crit: 1/256 => yes
+1p damage: 35/39 => 251
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 136/256 => yes
+1p crit: 97/256 => no
+1p damage: 38/39 => 254
+1p multi_hit: 3/8 => 2
+1p crit: 1/256 => yes
+1p damage: 17/39 => 233
+2p focus_band: 13/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p sleep: 9/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move3
+
+turn 8
+choose: 1p=move2 2p=move4
+1p accuracy: 204/256 => yes
+1p crit: 176/256 => no
+1p damage: 17/39 => 233
+2p focus_band: 89/256 => no
+replace: 2p=2
+
+turn 9
+choose: 1p=move1 2p=move1
+2p crit: 66/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 230/256 => no
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+
+turn 10
+choose: 1p=move1 2p=move1
+2p crit: 253/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 102/256 => yes
+1p crit: 253/256 => no
+1p damage: 27/39 => 243
+
+turn 11
+choose: 1p=move2 2p=struggle
+2p crit: 4/256 => yes
+2p damage: 2/39 => 218
+1p accuracy: 68/256 => yes
+1p crit: 242/256 => no
+1p damage: 19/39 => 235
+1p multi_hit: 3/8 => 2
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+
+turn 12
+choose: 1p=move1 2p=struggle
+2p crit: 3/256 => yes
+2p damage: 16/39 => 232

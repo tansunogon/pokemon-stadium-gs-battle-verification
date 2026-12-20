@@ -1,0 +1,54 @@
+format: 1
+# 持ち物: ながねぎ
+rule: normal
+
+party 1p: 3
+プテラ type=ひこう/いわ lv=50 sex=m hp=146 atk=88 def=153 spe=109 s_atk=164 s_def=164 item=ながねぎ moves=サイコキネシス,ロケットずつき,いあいぎり,ほのおのパンチ hidden_power=じめん/49
+ゴースト type=どく/ゴースト lv=50 sex=m hp=176 atk=125 def=79 spe=184 s_atk=105 s_def=143 item=ながねぎ moves=しろいきり,ねむりごな,どくどく hidden_power=はがね/66
+ヤドキング type=みず/エスパー lv=50 sex=m hp=250 atk=115 def=152 spe=63 s_atk=63 s_def=90 item=ながねぎ moves=あなをほる,オーロラビーム,いたみわけ,つつく hidden_power=むし/69
+
+party 2p: 2
+チコリータ type=くさ lv=50 sex=m hp=152 atk=184 def=150 spe=141 s_atk=95 s_def=122 item=もくたん moves=ふみつけ happiness=88 hidden_power=むし/50
+チコリータ type=くさ lv=50 sex=m hp=229 atk=161 def=138 spe=86 s_atk=139 s_def=198 item=きあいのハチマキ moves=こごえるかぜ,サイコキネシス happiness=0 hidden_power=ほのお/50
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p secondary: 53/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p crit: 59/256 => no
+2p secondary: 77/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+1p accuracy: 246/256 => no
+2p crit: 17/256 => yes
+2p secondary: 113/256 => no
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 165/256 => yes
+1p sleep: 10/19 => 2
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 46/256 => no
+2p secondary: 13/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+1p accuracy: 128/256 => yes
+2p crit: 17/256 => yes
+2p secondary: 45/256 => yes
+
+turn 8
+choose: 1p=switch1 2p=move1
+2p crit: 8/256 => yes
+2p damage: 21/39 => 237
+2p secondary: 48/256 => yes

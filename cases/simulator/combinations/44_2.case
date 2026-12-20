@@ -1,0 +1,61 @@
+format: 1
+# 組み合わせ: アンコール 対 はねる・たいあたり
+rule: normal
+
+party 1p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=158 atk=104 def=133 spe=70 s_atk=62 s_def=64 moves=アンコール,ふぶき,でんこうせっか,うたう hidden_power=エスパー/44
+ギャラドス type=みず/ひこう lv=50 sex=m hp=167 atk=178 def=192 spe=67 s_atk=195 s_def=88 item=まひなおしのみ moves=アンコール,みちづれ,ドわすれ,ふぶき happiness=57 hidden_power=ほのお/59
+ハリーセン type=みず/どく lv=50 sex=m hp=209 atk=184 def=101 spe=148 s_atk=105 s_def=135 item=するどいくちばし moves=アンコール,かえんほうしゃ,しんぴのまもり,りゅうのいかり hidden_power=ひこう/62
+
+party 2p: 2
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=208 atk=180 def=174 spe=176 s_atk=179 s_def=125 moves=はねる,たいあたり,ねむる,いとをはく hidden_power=かくとう/62
+ウパー type=みず/じめん lv=50 sex=f hp=236 atk=123 def=82 spe=89 s_atk=159 s_def=103 moves=はねる,たいあたり,ほえる,じこあんじ hidden_power=はがね/45
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 183/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 247/256 => no
+1p encore_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 163/256 => no
+2p damage: 32/39 => 248
+2p accuracy: 220/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 11/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 38/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 184/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 157/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move2
+1p crit: 72/256 => no
+1p damage: 39/39 => 255
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 24/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 54/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 4/256 => yes
+1p encore_turns: 4/4 => 6

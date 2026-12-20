@@ -1,0 +1,71 @@
+format: 1
+# 組み合わせ: ものまね 対 スケッチ
+rule: normal
+
+party 1p: 3
+ヒトデマン type=みず lv=50 sex=none hp=250 atk=82 def=198 spe=96 s_atk=184 s_def=178 moves=ものまね,ねむる,ねごと,ちきゅうなげ hidden_power=じめん/32
+リザード type=ほのお lv=50 sex=m hp=248 atk=134 def=144 spe=183 s_atk=86 s_def=131 item=みずたまリボン moves=ものまね,まきつく,クラブハンマー,ふくろだたき happiness=220 hidden_power=むし/48
+ユンゲラー type=エスパー lv=50 sex=m hp=158 atk=91 def=199 spe=181 s_atk=113 s_def=187 item=おうじゃのしるし moves=ものまね,ねんりき,たきのぼり,みらいよち hidden_power=はがね/43
+
+party 2p: 3
+ミニリュウ type=ドラゴン lv=50 sex=f hp=182 atk=79 def=94 spe=77 s_atk=91 s_def=102 item=せんせいのツメ moves=スケッチ,みらいよち,いわなだれ,じしん hidden_power=ドラゴン/43
+ニャース type=ノーマル lv=50 sex=f hp=155 atk=80 def=100 spe=158 s_atk=183 s_def=189 item=せんせいのツメ moves=スケッチ,かなしばり hidden_power=ゴースト/40
+キュウコン type=ほのお lv=50 sex=f hp=228 atk=73 def=134 spe=175 s_atk=100 s_def=135 item=たべのこし moves=スケッチ,ものまね,れんぞくぎり,くろいまなざし happiness=182 hidden_power=みず/50
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 111/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p quick_claw: 218/256 => no
+2p crit: 2/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 165/256 => yes
+2p secondary: 17/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p quick_claw: 61/256 => no
+2p crit: 14/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 22/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p quick_claw: 6/256 => yes
+2p crit: 18/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 136/256 => yes
+2p secondary: 39/256 => yes
+
+turn 5
+choose: 1p=move1 2p=switch3
+1p crit: 5/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 230/256 => no
+1p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 230/256 => no
+1p secondary: 248/256 => no
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p accuracy: 194/256 => yes
+2p damage: 5/39 => 221
+1p crit: 9/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 207/256 => yes
+1p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 230/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 31/256 => yes
+1p secondary: 14/256 => yes

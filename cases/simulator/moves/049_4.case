@@ -1,0 +1,57 @@
+format: 1
+# 技: ソニックブーム
+rule: normal
+
+party 1p: 2
+ウリムー type=こおり/じめん lv=50 sex=f hp=191 atk=114 def=193 spe=167 s_atk=85 s_def=200 moves=ソニックブーム,しめつける hidden_power=どく/40
+ビードル type=どく/むし lv=50 sex=f hp=151 atk=73 def=96 spe=148 s_atk=165 s_def=86 item=おうじゃのしるし moves=ソニックブーム,たつまき hidden_power=はがね/32
+
+party 2p: 2
+ドククラゲ type=みず/どく lv=50 sex=f hp=142 atk=177 def=176 spe=77 s_atk=98 s_def=117 item=メタルコート moves=いばる,のろい,いたみわけ,いわなだれ happiness=23 hidden_power=ゴースト/46
+ラッキー type=ノーマル lv=50 sex=f hp=243 atk=183 def=72 spe=109 s_atk=146 s_def=93 item=きあいのハチマキ moves=どくのこな,つばさでうつ,ねむりごな,ドリルくちばし hidden_power=むし/54
+
+turn 1
+choose: 1p=move2 2p=move2
+1p accuracy: 14/256 => yes
+1p crit: 14/256 => yes
+1p damage: 13/39 => 229
+1p trap_turns: 1/4 => 3
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 229/256 => yes
+2p accuracy: 27/256 => yes
+2p confuse_turns: 2/4 => 3
+
+turn 3
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+2p accuracy: 166/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+2p accuracy: 223/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+1p accuracy: 64/256 => yes
+2p crit: 18/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 29/256 => yes
+2p secondary: 76/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 190/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 229/256 => yes
+2p crit: 241/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 193/256 => yes
+2p secondary: 137/256 => no
+
+turn 8
+choose: 1p=switch2 2p=move3

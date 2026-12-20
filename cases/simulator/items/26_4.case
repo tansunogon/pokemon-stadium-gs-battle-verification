@@ -1,0 +1,31 @@
+format: 1
+# 持ち物: じしゃく
+rule: normal
+
+party 1p: 3
+ゴマゾウ type=じめん lv=50 sex=f hp=225 atk=163 def=60 spe=125 s_atk=174 s_def=182 item=じしゃく moves=１０まんボルト,じごくぐるま,かみつく,ヨガのポーズ hidden_power=こおり/47
+ププリン type=ノーマル lv=50 sex=f hp=238 atk=153 def=122 spe=115 s_atk=139 s_def=122 item=じしゃく moves=１０まんボルト,うずしお,フラッシュ,どろかけ happiness=231 hidden_power=ドラゴン/40
+パウワウ type=みず lv=50 sex=f hp=168 atk=181 def=200 spe=120 s_atk=82 s_def=118 item=じしゃく moves=１０まんボルト,おうふくビンタ hidden_power=はがね/34
+
+party 2p: 2
+オオタチ type=ノーマル lv=50 sex=f hp=155 atk=171 def=79 spe=90 s_atk=139 s_def=73 moves=とける hidden_power=ほのお/46
+ポリゴン２ type=ノーマル lv=50 sex=none hp=253 atk=162 def=183 spe=164 s_atk=161 s_def=69 item=どくけしのみ moves=ねむる,ヨガのポーズ,みがわり hidden_power=ドラゴン/47
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p secondary: 199/256 => no
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 113/256 => no
+1p damage: 10/39 => 226
+1p secondary: 4/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p secondary: 8/256 => yes

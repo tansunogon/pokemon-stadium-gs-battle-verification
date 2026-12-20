@@ -1,0 +1,68 @@
+format: 1
+# 組み合わせ: メタモン・メタルパウダー・へんしん 対 のしかかり
+rule: normal
+
+party 1p: 2
+メタモン type=ノーマル lv=50 sex=none hp=241 atk=131 def=131 spe=95 s_atk=144 s_def=104 item=メタルパウダー moves=へんしん,ミサイルばり hidden_power=むし/51
+オムスター type=みず/いわ lv=50 sex=m hp=203 atk=85 def=94 spe=101 s_atk=196 s_def=182 item=メタルパウダー moves=へんしん,きりさく,れんぞくパンチ,ミラーコート happiness=17 hidden_power=どく/37
+
+party 2p: 3
+ノコッチ type=ノーマル lv=50 sex=m hp=190 atk=128 def=142 spe=155 s_atk=124 s_def=63 item=きのみジュース moves=のしかかり,きあいだめ,しろいきり,マッハパンチ hidden_power=むし/70
+シードラ type=みず lv=50 sex=f hp=173 atk=151 def=163 spe=107 s_atk=154 s_def=130 item=ながねぎ moves=のしかかり,じわれ,ヨガのポーズ,おいうち hidden_power=むし/38
+スリープ type=エスパー lv=50 sex=m hp=174 atk=86 def=60 spe=110 s_atk=129 s_def=89 item=きのみジュース moves=のしかかり,ソニックブーム,まるくなる,いばる hidden_power=いわ/66
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 51/256 => no
+2p damage: 33/39 => 249
+2p secondary: 52/256 => yes
+1p paralysis: 1/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+2p crit: 5/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 37/256 => yes
+1p paralysis: 61/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p paralysis: 103/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 27/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 19/256 => yes
+1p paralysis: 157/256 => no
+1p crit: 48/256 => no
+1p damage: 31/39 => 247
+1p secondary: 55/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p paralysis: 51/256 => yes
+2p paralysis: 11/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p paralysis: 184/256 => no
+1p crit: 15/256 => yes
+1p damage: 33/39 => 249
+1p secondary: 66/256 => yes
+2p paralysis: 234/256 => no
+2p crit: 10/256 => yes
+2p damage: 36/39 => 252
+2p secondary: 76/256 => yes
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move1
+2p paralysis: 63/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 43/256 => yes
+1p damage: 6/39 => 222
+2p paralysis: 13/256 => yes

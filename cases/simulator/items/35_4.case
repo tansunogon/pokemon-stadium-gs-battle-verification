@@ -1,0 +1,65 @@
+format: 1
+# 持ち物: ピントレンズ
+rule: normal
+
+party 1p: 3
+フリーザー type=こおり/ひこう lv=50 sex=none hp=171 atk=67 def=159 spe=187 s_atk=167 s_def=161 item=ピントレンズ moves=たいあたり,ダブルニードル,つるのムチ,じしん hidden_power=いわ/36
+コラッタ type=ノーマル lv=50 sex=f hp=164 atk=200 def=198 spe=133 s_atk=68 s_def=117 item=ピントレンズ moves=たいあたり,かぜおこし,とげキャノン,はなびらのまい hidden_power=はがね/37
+ポリゴン２ type=ノーマル lv=50 sex=none hp=239 atk=72 def=182 spe=147 s_atk=119 s_def=200 item=ピントレンズ moves=たいあたり,にどげり hidden_power=いわ/52
+
+party 2p: 2
+フシギソウ type=くさ/どく lv=50 sex=m hp=143 atk=132 def=86 spe=187 s_atk=96 s_def=64 item=やわらかいすな moves=ほろびのうた,じわれ,ねんりき,きあいだめ happiness=127 hidden_power=かくとう/54
+ニョロモ type=みず lv=50 sex=f hp=144 atk=85 def=107 spe=94 s_atk=116 s_def=145 moves=はねる hidden_power=はがね/47
+
+turn 1
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 240/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 200/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 97/256 => no
+1p damage: 33/39 => 249
+1p secondary: 108/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 167/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move1 2p=switch2
+1p crit: 33/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 88/256 => yes
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 197/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 255/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 29/256 => yes
+1p damage: 37/39 => 253
+1p crit: 173/256 => no
+1p damage: 12/39 => 228
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 24/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 129/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 59/256 => yes

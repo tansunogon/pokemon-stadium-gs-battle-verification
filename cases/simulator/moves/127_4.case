@@ -1,0 +1,65 @@
+format: 1
+# 技: たきのぼり
+rule: normal
+
+party 1p: 3
+カイリキー type=かくとう lv=50 sex=m hp=152 atk=77 def=67 spe=65 s_atk=63 s_def=187 item=きあいのハチマキ moves=たきのぼり,とっしん,うずしお happiness=123 hidden_power=ひこう/52
+ウソッキー type=いわ lv=50 sex=f hp=191 atk=191 def=181 spe=170 s_atk=104 s_def=151 item=きのみ moves=たきのぼり,きあいだめ,ホネこんぼう,どくどく hidden_power=いわ/41
+ニョロゾ type=みず lv=50 sex=f hp=211 atk=155 def=131 spe=104 s_atk=137 s_def=120 item=やけたきのみ moves=たきのぼり,わたほうし,ミルクのみ,こなゆき hidden_power=ゴースト/42
+
+party 2p: 2
+コダック type=みず lv=50 sex=m hp=172 atk=108 def=84 spe=68 s_atk=120 s_def=190 item=メタルパウダー moves=ソーラービーム,いとをはく hidden_power=あく/59
+ニョロモ type=みず lv=50 sex=f hp=143 atk=186 def=179 spe=73 s_atk=115 s_def=197 item=きせきのみ moves=はっぱカッター,タマゴばくだん,のしかかり,トリプルキック hidden_power=じめん/49
+
+turn 1
+choose: 1p=move3 2p=move1
+1p accuracy: 178/256 => yes
+1p crit: 9/256 => yes
+1p damage: 5/39 => 221
+1p trap_turns: 1/4 => 3
+
+turn 2
+choose: 1p=move3 2p=none
+2p crit: 186/256 => no
+2p damage: 26/39 => 242
+1p accuracy: 73/256 => yes
+1p crit: 8/256 => yes
+1p damage: 7/39 => 223
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 52/256 => no
+1p damage: 25/39 => 241
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 79/256 => no
+2p damage: 12/39 => 228
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+
+turn 5
+choose: 1p=move3 2p=move1
+1p accuracy: 32/256 => yes
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 11/256 => yes
+2p damage: 19/39 => 235
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 47/256 => no
+1p damage: 37/39 => 253
+
+turn 8
+choose: 1p=move1 2p=none
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+1p focus_band: 31/256 => no
+replace: 1p=3

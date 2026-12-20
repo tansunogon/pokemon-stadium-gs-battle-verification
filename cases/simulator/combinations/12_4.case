@@ -1,0 +1,77 @@
+format: 1
+# 組み合わせ: ガラガラ・ふといホネ・かえんほうしゃ 対 なし
+rule: normal
+
+party 1p: 3
+ガラガラ type=じめん lv=50 sex=m hp=226 atk=91 def=145 spe=111 s_atk=92 s_def=108 item=ふといホネ moves=かえんほうしゃ,スケッチ,シャドーボール,サイコキネシス happiness=23 hidden_power=かくとう/65
+ズバット type=どく/ひこう lv=50 sex=m hp=165 atk=141 def=89 spe=145 s_atk=95 s_def=183 item=ふといホネ moves=かえんほうしゃ,いとをはく,からみつく,じしん hidden_power=ひこう/64
+ドククラゲ type=みず/どく lv=50 sex=f hp=236 atk=102 def=74 spe=76 s_atk=159 s_def=189 item=ふといホネ moves=かえんほうしゃ,じごくぐるま,でんこうせっか,あくまのキッス hidden_power=はがね/32
+
+party 2p: 2
+ワニノコ type=みず lv=50 sex=m hp=142 atk=76 def=184 spe=172 s_atk=106 s_def=69 item=ふしぎなきのみ moves=みらいよち,じわれ,どくガス,はさむ hidden_power=くさ/57
+ブビィ type=ほのお lv=50 sex=m hp=172 atk=64 def=77 spe=63 s_atk=190 s_def=125 item=こおったきのみ moves=どくばり,じごくぐるま,きしかいせい,でんきショック hidden_power=みず/62
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 76/256 => no
+2p damage: 26/39 => 242
+1p crit: 12/256 => yes
+1p damage: 9/39 => 225
+1p secondary: 1/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 50/256 => no
+1p damage: 22/39 => 238
+1p secondary: 64/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 12/39 => 228
+1p crit: 93/256 => no
+1p damage: 7/39 => 223
+1p secondary: 217/256 => no
+
+turn 4
+choose: 1p=move3 2p=move4
+2p crit: 226/256 => no
+2p damage: 20/39 => 236
+1p crit: 5/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 29/256 => yes
+replace: 2p=2
+2p future_damage: 25/39 => 241
+2p future_accuracy: 95/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 15/256 => yes
+1p damage: 8/39 => 224
+1p secondary: 2/256 => yes
+2p crit: 145/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 205/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 71/256 => no
+1p damage: 35/39 => 251
+1p secondary: 6/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p secondary: 25/256 => yes
+2p crit: 14/256 => yes
+2p secondary: 10/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 134/256 => no
+2p crit: 213/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 44/256 => yes

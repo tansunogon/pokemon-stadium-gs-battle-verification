@@ -1,0 +1,34 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ドードー type=ノーマル/ひこう lv=30 sex=m hp=97 atk=33 def=25 spe=53 s_atk=75 s_def=69 moves=こらえる happiness=248 hidden_power=むし/60 pp=5
+
+party 2p: 3
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=181 atk=139 def=98 spe=74 s_atk=91 s_def=84 moves=みだれづき,じこさいせい,ホネこんぼう,どくどく hidden_power=かくとう/55 pp=5,4,1,10 ppup=1,3,0,0
+マリルリ type=みず lv=5 sex=m hp=49 atk=30 def=29 spe=23 s_atk=21 s_def=17 item=きあいのハチマキ moves=キノコのほうし,やどりぎのタネ,でんこうせっか,はがねのつばさ hidden_power=ほのお/65 ppup=1,3,0,1
+ヨルノズク type=ノーマル/ひこう lv=5 sex=f hp=30 atk=30 def=16 spe=17 s_atk=23 s_def=10 item=ふといホネ moves=みやぶる,しんそく,てんしのキッス,とびげり hidden_power=くさ/39 ppup=1,0,0,3
+
+turn 1
+choose: 1p=move1 2p=move4
+1p protect: 76/255 => yes
+2p accuracy: 67/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p protect: 145/255 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p protect: 26/255 => yes
+2p accuracy: 200/256 => yes
+2p crit: 206/256 => no
+2p damage: 6/39 => 222
+2p multi_hit: 2/8 => 2
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+
+turn 4
+choose: 1p=move1 2p=move1
+1p protect: 128/255 => no

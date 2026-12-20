@@ -1,0 +1,62 @@
+format: 1
+# 技: じごくぐるま
+rule: normal
+
+party 1p: 2
+ニドクイン type=どく/じめん lv=50 sex=f hp=164 atk=153 def=193 spe=158 s_atk=77 s_def=172 item=まがったスプーン moves=じごくぐるま,クラブハンマー,オウムがえし hidden_power=くさ/45
+スターミー type=みず/エスパー lv=50 sex=none hp=252 atk=199 def=136 spe=141 s_atk=186 s_def=71 item=きよめのおふだ moves=じごくぐるま,はねる,くろいきり,ころがる hidden_power=かくとう/64
+
+party 2p: 3
+ジュゴン type=みず/こおり lv=50 sex=m hp=252 atk=199 def=180 spe=134 s_atk=108 s_def=140 item=ぎんのこな moves=ねむる,ねごと,つばさでうつ,れんぞくぎり happiness=182 hidden_power=くさ/51
+バルキー type=かくとう lv=50 sex=m hp=238 atk=160 def=126 spe=164 s_atk=72 s_def=198 item=まがったスプーン moves=かえんほうしゃ hidden_power=でんき/35
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=182 atk=197 def=187 spe=86 s_atk=181 s_def=194 item=けむりだま moves=しろいきり hidden_power=ゴースト/51
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 7/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 204/256 => yes
+2p crit: 17/256 => yes
+2p accuracy: 256/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 204/256 => yes
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 6/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 52/256 => yes
+replace: 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 18/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 38/39 => 254
+1p accuracy: 91/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 215/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 205/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 137/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 216/256 => yes

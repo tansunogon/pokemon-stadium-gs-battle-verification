@@ -1,0 +1,58 @@
+format: 1
+# 技: ひっかく
+rule: normal
+
+party 1p: 2
+アリアドス type=どく/むし lv=50 sex=m hp=191 atk=184 def=185 spe=94 s_atk=176 s_def=149 item=けむりだま moves=ひっかく,スプーンまげ,リフレクター,こなゆき hidden_power=じめん/57
+マンキー type=かくとう lv=50 sex=f hp=215 atk=101 def=65 spe=80 s_atk=152 s_def=166 item=ピンクのリボン moves=ひっかく,メガホーン,ほのおのパンチ,マグニチュード happiness=249 hidden_power=エスパー/34
+
+party 2p: 2
+マグマラシ type=ほのお lv=50 sex=m hp=155 atk=160 def=162 spe=200 s_atk=107 s_def=169 item=おまもりこばん moves=ロックオン,あくまのキッス,ふくろだたき,なみのり hidden_power=ドラゴン/36
+ペルシアン type=ノーマル lv=50 sex=f hp=176 atk=87 def=158 spe=89 s_atk=134 s_def=162 item=とけないこおり moves=たいあたり,メガトンキック,ソニックブーム hidden_power=あく/44
+
+turn 1
+choose: 1p=move1 2p=move2
+2p accuracy: 147/256 => yes
+2p sleep: 10/19 => 2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 172/256 => no
+2p damage: 19/39 => 235
+
+turn 3
+choose: 1p=move4 2p=move3
+2p crit: 164/256 => no
+2p damage: 10/39 => 226
+2p crit: 214/256 => no
+2p damage: 26/39 => 242
+1p crit: 17/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 215/256 => no
+
+turn 4
+choose: 1p=move4 2p=move2
+2p accuracy: 256/256 => no
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 5/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 17/39 => 233
+2p thaw: 190/256 => no
+
+turn 6
+choose: 1p=move3 2p=move2
+2p thaw: 25/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move2
+2p accuracy: 113/256 => yes
+2p sleep: 13/19 => 3
+
+turn 8
+choose: 1p=move2 2p=move4
+2p crit: 5/256 => yes
+2p damage: 23/39 => 239

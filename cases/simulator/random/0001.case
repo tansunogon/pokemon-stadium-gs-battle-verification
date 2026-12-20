@@ -1,0 +1,41 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+シェルダー type=みず lv=30 sex=f hp=61 atk=46 def=101 spe=30 s_atk=68 s_def=31 item=くろおび moves=ほのおのうず happiness=86 hidden_power=かくとう/35 pp=13
+ユンゲラー type=エスパー lv=100 sex=f hp=207 atk=238 def=114 spe=208 s_atk=78 s_def=183 item=おうじゃのしるし moves=とげキャノン,テクスチャー,みやぶる,ひっさつまえば hidden_power=ほのお/39 ppup=0,3,3,0
+
+party 2p: 3
+ニドラン♂ type=どく lv=100 sex=m hp=268 atk=293 def=168 spe=86 s_atk=274 s_def=290 item=のろいのおふだ moves=せいなるほのお,みやぶる,かまいたち,トライアタック happiness=56 hidden_power=じめん/52 ppup=3,0,0,0
+プクリン type=ノーマル lv=100 sex=m hp=185 atk=130 def=214 spe=145 s_atk=66 s_def=125 moves=しめつける hidden_power=でんき/69 ppup=1
+リングマ type=ノーマル lv=100 sex=m hp=204 atk=289 def=69 spe=247 s_atk=134 s_def=216 item=こおったきのみ moves=えんまく,かまいたち happiness=62 hidden_power=ドラゴン/62 pp=20,7 ppup=1,1
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 38/256 => yes
+1p crit: 8/256 => yes
+1p damage: 38/39 => 254
+1p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move1 2p=none
+2p crit: 201/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 49/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 25/39 => 241
+1p multi_hit: 3/8 => 2
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+1p kings_rock: 40/256 => no
+
+turn 4
+choose: 1p=move3 2p=none
+2p crit: 64/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 107/256 => yes

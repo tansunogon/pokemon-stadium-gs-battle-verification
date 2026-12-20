@@ -1,0 +1,77 @@
+format: 1
+# 技: メタルクロー
+rule: normal
+
+party 1p: 2
+ツボツボ type=むし/いわ lv=50 sex=f hp=155 atk=81 def=120 spe=140 s_atk=81 s_def=161 item=りゅうのキバ moves=メタルクロー,たいあたり,ひのこ happiness=156 hidden_power=いわ/48
+ミニリュウ type=ドラゴン lv=50 sex=f hp=256 atk=96 def=94 spe=184 s_atk=188 s_def=177 item=りゅうのウロコ moves=メタルクロー,どろかけ,メガドレイン,くろいまなざし hidden_power=かくとう/31
+
+party 2p: 3
+サイドン type=じめん/いわ lv=50 sex=m hp=166 atk=74 def=122 spe=79 s_atk=171 s_def=139 item=せんせいのツメ moves=すなあらし,からてチョップ,ロックオン,どくのこな hidden_power=じめん/60
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=209 atk=139 def=62 spe=188 s_atk=143 s_def=148 item=メタルパウダー moves=メガトンキック,あばれる hidden_power=こおり/44
+ヤドラン type=みず/エスパー lv=50 sex=m hp=240 atk=192 def=68 spe=124 s_atk=131 s_def=136 moves=ほのおのうず,１０まんボルト,スパーク,ミラーコート hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move2 2p=move3
+2p quick_claw: 5/256 => yes
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+2p quick_claw: 128/256 => no
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 68/256 => yes
+1p secondary: 25/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move3
+2p quick_claw: 185/256 => no
+1p crit: 200/256 => no
+1p damage: 18/39 => 234
+1p secondary: 15/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p quick_claw: 61/256 => no
+1p crit: 157/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 28/256 => yes
+1p secondary: 155/256 => no
+
+turn 5
+choose: 1p=move1 2p=move4
+2p quick_claw: 109/256 => no
+1p crit: 38/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 242/256 => yes
+1p secondary: 6/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+1p crit: 6/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 242/256 => yes
+1p secondary: 11/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p rampage_turns: 1/2 => 2
+2p crit: 142/256 => no
+2p damage: 25/39 => 241
+1p crit: 108/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 243/256 => no
+1p secondary: 237/256 => no
+
+turn 8
+choose: 1p=move1 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 6/256 => yes
+2p damage: 16/39 => 232
+replace: 1p=2

@@ -1,0 +1,28 @@
+format: 1
+# 組み合わせ: カラカラ・ふといホネ・ホネブーメラン 対 なし
+rule: normal
+
+party 1p: 2
+カラカラ type=じめん lv=50 sex=m hp=156 atk=190 def=181 spe=160 s_atk=106 s_def=104 item=ふといホネ moves=ホネブーメラン,いあいぎり,れいとうビーム,しんぴのまもり hidden_power=かくとう/61
+ドガース type=どく lv=50 sex=f hp=201 atk=122 def=116 spe=163 s_atk=155 s_def=131 item=ふといホネ moves=ホネブーメラン,こごえるかぜ,こうごうせい happiness=62 hidden_power=ドラゴン/39
+
+party 2p: 2
+ガルーラ type=ノーマル lv=50 sex=f hp=149 atk=115 def=160 spe=148 s_atk=63 s_def=169 item=にがいきのみ moves=ねむる,いびき,にらみつける,オクタンほう hidden_power=みず/31
+キングラー type=みず lv=50 sex=f hp=228 atk=164 def=108 spe=73 s_atk=172 s_def=162 item=やけたきのみ moves=つばさでうつ,あやしいひかり,かいりき,かなしばり happiness=38 hidden_power=こおり/47
+
+turn 1
+choose: 1p=move1 2p=move4
+1p accuracy: 8/256 => yes
+1p crit: 256/256 => no
+1p damage: 35/39 => 251
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 229/256 => yes
+1p crit: 132/256 => no
+1p damage: 26/39 => 242
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238

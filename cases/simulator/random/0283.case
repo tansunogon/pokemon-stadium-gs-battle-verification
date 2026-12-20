@@ -1,0 +1,26 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+サンドパン type=じめん lv=50 sex=m hp=142 atk=132 def=48 spe=163 s_atk=92 s_def=35 item=どくバリ moves=みちづれ,みきり,いとをはく,いやなおと happiness=88 hidden_power=じめん/64 pp=3,0,13,16 ppup=0,3,0,3
+ゴーリキー type=かくとう lv=50 sex=m hp=137 atk=156 def=69 spe=120 s_atk=126 s_def=139 moves=りゅうのいぶき,からてチョップ,アイアンテール happiness=78 hidden_power=でんき/31 pp=11,22,12 ppup=3,0,3
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=69 atk=86 def=154 spe=46 s_atk=104 s_def=81 moves=じばく,メガトンパンチ hidden_power=ゴースト/58 pp=4,2 ppup=0,1
+
+party 2p: 1
+リザードン type=ほのお/ひこう lv=50 sex=m hp=77 atk=137 def=85 spe=72 s_atk=90 s_def=51 item=かたいいし moves=かみつく,たきのぼり,こころのめ,ほえる hidden_power=あく/47 ppup=3,0,1,0
+
+turn 1
+choose: 1p=move1 2p=move4
+2p force_switch: 2
+
+turn 2
+choose: 1p=move2 2p=move4
+1p crit: 231/256 => no
+1p damage: 26/39 => 242
+2p force_switch: 3
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230

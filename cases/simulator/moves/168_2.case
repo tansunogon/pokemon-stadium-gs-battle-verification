@@ -1,0 +1,79 @@
+format: 1
+# 技: どろぼう
+rule: normal
+
+party 1p: 3
+ヤドキング type=みず/エスパー lv=50 sex=f hp=164 atk=129 def=174 spe=63 s_atk=63 s_def=180 item=こおったきのみ moves=どろぼう,スプーンまげ,まきつく,うらみ hidden_power=ドラゴン/35
+エビワラー type=かくとう lv=50 sex=m hp=149 atk=72 def=78 spe=99 s_atk=70 s_def=194 moves=どろぼう,きしかいせい,たいあたり,からではさむ hidden_power=ひこう/32
+エレキッド type=でんき lv=50 sex=f hp=190 atk=67 def=108 spe=121 s_atk=105 s_def=172 item=ぎんのこな moves=どろぼう,あくまのキッス,いやしのすず,トリプルキック happiness=29 hidden_power=どく/46
+
+party 2p: 2
+ガーディ type=ほのお lv=50 sex=m hp=173 atk=160 def=177 spe=79 s_atk=140 s_def=121 item=きせきのみ moves=なみのり,ふくろだたき,めざめるパワー,でんじほう hidden_power=エスパー/67
+ゴマゾウ type=じめん lv=50 sex=f hp=259 atk=197 def=159 spe=190 s_atk=69 s_def=186 item=たべのこし moves=テクスチャー２,ハイドロポンプ,あさのひざし,かえんほうしゃ happiness=145 hidden_power=じめん/34
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 170/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 9/256 => yes
+2p damage: 8/39 => 224
+1p spite: 3/4 => 4
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+1p secondary: 256/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 96/256 => no
+2p damage: 11/39 => 227
+1p crit: 134/256 => no
+1p damage: 24/39 => 240
+1p secondary: 162/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 11/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 127/256 => yes
+2p secondary: 256/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 4/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 108/256 => yes
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 19/256 => yes
+2p secondary: 215/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 103/256 => no
+2p damage: 21/39 => 237
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+1p paralysis: 64/256 => no
+1p crit: 152/256 => no
+1p damage: 3/39 => 219
+1p secondary: 131/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 1/256 => yes
+2p damage: 30/39 => 246
+2p crit: 13/256 => yes
+2p damage: 29/39 => 245
+1p paralysis: 33/256 => yes

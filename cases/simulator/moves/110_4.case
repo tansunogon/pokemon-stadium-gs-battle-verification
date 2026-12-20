@@ -1,0 +1,52 @@
+format: 1
+# 技: からにこもる
+rule: normal
+
+party 1p: 3
+ウツボット type=くさ/どく lv=50 sex=m hp=198 atk=65 def=130 spe=190 s_atk=89 s_def=112 item=にがいきのみ moves=からにこもる,がまん,スピードスター,オーロラビーム happiness=50 hidden_power=かくとう/63
+サンド type=じめん lv=50 sex=f hp=188 atk=174 def=138 spe=190 s_atk=94 s_def=92 item=こおったきのみ moves=からにこもる,ホネこんぼう,どくのこな,いかりのまえば happiness=239 hidden_power=むし/46
+ヒトデマン type=みず lv=50 sex=none hp=259 atk=165 def=192 spe=119 s_atk=190 s_def=66 item=くろいメガネ moves=からにこもる,テクスチャー２,つきのひかり,おうふくビンタ hidden_power=こおり/55
+
+party 2p: 3
+ピカチュウ type=でんき lv=50 sex=f hp=180 atk=142 def=194 spe=62 s_atk=177 s_def=112 item=ふといホネ moves=なみのり,ドわすれ,シャドーボール,ロックオン hidden_power=でんき/34
+サンダース type=でんき lv=50 sex=m hp=155 atk=191 def=62 spe=68 s_atk=62 s_def=135 item=メタルパウダー moves=とける,だましうち,サイコウェーブ happiness=106 hidden_power=どく/67
+イシツブテ type=じめん/いわ lv=50 sex=f hp=230 atk=129 def=109 spe=168 s_atk=198 s_def=111 item=もくたん moves=タマゴうみ,だいばくはつ,じわれ,トリプルキック hidden_power=ゴースト/32
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move3 2p=move3
+1p crit: 15/256 => yes
+1p damage: 38/39 => 254
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 27/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+1p crit: 6/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 106/256 => no
+2p crit: 191/256 => no
+2p damage: 17/39 => 233
+2p secondary: 63/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move4
+1p bide_turns: 2/2 => 4
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 179/256 => no
+2p damage: 17/39 => 233
+2p secondary: 72/256 => no
+
+turn 8
+choose: 1p=move1 2p=move4

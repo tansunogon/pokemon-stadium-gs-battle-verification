@@ -1,0 +1,71 @@
+format: 1
+# 技: すなかけ
+rule: normal
+
+party 1p: 3
+ラフレシア type=くさ/どく lv=50 sex=m hp=257 atk=194 def=93 spe=141 s_atk=109 s_def=62 item=じしゃく moves=すなかけ,すなあらし,わたほうし,シャドーボール hidden_power=かくとう/68
+ストライク type=ひこう/むし lv=50 sex=m hp=245 atk=148 def=130 spe=112 s_atk=107 s_def=61 item=みずたまリボン moves=すなかけ,まきつく,フラッシュ,かえんぐるま hidden_power=みず/61
+ヒマナッツ type=くさ lv=50 sex=m hp=205 atk=172 def=182 spe=166 s_atk=159 s_def=85 item=おうじゃのしるし moves=すなかけ,テレポート,あくむ,とける hidden_power=あく/65
+
+party 2p: 2
+ヒマナッツ type=くさ lv=50 sex=m hp=219 atk=118 def=167 spe=143 s_atk=142 s_def=155 item=おうごんのみ moves=トライアタック happiness=184 hidden_power=ドラゴン/69
+ハガネール type=じめん/はがね lv=50 sex=f hp=213 atk=92 def=143 spe=72 s_atk=117 s_def=96 moves=かえんほうしゃ,しんそく,げきりん,ふきとばし hidden_power=ドラゴン/43
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 123/256 => no
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 54/256 => yes
+2p secondary: 20/256 => yes
+2p tri_attack: やけど
+1p crit: 128/256 => no
+1p damage: 2/39 => 218
+1p secondary: 51/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 77/256 => yes
+2p secondary: 10/256 => yes
+2p tri_attack: やけど
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 63/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 120/256 => yes
+2p secondary: 51/256 => yes
+2p tri_attack: やけど
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 10/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 127/256 => yes
+2p secondary: 173/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 109/256 => yes
+2p secondary: 49/256 => yes
+2p tri_attack: まひ
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 5/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 92/256 => no
+replace: 1p=3
+
+turn 8
+choose: 1p=move1 2p=switch2

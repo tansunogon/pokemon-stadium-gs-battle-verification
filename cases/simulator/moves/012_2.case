@@ -1,0 +1,27 @@
+format: 1
+# 技: ハサミギロチン
+rule: normal
+
+party 1p: 2
+エンテイ type=ほのお lv=50 sex=none hp=170 atk=190 def=94 spe=96 s_atk=143 s_def=168 moves=ハサミギロチン,ねむる,いびき,ミルクのみ hidden_power=むし/59
+ゴース type=どく/ゴースト lv=50 sex=m hp=250 atk=93 def=112 spe=64 s_atk=168 s_def=126 item=おうごんのみ moves=ハサミギロチン,みがわり,はねる,どくのこな hidden_power=はがね/57
+
+party 2p: 2
+フシギバナ type=くさ/どく lv=50 sex=m hp=257 atk=169 def=91 spe=133 s_atk=148 s_def=194 item=くろおび moves=はなびらのまい happiness=142 hidden_power=みず/62
+シャワーズ type=みず lv=50 sex=m hp=156 atk=157 def=146 spe=79 s_atk=74 s_def=83 item=まひなおしのみ moves=だいもんじ,からにこもる,メガトンパンチ,いやなおと happiness=107 hidden_power=むし/64
+
+turn 1
+choose: 1p=move1 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 3/256 => yes
+2p damage: 2/39 => 218
+1p accuracy: 71/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 77/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p accuracy: 24/256 => yes

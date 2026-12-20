@@ -1,0 +1,53 @@
+format: 1
+# 技: きしかいせい
+rule: normal
+
+party 1p: 3
+パラセクト type=くさ/むし lv=50 sex=m hp=254 atk=116 def=93 spe=176 s_atk=141 s_def=68 item=こおったきのみ moves=きしかいせい,とびひざげり,オウムがえし,ふきとばし hidden_power=くさ/54
+ニョロトノ type=みず lv=50 sex=m hp=244 atk=70 def=61 spe=181 s_atk=128 s_def=150 moves=きしかいせい,りゅうのいぶき,しんそく,つのでつく happiness=127 hidden_power=こおり/62
+ドガース type=どく lv=50 sex=m hp=165 atk=70 def=136 spe=112 s_atk=86 s_def=123 item=やわらかいすな moves=きしかいせい,めざめるパワー,ヘドロこうげき hidden_power=ゴースト/63
+
+party 2p: 2
+メノクラゲ type=みず/どく lv=50 sex=m hp=197 atk=99 def=161 spe=81 s_atk=140 s_def=62 item=ながねぎ moves=くろいきり,こうそくスピン,がまん happiness=88 hidden_power=あく/51
+ヤドキング type=みず/エスパー lv=50 sex=m hp=226 atk=130 def=92 spe=168 s_atk=149 s_def=167 item=ひかりのこな moves=ひっさつまえば hidden_power=じめん/62
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+2p bide_turns: 2/2 => 4
+
+turn 4
+choose: 1p=move4 2p=switch2
+1p accuracy: 127/256 => yes
+1p force_switch: 1
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move3 2p=move1
+1p crit: 173/256 => no
+1p damage: 32/39 => 248
+
+turn 7
+choose: 1p=move4 2p=move1
+1p force_switch: 2
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 2/256 => yes
+2p crit: 5/256 => yes
+2p damage: 23/39 => 239
+2p accuracy: 177/256 => yes
+2p secondary: 23/256 => yes

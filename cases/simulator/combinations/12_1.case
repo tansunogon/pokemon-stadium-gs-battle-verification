@@ -1,0 +1,52 @@
+format: 1
+# 組み合わせ: ガラガラ・ふといホネ・かえんほうしゃ 対 なし
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=242 atk=88 def=91 spe=143 s_atk=104 s_def=184 item=ふといホネ moves=かえんほうしゃ,ミサイルばり,ダブルニードル,ふみつけ hidden_power=むし/31
+ハッサム type=むし/はがね lv=50 sex=f hp=233 atk=185 def=156 spe=160 s_atk=138 s_def=99 item=ふといホネ moves=かえんほうしゃ,プレゼント,じこあんじ,トライアタック happiness=155 hidden_power=ゴースト/42
+
+party 2p: 2
+アーボ type=どく lv=50 sex=f hp=210 atk=200 def=81 spe=159 s_atk=97 s_def=77 item=しんぴのしずく moves=うらみ hidden_power=みず/35
+テッポウオ type=みず lv=50 sex=f hp=212 atk=99 def=83 spe=128 s_atk=192 s_def=67 item=じしゃく moves=ネコにこばん hidden_power=こおり/47
+
+turn 1
+choose: 1p=move4 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p accuracy: 188/256 => yes
+1p crit: 146/256 => no
+1p damage: 27/39 => 243
+1p multi_hit: 6/8 => 3
+1p crit: 16/256 => yes
+1p damage: 37/39 => 253
+1p crit: 8/256 => yes
+1p damage: 1/39 => 217
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 116/256 => no
+1p damage: 24/39 => 240
+1p secondary: 25/256 => yes
+2p crit: 129/256 => no
+2p damage: 32/39 => 248
+replace: 2p=1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 8/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 14/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p spite: 3/4 => 4
+1p crit: 2/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 5/256 => yes

@@ -1,0 +1,67 @@
+format: 1
+# 技: でんきショック
+rule: normal
+
+party 1p: 2
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=233 atk=102 def=92 spe=77 s_atk=175 s_def=164 moves=でんきショック,きあいだめ,ハイドロポンプ,オーロラビーム hidden_power=くさ/49
+ブーバー type=ほのお lv=50 sex=m hp=157 atk=103 def=94 spe=122 s_atk=126 s_def=196 item=くろおび moves=でんきショック,うらみ,あさのひざし,はがねのつばさ hidden_power=じめん/52
+
+party 2p: 3
+サンダース type=でんき lv=50 sex=m hp=252 atk=116 def=166 spe=182 s_atk=83 s_def=164 item=きよめのおふだ moves=しっぽをふる,かくばる,ドリルくちばし,じたばた happiness=246 hidden_power=ドラゴン/54
+ズバット type=どく/ひこう lv=50 sex=m hp=153 atk=162 def=93 spe=128 s_atk=161 s_def=75 moves=タマゴばくだん,じたばた,つのドリル,かまいたち happiness=63 hidden_power=むし/59
+トランセル type=むし lv=50 sex=m hp=220 atk=182 def=109 spe=137 s_atk=179 s_def=70 moves=でんじは,まるくなる,にほんばれ hidden_power=どく/51
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 23/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 254/256 => no
+1p damage: 21/39 => 237
+1p secondary: 15/256 => yes
+2p paralysis: 18/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 64/256 => no
+1p damage: 11/39 => 227
+1p secondary: 112/256 => no
+2p paralysis: 118/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 230/256 => no
+1p damage: 13/39 => 229
+1p secondary: 9/256 => yes
+2p paralysis: 64/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+1p secondary: 25/256 => yes
+2p paralysis: 30/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 26/256 => no
+2p paralysis: 53/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p crit: 63/256 => no
+1p damage: 18/39 => 234
+1p secondary: 12/256 => yes
+2p paralysis: 64/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p secondary: 217/256 => no
+2p paralysis: 115/256 => no

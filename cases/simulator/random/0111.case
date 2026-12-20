@@ -1,0 +1,62 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+ジュゴン type=みず/こおり lv=50 sex=m hp=108 atk=38 def=62 spe=72 s_atk=44 s_def=102 moves=とびげり,くろいきり,やつあたり,すなかけ happiness=95 hidden_power=みず/62 pp=10,27,3,0 ppup=0,0,1,1
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=73 atk=124 def=162 spe=126 s_atk=64 s_def=151 item=かたいいし moves=したでなめる,スパーク,ソーラービーム,あまいかおり happiness=120 hidden_power=みず/61
+
+party 2p: 1
+イノムー type=こおり/じめん lv=50 sex=m hp=203 atk=67 def=42 spe=145 s_atk=84 s_def=122 item=こおったきのみ moves=ボーンラッシュ,ふぶき,バリアー,ロケットずつき happiness=100 hidden_power=ドラゴン/67 ppup=1,3,0,0
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 10/256 => yes
+1p damage: 5/39 => 221
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 204/256 => yes
+2p crit: 8/256 => yes
+2p damage: 33/39 => 249
+2p multi_hit: 8/8 => 5
+2p crit: 12/256 => yes
+2p damage: 17/39 => 233
+2p crit: 185/256 => no
+2p damage: 11/39 => 227
+2p crit: 15/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=2
+
+turn 3
+choose: 1p=move3 2p=move2
+2p crit: 135/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 179/256 => no
+2p secondary: 236/256 => no
+
+turn 4
+choose: 1p=none 2p=move4
+1p crit: 7/256 => yes
+1p damage: 37/39 => 253
+
+turn 5
+choose: 1p=move4 2p=none
+2p crit: 192/256 => no
+2p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 172/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 245/256 => no
+2p secondary: 15/256 => yes
+1p crit: 60/256 => no
+1p damage: 37/39 => 253
+1p secondary: 2/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 7/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 61/256 => yes

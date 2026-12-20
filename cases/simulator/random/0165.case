@@ -1,0 +1,72 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 6
+ヘラクロス type=かくとう/むし lv=5 sex=f hp=29 atk=12 def=12 spe=10 s_atk=9 s_def=9 item=せんせいのツメ moves=きゅうけつ,じしん,こうそくスピン,あまいかおり hidden_power=でんき/37 ppup=0,0,1,3
+ドガース type=どく lv=5 sex=f hp=24 atk=8 def=26 spe=8 s_atk=28 s_def=18 moves=ギガドレイン,ねむる,こうそくスピン,サイケこうせん hidden_power=エスパー/42 ppup=1,0,0,3
+ジュゴン type=みず/こおり lv=50 sex=f hp=95 atk=36 def=140 spe=124 s_atk=53 s_def=148 item=のろいのおふだ moves=ねむる,ねごと,あやしいひかり,おうふくビンタ happiness=105 hidden_power=エスパー/31 ppup=0,0,1,0
+ウツドン type=くさ/どく lv=30 sex=f hp=84 atk=89 def=44 spe=102 s_atk=74 s_def=85 moves=スパーク,マッハパンチ,しろいきり,せいちょう happiness=203 hidden_power=みず/36 ppup=0,1,0,0
+キュウコン type=ほのお lv=5 sex=f hp=20 atk=27 def=12 spe=17 s_atk=10 s_def=29 item=ピンクのリボン moves=はなびらのまい,つるのムチ hidden_power=ほのお/52
+カポエラー type=かくとう lv=5 sex=m hp=41 atk=28 def=24 spe=7 s_atk=26 s_def=18 item=せんせいのツメ moves=ねむる,ねごと,ものまね,りゅうのいかり hidden_power=ほのお/49
+
+party 2p: 1
+アズマオウ type=みず lv=5 sex=m hp=42 atk=27 def=20 spe=10 s_atk=30 s_def=24 item=でんきだま moves=つるぎのまい,りゅうのいかり,オーロラビーム happiness=229 hidden_power=どく/62
+
+turn 1
+choose: 1p=move3 2p=move3
+1p quick_claw: 226/256 => no
+both speed_tie: 1/2 => 1p
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+2p crit: 14/256 => yes
+2p damage: 7/39 => 223
+2p secondary: 25/256 => yes
+replace: 1p=5
+
+turn 2
+choose: 1p=move1 2p=move3
+1p rampage_turns: 1/2 => 2
+1p crit: 126/256 => no
+1p damage: 28/39 => 244
+2p crit: 207/256 => no
+2p damage: 34/39 => 250
+2p secondary: 4/256 => yes
+
+turn 3
+choose: 1p=none 2p=move2
+1p rampage_confuse: 2/2 => 3
+1p crit: 48/256 => no
+1p damage: 31/39 => 247
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 82/256 => no
+2p damage: 30/39 => 246
+2p secondary: 21/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move1
+
+turn 9
+choose: 1p=move2 2p=move1
+
+turn 10
+choose: 1p=move3 2p=move2
+1p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+
+turn 11
+choose: 1p=move2 2p=move1
+2p confusion: 1/2 => yes

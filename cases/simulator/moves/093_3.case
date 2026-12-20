@@ -1,0 +1,66 @@
+format: 1
+# 技: ねんりき
+rule: normal
+
+party 1p: 2
+マタドガス type=どく lv=50 sex=m hp=198 atk=190 def=83 spe=185 s_atk=178 s_def=162 moves=ねんりき,ちきゅうなげ,やどりぎのタネ,ボーンラッシュ hidden_power=いわ/59
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=242 atk=188 def=138 spe=156 s_atk=196 s_def=162 item=ひかりのこな moves=ねんりき,かみつく,いかり hidden_power=くさ/50
+
+party 2p: 2
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=208 atk=176 def=67 spe=89 s_atk=100 s_def=97 item=きのみ moves=しびれごな,でんじほう,みがわり,クロスチョップ hidden_power=ほのお/61
+エビワラー type=かくとう lv=50 sex=m hp=186 atk=141 def=153 spe=143 s_atk=197 s_def=177 item=でんきだま moves=とっしん hidden_power=じめん/68
+
+turn 1
+choose: 1p=move2 2p=move1
+2p accuracy: 192/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 108/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+2p crit: 196/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 128/256 => no
+2p secondary: 28/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 12/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 13/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move4 2p=move1
+1p accuracy: 141/256 => yes
+1p crit: 8/256 => yes
+1p damage: 1/39 => 217
+1p multi_hit: 8/8 => 5
+1p crit: 136/256 => no
+1p damage: 9/39 => 225
+1p crit: 48/256 => no
+1p damage: 27/39 => 243
+1p crit: 14/256 => yes
+1p damage: 32/39 => 248
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+2p crit: 185/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 206/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+1p secondary: 2/256 => yes
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move2 2p=move1

@@ -1,0 +1,58 @@
+format: 1
+# 技: まるくなる
+rule: normal
+
+party 1p: 2
+パラセクト type=くさ/むし lv=50 sex=m hp=219 atk=182 def=116 spe=182 s_atk=80 s_def=106 item=メタルコート moves=まるくなる,ころがる,テクスチャー２,ほろびのうた hidden_power=ほのお/70
+ハクリュー type=ドラゴン lv=50 sex=f hp=200 atk=158 def=63 spe=124 s_atk=192 s_def=183 item=きよめのおふだ moves=まるくなる,ころがる,がまん,ねごと hidden_power=はがね/35
+
+party 2p: 2
+デンリュウ type=でんき lv=50 sex=f hp=249 atk=97 def=94 spe=129 s_atk=149 s_def=139 item=けむりだま moves=ねんりき,ヨガのポーズ,ずつき hidden_power=ひこう/39
+シェルダー type=みず lv=50 sex=f hp=232 atk=113 def=68 spe=171 s_atk=79 s_def=130 item=たべのこし moves=かみくだく,すてみタックル,とびげり,にらみつける happiness=140 hidden_power=でんき/39
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 41/256 => no
+2p damage: 10/39 => 226
+2p secondary: 76/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 109/256 => no
+1p accuracy: 230/256 => no
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p secondary: 250/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 108/256 => no
+2p damage: 5/39 => 221
+2p secondary: 1/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 6
+choose: 1p=move3 2p=move3
+1p confusion: 1/2 => yes
+2p crit: 10/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 45/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p secondary: 55/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+2p secondary: 25/256 => yes
+2p confuse_turns: 4/4 => 5

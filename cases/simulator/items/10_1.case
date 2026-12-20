@@ -1,0 +1,63 @@
+format: 1
+# 持ち物: こおったきのみ
+rule: normal
+
+party 1p: 3
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=211 atk=138 def=67 spe=79 s_atk=152 s_def=159 item=こおったきのみ moves=ものまね,ホネブーメラン,かみなり,あさのひざし hidden_power=こおり/36
+ゴースト type=どく/ゴースト lv=50 sex=f hp=253 atk=175 def=156 spe=110 s_atk=104 s_def=156 item=こおったきのみ moves=じこさいせい,いかり,バリアー hidden_power=ゴースト/37
+ニューラ type=こおり/あく lv=50 sex=f hp=243 atk=141 def=166 spe=183 s_atk=129 s_def=105 item=こおったきのみ moves=へんしん hidden_power=じめん/48
+
+party 2p: 2
+グライガー type=じめん/ひこう lv=50 sex=f hp=184 atk=77 def=136 spe=188 s_atk=100 s_def=112 item=やわらかいすな moves=かえんほうしゃ,なみのり,じわれ,シャドーボール hidden_power=はがね/32
+ピカチュウ type=でんき lv=50 sex=f hp=192 atk=98 def=68 spe=150 s_atk=75 s_def=71 item=きあいのハチマキ moves=かえんほうしゃ,メガトンパンチ,とびげり,ずつき happiness=199 hidden_power=みず/37
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=switch3 2p=move3
+2p accuracy: 235/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 75/256 => no
+
+turn 4
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 4/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 28/256 => yes
+2p crit: 206/256 => no
+2p damage: 29/39 => 245
+2p secondary: 51/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+2p secondary: 23/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 165/256 => no
+1p damage: 24/39 => 240
+1p secondary: 23/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 6/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 26/256 => no
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=move1
+2p crit: 237/256 => no
+2p damage: 13/39 => 229
+2p secondary: 99/256 => no

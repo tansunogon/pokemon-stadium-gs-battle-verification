@@ -1,0 +1,66 @@
+format: 1
+# 組み合わせ: オーロラビーム 対 しろいきり
+rule: normal
+
+party 1p: 2
+ニドリーナ type=どく lv=50 sex=f hp=176 atk=161 def=81 spe=115 s_atk=84 s_def=149 item=きよめのおふだ moves=オーロラビーム,へんしん,ふみつけ,しろいきり hidden_power=ドラゴン/36
+ニョロボン type=みず/かくとう lv=50 sex=f hp=158 atk=183 def=174 spe=133 s_atk=120 s_def=179 item=くろおび moves=オーロラビーム,ふきとばし,まわしげり,ナイトヘッド hidden_power=かくとう/49
+
+party 2p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=140 atk=198 def=157 spe=85 s_atk=63 s_def=87 item=はかいのいでんし moves=しろいきり,バトンタッチ,かぜおこし,ホネブーメラン happiness=221 hidden_power=むし/35
+イノムー type=こおり/じめん lv=50 sex=f hp=169 atk=89 def=109 spe=117 s_atk=62 s_def=171 moves=しろいきり,かぜおこし,にほんばれ,ギガドレイン happiness=226 hidden_power=でんき/42
+
+turn 1
+choose: 1p=move1 2p=move4
+2p confuse_turns: 2/4 => 3
+1p crit: 18/256 => no
+1p damage: 4/39 => 220
+1p secondary: 26/256 => no
+2p confusion: 2/2 => no
+2p accuracy: 52/256 => yes
+2p crit: 94/256 => no
+2p damage: 3/39 => 219
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 26/256 => no
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 126/256 => no
+1p damage: 6/39 => 222
+1p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move1
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 194/256 => no
+1p damage: 29/39 => 245
+1p secondary: 25/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 124/256 => no
+1p damage: 19/39 => 235
+1p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 15/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 26/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 233/256 => no
+1p damage: 1/39 => 217
+1p secondary: 25/256 => yes
+2p crit: 40/256 => no
+2p damage: 20/39 => 236

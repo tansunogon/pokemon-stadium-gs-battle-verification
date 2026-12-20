@@ -1,0 +1,71 @@
+format: 1
+# 持ち物: ながねぎ
+rule: normal
+
+party 1p: 3
+イシツブテ type=じめん/いわ lv=50 sex=f hp=180 atk=70 def=132 spe=170 s_atk=195 s_def=115 item=ながねぎ moves=ほのおのパンチ,つのドリル,みだれひっかき,おいうち hidden_power=エスパー/36
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=147 atk=187 def=166 spe=95 s_atk=171 s_def=107 item=ながねぎ moves=やつあたり,たたきつける,わたほうし,どろかけ hidden_power=エスパー/36
+ムチュール type=こおり/エスパー lv=50 sex=f hp=197 atk=152 def=60 spe=92 s_atk=89 s_def=126 item=ながねぎ moves=だいばくはつ,あまえる,やどりぎのタネ,ちょうおんぱ hidden_power=どく/50
+
+party 2p: 3
+ゴース type=どく/ゴースト lv=50 sex=m hp=236 atk=199 def=80 spe=173 s_atk=174 s_def=60 item=せんせいのツメ moves=でんじは happiness=218 hidden_power=ドラゴン/55
+カブトプス type=みず/いわ lv=50 sex=m hp=178 atk=112 def=171 spe=177 s_atk=60 s_def=83 item=まがったスプーン moves=うらみ,たたきつける hidden_power=どく/56
+ミュウ type=エスパー lv=50 sex=none hp=159 atk=70 def=129 spe=186 s_atk=71 s_def=165 moves=メガトンパンチ,かまいたち,はねる,つるぎのまい hidden_power=むし/56
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 2/256 => yes
+1p crit: 254/256 => no
+1p damage: 5/39 => 221
+1p secondary: 1/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 189/256 => no
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 25/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move1
+2p quick_claw: 217/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 14/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 106/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 239/256 => no
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+1p secondary: 21/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+2p spite: 1/4 => 2
+1p accuracy: 23/256 => yes
+1p crit: 2/256 => yes
+1p damage: 28/39 => 244
+1p multi_hit: 6/8 => 3
+1p crit: 90/256 => no
+1p damage: 35/39 => 251
+1p crit: 11/256 => yes
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=move1 2p=move1
+2p spite: 3/4 => 4
+1p crit: 4/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 192/256 => no
+
+turn 8
+choose: 1p=move3 2p=move1
+2p spite: 3/4 => 4
+replace: 2p=3

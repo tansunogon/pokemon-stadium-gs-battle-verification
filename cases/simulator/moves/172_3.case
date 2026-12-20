@@ -1,0 +1,60 @@
+format: 1
+# 技: かえんぐるま
+rule: normal
+
+party 1p: 2
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=190 atk=104 def=129 spe=72 s_atk=74 s_def=85 item=メタルパウダー moves=かえんぐるま,どくどく,すなかけ,たつまき hidden_power=ひこう/49
+オコリザル type=かくとう lv=50 sex=f hp=217 atk=107 def=135 spe=110 s_atk=175 s_def=123 moves=かえんぐるま,あくまのキッス,つばさでうつ,ヘドロこうげき hidden_power=ドラゴン/34
+
+party 2p: 3
+ラプラス type=みず/こおり lv=50 sex=m hp=177 atk=167 def=144 spe=146 s_atk=193 s_def=131 item=くろおび moves=はさむ,つのでつく,くろいきり,じたばた happiness=15 hidden_power=くさ/61
+パラセクト type=くさ/むし lv=50 sex=f hp=154 atk=95 def=61 spe=96 s_atk=134 s_def=188 moves=みだれひっかき,バトンタッチ,こうそくスピン,はたく happiness=16 hidden_power=くさ/32
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=254 atk=99 def=118 spe=179 s_atk=67 s_def=116 item=きのみ moves=ほろびのうた,いとをはく,キノコのほうし,おいうち happiness=24 hidden_power=くさ/70
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 199/256 => no
+2p damage: 22/39 => 238
+1p crit: 33/256 => no
+1p damage: 39/39 => 255
+1p secondary: 25/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 12/256 => yes
+2p damage: 9/39 => 225
+
+turn 3
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 191/256 => yes
+1p crit: 11/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 183/256 => no
+
+turn 4
+choose: 1p=switch2 2p=move3
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 81/256 => no
+1p damage: 39/39 => 255
+1p secondary: 23/256 => yes
+
+turn 6
+choose: 1p=move1 2p=switch3
+1p crit: 179/256 => no
+1p damage: 22/39 => 238
+1p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move4 2p=move2
+2p accuracy: 120/256 => yes
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 72/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p sleep: 7/19 => 2

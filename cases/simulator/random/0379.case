@@ -1,0 +1,74 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 6
+オクタン type=みず lv=55 sex=f hp=103 atk=107 def=59 spe=67 s_atk=71 s_def=44 moves=スモッグ,いびき,りゅうのいかり,キノコのほうし hidden_power=はがね/44 ppup=0,0,1,3
+ヌオー type=みず/じめん lv=55 sex=m hp=196 atk=59 def=177 spe=127 s_atk=171 s_def=84 item=せんせいのツメ moves=ドわすれ,シャドーボール,からてチョップ hidden_power=でんき/67 ppup=3,0,1
+メタモン type=ノーマル lv=55 sex=none hp=119 atk=178 def=96 spe=71 s_atk=139 s_def=104 item=はかいのいでんし moves=ミラーコート,みずでっぽう,かみくだく,はたく hidden_power=はがね/41 ppup=0,3,0,0
+シャワーズ type=みず lv=50 sex=m hp=87 atk=118 def=66 spe=111 s_atk=111 s_def=42 item=メタルパウダー moves=いあいぎり,オーロラビーム,トライアタック,てんしのキッス happiness=221 hidden_power=みず/37 ppup=0,3,0,0
+カイリュー type=ひこう/ドラゴン lv=55 sex=f hp=171 atk=67 def=169 spe=80 s_atk=82 s_def=72 moves=アンコール,スケッチ,へびにらみ,ハサミギロチン hidden_power=みず/45 ppup=0,3,0,0
+オムスター type=みず/いわ lv=55 sex=m hp=154 atk=130 def=126 spe=171 s_atk=176 s_def=137 item=どくバリ moves=かみなり,がまん,おうふくビンタ,ピヨピヨパンチ hidden_power=くさ/44 ppup=0,0,1,0
+
+party 2p: 1
+ネイティオ type=ひこう/エスパー lv=55 sex=f hp=153 atk=107 def=102 spe=44 s_atk=134 s_def=141 item=かたいいし moves=てんしのキッス,テクスチャー,バリアー,たきのぼり happiness=42 hidden_power=いわ/34 pp=3,11,2,1 ppup=3,0,0,0
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p secondary: 201/256 => no
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 8/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 7/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move4
+1p sleep: 2/19 => 2
+
+turn 4
+choose: 1p=move3 2p=move4
+
+turn 5
+choose: 1p=move4 2p=move1
+2p accuracy: 171/256 => yes
+2p confuse_turns: 2/4 => 3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+
+turn 7
+choose: 1p=move3 2p=move1
+1p confusion: 1/2 => yes
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 181/256 => no
+1p damage: 4/39 => 220
+1p secondary: 38/256 => no
+2p conversion: 4
+
+turn 9
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 243/256 => no
+2p accuracy: 90/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 10
+choose: 1p=move3 2p=move2
+1p confusion: 1/2 => yes
+2p conversion: 1
+
+turn 11
+choose: 1p=move3 2p=move1
+1p crit: 1/256 => yes
+1p damage: 19/39 => 235

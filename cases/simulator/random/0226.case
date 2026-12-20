@@ -1,0 +1,18 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ドククラゲ type=みず/どく lv=30 sex=f hp=91 atk=24 def=93 spe=37 s_atk=76 s_def=35 item=せんせいのツメ moves=メガホーン hidden_power=はがね/46
+
+party 2p: 3
+ヤドン type=みず/エスパー lv=50 sex=f hp=73 atk=165 def=57 spe=132 s_atk=91 s_def=152 moves=ふみつけ hidden_power=あく/49
+ウツボット type=くさ/どく lv=30 sex=m hp=146 atk=57 def=78 spe=36 s_atk=95 s_def=95 item=ふしぎなきのみ moves=でんじほう,いばる,のろい,オクタンほう hidden_power=こおり/56 ppup=1,3,3,1
+アーボック type=どく lv=100 sex=m hp=223 atk=254 def=93 spe=256 s_atk=212 s_def=147 item=にがいきのみ moves=どくどく,はなびらのまい,どくガス,みらいよち happiness=68 hidden_power=かくとう/59 ppup=0,0,3,3
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+2p crit: 12/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 76/256 => yes

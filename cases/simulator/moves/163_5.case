@@ -1,0 +1,68 @@
+format: 1
+# 技: きりさく
+rule: normal
+
+party 1p: 2
+フシギバナ type=くさ/どく lv=50 sex=m hp=142 atk=68 def=165 spe=95 s_atk=70 s_def=167 item=きのみジュース moves=きりさく,ねむる,ねごと,あまえる hidden_power=あく/44
+ミニリュウ type=ドラゴン lv=50 sex=f hp=166 atk=92 def=138 spe=70 s_atk=103 s_def=105 item=きのみ moves=きりさく,サイケこうせん,トライアタック,とびげり hidden_power=ほのお/46
+
+party 2p: 2
+ウツドン type=くさ/どく lv=50 sex=m hp=232 atk=98 def=113 spe=172 s_atk=198 s_def=75 item=ながねぎ moves=せいなるほのお,シャドーボール,すいとる,みずでっぽう hidden_power=こおり/57
+ガーディ type=ほのお lv=50 sex=m hp=235 atk=163 def=93 spe=161 s_atk=100 s_def=143 item=するどいくちばし moves=トリプルキック,ロックオン happiness=203 hidden_power=ひこう/57
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 246/256 => no
+2p damage: 20/39 => 236
+1p crit: 64/256 => yes
+1p damage: 23/39 => 239
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+2p accuracy: 75/256 => yes
+2p secondary: 222/256 => no
+1p crit: 40/256 => yes
+1p damage: 4/39 => 220
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 3/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 3/256 => yes
+1p crit: 53/256 => yes
+1p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move3 2p=move3
+2p crit: 4/256 => yes
+2p damage: 26/39 => 242
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 38/256 => no
+2p damage: 32/39 => 248
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+1p crit: 38/256 => yes
+1p damage: 38/39 => 254
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+2p secondary: 52/256 => no
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+1p secondary: 21/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 8
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+replace: 2p=2

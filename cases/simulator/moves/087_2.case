@@ -1,0 +1,77 @@
+format: 1
+# 技: かみなり
+rule: normal
+
+party 1p: 3
+サンダース type=でんき lv=50 sex=m hp=204 atk=138 def=175 spe=176 s_atk=198 s_def=133 moves=かみなり,あまごい,かげぶんしん,エアロブラスト hidden_power=ドラゴン/64
+バンギラス type=いわ/あく lv=50 sex=m hp=156 atk=85 def=68 spe=80 s_atk=120 s_def=134 item=せんせいのツメ moves=かみなり,あまごい,しびれごな,オウムがえし happiness=113 hidden_power=いわ/57
+ピィ type=ノーマル lv=50 sex=m hp=221 atk=155 def=61 spe=152 s_atk=194 s_def=137 item=けむりだま moves=かみなり,あまごい,クモのす,カウンター happiness=29 hidden_power=むし/62
+
+party 2p: 2
+ニョロトノ type=みず lv=50 sex=f hp=200 atk=132 def=179 spe=178 s_atk=162 s_def=159 item=ピンクのリボン moves=つるのムチ,タマゴばくだん,ゴッドバード,ネコにこばん happiness=48 hidden_power=むし/49
+サイホーン type=じめん/いわ lv=50 sex=f hp=190 atk=167 def=154 spe=100 s_atk=79 s_def=188 item=おまもりこばん moves=へんしん,ネコにこばん,しめつける happiness=130 hidden_power=ほのお/41
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 60/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 161/256 => yes
+1p crit: 4/256 => yes
+1p accuracy: 180/256 => no
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+1p crit: 193/256 => no
+1p accuracy: 34/256 => yes
+1p secondary: 32/256 => yes
+1p damage: 10/39 => 226
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 144/256 => no
+1p accuracy: 3/256 => yes
+1p secondary: 164/256 => no
+1p damage: 18/39 => 234
+replace: 2p=2
+
+turn 4
+choose: 1p=move3 2p=move3
+2p accuracy: 76/256 => yes
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+2p trap_turns: 1/4 => 3
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 218/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 56/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 17/256 => yes
+2p accuracy: 105/256 => yes
+2p secondary: 174/256 => no
+2p damage: 22/39 => 238
+replace: 1p=2
+
+turn 7
+choose: 1p=move3 2p=move1
+1p quick_claw: 82/256 => no
+2p crit: 193/256 => no
+2p accuracy: 54/256 => yes
+2p secondary: 26/256 => yes
+2p damage: 6/39 => 222
+1p paralysis: 63/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p quick_claw: 114/256 => no
+2p crit: 65/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 13/256 => yes
+1p paralysis: 63/256 => yes

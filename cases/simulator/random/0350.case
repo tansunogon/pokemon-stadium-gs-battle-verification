@@ -1,0 +1,77 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+クラブ type=みず lv=5 sex=m hp=45 atk=18 def=9 spe=9 s_atk=10 s_def=30 moves=つつく,あばれる,ころがる,サイケこうせん hidden_power=くさ/56 ppup=1,1,1,3
+ライコウ type=でんき lv=5 sex=none hp=30 atk=29 def=23 spe=16 s_atk=11 s_def=8 moves=ひっさつまえば,まわしげり,いびき,はねる hidden_power=ドラゴン/59
+プリン type=ノーマル lv=5 sex=m hp=28 atk=23 def=24 spe=27 s_atk=23 s_def=7 item=おうじゃのしるし moves=かげぶんしん,ドリルくちばし,にほんばれ,つるぎのまい hidden_power=かくとう/65 ppup=1,0,3,0
+
+party 2p: 6
+マンタイン type=みず/ひこう lv=5 sex=f hp=15 atk=9 def=29 spe=12 s_atk=19 s_def=9 item=せんせいのツメ moves=みねうち,カウンター,けたぐり hidden_power=どく/48
+サンドパン type=じめん lv=5 sex=f hp=21 atk=22 def=17 spe=15 s_atk=8 s_def=18 item=でんきだま moves=はねる hidden_power=みず/32 pp=38
+クラブ type=みず lv=5 sex=m hp=21 atk=21 def=22 spe=11 s_atk=30 s_def=27 item=ふしぎなきのみ moves=みやぶる,シャドーボール,れんぞくぎり,はっぱカッター happiness=77 hidden_power=ひこう/57 ppup=1,1,0,0
+ナッシー type=くさ/エスパー lv=5 sex=f hp=44 atk=11 def=25 spe=17 s_atk=8 s_def=9 item=おうじゃのしるし moves=にどげり,キノコのほうし,ソニックブーム,たいあたり hidden_power=ほのお/49 ppup=1,0,0,3
+キリンリキ type=ノーマル/エスパー lv=5 sex=f hp=23 atk=15 def=26 spe=21 s_atk=14 s_def=25 moves=クラブハンマー,ねんりき,トライアタック,スピードスター hidden_power=いわ/31 ppup=1,3,3,0
+ミュウツー type=エスパー lv=5 sex=none hp=41 atk=13 def=30 spe=18 s_atk=22 s_def=14 item=でんきだま moves=いとをはく,なみのり,たたきつける,ほのおのうず hidden_power=くさ/52 ppup=0,0,1,0
+
+turn 1
+choose: 1p=move3 2p=move3
+2p quick_claw: 61/256 => no
+2p crit: 28/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 150/256 => yes
+2p secondary: 55/256 => yes
+
+turn 2
+choose: 1p=move3 2p=switch5
+1p crit: 1/256 => yes
+1p accuracy: 100/256 => yes
+1p damage: 1/39 => 217
+
+turn 3
+choose: 1p=none 2p=move3
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+2p secondary: 134/256 => no
+1p crit: 12/256 => yes
+1p accuracy: 71/256 => yes
+1p damage: 2/39 => 218
+
+turn 4
+choose: 1p=none 2p=move3
+2p crit: 127/256 => no
+2p damage: 16/39 => 232
+replace: 1p=3
+
+turn 5
+choose: 1p=move2 2p=move2
+1p crit: 232/256 => no
+1p damage: 13/39 => 229
+1p kings_rock: 152/256 => no
+2p crit: 103/256 => no
+2p damage: 27/39 => 243
+2p secondary: 1/256 => yes
+2p confuse_turns: 3/4 => 4
+
+turn 6
+choose: 1p=move3 2p=move2
+1p confusion: 1/2 => yes
+2p crit: 176/256 => no
+2p damage: 24/39 => 240
+2p secondary: 39/256 => no
+replace: 1p=2
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+2p secondary: 25/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 18/256 => yes

@@ -1,0 +1,36 @@
+format: 1
+# 技: ふぶき
+rule: normal
+
+party 1p: 2
+カブト type=みず/いわ lv=50 sex=m hp=251 atk=184 def=64 spe=88 s_atk=154 s_def=147 item=みずたまリボン moves=ふぶき,ふきとばし,ハサミギロチン,かえんほうしゃ happiness=19 hidden_power=くさ/68
+ベイリーフ type=くさ lv=50 sex=m hp=197 atk=144 def=80 spe=165 s_atk=66 s_def=105 moves=ふぶき,からにこもる,あまえる,つのドリル hidden_power=エスパー/55
+
+party 2p: 2
+タマタマ type=くさ/エスパー lv=50 sex=m hp=222 atk=79 def=155 spe=83 s_atk=116 s_def=93 item=おうごんのみ moves=しびれごな,つきのひかり,かげぶんしん,にらみつける hidden_power=むし/69
+サイホーン type=じめん/いわ lv=50 sex=f hp=159 atk=185 def=122 spe=63 s_atk=191 s_def=116 item=おうじゃのしるし moves=からではさむ,みちづれ,あやしいひかり,りゅうのいぶき happiness=44 hidden_power=じめん/41
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 3/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 44/256 => yes
+1p secondary: 26/256 => no
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 202/256 => no
+1p secondary: 26/256 => no
+2p crit: 6/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 196/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 8/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 141/256 => yes
+1p secondary: 17/256 => yes

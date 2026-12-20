@@ -1,0 +1,60 @@
+format: 1
+# 技: クラブハンマー
+rule: normal
+
+party 1p: 3
+プテラ type=ひこう/いわ lv=50 sex=m hp=149 atk=115 def=185 spe=180 s_atk=143 s_def=91 item=もくたん moves=クラブハンマー,はっぱカッター,スプーンまげ,きりさく hidden_power=エスパー/42
+ヤドン type=みず/エスパー lv=50 sex=f hp=236 atk=151 def=117 spe=82 s_atk=164 s_def=165 item=きせきのみ moves=クラブハンマー,ねごと,ハイドロポンプ,ギガドレイン happiness=181 hidden_power=はがね/37
+ミュウ type=エスパー lv=50 sex=none hp=228 atk=181 def=136 spe=145 s_atk=88 s_def=65 item=くろおび moves=クラブハンマー,どろかけ hidden_power=むし/55
+
+party 2p: 3
+イシツブテ type=じめん/いわ lv=50 sex=f hp=198 atk=186 def=76 spe=76 s_atk=181 s_def=176 item=しんぴのしずく moves=ヨガのポーズ,みやぶる,クラブハンマー,しんぴのまもり hidden_power=かくとう/37
+ゴーリキー type=かくとう lv=50 sex=f hp=212 atk=134 def=174 spe=174 s_atk=180 s_def=199 item=けむりだま moves=まるくなる,オウムがえし hidden_power=かくとう/50
+エンテイ type=ほのお lv=50 sex=none hp=256 atk=103 def=187 spe=159 s_atk=172 s_def=156 item=きあいのハチマキ moves=みちづれ,まもる,テレポート happiness=117 hidden_power=でんき/61
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 64/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 184/256 => yes
+replace: 2p=3
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 75/256 => no
+1p damage: 32/39 => 248
+1p accuracy: 217/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 132/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 144/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 19/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 217/256 => no
+
+turn 5
+choose: 1p=move4 2p=move2
+2p protect: 143/255 => yes
+1p crit: 254/256 => no
+1p damage: 15/39 => 231
+
+turn 6
+choose: 1p=move3 2p=move3
+1p accuracy: 11/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 89/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 10/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 146/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 80/256 => yes

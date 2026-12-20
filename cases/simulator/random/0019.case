@@ -1,0 +1,51 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+ドガース type=どく lv=50 sex=m hp=120 atk=48 def=129 spe=125 s_atk=66 s_def=72 item=おまもりこばん moves=はがねのつばさ,しんそく,スプーンまげ,かたくなる happiness=123 hidden_power=いわ/70 ppup=0,3,0,0
+ピッピ type=ノーマル lv=50 sex=f hp=152 atk=61 def=150 spe=128 s_atk=87 s_def=59 moves=うずしお,ドリルくちばし,うらみ,すいとる hidden_power=どく/53 ppup=0,0,1,3
+
+party 2p: 6
+ゴースト type=どく/ゴースト lv=50 sex=m hp=158 atk=145 def=65 spe=145 s_atk=125 s_def=51 moves=れいとうビーム,タマゴうみ hidden_power=エスパー/69 ppup=0,1
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=90 atk=95 def=160 spe=48 s_atk=119 s_def=50 item=きせきのみ moves=どくどく hidden_power=はがね/35 pp=8
+ガルーラ type=ノーマル lv=50 sex=f hp=113 atk=124 def=48 spe=85 s_atk=159 s_def=113 item=せんせいのツメ moves=いとをはく,あくまのキッス,みきり,かえんほうしゃ hidden_power=あく/58 ppup=1,0,3,1
+バンギラス type=いわ/あく lv=50 sex=f hp=92 atk=79 def=87 spe=101 s_atk=93 s_def=37 moves=みだれひっかき,じごくぐるま,ロックオン,トライアタック hidden_power=どく/33 pp=8,12,5,5 ppup=0,0,0,1
+カブト type=みず/いわ lv=50 sex=m hp=188 atk=153 def=112 spe=109 s_atk=139 s_def=84 moves=いたみわけ,クラブハンマー,こわいかお,へびにらみ happiness=201 hidden_power=エスパー/46
+サナギラス type=じめん/いわ lv=50 sex=f hp=208 atk=35 def=62 spe=153 s_atk=126 s_def=142 item=じしゃく moves=みだれづき,とっしん,かえんぐるま hidden_power=ゴースト/46 ppup=0,3,0
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 251/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 3/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+2p crit: 196/256 => no
+2p damage: 3/39 => 219
+2p secondary: 238/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 93/256 => no
+2p damage: 7/39 => 223
+2p secondary: 25/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move4 2p=move1
+2p crit: 75/256 => no
+2p damage: 4/39 => 220
+2p secondary: 179/256 => no
+1p crit: 251/256 => no
+1p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move4 2p=move1
+2p crit: 208/256 => no
+2p damage: 6/39 => 222
+2p secondary: 25/256 => yes

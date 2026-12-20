@@ -1,0 +1,53 @@
+format: 1
+# 実際のゲームで、ふつうに進めたバトル
+rule: normal
+
+party 1p: 3
+サンダー type=でんき/ひこう lv=50 sex=none hp=155 atk=99 def=95 spe=109 s_atk=135 s_def=100 moves=かみなり,いわくだき,フラッシュ,みきり happiness=128 hidden_power=ひこう/31
+サワムラー type=かくとう lv=50 sex=m hp=133 atk=149 def=81 spe=116 s_atk=63 s_def=138 moves=とびひざげり,メガトンキック,どろかけ,ヨガのポーズ happiness=128 hidden_power=みず/31
+ゴースト type=どく/ゴースト lv=50 sex=f hp=130 atk=81 def=75 spe=126 s_atk=145 s_def=85 moves=シャドーボール,ギガドレイン,うらみ,みちづれ happiness=128 hidden_power=みず/31
+
+party 2p: 3
+ニョロゾ type=みず lv=50 sex=f hp=138 atk=80 def=81 spe=105 s_atk=66 s_def=66 item=たべのこし moves=さいみんじゅつ,のしかかり,はらだいこ,なみのり happiness=128 hidden_power=でんき/32
+テッポウオ type=みず lv=51 sex=m hp=105 atk=88 def=53 spe=84 s_atk=84 s_def=53 item=きあいのハチマキ moves=ロックオン,サイケこうせん,オーロラビーム,あまごい happiness=128 hidden_power=かくとう/51
+トサキント type=みず lv=50 sex=f hp=115 atk=84 def=75 spe=79 s_atk=50 s_def=65 item=きのみ moves=つのドリル,じたばた,あまごい,たきのぼり happiness=128 hidden_power=どく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 197/256 => no
+1p accuracy: 228/256 => no
+1p secondary: 143/256 => no
+2p accuracy: 161/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 101/256 => no
+1p accuracy: 171/256 => yes
+1p secondary: 244/256 => no
+1p damage: 13/39 => 229
+replace: 2p=3
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 214/256 => no
+1p accuracy: 113/256 => yes
+1p secondary: 200/256 => no
+1p damage: 25/39 => 241
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 84/256 => no
+1p accuracy: 193/256 => no
+1p secondary: 123/256 => no
+2p crit: 187/256 => no
+2p damage: 12/39 => 228
+2p secondary: 167/256 => no
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 203/256 => no
+1p accuracy: 161/256 => yes
+1p secondary: 194/256 => no
+1p damage: 30/39 => 246
+2p focus_band: 118/256 => no

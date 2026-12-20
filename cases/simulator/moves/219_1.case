@@ -1,0 +1,75 @@
+format: 1
+# 技: しんぴのまもり
+rule: normal
+
+party 1p: 3
+マルマイン type=でんき lv=50 sex=none hp=160 atk=70 def=142 spe=87 s_atk=78 s_def=136 moves=しんぴのまもり,じしん,ものまね,げんしのちから hidden_power=くさ/62
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=193 atk=141 def=71 spe=189 s_atk=106 s_def=143 item=どくバリ moves=しんぴのまもり,かぜおこし,つばさでうつ,はなびらのまい hidden_power=くさ/61
+タッツー type=みず lv=50 sex=f hp=212 atk=83 def=190 spe=159 s_atk=157 s_def=152 item=きあいのハチマキ moves=しんぴのまもり,かまいたち,ふくろだたき,じばく hidden_power=ゴースト/46
+
+party 2p: 2
+ミニリュウ type=ドラゴン lv=50 sex=f hp=144 atk=136 def=167 spe=71 s_atk=153 s_def=182 item=せんせいのツメ moves=つのでつく,ふくろだたき,えんまく hidden_power=じめん/34
+アリアドス type=どく/むし lv=50 sex=f hp=254 atk=179 def=139 spe=160 s_atk=151 s_def=159 item=きあいのハチマキ moves=だいばくはつ,すなかけ,からにこもる,オウムがえし hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move3 2p=move2
+2p quick_claw: 60/256 => yes
+2p crit: 11/256 => yes
+2p damage: 31/39 => 247
+2p crit: 69/256 => no
+2p damage: 16/39 => 232
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 52/256 => yes
+2p crit: 37/256 => no
+2p damage: 1/39 => 217
+
+turn 3
+choose: 1p=move3 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 197/256 => no
+2p damage: 7/39 => 223
+1p crit: 13/256 => yes
+1p damage: 38/39 => 254
+1p crit: 10/256 => yes
+1p damage: 4/39 => 220
+1p crit: 8/256 => yes
+1p damage: 14/39 => 230
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+
+turn 5
+choose: 1p=move1 2p=move2
+2p quick_claw: 234/256 => no
+2p crit: 227/256 => no
+2p damage: 30/39 => 246
+2p crit: 18/256 => no
+2p damage: 38/39 => 254
+
+turn 6
+choose: 1p=move1 2p=move2
+2p quick_claw: 61/256 => no
+2p crit: 7/256 => yes
+2p damage: 9/39 => 225
+2p crit: 4/256 => yes
+2p damage: 5/39 => 221
+
+turn 7
+choose: 1p=move1 2p=move2
+2p quick_claw: 147/256 => no
+2p crit: 8/256 => yes
+2p damage: 38/39 => 254
+2p crit: 1/256 => yes
+2p damage: 8/39 => 224
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p crit: 13/256 => yes
+2p damage: 33/39 => 249

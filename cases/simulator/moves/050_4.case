@@ -1,0 +1,52 @@
+format: 1
+# 技: かなしばり
+rule: normal
+
+party 1p: 2
+ラッタ type=ノーマル lv=50 sex=f hp=204 atk=90 def=146 spe=153 s_atk=95 s_def=176 item=やけたきのみ moves=かなしばり,サイコウェーブ,じこさいせい,エアロブラスト hidden_power=いわ/32
+マリルリ type=みず lv=50 sex=f hp=166 atk=152 def=143 spe=110 s_atk=86 s_def=76 moves=かなしばり,しびれごな,じこあんじ,ほえる happiness=25 hidden_power=ほのお/46
+
+party 2p: 2
+オドシシ type=ノーマル lv=50 sex=m hp=198 atk=117 def=74 spe=125 s_atk=174 s_def=120 item=にがいきのみ moves=サイコキネシス,ころがる,あなをほる,ものまね hidden_power=エスパー/64
+トゲピー type=ノーマル lv=50 sex=m hp=232 atk=95 def=193 spe=180 s_atk=156 s_def=85 item=おうじゃのしるし moves=わたほうし,ほのおのうず,れいとうビーム hidden_power=ひこう/53
+
+turn 1
+choose: 1p=move1 2p=move4
+1p accuracy: 100/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+1p psywave: 62/75 => 62
+1p accuracy: 109/256 => yes
+2p accuracy: 85/256 => yes
+2p disable_turns: 6/7 => 6
+
+turn 3
+choose: 1p=move1 2p=move4
+1p accuracy: 153/256 => no
+2p accuracy: 55/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move1 2p=none
+2p crit: 2/256 => yes
+2p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move1 2p=move3
+1p accuracy: 35/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 197/256 => no
+2p crit: 1/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 13/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p accuracy: 55/256 => yes
+2p accuracy: 141/256 => no

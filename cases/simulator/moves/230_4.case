@@ -1,0 +1,60 @@
+format: 1
+# 技: あまいかおり
+rule: normal
+
+party 1p: 2
+ゴース type=どく/ゴースト lv=50 sex=m hp=207 atk=169 def=103 spe=66 s_atk=66 s_def=104 moves=あまいかおり,スパーク hidden_power=くさ/61
+フーディン type=エスパー lv=50 sex=m hp=210 atk=83 def=106 spe=138 s_atk=151 s_def=171 item=まがったスプーン moves=あまいかおり,だましうち,リフレクター happiness=254 hidden_power=こおり/52
+
+party 2p: 3
+パラス type=くさ/むし lv=50 sex=f hp=163 atk=62 def=123 spe=91 s_atk=182 s_def=190 item=せんせいのツメ moves=クモのす,かぜおこし,ヘドロばくだん,あまごい happiness=95 hidden_power=はがね/41
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=168 atk=109 def=176 spe=136 s_atk=179 s_def=71 item=ひかりのこな moves=あなをほる,からてチョップ,クロスチョップ,ねんりき hidden_power=ひこう/38
+ミニリュウ type=ドラゴン lv=50 sex=m hp=257 atk=151 def=133 spe=124 s_atk=183 s_def=73 item=おうじゃのしるし moves=なみのり,どろかけ happiness=12 hidden_power=くさ/69
+
+turn 1
+choose: 1p=move1 2p=move3
+2p quick_claw: 219/256 => no
+2p crit: 25/256 => no
+2p damage: 39/39 => 255
+2p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+2p quick_claw: 208/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 43/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p quick_claw: 92/256 => no
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 58/256 => yes
+
+turn 6
+choose: 1p=move2 2p=switch3
+1p crit: 2/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 4/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 12/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 77/256 => no
+2p paralysis: 216/256 => no
+2p crit: 11/256 => yes
+2p damage: 24/39 => 240
+2p kings_rock: 30/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p paralysis: 65/256 => no
+2p crit: 202/256 => no
+2p damage: 33/39 => 249
+replace: 1p=2

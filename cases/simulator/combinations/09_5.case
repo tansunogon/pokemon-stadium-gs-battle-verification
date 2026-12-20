@@ -1,0 +1,67 @@
+format: 1
+# 組み合わせ: ライチュウ・でんきだま・１０まんボルト 対 なし
+rule: normal
+
+party 1p: 3
+ライチュウ type=でんき lv=50 sex=f hp=220 atk=139 def=192 spe=180 s_atk=119 s_def=87 item=でんきだま moves=１０まんボルト,いとをはく,おいうち,ヘドロばくだん happiness=35 hidden_power=みず/31
+エイパム type=ノーマル lv=50 sex=f hp=181 atk=126 def=188 spe=67 s_atk=81 s_def=117 item=でんきだま moves=１０まんボルト,まもる,バトンタッチ,つきのひかり hidden_power=かくとう/38
+ガーディ type=ほのお lv=50 sex=f hp=144 atk=133 def=123 spe=132 s_atk=169 s_def=80 item=でんきだま moves=１０まんボルト,いかりのまえば,じごくぐるま happiness=189 hidden_power=じめん/39
+
+party 2p: 3
+ゴルダック type=みず lv=50 sex=f hp=211 atk=196 def=106 spe=106 s_atk=162 s_def=198 item=じしゃく moves=あやしいひかり,ミルクのみ,オウムがえし,どくガス happiness=144 hidden_power=ゴースト/47
+キュウコン type=ほのお lv=50 sex=f hp=225 atk=71 def=173 spe=189 s_atk=110 s_def=182 item=きのみジュース moves=ちきゅうなげ,あまごい,はなびらのまい happiness=149 hidden_power=エスパー/33
+ペルシアン type=ノーマル lv=50 sex=f hp=140 atk=158 def=68 spe=120 s_atk=122 s_def=102 item=ぎんのこな moves=ゆびをふる hidden_power=あく/34
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p crit: 6/256 => yes
+1p damage: 3/39 => 219
+1p secondary: 26/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 43/256 => no
+1p damage: 9/39 => 225
+1p secondary: 131/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 197/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p rampage_turns: 2/2 => 3
+2p crit: 168/256 => no
+2p damage: 28/39 => 244
+1p crit: 8/256 => yes
+1p damage: 19/39 => 235
+1p secondary: 25/256 => yes
+replace: 2p=3
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
+1p secondary: 1/256 => yes
+2p paralysis: 56/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p secondary: 25/256 => yes
+2p paralysis: 48/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 101/256 => yes
+2p paralysis: 23/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 94/256 => no
+replace: 2p=1

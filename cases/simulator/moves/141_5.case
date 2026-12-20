@@ -1,0 +1,64 @@
+format: 1
+# 技: きゅうけつ
+rule: normal
+
+party 1p: 2
+オムスター type=みず/いわ lv=50 sex=m hp=152 atk=101 def=96 spe=74 s_atk=139 s_def=192 item=とけないこおり moves=きゅうけつ,いかり,ものまね,ミラーコート happiness=190 hidden_power=じめん/63
+ヒメグマ type=ノーマル lv=50 sex=m hp=243 atk=94 def=60 spe=143 s_atk=135 s_def=148 item=せんせいのツメ moves=きゅうけつ,とける happiness=226 hidden_power=あく/57
+
+party 2p: 2
+バクフーン type=ほのお lv=50 sex=m hp=218 atk=187 def=72 spe=71 s_atk=80 s_def=94 item=どくバリ moves=からではさむ,はっぱカッター,スプーンまげ,メガドレイン happiness=97 hidden_power=ほのお/64
+バクフーン type=ほのお lv=50 sex=m hp=183 atk=121 def=138 spe=86 s_atk=86 s_def=144 item=りゅうのウロコ moves=でんこうせっか,メガホーン,トライアタック,ちきゅうなげ hidden_power=どく/47
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 10/256 => yes
+1p damage: 1/39 => 217
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+
+turn 2
+choose: 1p=move4 2p=move4
+2p crit: 13/256 => yes
+2p damage: 6/39 => 222
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 85/256 => no
+1p damage: 37/39 => 253
+2p accuracy: 71/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+2p crit: 105/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 113/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+2p accuracy: 108/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 13/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 194/256 => no
+2p accuracy: 14/256 => yes
+2p crit: 204/256 => no
+2p damage: 20/39 => 236
+2p trap_turns: 3/4 => 5
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 55/256 => yes
+2p accuracy: 241/256 => no
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move2
+1p quick_claw: 241/256 => no
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=2

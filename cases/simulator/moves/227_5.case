@@ -1,0 +1,65 @@
+format: 1
+# 技: アンコール
+rule: normal
+
+party 1p: 2
+ピィ type=ノーマル lv=50 sex=f hp=183 atk=96 def=102 spe=118 s_atk=129 s_def=66 item=メタルパウダー moves=アンコール,おうふくビンタ,あわ,かげぶんしん happiness=216 hidden_power=ひこう/35
+レディバ type=ひこう/むし lv=50 sex=m hp=171 atk=65 def=70 spe=113 s_atk=78 s_def=149 moves=アンコール,ヘドロばくだん,げんしのちから happiness=83 hidden_power=こおり/61
+
+party 2p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=207 atk=130 def=148 spe=91 s_atk=80 s_def=158 item=りゅうのキバ moves=じわれ,しっぽをふる,きあいだめ,あわ hidden_power=かくとう/35
+アリゲイツ type=みず lv=50 sex=m hp=189 atk=103 def=122 spe=97 s_atk=131 s_def=69 moves=うたう,はがねのつばさ,こごえるかぜ,ヘドロこうげき happiness=220 hidden_power=ひこう/51
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 213/256 => no
+2p damage: 39/39 => 255
+2p secondary: 148/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p encore_turns: 1/4 => 3
+2p crit: 208/256 => no
+2p damage: 24/39 => 240
+2p secondary: 8/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 233/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 126/256 => no
+2p damage: 27/39 => 243
+2p secondary: 138/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p encore_turns: 1/4 => 3
+
+turn 6
+choose: 1p=move2 2p=move3
+1p accuracy: 215/256 => yes
+1p crit: 149/256 => no
+1p damage: 23/39 => 239
+1p multi_hit: 1/8 => 2
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+
+turn 7
+choose: 1p=move4 2p=move3
+
+turn 8
+choose: 1p=move2 2p=move3
+1p accuracy: 176/256 => yes
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+1p multi_hit: 7/8 => 4
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p crit: 16/256 => yes
+1p damage: 15/39 => 231
+1p crit: 117/256 => no
+1p damage: 18/39 => 234

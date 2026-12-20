@@ -1,0 +1,57 @@
+format: 1
+# 技: いばる
+rule: normal
+
+party 1p: 3
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=206 atk=71 def=160 spe=115 s_atk=112 s_def=166 item=きのみ moves=いばる,しっぽをふる,ひかりのかべ,まるくなる happiness=28 hidden_power=みず/63
+タッツー type=みず lv=50 sex=m hp=247 atk=168 def=116 spe=160 s_atk=62 s_def=90 item=にがいきのみ moves=いばる,ネコにこばん,あまごい,しびれごな hidden_power=どく/60
+ニューラ type=こおり/あく lv=50 sex=m hp=255 atk=149 def=176 spe=167 s_atk=108 s_def=131 item=くろいメガネ moves=いばる,いかり,サイケこうせん,アンコール happiness=57 hidden_power=ゴースト/66
+
+party 2p: 3
+マリルリ type=みず lv=50 sex=m hp=220 atk=68 def=60 spe=192 s_atk=97 s_def=71 item=やわらかいすな moves=でんじは,ちょうおんぱ,いばる,メガトンキック hidden_power=ひこう/63
+シェルダー type=みず lv=50 sex=f hp=160 atk=186 def=132 spe=158 s_atk=98 s_def=177 item=ピンクのリボン moves=リフレクター,みきり,ソーラービーム,スケッチ hidden_power=ドラゴン/32
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=250 atk=73 def=72 spe=71 s_atk=169 s_def=133 item=メタルコート moves=まきびし,ひかりのかべ hidden_power=どく/61
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 97/256 => yes
+1p accuracy: 230/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 141/256 => no
+1p accuracy: 230/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 138/256 => yes
+2p confuse_turns: 1/4 => 2
+1p confusion: 2/2 => no
+1p accuracy: 162/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move3
+2p confusion: 1/2 => yes
+1p accuracy: 185/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move2
+2p accuracy: 218/256 => no
+
+turn 6
+choose: 1p=move4 2p=move1
+1p paralysis: 65/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p accuracy: 133/256 => yes
+2p confuse_turns: 3/4 => 4
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 162/256 => yes
+1p confusion: 1/2 => yes

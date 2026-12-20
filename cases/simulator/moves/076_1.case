@@ -1,0 +1,59 @@
+format: 1
+# 技: ソーラービーム
+rule: normal
+
+party 1p: 2
+ヒトデマン type=みず lv=50 sex=none hp=252 atk=73 def=111 spe=121 s_atk=95 s_def=81 item=くろおび moves=ソーラービーム,にほんばれ,かぜおこし,ドわすれ hidden_power=こおり/34
+サナギラス type=じめん/いわ lv=50 sex=f hp=188 atk=126 def=147 spe=86 s_atk=124 s_def=161 moves=ソーラービーム,にほんばれ,かくばる,みねうち hidden_power=むし/31
+
+party 2p: 3
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=140 atk=185 def=86 spe=136 s_atk=115 s_def=135 moves=うらみ,みがわり,ころがる,ゆめくい happiness=100 hidden_power=ひこう/33
+ゴルバット type=どく/ひこう lv=50 sex=m hp=229 atk=163 def=73 spe=81 s_atk=190 s_def=83 item=きのみジュース moves=おんがえし,つのでつく,どろかけ hidden_power=はがね/56
+ガーディ type=ほのお lv=50 sex=m hp=191 atk=100 def=176 spe=166 s_atk=91 s_def=193 item=ながねぎ moves=いばる,みがわり happiness=233 hidden_power=ひこう/46
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=none 2p=move3
+2p crit: 16/256 => yes
+2p accuracy: 199/256 => yes
+2p damage: 16/39 => 232
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+
+turn 3
+choose: 1p=move1 2p=none
+2p crit: 199/256 => no
+2p accuracy: 69/256 => yes
+2p damage: 13/39 => 229
+
+turn 4
+choose: 1p=none 2p=none
+2p crit: 15/256 => yes
+2p accuracy: 35/256 => yes
+2p damage: 13/39 => 229
+1p crit: 80/256 => no
+1p damage: 6/39 => 222
+
+turn 5
+choose: 1p=move2 2p=none
+2p crit: 18/256 => no
+2p accuracy: 52/256 => yes
+2p damage: 3/39 => 219
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 95/256 => no
+2p accuracy: 59/256 => yes
+2p damage: 23/39 => 239
+
+turn 7
+choose: 1p=none 2p=move2
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 8
+choose: 1p=move3 2p=move1
+2p spite: 2/4 => 3

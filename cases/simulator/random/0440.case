@@ -1,0 +1,55 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+グランブル type=ノーマル lv=30 sex=m hp=117 atk=34 def=93 spe=41 s_atk=37 s_def=31 item=まひなおしのみ moves=のろい,あやしいひかり hidden_power=くさ/66
+
+party 2p: 3
+カイロス type=むし lv=50 sex=f hp=200 atk=121 def=107 spe=61 s_atk=91 s_def=154 item=かたいいし moves=どろぼう,ねごと,オウムがえし,サイケこうせん happiness=1 hidden_power=ひこう/40 ppup=0,0,3,0
+アーボ type=どく lv=50 sex=m hp=126 atk=91 def=37 spe=109 s_atk=109 s_def=69 item=もくたん moves=ふぶき,つばさでうつ,でんこうせっか,まわしげり hidden_power=ドラゴン/57 ppup=0,1,0,0
+プテラ type=ひこう/いわ lv=50 sex=m hp=115 atk=94 def=148 spe=85 s_atk=99 s_def=98 item=きせきのみ moves=ねむる,いびき,トリプルキック,いやなおと hidden_power=みず/32 ppup=0,1,0,3
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move1
+2p crit: 9/256 => yes
+2p damage: 2/39 => 218
+2p secondary: 70/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 4
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+1p confuse_turns: 2/4 => 3
+
+turn 9
+choose: 1p=move2 2p=move2
+2p confusion: 1/2 => yes
+
+turn 10
+choose: 1p=move1 2p=move1
+2p confusion: 2/2 => no
+2p crit: 19/256 => no
+2p damage: 19/39 => 235
+2p secondary: 255/256 => yes

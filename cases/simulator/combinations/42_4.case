@@ -1,0 +1,58 @@
+format: 1
+# 組み合わせ: みちづれ 対 はかいこうせん
+rule: normal
+
+party 1p: 2
+オオタチ type=ノーマル lv=50 sex=f hp=195 atk=173 def=65 spe=103 s_atk=177 s_def=65 item=きせきのタネ moves=みちづれ,ねごと hidden_power=ドラゴン/41
+メリープ type=でんき lv=50 sex=f hp=152 atk=77 def=143 spe=168 s_atk=120 s_def=192 item=せんせいのツメ moves=みちづれ,リフレクター,みねうち,しろいきり happiness=246 hidden_power=こおり/36
+
+party 2p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=166 atk=190 def=181 spe=85 s_atk=149 s_def=105 item=するどいくちばし moves=はかいこうせん,でんじは,マグニチュード,つるぎのまい happiness=168 hidden_power=はがね/59
+オクタン type=みず lv=50 sex=f hp=223 atk=141 def=70 spe=157 s_atk=185 s_def=200 item=きのみジュース moves=はかいこうせん,ほのおのうず,かなしばり,いびき happiness=12 hidden_power=みず/41
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 71/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 211/256 => yes
+
+turn 2
+choose: 1p=move2 2p=none
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 177/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 165/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 33/256 => yes
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 88/256 => yes
+
+turn 5
+choose: 1p=move1 2p=none
+1p quick_claw: 60/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+1p quick_claw: 60/256 => yes
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+2p secondary: 77/256 => no
+
+turn 7
+choose: 1p=move3 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 18/256 => no
+1p damage: 33/39 => 249
+2p crit: 42/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 31/256 => yes
+
+turn 8
+choose: 1p=move1 2p=none
+1p quick_claw: 102/256 => no

@@ -1,0 +1,56 @@
+format: 1
+# 持ち物: くろおび
+rule: normal
+
+party 1p: 2
+マダツボミ type=くさ/どく lv=50 sex=f hp=175 atk=112 def=95 spe=111 s_atk=141 s_def=76 item=くろおび moves=クロスチョップ,テクスチャー２,おんがえし,わたほうし hidden_power=あく/48
+バンギラス type=いわ/あく lv=50 sex=f hp=185 atk=113 def=164 spe=64 s_atk=106 s_def=150 item=くろおび moves=クロスチョップ,じこあんじ,したでなめる,りゅうのいかり hidden_power=あく/49
+
+party 2p: 2
+エーフィ type=エスパー lv=50 sex=f hp=165 atk=198 def=146 spe=70 s_atk=182 s_def=185 moves=スモッグ,こうそくスピン,げきりん happiness=119 hidden_power=どく/44
+コダック type=みず lv=50 sex=f hp=182 atk=197 def=136 spe=123 s_atk=130 s_def=108 item=くろいメガネ moves=にらみつける,テレポート,つきのひかり hidden_power=エスパー/46
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 45/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 204/256 => yes
+2p rampage_turns: 2/2 => 3
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move1 2p=none
+1p crit: 7/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 174/256 => yes
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 16/256 => yes
+2p damage: 29/39 => 245
+1p crit: 80/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 204/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes
+1p crit: 11/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 207/256 => no
+
+turn 5
+choose: 1p=move2 2p=move3
+2p rampage_turns: 2/2 => 3
+2p crit: 16/256 => yes
+2p damage: 16/39 => 232
+
+turn 6
+choose: 1p=move2 2p=none
+2p crit: 174/256 => no
+2p damage: 36/39 => 252

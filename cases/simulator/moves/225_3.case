@@ -1,0 +1,66 @@
+format: 1
+# 技: りゅうのいぶき
+rule: normal
+
+party 1p: 2
+メリープ type=でんき lv=50 sex=m hp=191 atk=109 def=190 spe=171 s_atk=166 s_def=100 moves=りゅうのいぶき,うずしお,ソーラービーム,じこあんじ hidden_power=みず/68
+カイリキー type=かくとう lv=50 sex=m hp=160 atk=108 def=182 spe=178 s_atk=173 s_def=114 item=せんせいのツメ moves=りゅうのいぶき,メガトンパンチ,つきのひかり,まきびし hidden_power=どく/55
+
+party 2p: 2
+オムナイト type=みず/いわ lv=50 sex=m hp=144 atk=142 def=136 spe=65 s_atk=89 s_def=184 moves=したでなめる,とびひざげり,せいなるほのお,へびにらみ hidden_power=エスパー/45
+パウワウ type=みず lv=50 sex=m hp=177 atk=188 def=179 spe=128 s_atk=100 s_def=149 item=しんぴのしずく moves=ロックオン happiness=205 hidden_power=みず/56
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 96/256 => no
+1p damage: 35/39 => 251
+1p secondary: 76/256 => yes
+2p paralysis: 63/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p secondary: 84/256 => no
+2p paralysis: 64/256 => no
+2p crit: 21/256 => no
+2p damage: 21/39 => 237
+2p secondary: 231/256 => no
+
+turn 3
+choose: 1p=move3 2p=move3
+2p paralysis: 49/256 => yes
+
+turn 4
+choose: 1p=none 2p=move4
+1p crit: 9/256 => yes
+1p damage: 14/39 => 230
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 157/256 => no
+1p damage: 24/39 => 240
+1p secondary: 13/256 => yes
+2p paralysis: 180/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 107/256 => no
+1p damage: 27/39 => 243
+1p secondary: 162/256 => no
+2p paralysis: 195/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 1/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 77/256 => no
+2p paralysis: 5/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 77/256 => no
+2p paralysis: 64/256 => no

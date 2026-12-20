@@ -1,0 +1,73 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+ガーディ type=ほのお lv=50 sex=f hp=171 atk=90 def=80 spe=45 s_atk=60 s_def=136 item=きせきのタネ moves=あまごい,いたみわけ,げきりん hidden_power=くさ/34 ppup=3,0,1
+ゴース type=どく/ゴースト lv=100 sex=m hp=334 atk=180 def=165 spe=117 s_atk=228 s_def=124 item=ピンクのリボン moves=あさのひざし,かみくだく,トライアタック,とげキャノン hidden_power=あく/69 pp=0,5,8,11 ppup=0,0,1,0
+
+party 2p: 1
+ドーブル type=ノーマル lv=100 sex=m hp=312 atk=272 def=282 spe=261 s_atk=66 s_def=308 item=おうじゃのしるし moves=とびげり,でんきショック,ボーンラッシュ,メガトンパンチ hidden_power=はがね/69 pp=16,30,10,15 ppup=3,0,0,3
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 16/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 117/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move4 2p=move3
+2p accuracy: 205/256 => no
+2p crit: 39/256 => no
+2p damage: 17/39 => 233
+1p crit: 11/256 => yes
+1p damage: 39/39 => 255
+1p multi_hit: 1/8 => 2
+1p crit: 61/256 => no
+1p damage: 26/39 => 242
+
+turn 3
+choose: 1p=move3 2p=move3
+2p accuracy: 204/256 => yes
+2p crit: 184/256 => no
+2p damage: 19/39 => 235
+2p multi_hit: 3/8 => 2
+2p crit: 4/256 => yes
+2p damage: 25/39 => 241
+2p kings_rock: 31/256 => no
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p secondary: 52/256 => no
+
+turn 4
+choose: 1p=move4 2p=move3
+2p accuracy: 205/256 => no
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p multi_hit: 5/8 => 3
+1p crit: 6/256 => yes
+1p damage: 4/39 => 220
+1p crit: 1/256 => yes
+1p damage: 38/39 => 254
+
+turn 5
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p accuracy: 243/256 => no
+1p crit: 63/256 => no
+1p damage: 11/39 => 227
+1p multi_hit: 1/8 => 2
+1p crit: 152/256 => no
+1p damage: 7/39 => 223
+
+turn 6
+choose: 1p=move3 2p=move3
+2p accuracy: 162/256 => yes
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+2p multi_hit: 3/8 => 2
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227

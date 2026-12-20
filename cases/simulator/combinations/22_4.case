@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: ロックオン 対 あなをほる
+rule: normal
+
+party 1p: 2
+カイロス type=むし lv=50 sex=f hp=208 atk=147 def=141 spe=183 s_atk=117 s_def=156 item=ラッキーパンチ moves=ロックオン,でんじほう,いやなおと,つばさでうつ hidden_power=くさ/39
+ハピナス type=ノーマル lv=50 sex=f hp=228 atk=128 def=90 spe=107 s_atk=93 s_def=159 item=きあいのハチマキ moves=ロックオン,でんじほう,ねごと,クモのす hidden_power=じめん/47
+
+party 2p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=150 atk=153 def=96 spe=89 s_atk=124 s_def=95 item=おまもりこばん moves=あなをほる,ふぶき,オクタンほう,ロックオン hidden_power=かくとう/39
+レアコイル type=でんき/はがね lv=50 sex=none hp=216 atk=152 def=63 spe=164 s_atk=167 s_def=93 item=ピントレンズ moves=あなをほる,みがわり,めざめるパワー,みねうち hidden_power=ドラゴン/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=none
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 32/256 => no
+2p damage: 17/39 => 233
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 15/256 => yes
+1p damage: 6/39 => 222
+
+turn 7
+choose: 1p=move4 2p=none
+1p crit: 2/256 => yes
+1p damage: 39/39 => 255
+2p crit: 147/256 => no
+2p damage: 11/39 => 227
+
+turn 8
+choose: 1p=move3 2p=move1
+1p accuracy: 133/256 => yes

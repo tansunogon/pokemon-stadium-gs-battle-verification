@@ -1,0 +1,41 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+クロバット type=どく/ひこう lv=5 sex=f hp=27 atk=16 def=9 spe=7 s_atk=21 s_def=28 moves=めざめるパワー,カウンター,きりさく,こうそくスピン happiness=138 hidden_power=でんき/31 ppup=1,1,0,0
+ハリーセン type=みず/どく lv=5 sex=f hp=36 atk=30 def=15 spe=24 s_atk=7 s_def=23 item=せんせいのツメ moves=ねむる,ねごと,こごえるかぜ,あくむ happiness=236 hidden_power=ほのお/38 ppup=1,0,0,0
+ニドラン♀ type=どく lv=5 sex=f hp=49 atk=27 def=17 spe=11 s_atk=10 s_def=18 item=きあいのハチマキ moves=いかり happiness=9 hidden_power=エスパー/34 ppup=1
+
+party 2p: 1
+ピィ type=ノーマル lv=5 sex=f hp=42 atk=14 def=7 spe=21 s_atk=26 s_def=29 item=こおったきのみ moves=やつあたり,フラッシュ,どろぼう,ドわすれ happiness=164 hidden_power=くさ/46 ppup=1,1,3,1
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 212/256 => no
+1p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 102/256 => no
+2p damage: 12/39 => 228
+1p crit: 65/256 => no
+1p damage: 9/39 => 225
+
+turn 3
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move3 2p=move3
+2p crit: 15/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 199/256 => yes
+1p crit: 65/256 => no
+1p damage: 28/39 => 244
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 64/256 => yes
+1p damage: 11/39 => 227

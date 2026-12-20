@@ -1,0 +1,70 @@
+format: 1
+# 技: でんじほう
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=50 sex=m hp=200 atk=128 def=107 spe=73 s_atk=60 s_def=62 item=せんせいのツメ moves=でんじほう,ロックオン,しろいきり,メガドレイン happiness=225 hidden_power=でんき/62
+マンタイン type=みず/ひこう lv=50 sex=m hp=228 atk=92 def=119 spe=122 s_atk=98 s_def=98 item=せんせいのツメ moves=でんじほう,ロックオン,みやぶる,こうそくスピン hidden_power=みず/70
+
+party 2p: 2
+デルビル type=ほのお/あく lv=50 sex=f hp=175 atk=190 def=66 spe=84 s_atk=93 s_def=195 moves=ソーラービーム hidden_power=かくとう/40
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=182 atk=164 def=147 spe=149 s_atk=128 s_def=165 item=するどいくちばし moves=はかいこうせん,わたほうし,かいりき,みねうち hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move3 2p=move1
+1p quick_claw: 4/256 => yes
+
+turn 2
+choose: 1p=move1 2p=none
+1p quick_claw: 31/256 => yes
+1p crit: 14/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 128/256 => no
+1p secondary: 116/256 => yes
+2p crit: 44/256 => no
+2p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move2 2p=move1
+1p quick_claw: 154/256 => no
+
+turn 4
+choose: 1p=move1 2p=none
+1p quick_claw: 61/256 => no
+2p crit: 206/256 => no
+2p damage: 26/39 => 242
+1p crit: 13/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 95/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 6/256 => yes
+1p crit: 11/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 121/256 => yes
+1p secondary: 256/256 => no
+2p paralysis: 40/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p quick_claw: 60/256 => yes
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+2p paralysis: 7/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 1/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 8/256 => yes
+1p secondary: 255/256 => yes
+2p paralysis: 26/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 210/256 => no
+1p damage: 16/39 => 232
+2p paralysis: 60/256 => yes

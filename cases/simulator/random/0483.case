@@ -1,0 +1,62 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+オオタチ type=ノーマル lv=100 sex=f hp=295 atk=124 def=68 spe=143 s_atk=260 s_def=86 item=くろいメガネ moves=ねむる,いびき,こなゆき,オーロラビーム happiness=199 hidden_power=じめん/47 ppup=0,1,0,0
+
+party 2p: 3
+バリヤード type=エスパー lv=55 sex=m hp=77 atk=38 def=143 spe=158 s_atk=171 s_def=104 moves=ゴッドバード,つるのムチ,さいみんじゅつ,うずしお hidden_power=でんき/69 pp=3,9,5,10 ppup=3,0,0,3
+ゴース type=どく/ゴースト lv=55 sex=m hp=85 atk=124 def=167 spe=148 s_atk=123 s_def=175 item=くろいメガネ moves=はがねのつばさ,かみなりパンチ,しんぴのまもり,こらえる hidden_power=ひこう/70 ppup=0,0,1,1
+メリープ type=でんき lv=50 sex=f hp=175 atk=82 def=148 spe=60 s_atk=44 s_def=56 item=みずたまリボン moves=すなあらし hidden_power=ほのお/39
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move4 2p=move2
+2p crit: 84/256 => no
+2p damage: 35/39 => 251
+
+turn 3
+choose: 1p=move2 2p=move4
+2p accuracy: 170/256 => yes
+2p crit: 195/256 => no
+2p damage: 6/39 => 222
+2p trap_turns: 4/4 => 6
+1p crit: 5/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 67/256 => yes
+replace: 2p=3
+
+turn 4
+choose: 1p=move4 2p=move1
+1p crit: 10/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 2/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move4
+2p protect: 176/255 => yes
+1p crit: 118/256 => no
+1p damage: 25/39 => 241
+1p secondary: 149/256 => no
+
+turn 6
+choose: 1p=move2 2p=move4
+2p protect: 127/255 => yes
+1p crit: 2/256 => yes
+1p secondary: 21/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 14/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 104/256 => yes
+2p secondary: 11/256 => yes
+1p crit: 18/256 => no
+1p damage: 10/39 => 226
+1p secondary: 69/256 => no

@@ -1,0 +1,68 @@
+format: 1
+# 技: こごえるかぜ
+rule: normal
+
+party 1p: 3
+ラフレシア type=くさ/どく lv=50 sex=f hp=167 atk=183 def=62 spe=62 s_atk=106 s_def=62 item=ながねぎ moves=こごえるかぜ,ホネこんぼう,いわなだれ,リフレクター hidden_power=こおり/43
+ダグトリオ type=じめん lv=50 sex=f hp=211 atk=106 def=111 spe=70 s_atk=185 s_def=196 moves=こごえるかぜ,ソーラービーム,かげぶんしん,つばさでうつ happiness=37 hidden_power=じめん/48
+オクタン type=みず lv=50 sex=f hp=243 atk=106 def=110 spe=191 s_atk=81 s_def=195 item=ふしぎなきのみ moves=こごえるかぜ,かみなりパンチ,なきごえ happiness=64 hidden_power=ドラゴン/34
+
+party 2p: 2
+ウインディ type=ほのお lv=50 sex=m hp=218 atk=143 def=94 spe=164 s_atk=148 s_def=189 item=きよめのおふだ moves=ミサイルばり,タマゴうみ,こらえる,どろぼう hidden_power=みず/69
+ブラッキー type=あく lv=50 sex=m hp=164 atk=81 def=128 spe=73 s_atk=99 s_def=92 item=おうじゃのしるし moves=かげぶんしん,スケッチ happiness=234 hidden_power=みず/69
+
+turn 1
+choose: 1p=move3 2p=move2
+1p crit: 210/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 230/256 => no
+1p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move3 2p=move4
+2p crit: 9/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 135/256 => yes
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p accuracy: 114/256 => yes
+1p secondary: 75/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p secondary: 255/256 => yes
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 174/256 => yes
+1p secondary: 26/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 181/256 => yes
+1p secondary: 66/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 2/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 177/256 => yes
+1p secondary: 255/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 181/256 => yes
+1p secondary: 153/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 4/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 75/256 => yes
+1p secondary: 25/256 => yes

@@ -1,0 +1,23 @@
+format: 1
+# 組み合わせ: だいばくはつ 対 まもる
+rule: normal
+
+party 1p: 2
+バルキー type=かくとう lv=50 sex=m hp=173 atk=187 def=142 spe=103 s_atk=69 s_def=195 item=せんせいのツメ moves=だいばくはつ,れいとうビーム,ねごと,せいなるほのお hidden_power=はがね/33
+カイリキー type=かくとう lv=50 sex=f hp=248 atk=106 def=177 spe=180 s_atk=136 s_def=70 item=まひなおしのみ moves=だいばくはつ,いやなおと hidden_power=はがね/50
+
+party 2p: 2
+ワニノコ type=みず lv=50 sex=m hp=195 atk=122 def=191 spe=66 s_atk=71 s_def=140 item=しんぴのしずく moves=まもる,きあいだめ,からみつく,なきごえ hidden_power=あく/53
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=254 atk=133 def=61 spe=146 s_atk=184 s_def=149 moves=まもる,はねる,れんぞくぎり hidden_power=ほのお/57
+
+turn 1
+choose: 1p=move1 2p=move1
+2p protect: 119/255 => yes
+1p crit: 242/256 => no
+1p damage: 30/39 => 246
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 34/39 => 250

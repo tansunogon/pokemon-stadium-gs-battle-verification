@@ -1,0 +1,79 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+キリンリキ type=ノーマル/エスパー lv=30 sex=m hp=116 atk=40 def=36 spe=45 s_atk=45 s_def=63 item=みずたまリボン moves=どくどく happiness=50 hidden_power=ドラゴン/66
+
+party 2p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=145 atk=156 def=109 spe=107 s_atk=85 s_def=83 item=かたいいし moves=リフレクター hidden_power=ゴースト/62 pp=13
+ブラッキー type=あく lv=50 sex=m hp=79 atk=96 def=82 spe=152 s_atk=96 s_def=115 item=おうじゃのしるし moves=たたきつける,てんしのキッス,いとをはく,ひっさつまえば hidden_power=どく/67 ppup=0,1,0,0
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 80/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 216/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 115/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 216/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 253/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 66/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 229/256 => yes
+2p secondary: 12/256 => yes
+
+turn 9
+choose: 1p=move1 2p=move2
+2p accuracy: 60/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 10
+choose: 1p=move1 2p=move2
+2p accuracy: 192/256 => no
+1p confusion: 1/2 => yes
+
+turn 11
+choose: 1p=move1 2p=move3
+2p accuracy: 115/256 => yes
+1p accuracy: 95/256 => yes
+
+turn 12
+choose: 1p=move1 2p=move1
+2p crit: 23/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 192/256 => no
+1p accuracy: 162/256 => yes
+
+turn 13
+choose: 1p=move1 2p=move2
+2p accuracy: 191/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 14
+choose: 1p=move1 2p=move2
+2p accuracy: 110/256 => yes
+1p confusion: 1/2 => yes

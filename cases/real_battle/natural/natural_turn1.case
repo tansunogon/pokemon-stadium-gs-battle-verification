@@ -1,0 +1,20 @@
+format: 1
+# 実際のゲームで、ふつうに進めたバトル
+rule: normal
+
+party 1p: 3
+オコリザル type=かくとう lv=50 sex=f hp=146 atk=132 def=87 spe=121 s_atk=86 s_def=96 moves=クロスチョップ,あなをほる,のろい,きあいだめ happiness=128 hidden_power=かくとう/32
+カメックス type=みず lv=50 sex=m hp=157 atk=106 def=123 spe=100 s_atk=108 s_def=128 moves=ハイドロポンプ,こうそくスピン,どろかけ,からにこもる happiness=128 hidden_power=くさ/32
+ギャロップ type=ほのお lv=50 sex=f hp=144 atk=125 def=95 spe=129 s_atk=104 s_def=104 moves=ほのおのうず,ふみつけ,メロメロ,どくどく happiness=128 hidden_power=かくとう/32
+
+party 2p: 3
+ビードル type=どく/むし lv=50 sex=m hp=117 atk=57 def=51 spe=71 s_atk=42 s_def=42 item=きあいのハチマキ moves=どくばり,いとをはく happiness=128 hidden_power=いわ/69
+イトマル type=どく/むし lv=50 sex=m hp=111 atk=81 def=55 spe=46 s_atk=56 s_def=56 item=まひなおしのみ moves=いやなおと,クモのす,ナイトヘッド,どくばり happiness=128 hidden_power=どく/52
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=142 atk=87 def=66 spe=116 s_atk=97 s_def=67 item=にがいきのみ moves=ちょうおんぱ,みきり,スピードスター,かげぶんしん happiness=128 hidden_power=いわ/69
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 21/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 222/256 => no
+2p accuracy: 141/256 => yes

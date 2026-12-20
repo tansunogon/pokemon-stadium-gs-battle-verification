@@ -1,0 +1,78 @@
+format: 1
+# 技: オクタンほう
+rule: normal
+
+party 1p: 2
+カブトプス type=みず/いわ lv=50 sex=m hp=238 atk=134 def=91 spe=199 s_atk=190 s_def=124 moves=オクタンほう,ヘドロこうげき,すいとる,ものまね happiness=45 hidden_power=むし/66
+ソーナンス type=エスパー lv=50 sex=m hp=141 atk=149 def=160 spe=182 s_atk=60 s_def=166 moves=オクタンほう,あやしいひかり,いとをはく happiness=37 hidden_power=でんき/52
+
+party 2p: 2
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=205 atk=185 def=135 spe=195 s_atk=193 s_def=79 item=おうじゃのしるし moves=どくのこな,プレゼント,つばさでうつ hidden_power=はがね/55
+サイホーン type=じめん/いわ lv=50 sex=f hp=228 atk=152 def=183 spe=130 s_atk=62 s_def=129 item=ピントレンズ moves=れんぞくパンチ,はさむ,りゅうのいかり,にらみつける hidden_power=ほのお/41
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 132/256 => yes
+1p secondary: 43/256 => yes
+2p accuracy: 172/256 => no
+2p crit: 18/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 219/256 => no
+1p damage: 21/39 => 237
+1p secondary: 70/256 => yes
+2p accuracy: 144/256 => yes
+2p crit: 15/256 => yes
+2p present: 188/256 => 120
+2p damage: 8/39 => 224
+2p kings_rock: 30/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+2p accuracy: 80/256 => yes
+2p crit: 2/256 => yes
+2p present: 145/256 => 80
+2p damage: 31/39 => 247
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 140/256 => yes
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 216/256 => yes
+1p secondary: 16/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 72/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 138/256 => yes
+1p secondary: 48/256 => yes
+2p accuracy: 33/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 4/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 216/256 => yes
+1p secondary: 127/256 => yes
+2p accuracy: 72/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 5/256 => yes
+1p secondary: 143/256 => no

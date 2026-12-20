@@ -1,0 +1,54 @@
+format: 1
+# 技: すなかけ
+rule: normal
+
+party 1p: 3
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=223 atk=175 def=97 spe=181 s_atk=189 s_def=196 item=きあいのハチマキ moves=すなかけ,うずしお happiness=22 hidden_power=かくとう/51
+トサキント type=みず lv=50 sex=f hp=212 atk=77 def=113 spe=187 s_atk=144 s_def=109 item=こおったきのみ moves=すなかけ,ねむりごな,にほんばれ,バトンタッチ happiness=47 hidden_power=あく/35
+ゴマゾウ type=じめん lv=50 sex=m hp=154 atk=182 def=159 spe=171 s_atk=191 s_def=144 moves=すなかけ,げんしのちから,あまごい,にどげり happiness=146 hidden_power=どく/68
+
+party 2p: 2
+マグマッグ type=ほのお lv=50 sex=f hp=256 atk=175 def=144 spe=104 s_atk=133 s_def=98 moves=うらみ hidden_power=こおり/47
+ポニータ type=ほのお lv=50 sex=m hp=187 atk=175 def=113 spe=150 s_atk=191 s_def=82 item=たべのこし moves=メガドレイン,あくむ,こうごうせい,キノコのほうし happiness=238 hidden_power=こおり/60
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 10/256 => yes
+2p spite: 4/4 => 5
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 92/256 => yes
+2p spite: 3/4 => 4
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 219/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 242/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 212/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 85/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 179/256 => no
+1p crit: 202/256 => no
+1p damage: 15/39 => 231
+2p accuracy: 51/256 => yes
+2p spite: 4/4 => 5
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 158/256 => yes
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+1p trap_turns: 4/4 => 6
+2p accuracy: 85/256 => no

@@ -1,0 +1,47 @@
+format: 1
+# 組み合わせ: かなしばり 対 はねる・たいあたり
+rule: normal
+
+party 1p: 2
+バリヤード type=エスパー lv=50 sex=m hp=255 atk=61 def=95 spe=70 s_atk=134 s_def=73 item=おうじゃのしるし moves=かなしばり,あくむ hidden_power=はがね/56
+エレキッド type=でんき lv=50 sex=f hp=158 atk=98 def=121 spe=183 s_atk=117 s_def=101 item=けむりだま moves=かなしばり,のしかかり,ミサイルばり,こわいかお hidden_power=ほのお/47
+
+party 2p: 2
+フシギソウ type=くさ/どく lv=50 sex=m hp=211 atk=73 def=86 spe=180 s_atk=100 s_def=167 item=たべのこし moves=はねる,たいあたり,ミラーコート,ロックオン hidden_power=でんき/42
+シェルダー type=みず lv=50 sex=m hp=192 atk=116 def=124 spe=135 s_atk=153 s_def=82 item=おうじゃのしるし moves=はねる,たいあたり,マッハパンチ,だいばくはつ happiness=12 hidden_power=あく/58
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 68/256 => yes
+1p accuracy: 18/256 => yes
+1p disable_turns: 7/7 => 7
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 86/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 140/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+1p accuracy: 140/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+1p accuracy: 68/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 104/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 8/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 133/256 => yes

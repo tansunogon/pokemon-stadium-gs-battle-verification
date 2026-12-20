@@ -1,0 +1,64 @@
+format: 1
+# 持ち物: くろおび
+rule: normal
+
+party 1p: 3
+ウインディ type=ほのお lv=50 sex=f hp=193 atk=128 def=127 spe=129 s_atk=80 s_def=75 item=くろおび moves=クロスチョップ,ひかりのかべ hidden_power=かくとう/49
+マンキー type=かくとう lv=50 sex=f hp=208 atk=116 def=137 spe=192 s_atk=108 s_def=198 item=くろおび moves=クロスチョップ,ネコにこばん,アイアンテール,テクスチャー２ happiness=106 hidden_power=いわ/40
+ワンリキー type=かくとう lv=50 sex=f hp=143 atk=65 def=98 spe=169 s_atk=122 s_def=153 item=くろおび moves=クロスチョップ,はらだいこ,はたく,ヘドロばくだん hidden_power=はがね/32
+
+party 2p: 2
+レディバ type=ひこう/むし lv=50 sex=m hp=190 atk=100 def=200 spe=154 s_atk=140 s_def=118 item=せんせいのツメ moves=れいとうビーム,こうそくいどう hidden_power=でんき/64
+デリバード type=こおり/ひこう lv=50 sex=f hp=176 atk=103 def=192 spe=143 s_atk=102 s_def=126 item=とけないこおり moves=きしかいせい,れいとうビーム,みやぶる,くろいきり hidden_power=くさ/42
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 84/256 => no
+2p crit: 5/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 19/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 29/256 => yes
+1p thaw: 134/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p quick_claw: 61/256 => no
+1p thaw: 26/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 90/256 => no
+2p crit: 5/256 => yes
+2p damage: 10/39 => 226
+2p secondary: 17/256 => yes
+1p thaw: 11/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 59/256 => yes
+2p crit: 3/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 26/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=switch3 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 16/256 => yes
+2p crit: 1/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 197/256 => no
+1p crit: 63/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 167/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+2p quick_claw: 48/256 => yes
+1p crit: 61/256 => no
+1p damage: 4/39 => 220

@@ -1,0 +1,59 @@
+format: 1
+# 組み合わせ: れんぞくぎり 対 のろい
+rule: normal
+
+party 1p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=255 atk=62 def=72 spe=119 s_atk=116 s_def=60 item=せんせいのツメ moves=れんぞくぎり,かいりき,スプーンまげ,どくのこな hidden_power=どく/44
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=198 atk=116 def=70 spe=124 s_atk=148 s_def=168 item=じしゃく moves=れんぞくぎり,えんまく,だましうち,こごえるかぜ happiness=148 hidden_power=ほのお/46
+
+party 2p: 2
+ムウマ type=ゴースト lv=50 sex=m hp=213 atk=162 def=108 spe=151 s_atk=134 s_def=74 moves=のろい,こうそくいどう,ソニックブーム,メガドレイン hidden_power=かくとう/56
+トランセル type=むし lv=50 sex=m hp=183 atk=134 def=138 spe=136 s_atk=124 s_def=120 item=おうじゃのしるし moves=のろい,こうそくいどう,でんきショック happiness=154 hidden_power=ひこう/53
+
+turn 1
+choose: 1p=move2 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 224/256 => no
+
+turn 2
+choose: 1p=move4 2p=move2
+1p quick_claw: 183/256 => no
+1p accuracy: 1/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 96/256 => no
+1p crit: 146/256 => no
+1p accuracy: 243/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 46/256 => no
+1p accuracy: 12/256 => yes
+1p damage: 32/39 => 248
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 36/256 => yes
+1p crit: 238/256 => no
+1p accuracy: 111/256 => yes
+1p damage: 16/39 => 232
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+replace: 2p=2
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 107/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 124/256 => yes
+1p secondary: 146/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 169/256 => no
+1p accuracy: 56/256 => yes
+1p damage: 2/39 => 218

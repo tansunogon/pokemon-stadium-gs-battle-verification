@@ -1,0 +1,47 @@
+format: 1
+# 持ち物: じしゃく
+rule: normal
+
+party 1p: 2
+ゴルダック type=みず lv=50 sex=m hp=205 atk=117 def=199 spe=92 s_atk=111 s_def=122 item=じしゃく moves=１０まんボルト,のしかかり,てんしのキッス,みきり hidden_power=かくとう/67
+マリル type=みず lv=50 sex=f hp=237 atk=130 def=141 spe=96 s_atk=195 s_def=185 item=じしゃく moves=１０まんボルト,つのでつく hidden_power=どく/32
+
+party 2p: 2
+サンダース type=でんき lv=50 sex=f hp=149 atk=71 def=182 spe=76 s_atk=85 s_def=88 item=たべのこし moves=オーロラビーム,とげキャノン,だいばくはつ,のしかかり hidden_power=じめん/32
+コダック type=みず lv=50 sex=m hp=253 atk=148 def=76 spe=98 s_atk=80 s_def=186 item=まがったスプーン moves=はさむ,からてチョップ,うたう,しんそく happiness=136 hidden_power=ほのお/63
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 65/256 => no
+1p damage: 1/39 => 217
+1p secondary: 167/256 => no
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 3/256 => yes
+2p damage: 4/39 => 220
+1p crit: 3/256 => yes
+1p damage: 38/39 => 254
+1p secondary: 163/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 14/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p protect: 122/255 => yes
+2p paralysis: 61/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 101/256 => no

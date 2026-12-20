@@ -1,0 +1,65 @@
+format: 1
+# 技: かぜおこし
+rule: normal
+
+party 1p: 2
+レディアン type=ひこう/むし lv=50 sex=f hp=210 atk=86 def=177 spe=128 s_atk=123 s_def=184 moves=かぜおこし,あくまのキッス,ミラーコート hidden_power=あく/44
+クサイハナ type=くさ/どく lv=50 sex=f hp=145 atk=123 def=73 spe=115 s_atk=63 s_def=132 item=ぎんのこな moves=かぜおこし,ハサミギロチン,はなびらのまい,かまいたち happiness=26 hidden_power=はがね/34
+
+party 2p: 3
+ニョロトノ type=みず lv=50 sex=f hp=143 atk=138 def=137 spe=167 s_atk=85 s_def=196 item=くろいメガネ moves=ちきゅうなげ,はらだいこ,すなかけ,ヘドロばくだん hidden_power=かくとう/47
+ヘルガー type=ほのお/あく lv=50 sex=f hp=162 atk=100 def=132 spe=91 s_atk=123 s_def=93 item=りゅうのキバ moves=ねむる,ねごと,どくどく,スモッグ hidden_power=むし/42
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=239 atk=81 def=81 spe=162 s_atk=91 s_def=176 item=きあいのハチマキ moves=れいとうビーム,はたく,あくむ,じしん hidden_power=こおり/33
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 4/256 => yes
+1p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 55/256 => no
+2p damage: 34/39 => 250
+2p secondary: 79/256 => no
+1p crit: 185/256 => no
+1p damage: 38/39 => 254
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 215/256 => no
+2p damage: 30/39 => 246
+2p secondary: 201/256 => no
+1p accuracy: 13/256 => yes
+1p sleep: 11/19 => 3
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 89/256 => no
+1p damage: 4/39 => 220
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 101/256 => no
+1p damage: 8/39 => 224
+
+turn 7
+choose: 1p=move1 2p=move4
+2p crit: 111/256 => no
+2p damage: 10/39 => 226
+2p secondary: 42/256 => yes
+1p crit: 235/256 => no
+1p damage: 21/39 => 237
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p secondary: 92/256 => no
+1p crit: 177/256 => no
+1p damage: 1/39 => 217
+replace: 2p=2

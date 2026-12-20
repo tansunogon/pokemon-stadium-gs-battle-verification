@@ -1,0 +1,58 @@
+format: 1
+# 技: おいうち
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=50 sex=m hp=257 atk=123 def=152 spe=103 s_atk=155 s_def=200 item=はかいのいでんし moves=おいうち,あまえる,テクスチャー２,すなかけ hidden_power=はがね/62
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=222 atk=159 def=164 spe=96 s_atk=129 s_def=91 item=やわらかいすな moves=おいうち,さいみんじゅつ,ようかいえき,つるぎのまい hidden_power=ほのお/49
+コンパン type=どく/むし lv=50 sex=f hp=148 atk=149 def=151 spe=197 s_atk=83 s_def=100 item=きのみジュース moves=おいうち,あわ,いばる,とける hidden_power=くさ/34
+
+party 2p: 2
+ドククラゲ type=みず/どく lv=50 sex=f hp=173 atk=113 def=197 spe=109 s_atk=131 s_def=119 item=せんせいのツメ moves=ねむる,ねごと,ヨガのポーズ,かくばる hidden_power=ひこう/32
+ハクリュー type=ドラゴン lv=50 sex=f hp=177 atk=93 def=66 spe=149 s_atk=131 s_def=92 item=せんせいのツメ moves=でんきショック happiness=245 hidden_power=こおり/42
+
+turn 1
+choose: 1p=move3 2p=move3
+1p confuse_turns: 1/4 => 2
+2p quick_claw: 19/256 => yes
+1p confusion: 1/2 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 237/256 => no
+1p crit: 21/256 => no
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move1 2p=move2
+2p quick_claw: 14/256 => yes
+1p crit: 15/256 => yes
+1p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move1 2p=move2
+2p quick_claw: 155/256 => no
+1p crit: 13/256 => yes
+1p damage: 22/39 => 238
+
+turn 5
+choose: 1p=move2 2p=move2
+2p quick_claw: 118/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 28/256 => yes
+1p crit: 104/256 => no
+1p damage: 4/39 => 220
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 131/256 => no
+1p crit: 151/256 => no
+1p damage: 13/39 => 229
+
+turn 8
+choose: 1p=move1 2p=move4
+2p quick_claw: 61/256 => no
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236

@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: バトンタッチ・みがわり 対 やどりぎのタネ
+rule: normal
+
+party 1p: 2
+ブースター type=ほのお lv=50 sex=m hp=209 atk=127 def=149 spe=132 s_atk=114 s_def=76 item=きあいのハチマキ moves=バトンタッチ,みがわり,ずつき,ネコにこばん hidden_power=いわ/52
+ゴーリキー type=かくとう lv=50 sex=m hp=145 atk=167 def=198 spe=102 s_atk=168 s_def=94 item=きあいのハチマキ moves=バトンタッチ,みがわり,バリアー,オーロラビーム happiness=233 hidden_power=こおり/31
+
+party 2p: 2
+エビワラー type=かくとう lv=50 sex=m hp=173 atk=186 def=163 spe=122 s_atk=104 s_def=106 moves=やどりぎのタネ,れいとうビーム,スモッグ happiness=33 hidden_power=かくとう/43
+ヒトデマン type=みず lv=50 sex=none hp=146 atk=175 def=179 spe=120 s_atk=62 s_def=157 moves=やどりぎのタネ,まきつく,つのドリル,バリアー hidden_power=でんき/34
+
+turn 1
+choose: 1p=move1 2p=move1
+replace: 1p=2
+2p accuracy: 150/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 43/256 => no
+2p damage: 39/39 => 255
+2p secondary: 5/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 229/256 => yes
+1p thaw: 20/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 30/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 1p=2
+2p crit: 130/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 179/256 => no
+2p secondary: 67/256 => yes
+
+turn 6
+choose: 1p=move2 2p=switch2
+replace: 1p=1
+
+turn 7
+choose: 1p=move2 2p=move1
+2p accuracy: 214/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move4

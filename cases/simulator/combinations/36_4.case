@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: おいうち 対 交代
+rule: normal
+
+party 1p: 3
+スイクン type=みず lv=50 sex=none hp=254 atk=132 def=108 spe=95 s_atk=178 s_def=107 item=おうごんのみ moves=おいうち,かえんほうしゃ,なきごえ hidden_power=ドラゴン/62
+ビードル type=どく/むし lv=50 sex=m hp=245 atk=94 def=136 spe=156 s_atk=177 s_def=121 item=きあいのハチマキ moves=おいうち,ゆめくい,こごえるかぜ,じこあんじ hidden_power=でんき/59
+ヤドキング type=みず/エスパー lv=50 sex=m hp=217 atk=112 def=127 spe=85 s_atk=190 s_def=91 item=どくけしのみ moves=おいうち,かたくなる,みだれひっかき,マグニチュード hidden_power=むし/69
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=50 sex=m hp=252 atk=127 def=123 spe=184 s_atk=166 s_def=92 item=きあいのハチマキ moves=ひのこ,とっしん,とける happiness=109 hidden_power=でんき/39
+エアームド type=ひこう/はがね lv=50 sex=f hp=250 atk=109 def=83 spe=155 s_atk=105 s_def=165 item=しんぴのしずく moves=さいみんじゅつ,どくばり,ヘドロこうげき,かぜおこし hidden_power=どく/49
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p crit: 251/256 => no
+1p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move1 2p=switch1
+1p crit: 4/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move3 2p=move3
+
+turn 4
+choose: 1p=move2 2p=switch2
+1p crit: 14/256 => yes
+1p damage: 17/39 => 233
+1p secondary: 177/256 => no
+
+turn 5
+choose: 1p=move1 2p=switch1
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p crit: 16/256 => yes
+1p damage: 6/39 => 222
+
+turn 7
+choose: 1p=move2 2p=switch1
+1p crit: 4/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 36/256 => no
+2p focus_band: 178/256 => no
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 76/256 => yes
+2p sleep: 14/19 => 3

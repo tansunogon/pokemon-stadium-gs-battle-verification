@@ -1,0 +1,65 @@
+format: 1
+# 技: ナイトヘッド
+rule: normal
+
+party 1p: 2
+スリーパー type=エスパー lv=50 sex=f hp=191 atk=62 def=103 spe=106 s_atk=162 s_def=182 item=するどいくちばし moves=ナイトヘッド,しろいきり,マグニチュード hidden_power=いわ/48
+セレビィ type=くさ/エスパー lv=50 sex=none hp=223 atk=100 def=107 spe=166 s_atk=124 s_def=116 item=ラッキーパンチ moves=ナイトヘッド,ミルクのみ,きしかいせい,キノコのほうし hidden_power=どく/56
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=50 sex=f hp=176 atk=185 def=168 spe=175 s_atk=71 s_def=121 item=ふといホネ moves=１０まんボルト,クロスチョップ,しびれごな,ちょうおんぱ hidden_power=どく/44
+サニーゴ type=みず/いわ lv=50 sex=f hp=221 atk=127 def=189 spe=139 s_atk=105 s_def=163 item=きせきのみ moves=みらいよち,れんぞくぎり,りゅうのいぶき hidden_power=ドラゴン/40
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 57/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 2/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p accuracy: 145/256 => yes
+1p paralysis: 40/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+2p secondary: 146/256 => no
+1p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+2p accuracy: 99/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 17/256 => yes
+1p magnitude: 196/256 => 8
+
+turn 5
+choose: 1p=move3 2p=move4
+2p accuracy: 15/256 => yes
+2p confuse_turns: 3/4 => 4
+1p confusion: 2/2 => no
+1p paralysis: 110/256 => no
+1p crit: 11/256 => yes
+1p magnitude: 142/256 => 7
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 109/256 => yes
+1p confusion: 2/2 => no
+1p paralysis: 22/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 105/256 => no
+2p damage: 32/39 => 248
+2p accuracy: 205/256 => no
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p secondary: 203/256 => no
+1p paralysis: 78/256 => no

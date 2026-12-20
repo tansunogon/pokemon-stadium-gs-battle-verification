@@ -1,0 +1,67 @@
+format: 1
+# 技: こうそくいどう
+rule: normal
+
+party 1p: 2
+ヒトカゲ type=ほのお lv=50 sex=f hp=166 atk=116 def=75 spe=188 s_atk=66 s_def=65 item=せんせいのツメ moves=こうそくいどう,みずでっぽう,どくガス,タマゴうみ hidden_power=はがね/39
+アンノーン type=エスパー lv=50 sex=none hp=212 atk=127 def=193 spe=192 s_atk=144 s_def=65 moves=こうそくいどう,つのでつく,りゅうのいかり,つるのムチ happiness=108 hidden_power=いわ/34
+
+party 2p: 2
+モココ type=でんき lv=50 sex=f hp=143 atk=92 def=76 spe=104 s_atk=75 s_def=163 item=するどいくちばし moves=バブルこうせん,ゆめくい happiness=145 hidden_power=くさ/36
+カイロス type=むし lv=50 sex=f hp=260 atk=186 def=66 spe=84 s_atk=73 s_def=137 item=きせきのみ moves=れんぞくぎり,キノコのほうし,ふくろだたき,いわくだき happiness=223 hidden_power=ドラゴン/46
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move2 2p=move4
+1p quick_claw: 161/256 => no
+1p crit: 146/256 => no
+1p damage: 14/39 => 230
+2p crit: 5/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 251/256 => no
+2p secondary: 186/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p quick_claw: 61/256 => no
+2p crit: 1/256 => yes
+2p damage: 20/39 => 236
+2p crit: 9/256 => yes
+2p damage: 21/39 => 237
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+2p crit: 17/256 => yes
+2p accuracy: 148/256 => yes
+2p damage: 32/39 => 248
+
+turn 5
+choose: 1p=move1 2p=move2
+1p quick_claw: 11/256 => yes
+2p sleep: 18/19 => 3
+
+turn 6
+choose: 1p=move2 2p=move1
+1p quick_claw: 124/256 => no
+2p crit: 105/256 => no
+2p accuracy: 150/256 => yes
+2p damage: 13/39 => 229
+
+turn 7
+choose: 1p=move3 2p=move4
+1p quick_claw: 44/256 => yes
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 139/256 => no
+2p secondary: 24/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p quick_claw: 23/256 => yes
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+2p secondary: 87/256 => yes
+replace: 1p=2

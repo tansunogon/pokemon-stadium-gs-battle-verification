@@ -1,0 +1,69 @@
+format: 1
+# 持ち物: こおったきのみ
+rule: normal
+
+party 1p: 3
+ノコッチ type=ノーマル lv=50 sex=m hp=236 atk=78 def=196 spe=68 s_atk=84 s_def=94 item=こおったきのみ moves=じたばた,たたきつける,ダブルニードル,アンコール happiness=166 hidden_power=どく/65
+トゲピー type=ノーマル lv=50 sex=m hp=161 atk=158 def=80 spe=195 s_atk=84 s_def=138 item=こおったきのみ moves=つるのムチ,どくガス happiness=187 hidden_power=でんき/46
+ピッピ type=ノーマル lv=50 sex=f hp=167 atk=183 def=95 spe=61 s_atk=83 s_def=108 item=こおったきのみ moves=ひのこ,どくのこな,つばさでうつ,バブルこうせん happiness=194 hidden_power=どく/47
+
+party 2p: 2
+プテラ type=ひこう/いわ lv=50 sex=m hp=175 atk=147 def=193 spe=181 s_atk=70 s_def=186 item=ピントレンズ moves=かえんほうしゃ,ふぶき,きゅうけつ,こうそくいどう hidden_power=むし/51
+イーブイ type=ノーマル lv=50 sex=m hp=154 atk=136 def=90 spe=75 s_atk=186 s_def=150 moves=かえんほうしゃ,プレゼント,ドリルくちばし,あくまのキッス hidden_power=くさ/51
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 25/256 => yes
+1p encore_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move4 2p=move3
+2p crit: 255/256 => no
+2p damage: 35/39 => 251
+2p secondary: 1/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 221/256 => no
+2p damage: 21/39 => 237
+2p secondary: 64/256 => no
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 34/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 33/256 => no
+2p damage: 21/39 => 237
+2p secondary: 125/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+2p crit: 247/256 => no
+2p damage: 11/39 => 227
+2p secondary: 7/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 62/256 => yes
+2p crit: 11/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 16/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 78/256 => no
+1p damage: 24/39 => 240
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 178/256 => yes
+2p secondary: 8/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 83/256 => no
+2p damage: 31/39 => 247
+2p secondary: 20/256 => yes

@@ -1,0 +1,27 @@
+format: 1
+# 技: つのドリル
+rule: normal
+
+party 1p: 2
+デンリュウ type=でんき lv=50 sex=f hp=189 atk=180 def=113 spe=176 s_atk=150 s_def=133 item=きあいのハチマキ moves=つのドリル,まきびし hidden_power=くさ/41
+シードラ type=みず lv=50 sex=f hp=245 atk=152 def=61 spe=158 s_atk=76 s_def=126 moves=つのドリル,ふきとばし,てんしのキッス,あやしいひかり hidden_power=むし/41
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=210 atk=153 def=88 spe=167 s_atk=151 s_def=79 item=まがったスプーン moves=メガホーン,いたみわけ,テクスチャー２,だいばくはつ hidden_power=ほのお/39
+ニドラン♀ type=どく lv=50 sex=f hp=250 atk=119 def=164 spe=65 s_atk=98 s_def=186 item=せんせいのツメ moves=がまん,いびき,まきびし happiness=224 hidden_power=どく/31
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 77/256 => no
+2p conversion2: はがね
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 76/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 59/256 => yes
+2p bide_turns: 2/2 => 4
+1p accuracy: 66/256 => yes

@@ -1,0 +1,30 @@
+format: 1
+# 技: だいばくはつ
+rule: normal
+
+party 1p: 3
+パルシェン type=みず/こおり lv=50 sex=f hp=156 atk=72 def=80 spe=124 s_atk=92 s_def=165 item=きあいのハチマキ moves=だいばくはつ,アンコール,プレゼント,ふくろだたき hidden_power=こおり/43
+アズマオウ type=みず lv=50 sex=f hp=226 atk=140 def=169 spe=156 s_atk=171 s_def=187 moves=だいばくはつ,まわしげり,どろぼう,じわれ hidden_power=かくとう/39
+ポリゴン type=ノーマル lv=50 sex=none hp=154 atk=98 def=108 spe=183 s_atk=136 s_def=172 item=きあいのハチマキ moves=だいばくはつ,れいとうパンチ,あくむ,へびにらみ hidden_power=でんき/35
+
+party 2p: 2
+ヒマナッツ type=くさ lv=50 sex=f hp=210 atk=150 def=111 spe=179 s_atk=184 s_def=67 item=かたいいし moves=どくどく,きしかいせい,やつあたり,てんしのキッス hidden_power=どく/39
+ベトベトン type=どく lv=50 sex=f hp=182 atk=180 def=89 spe=98 s_atk=127 s_def=197 item=ぎんのこな moves=こわいかお,だいばくはつ,ヨガのポーズ,バリアー happiness=177 hidden_power=ゴースト/42
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 11/256 => yes
+1p crit: 140/256 => no
+1p damage: 6/39 => 222
+replace: 1p=3
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 15/39 => 231

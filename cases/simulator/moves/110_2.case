@@ -1,0 +1,52 @@
+format: 1
+# 技: からにこもる
+rule: normal
+
+party 1p: 3
+ズバット type=どく/ひこう lv=50 sex=f hp=145 atk=157 def=122 spe=139 s_atk=65 s_def=119 item=じしゃく moves=からにこもる,ちょうおんぱ,へんしん,したでなめる hidden_power=どく/49
+マンキー type=かくとう lv=50 sex=f hp=239 atk=121 def=91 spe=97 s_atk=114 s_def=181 item=きのみジュース moves=からにこもる,でんきショック,ねむる,やつあたり hidden_power=かくとう/49
+プテラ type=ひこう/いわ lv=50 sex=f hp=213 atk=118 def=132 spe=178 s_atk=138 s_def=109 item=みずたまリボン moves=からにこもる,なきごえ,かまいたち,かげぶんしん happiness=124 hidden_power=じめん/32
+
+party 2p: 3
+ケーシィ type=エスパー lv=50 sex=m hp=181 atk=64 def=145 spe=78 s_atk=179 s_def=197 item=でんきだま moves=めざめるパワー,まるくなる,ボーンラッシュ,ドわすれ happiness=106 hidden_power=くさ/39
+パラス type=くさ/むし lv=50 sex=f hp=210 atk=63 def=78 spe=178 s_atk=120 s_def=102 item=おうじゃのしるし moves=あまごい,みだれづき hidden_power=かくとう/42
+サイドン type=じめん/いわ lv=50 sex=m hp=168 atk=126 def=181 spe=76 s_atk=87 s_def=161 item=ラッキーパンチ moves=おいうち,あばれる hidden_power=ドラゴン/51
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move4
+1p accuracy: 108/256 => yes
+1p confuse_turns: 4/4 => 5
+2p confusion: 2/2 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p confusion: 2/2 => no
+2p accuracy: 205/256 => no
+2p crit: 191/256 => no
+
+turn 4
+choose: 1p=switch3 2p=move2
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move4
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p accuracy: 79/256 => yes
+2p crit: 150/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 118/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 37/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 128/256 => yes
+2p crit: 17/256 => yes

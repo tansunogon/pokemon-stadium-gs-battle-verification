@@ -1,0 +1,73 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+クラブ type=みず lv=100 sex=m hp=255 atk=262 def=116 spe=309 s_atk=119 s_def=288 item=きせきのタネ moves=すいとる,メガトンパンチ,あさのひざし,しんそく hidden_power=どく/67 ppup=0,3,0,0
+アズマオウ type=みず lv=55 sex=m hp=89 atk=175 def=92 spe=84 s_atk=49 s_def=89 item=ピントレンズ moves=タマゴばくだん hidden_power=でんき/61
+ニャース type=ノーマル lv=100 sex=m hp=137 atk=251 def=139 spe=262 s_atk=233 s_def=286 item=メタルパウダー moves=どくガス,ずつき,ふきとばし,どろかけ happiness=63 hidden_power=じめん/52 ppup=1,3,0,0
+
+party 2p: 3
+ペルシアン type=ノーマル lv=100 sex=m hp=147 atk=135 def=267 spe=136 s_atk=238 s_def=231 moves=ギガドレイン,いばる,わたほうし,どろかけ hidden_power=でんき/69 pp=4,15,3,10 ppup=3,0,0,3
+ダグトリオ type=じめん lv=100 sex=f hp=310 atk=225 def=291 spe=230 s_atk=206 s_def=125 item=かたいいし moves=トライアタック,あばれる,げきりん,めざめるパワー hidden_power=はがね/32
+バタフリー type=ひこう/むし lv=100 sex=f hp=289 atk=219 def=67 spe=245 s_atk=286 s_def=85 item=にがいきのみ moves=ヘドロこうげき,クロスチョップ,みやぶる,メガトンキック happiness=162 hidden_power=はがね/47 pp=1,3,10,1 ppup=3,0,0,0
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 153/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 216/256 => yes
+2p accuracy: 126/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=move4 2p=move1
+1p confusion: 1/2 => yes
+2p crit: 255/256 => no
+2p damage: 16/39 => 232
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 4/256 => yes
+1p damage: 33/39 => 249
+1p accuracy: 216/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move3 2p=move3
+2p rampage_turns: 2/2 => 3
+2p crit: 5/256 => yes
+2p damage: 32/39 => 248
+
+turn 5
+choose: 1p=move3 2p=none
+2p crit: 111/256 => no
+2p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move3 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 5/256 => yes
+2p damage: 37/39 => 253
+
+turn 7
+choose: 1p=move3 2p=move2
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 11/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 15/256 => yes
+2p confusion: 1/2 => yes
+
+turn 9
+choose: 1p=move1 2p=move4
+1p crit: 151/256 => no
+1p damage: 32/39 => 248
+replace: 2p=3
+
+turn 10
+choose: 1p=move4 2p=move4
+1p crit: 15/256 => yes
+1p damage: 4/39 => 220

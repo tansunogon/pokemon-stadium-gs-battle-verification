@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: ほろびのうた 対 交代
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=191 atk=173 def=70 spe=117 s_atk=125 s_def=195 item=きせきのタネ moves=ほろびのうた,ひのこ,とびげり,オクタンほう hidden_power=こおり/44
+サンダース type=でんき lv=50 sex=m hp=253 atk=178 def=118 spe=75 s_atk=95 s_def=180 item=けむりだま moves=ほろびのうた,ミサイルばり,つばさでうつ,タマゴばくだん hidden_power=ドラゴン/53
+
+party 2p: 2
+ヒトデマン type=みず lv=50 sex=none hp=215 atk=142 def=149 spe=107 s_atk=128 s_def=66 item=せんせいのツメ moves=ミルクのみ,したでなめる,タマゴばくだん,ドリルくちばし hidden_power=ほのお/69
+コイル type=でんき/はがね lv=50 sex=none hp=145 atk=120 def=77 spe=102 s_atk=128 s_def=162 item=けむりだま moves=じこさいせい,ヘドロこうげき,あやしいひかり,まるくなる hidden_power=ゴースト/48
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move4 2p=switch1
+1p crit: 194/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 209/256 => yes
+1p secondary: 127/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+2p quick_claw: 60/256 => yes
+2p crit: 216/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 9/256 => yes
+1p crit: 193/256 => no
+1p damage: 37/39 => 253
+1p secondary: 169/256 => no
+
+turn 4
+choose: 1p=move1 2p=switch2
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=switch1
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 50/256 => yes
+
+turn 7
+choose: 1p=move1 2p=switch2
+
+turn 8
+choose: 1p=move2 2p=move3
+2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no
+1p accuracy: 158/256 => yes
+1p crit: 11/256 => yes
+1p damage: 4/39 => 220
+1p multi_hit: 3/8 => 2
+1p crit: 227/256 => no
+1p damage: 8/39 => 224

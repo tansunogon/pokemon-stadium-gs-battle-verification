@@ -1,0 +1,78 @@
+format: 1
+# 技: いわおとし
+rule: normal
+
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=230 atk=185 def=107 spe=183 s_atk=191 s_def=170 item=はかいのいでんし moves=いわおとし,ねむる,いびき,バブルこうせん hidden_power=ゴースト/49
+モルフォン type=どく/むし lv=50 sex=f hp=245 atk=177 def=158 spe=64 s_atk=74 s_def=68 item=おうじゃのしるし moves=いわおとし,はらだいこ,たきのぼり,じしん hidden_power=どく/43
+
+party 2p: 2
+ウリムー type=こおり/じめん lv=50 sex=f hp=208 atk=111 def=115 spe=159 s_atk=101 s_def=137 item=おうじゃのしるし moves=スモッグ,ドリルくちばし,きしかいせい,トライアタック hidden_power=かくとう/37
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=246 atk=181 def=154 spe=136 s_atk=114 s_def=141 item=きあいのハチマキ moves=かみなりパンチ,ふぶき hidden_power=むし/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p confuse_turns: 3/4 => 4
+1p confusion: 2/2 => no
+1p crit: 11/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 99/256 => yes
+2p crit: 12/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 126/256 => yes
+2p secondary: 88/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p confusion: 1/2 => yes
+2p crit: 17/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p kings_rock: 15/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 9/256 => yes
+1p damage: 22/39 => 238
+1p accuracy: 230/256 => no
+2p crit: 9/256 => yes
+2p damage: 31/39 => 247
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 210/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 18/256 => yes
+2p secondary: 102/256 => yes
+1p crit: 175/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 59/256 => yes
+1p kings_rock: 30/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+2p crit: 2/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 179/256 => no
+2p secondary: 102/256 => yes
+1p crit: 3/256 => yes
+1p damage: 3/39 => 219
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 1/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 137/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 178/256 => yes
+2p secondary: 26/256 => no

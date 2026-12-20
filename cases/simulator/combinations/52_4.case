@@ -1,0 +1,66 @@
+format: 1
+# 組み合わせ: でんこうせっか 対 しんそく
+rule: normal
+
+party 1p: 2
+ピィ type=ノーマル lv=50 sex=f hp=173 atk=111 def=189 spe=62 s_atk=166 s_def=175 moves=でんこうせっか,なきごえ,ねんりき,ボーンラッシュ hidden_power=あく/31
+キレイハナ type=くさ lv=50 sex=f hp=214 atk=194 def=71 spe=192 s_atk=114 s_def=76 item=ぎんのこな moves=でんこうせっか,オウムがえし,はなびらのまい,ちいさくなる happiness=79 hidden_power=どく/38
+
+party 2p: 2
+レディバ type=ひこう/むし lv=50 sex=f hp=190 atk=153 def=62 spe=103 s_atk=144 s_def=138 moves=しんそく,ねむる,ねごと,きりさく hidden_power=かくとう/35
+パウワウ type=みず lv=50 sex=f hp=144 atk=67 def=183 spe=154 s_atk=89 s_def=149 item=きせきのタネ moves=しんそく,ねむる,いびき,せいちょう hidden_power=こおり/42
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 152/256 => no
+2p damage: 6/39 => 222
+1p crit: 237/256 => no
+1p damage: 1/39 => 217
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+1p crit: 138/256 => no
+1p damage: 20/39 => 236
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 2/256 => yes
+2p damage: 39/39 => 255
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+
+turn 4
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+1p accuracy: 99/256 => yes
+1p crit: 17/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 16/256 => yes
+2p damage: 34/39 => 250
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 23/256 => no
+1p damage: 2/39 => 218
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 32/39 => 248
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+
+turn 8
+choose: 1p=move3 2p=move1
+2p crit: 96/256 => no
+2p damage: 3/39 => 219
+1p rampage_turns: 2/2 => 3
+1p crit: 8/256 => yes
+1p damage: 33/39 => 249

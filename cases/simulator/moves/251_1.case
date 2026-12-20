@@ -1,0 +1,62 @@
+format: 1
+# 技: ふくろだたき
+rule: normal
+
+party 1p: 3
+オムスター type=みず/いわ lv=50 sex=m hp=177 atk=155 def=174 spe=91 s_atk=119 s_def=151 item=りゅうのキバ moves=ふくろだたき,つるぎのまい,れんぞくぎり happiness=135 hidden_power=くさ/49
+ミュウツー type=エスパー lv=50 sex=none hp=189 atk=81 def=124 spe=91 s_atk=161 s_def=121 item=ピントレンズ moves=ふくろだたき,きりさく happiness=87 hidden_power=じめん/62
+エレブー type=でんき lv=50 sex=m hp=148 atk=80 def=94 spe=171 s_atk=154 s_def=185 item=ラッキーパンチ moves=ふくろだたき,えんまく hidden_power=くさ/45
+
+party 2p: 2
+マグマラシ type=ほのお lv=50 sex=m hp=243 atk=176 def=195 spe=82 s_atk=61 s_def=97 item=おうじゃのしるし moves=みきり,せいちょう,クモのす,シャドーボール hidden_power=ドラゴン/42
+マグマラシ type=ほのお lv=50 sex=m hp=187 atk=63 def=66 spe=146 s_atk=131 s_def=81 item=きあいのハチマキ moves=わたほうし,みきり happiness=217 hidden_power=みず/62
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 48/256 => no
+1p accuracy: 29/256 => yes
+1p damage: 4/39 => 220
+
+turn 3
+choose: 1p=move2 2p=move3
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 41/256 => no
+1p damage: 23/39 => 239
+1p crit: 206/256 => no
+1p damage: 17/39 => 233
+1p crit: 14/256 => yes
+1p damage: 30/39 => 246
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+1p crit: 254/256 => no
+1p damage: 30/39 => 246
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+
+turn 6
+choose: 1p=move3 2p=move1
+2p protect: 121/255 => yes
+1p crit: 12/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+1p crit: 11/256 => yes
+1p damage: 37/39 => 253
+1p crit: 16/256 => yes
+1p damage: 21/39 => 237
+
+turn 8
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 37/256 => yes

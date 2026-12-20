@@ -1,0 +1,71 @@
+format: 1
+# 技: みだれひっかき
+rule: normal
+
+party 1p: 2
+メガニウム type=くさ lv=50 sex=f hp=226 atk=155 def=116 spe=196 s_atk=76 s_def=169 item=みずたまリボン moves=みだれひっかき,だいもんじ,メガホーン,おんがえし happiness=251 hidden_power=はがね/37
+ウツボット type=くさ/どく lv=50 sex=f hp=224 atk=153 def=112 spe=194 s_atk=120 s_def=64 item=きのみ moves=みだれひっかき,あまごい,こうごうせい,とげキャノン hidden_power=いわ/49
+
+party 2p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=255 atk=163 def=92 spe=167 s_atk=139 s_def=166 item=せんせいのツメ moves=ロケットずつき,いばる,なきごえ,なみのり hidden_power=ほのお/31
+ニドラン♂ type=どく lv=50 sex=m hp=254 atk=146 def=125 spe=129 s_atk=146 s_def=110 item=りゅうのウロコ moves=ふきとばし,バブルこうせん,みがわり hidden_power=はがね/56
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 61/256 => no
+1p accuracy: 205/256 => no
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+2p accuracy: 41/256 => yes
+2p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move3
+2p quick_claw: 61/256 => no
+1p confusion: 2/2 => no
+1p accuracy: 41/256 => yes
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+1p multi_hit: 6/8 => 3
+1p crit: 131/256 => no
+1p damage: 31/39 => 247
+1p crit: 92/256 => no
+1p damage: 15/39 => 231
+
+turn 3
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+1p confusion: 1/2 => yes
+2p accuracy: 229/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p quick_claw: 107/256 => no
+1p confusion: 1/2 => yes
+2p accuracy: 70/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move4
+2p quick_claw: 21/256 => yes
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 142/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 230/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 82/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 7/256 => yes
+1p damage: 20/39 => 236
+2p force_switch: 2
+
+turn 8
+choose: 1p=move2 2p=move1
+2p force_switch: 1

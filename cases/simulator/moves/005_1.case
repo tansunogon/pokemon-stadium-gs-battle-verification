@@ -1,0 +1,72 @@
+format: 1
+# 技: メガトンパンチ
+rule: normal
+
+party 1p: 2
+サイドン type=じめん/いわ lv=50 sex=f hp=206 atk=147 def=194 spe=172 s_atk=70 s_def=123 item=まがったスプーン moves=メガトンパンチ,にほんばれ,サイコキネシス,エアロブラスト hidden_power=じめん/35
+ラッキー type=ノーマル lv=50 sex=f hp=164 atk=160 def=61 spe=118 s_atk=83 s_def=115 moves=メガトンパンチ,さいみんじゅつ,たまなげ,りゅうのいかり hidden_power=でんき/35
+
+party 2p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=151 atk=161 def=159 spe=101 s_atk=153 s_def=155 item=きあいのハチマキ moves=こらえる,ソーラービーム,だましうち hidden_power=こおり/64
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=241 atk=105 def=195 spe=110 s_atk=107 s_def=130 item=おうじゃのしるし moves=バトンタッチ,こわいかお,だましうち,バリアー happiness=171 hidden_power=みず/31
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 15/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 174/256 => yes
+2p crit: 253/256 => no
+2p damage: 32/39 => 248
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 172/255 => yes
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 216/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p protect: 255/255 => no
+1p crit: 96/256 => no
+1p damage: 32/39 => 248
+1p accuracy: 216/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p protect: 236/255 => yes
+1p crit: 3/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 216/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+1p accuracy: 29/256 => yes
+2p focus_band: 16/256 => yes
+2p crit: 169/256 => no
+2p damage: 18/39 => 234
+
+turn 6
+choose: 1p=move1 2p=move1
+2p protect: 123/255 => yes
+1p crit: 12/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 82/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 2/256 => yes
+1p damage: 24/39 => 240
+1p accuracy: 84/256 => yes
+2p focus_band: 18/256 => yes
+
+turn 8
+choose: 1p=move1 2p=none
+1p crit: 36/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 217/256 => no
+2p crit: 39/256 => no
+2p damage: 19/39 => 235
+replace: 1p=2

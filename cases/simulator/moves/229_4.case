@@ -1,0 +1,49 @@
+format: 1
+# 技: こうそくスピン
+rule: normal
+
+party 1p: 2
+メガニウム type=くさ lv=50 sex=m hp=159 atk=107 def=170 spe=117 s_atk=140 s_def=108 moves=こうそくスピン,サイコキネシス,あわ,なきごえ happiness=16 hidden_power=こおり/36
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=212 atk=196 def=85 spe=143 s_atk=95 s_def=62 item=きあいのハチマキ moves=こうそくスピン,ねむる,マッハパンチ,いかり hidden_power=いわ/59
+
+party 2p: 2
+ガーディ type=ほのお lv=50 sex=m hp=258 atk=78 def=198 spe=187 s_atk=65 s_def=86 item=おうじゃのしるし moves=はねる,こらえる,まるくなる,いたみわけ happiness=189 hidden_power=ひこう/62
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=188 atk=184 def=130 spe=173 s_atk=166 s_def=138 item=きのみジュース moves=たいあたり hidden_power=はがね/67
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 11/39 => 227
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 5/256 => yes
+1p damage: 37/39 => 253
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 13/39 => 229
+
+turn 4
+choose: 1p=move1 2p=move2
+2p protect: 168/255 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+
+turn 5
+choose: 1p=move4 2p=move2
+2p protect: 205/255 => no
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+2p protect: 135/255 => yes
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+1p secondary: 20/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1

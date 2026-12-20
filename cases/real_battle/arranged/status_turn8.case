@@ -1,0 +1,19 @@
+format: 1
+# 実際のゲームで、技や乱数などを決めて進めたバトル
+rule: normal
+
+party 1p: 3
+オコリザル type=かくとう lv=50 sex=f hp=146 atk=132 def=87 spe=121 s_atk=86 s_def=96 moves=どくばり,あなをほる,のろい,きあいだめ happiness=128 hidden_power=かくとう/32 pp=20,20,20,20
+カメックス type=みず lv=50 sex=m hp=157 atk=106 def=123 spe=100 s_atk=108 s_def=128 moves=ハイドロポンプ,こうそくスピン,どろかけ,からにこもる happiness=128 hidden_power=くさ/32 pp=20,20,20,20
+ギャロップ type=ほのお lv=50 sex=f hp=144 atk=125 def=95 spe=129 s_atk=104 s_def=104 moves=ほのおのうず,ふみつけ,メロメロ,どくどく happiness=128 hidden_power=かくとう/32 pp=20,20,20,20
+
+party 2p: 3
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=142 atk=87 def=66 spe=116 s_atk=97 s_def=67 moves=はねる,みきり,スピードスター,かげぶんしん happiness=128 hidden_power=いわ/69 pp=20,20,20,20
+レディバ type=ひこう/むし lv=50 sex=f hp=128 atk=52 def=61 spe=86 s_atk=71 s_def=111 item=せんせいのツメ moves=すてみタックル,こうそくいどう,スピードスター,しんぴのまもり happiness=180 hidden_power=ドラゴン/32 pp=20,20,20,20
+コンパン type=どく/むし lv=50 sex=f hp=131 atk=70 def=65 spe=61 s_atk=56 s_def=71 item=きせきのタネ moves=サイコキネシス,ちょうおんぱ,みやぶる,しびれごな happiness=128 hidden_power=くさ/32 pp=20,20,20,20
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 256/256 => no
+1p damage: 39/39 => 255
+1p secondary: 1/256 => yes

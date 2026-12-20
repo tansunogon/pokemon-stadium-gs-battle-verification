@@ -1,0 +1,58 @@
+format: 1
+# 技: じわれ
+rule: normal
+
+party 1p: 2
+アリゲイツ type=みず lv=50 sex=m hp=199 atk=168 def=190 spe=71 s_atk=104 s_def=72 item=きあいのハチマキ moves=じわれ,にほんばれ,フラッシュ,あなをほる hidden_power=はがね/42
+イトマル type=どく/むし lv=50 sex=f hp=174 atk=126 def=117 spe=187 s_atk=143 s_def=150 item=たべのこし moves=じわれ,リフレクター,キノコのほうし,いびき happiness=9 hidden_power=ほのお/41
+
+party 2p: 2
+カイロス type=むし lv=50 sex=m hp=177 atk=189 def=141 spe=74 s_atk=81 s_def=157 moves=けたぐり,ずつき,クロスチョップ hidden_power=ゴースト/58
+ケーシィ type=エスパー lv=50 sex=m hp=232 atk=125 def=88 spe=137 s_atk=118 s_def=85 item=ふしぎなきのみ moves=はたく,はなびらのまい,ふきとばし,サイコキネシス happiness=230 hidden_power=かくとう/67
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 33/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 204/256 => yes
+1p accuracy: 76/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 182/256 => no
+2p damage: 29/39 => 245
+
+turn 3
+choose: 1p=none 2p=move1
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+
+turn 4
+choose: 1p=move1 2p=move2
+2p rampage_turns: 1/2 => 2
+2p crit: 241/256 => no
+2p damage: 17/39 => 233
+1p accuracy: 111/256 => no
+
+turn 5
+choose: 1p=move1 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 18/256 => no
+2p damage: 12/39 => 228
+1p focus_band: 155/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p accuracy: 218/256 => no
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+1p sleep: 18/19 => 3
+
+turn 8
+choose: 1p=move3 2p=move2

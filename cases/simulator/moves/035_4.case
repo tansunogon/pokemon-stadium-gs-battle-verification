@@ -1,0 +1,73 @@
+format: 1
+# 技: まきつく
+rule: normal
+
+party 1p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=253 atk=131 def=155 spe=174 s_atk=190 s_def=186 moves=まきつく,ねむりごな,トライアタック,スピードスター happiness=16 hidden_power=むし/39
+マリル type=みず lv=50 sex=m hp=221 atk=178 def=115 spe=199 s_atk=144 s_def=94 item=ラッキーパンチ moves=まきつく,シャドーボール,すなあらし,どろかけ hidden_power=こおり/59
+バルキー type=かくとう lv=50 sex=m hp=221 atk=102 def=85 spe=117 s_atk=83 s_def=174 moves=まきつく,ねごと,こうそくスピン happiness=85 hidden_power=みず/46
+
+party 2p: 3
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=244 atk=74 def=122 spe=76 s_atk=143 s_def=136 item=ピントレンズ moves=みねうち,はたく,オウムがえし,しめつける happiness=165 hidden_power=むし/44
+ニョロトノ type=みず lv=50 sex=m hp=147 atk=178 def=181 spe=65 s_atk=130 s_def=139 moves=ちいさくなる,つるのムチ,つのでつく,サイケこうせん hidden_power=むし/58
+イシツブテ type=じめん/いわ lv=50 sex=m hp=195 atk=130 def=163 spe=126 s_atk=153 s_def=65 item=ピンクのリボン moves=テレポート happiness=22 hidden_power=どく/64
+
+turn 1
+choose: 1p=move2 2p=move3
+1p accuracy: 75/256 => yes
+1p sleep: 7/19 => 2
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 86/256 => yes
+1p crit: 16/256 => yes
+1p damage: 19/39 => 235
+1p trap_turns: 4/4 => 6
+
+turn 3
+choose: 1p=move3 2p=move4
+1p crit: 171/256 => no
+1p damage: 2/39 => 218
+1p secondary: 104/256 => no
+2p accuracy: 145/256 => yes
+2p crit: 27/256 => yes
+2p damage: 24/39 => 240
+2p trap_turns: 2/4 => 4
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 145/256 => yes
+1p sleep: 18/19 => 3
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 216/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+
+turn 6
+choose: 1p=move3 2p=move1
+1p crit: 164/256 => no
+1p damage: 23/39 => 239
+1p secondary: 52/256 => no
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 108/256 => yes
+1p crit: 13/256 => yes
+1p damage: 1/39 => 217
+2p accuracy: 190/256 => yes
+2p crit: 25/256 => yes
+2p damage: 35/39 => 251
+2p trap_turns: 4/4 => 6
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+1p secondary: 40/256 => yes
+1p tri_attack: やけど
+2p crit: 32/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 52/256 => no
+replace: 2p=2

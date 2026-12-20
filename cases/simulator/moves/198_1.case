@@ -1,0 +1,57 @@
+format: 1
+# 技: ボーンラッシュ
+rule: normal
+
+party 1p: 3
+ウソッキー type=いわ lv=50 sex=f hp=250 atk=65 def=67 spe=75 s_atk=188 s_def=123 item=きあいのハチマキ moves=ボーンラッシュ,そらをとぶ,たまなげ,みずでっぽう hidden_power=かくとう/32
+ピカチュウ type=でんき lv=50 sex=f hp=244 atk=117 def=155 spe=167 s_atk=165 s_def=131 item=どくバリ moves=ボーンラッシュ,はたく,じたばた,からみつく hidden_power=ひこう/39
+ライチュウ type=でんき lv=50 sex=f hp=226 atk=150 def=121 spe=78 s_atk=133 s_def=116 item=とけないこおり moves=ボーンラッシュ,みがわり hidden_power=でんき/34
+
+party 2p: 3
+デリバード type=こおり/ひこう lv=50 sex=f hp=160 atk=188 def=72 spe=182 s_atk=188 s_def=144 item=くろいメガネ moves=みやぶる hidden_power=じめん/34
+マンタイン type=みず/ひこう lv=50 sex=m hp=178 atk=77 def=100 spe=158 s_atk=142 s_def=160 moves=ほのおのパンチ happiness=124 hidden_power=ドラゴン/62
+バルキー type=かくとう lv=50 sex=m hp=159 atk=78 def=198 spe=73 s_atk=62 s_def=191 item=まひなおしのみ moves=トライアタック hidden_power=でんき/62
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 204/256 => yes
+1p crit: 17/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 205/256 => no
+1p crit: 66/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 88/256 => yes
+1p crit: 110/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 205/256 => no
+1p crit: 145/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 204/256 => yes
+1p crit: 27/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 190/256 => yes
+1p crit: 79/256 => no
+
+turn 7
+choose: 1p=move3 2p=move1
+1p accuracy: 194/256 => yes
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+1p multi_hit: 2/8 => 2
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+
+turn 8
+choose: 1p=move4 2p=switch3
+1p crit: 5/256 => yes
+1p damage: 33/39 => 249

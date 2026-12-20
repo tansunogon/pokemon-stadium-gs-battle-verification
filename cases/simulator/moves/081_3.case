@@ -1,0 +1,83 @@
+format: 1
+# 技: いとをはく
+rule: normal
+
+party 1p: 2
+バリヤード type=エスパー lv=50 sex=m hp=202 atk=106 def=62 spe=126 s_atk=175 s_def=94 item=でんきだま moves=いとをはく,ホネブーメラン,いびき,あまいかおり hidden_power=むし/51
+コンパン type=どく/むし lv=50 sex=m hp=170 atk=168 def=63 spe=167 s_atk=174 s_def=95 item=ながねぎ moves=いとをはく,いかり,あなをほる,どくのこな hidden_power=むし/57
+
+party 2p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=201 atk=111 def=115 spe=180 s_atk=62 s_def=120 moves=じこさいせい,ゆびをふる,れんぞくパンチ hidden_power=かくとう/54
+スピアー type=どく/むし lv=50 sex=f hp=253 atk=103 def=96 spe=114 s_atk=165 s_def=109 item=きせきのみ moves=テクスチャー２,まわしげり,ちいさくなる,つばさでうつ hidden_power=はがね/43
+バタフリー type=ひこう/むし lv=50 sex=f hp=219 atk=198 def=66 spe=138 s_atk=134 s_def=108 item=まがったスプーン moves=アイアンテール,げんしのちから,にほんばれ hidden_power=かくとう/35
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 162/256 => yes
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+2p multi_hit: 8/8 => 5
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+2p crit: 251/256 => no
+2p damage: 27/39 => 243
+2p crit: 1/256 => yes
+2p damage: 19/39 => 235
+2p crit: 5/256 => yes
+2p damage: 36/39 => 252
+1p accuracy: 201/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move3
+1p crit: 15/256 => yes
+1p damage: 11/39 => 227
+1p secondary: 128/256 => no
+2p accuracy: 207/256 => yes
+2p crit: 127/256 => no
+2p damage: 20/39 => 236
+2p multi_hit: 5/8 => 3
+2p crit: 99/256 => no
+2p damage: 36/39 => 252
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 242/256 => yes
+2p metronome: からてチョップ
+2p crit: 174/256 => no
+2p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 167/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 117/256 => no
+1p damage: 38/39 => 254
+1p secondary: 57/256 => yes
+2p metronome: いたみわけ
+
+turn 6
+choose: 1p=move3 2p=move2
+1p crit: 10/256 => yes
+1p damage: 8/39 => 224
+1p secondary: 45/256 => yes
+2p metronome: かいりき
+2p crit: 166/256 => no
+2p damage: 30/39 => 246
+
+turn 7
+choose: 1p=move1 2p=move2
+1p accuracy: 13/256 => yes
+2p metronome: とっしん
+2p crit: 11/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 82/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239

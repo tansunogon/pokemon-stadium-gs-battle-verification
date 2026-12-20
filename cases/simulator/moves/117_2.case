@@ -1,0 +1,51 @@
+format: 1
+# 技: がまん
+rule: normal
+
+party 1p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=160 atk=130 def=170 spe=187 s_atk=177 s_def=125 item=はかいのいでんし moves=がまん,アンコール,いやしのすず,どくどく happiness=170 hidden_power=かくとう/53
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=209 atk=176 def=105 spe=99 s_atk=199 s_def=136 moves=がまん,ミルクのみ hidden_power=みず/42
+
+party 2p: 2
+エーフィ type=エスパー lv=50 sex=m hp=157 atk=65 def=91 spe=138 s_atk=130 s_def=71 item=ながねぎ moves=フラッシュ happiness=89 hidden_power=いわ/31
+エレブー type=でんき lv=50 sex=m hp=240 atk=140 def=127 spe=77 s_atk=117 s_def=140 item=まひなおしのみ moves=のしかかり happiness=166 hidden_power=でんき/55
+
+turn 1
+choose: 1p=move1 2p=move1
+1p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+2p accuracy: 107/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+2p accuracy: 99/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move1
+1p accuracy: 125/256 => yes
+1p encore_turns: 2/4 => 4
+2p accuracy: 92/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p bide_turns: 2/2 => 4
+2p accuracy: 77/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 201/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 95/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 91/256 => yes
+2p accuracy: 75/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p bide_turns: 2/2 => 4
+2p accuracy: 111/256 => yes

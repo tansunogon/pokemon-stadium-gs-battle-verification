@@ -1,0 +1,21 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+マグカルゴ type=ほのお/いわ lv=30 sex=f hp=40 atk=87 def=20 spe=39 s_atk=34 s_def=43 item=きせきのみ moves=ロックオン,しっぽをふる,とびげり hidden_power=くさ/46
+
+party 2p: 2
+ダグトリオ type=じめん lv=30 sex=f hp=116 atk=51 def=75 spe=57 s_atk=71 s_def=93 item=はっかのみ moves=あくまのキッス,メガトンパンチ,ギガドレイン hidden_power=かくとう/41 ppup=0,0,1
+ペルシアン type=ノーマル lv=30 sex=f hp=97 atk=86 def=77 spe=98 s_atk=80 s_def=54 item=ラッキーパンチ moves=うずしお,ミラーコート,かいりき,メタルクロー hidden_power=ひこう/49 ppup=0,3,3,0
+
+turn 1
+choose: 1p=move2 2p=move1
+2p accuracy: 42/256 => yes
+2p sleep: 3/19 => 2
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 131/256 => yes

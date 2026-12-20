@@ -1,0 +1,59 @@
+format: 1
+# 技: あくまのキッス
+rule: normal
+
+party 1p: 2
+ゴマゾウ type=じめん lv=50 sex=m hp=237 atk=159 def=153 spe=185 s_atk=80 s_def=138 item=はかいのいでんし moves=あくまのキッス,せいなるほのお hidden_power=でんき/67
+レディバ type=ひこう/むし lv=50 sex=f hp=234 atk=87 def=85 spe=93 s_atk=103 s_def=191 item=きせきのみ moves=あくまのキッス,いばる,いびき,ものまね hidden_power=ほのお/40
+
+party 2p: 2
+サンダー type=でんき/ひこう lv=50 sex=none hp=175 atk=114 def=181 spe=77 s_atk=75 s_def=115 item=まがったスプーン moves=おんがえし,れんぞくパンチ,ネコにこばん,バトンタッチ happiness=4 hidden_power=じめん/52
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=185 atk=88 def=154 spe=163 s_atk=185 s_def=66 item=ぎんのこな moves=ねごと hidden_power=ドラゴン/55
+
+turn 1
+choose: 1p=move2 2p=move4
+1p confuse_turns: 1/4 => 2
+1p confusion: 2/2 => no
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 178/256 => yes
+1p secondary: 146/256 => no
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 16/256 => yes
+1p sleep: 4/19 => 2
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 4/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 242/256 => yes
+1p secondary: 101/256 => yes
+replace: 2p=1
+
+turn 4
+choose: 1p=move1 2p=move3
+1p accuracy: 192/256 => no
+2p crit: 212/256 => no
+2p damage: 25/39 => 241
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 82/256 => yes
+1p sleep: 15/19 => 3
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 188/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 127/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 21/256 => yes
+2p crit: 46/256 => no
+2p damage: 31/39 => 247

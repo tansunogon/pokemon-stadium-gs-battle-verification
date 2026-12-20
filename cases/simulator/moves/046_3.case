@@ -1,0 +1,65 @@
+format: 1
+# 技: ほえる
+rule: normal
+
+party 1p: 2
+サニーゴ type=みず/いわ lv=50 sex=f hp=220 atk=138 def=192 spe=182 s_atk=157 s_def=84 item=しんぴのしずく moves=ほえる,かたくなる,つのでつく,ねんりき hidden_power=あく/49
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=150 atk=188 def=155 spe=103 s_atk=112 s_def=195 item=くろいメガネ moves=ほえる,げきりん,バブルこうせん happiness=240 hidden_power=くさ/38
+
+party 2p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=141 atk=152 def=172 spe=167 s_atk=113 s_def=94 item=まひなおしのみ moves=こころのめ,はさむ,どくガス happiness=186 hidden_power=こおり/60
+レアコイル type=でんき/はがね lv=50 sex=none hp=222 atk=71 def=76 spe=172 s_atk=184 s_def=108 moves=かみつく,メガトンパンチ,オーロラビーム,いわなだれ hidden_power=かくとう/42
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 7/256 => yes
+1p damage: 14/39 => 230
+2p accuracy: 60/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p accuracy: 224/256 => no
+1p force_switch: 2
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 42/256 => yes
+2p secondary: 77/256 => no
+1p force_switch: 1
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 144/256 => no
+1p force_switch: 2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 145/256 => no
+2p damage: 13/39 => 229
+2p secondary: 24/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 7/39 => 223
+2p secondary: 146/256 => no
+replace: 1p=2
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 150/256 => no
+2p damage: 38/39 => 254
+2p secondary: 156/256 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 160/256 => no
+1p damage: 32/39 => 248
+
+turn 8
+choose: 1p=none 2p=move2
+2p crit: 119/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 211/256 => yes
+1p crit: 91/256 => no
+1p damage: 14/39 => 230

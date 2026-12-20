@@ -1,0 +1,71 @@
+format: 1
+# 技: プレゼント
+rule: normal
+
+party 1p: 3
+リザードン type=ほのお/ひこう lv=50 sex=m hp=199 atk=119 def=131 spe=123 s_atk=97 s_def=191 item=ふしぎなきのみ moves=プレゼント,はたく,からみつく,メタルクロー hidden_power=いわ/67
+ランターン type=みず/でんき lv=50 sex=m hp=208 atk=188 def=155 spe=87 s_atk=158 s_def=178 item=じしゃく moves=プレゼント,すなかけ,かくばる,はっぱカッター hidden_power=はがね/61
+コイル type=でんき/はがね lv=50 sex=none hp=239 atk=77 def=166 spe=72 s_atk=120 s_def=122 item=やけたきのみ moves=プレゼント,ヘドロばくだん,あわ,かいりき hidden_power=じめん/69
+
+party 2p: 2
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=217 atk=134 def=79 spe=108 s_atk=191 s_def=178 moves=からみつく,かいりき,でんじは,まもる hidden_power=でんき/47
+エビワラー type=かくとう lv=50 sex=m hp=242 atk=171 def=95 spe=170 s_atk=119 s_def=118 item=おうじゃのしるし moves=たきのぼり,じごくぐるま,スピードスター,まきびし hidden_power=いわ/62
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 221/256 => yes
+1p crit: 4/256 => yes
+1p present: 80/256 => 40
+1p damage: 29/39 => 245
+
+turn 2
+choose: 1p=move1 2p=move3
+1p paralysis: 17/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 1/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 25/256 => yes
+1p paralysis: 138/256 => no
+1p accuracy: 36/256 => yes
+1p crit: 17/256 => yes
+1p present: 213/256 => heal
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 12/256 => yes
+2p damage: 9/39 => 225
+1p paralysis: 51/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+1p paralysis: 184/256 => no
+1p accuracy: 180/256 => yes
+1p crit: 18/256 => no
+1p present: 248/256 => heal
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 11/256 => yes
+2p damage: 6/39 => 222
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move1
+2p crit: 84/256 => no
+2p damage: 5/39 => 221
+2p secondary: 144/256 => no
+1p crit: 28/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 128/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move2
+2p crit: 133/256 => no
+2p damage: 28/39 => 244
+1p crit: 65/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 20/256 => yes

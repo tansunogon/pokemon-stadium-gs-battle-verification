@@ -1,0 +1,68 @@
+format: 1
+# 技: からみつく
+rule: normal
+
+party 1p: 2
+アーボ type=どく lv=50 sex=f hp=240 atk=124 def=157 spe=142 s_atk=65 s_def=79 moves=からみつく,にらみつける,かえんぐるま,テクスチャー hidden_power=みず/46
+ピッピ type=ノーマル lv=50 sex=f hp=199 atk=128 def=169 spe=103 s_atk=85 s_def=155 moves=からみつく,だいばくはつ,ねごと,だいもんじ hidden_power=でんき/46
+
+party 2p: 2
+クサイハナ type=くさ/どく lv=50 sex=f hp=253 atk=189 def=129 spe=133 s_atk=113 s_def=105 item=ラッキーパンチ moves=からにこもる,いわおとし hidden_power=ドラゴン/40
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=202 atk=154 def=106 spe=158 s_atk=115 s_def=102 item=くろおび moves=ギガドレイン,きりさく,キノコのほうし,ちいさくなる hidden_power=いわ/32
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 19/256 => yes
+2p crit: 40/256 => no
+2p damage: 25/39 => 241
+2p accuracy: 229/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 215/256 => no
+1p damage: 29/39 => 245
+1p secondary: 7/256 => yes
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 165/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 229/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 2/256 => yes
+1p damage: 3/39 => 219
+1p secondary: 59/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 8/256 => yes
+1p damage: 33/39 => 249
+1p secondary: 25/256 => yes
+2p crit: 13/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 72/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 52/256 => no
+1p damage: 22/39 => 238
+1p secondary: 141/256 => no
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 2/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 25/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 52/256 => no

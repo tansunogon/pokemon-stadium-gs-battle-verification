@@ -1,0 +1,48 @@
+format: 1
+# 組み合わせ: みらいよち 対 まもる
+rule: normal
+
+party 1p: 3
+コダック type=みず lv=50 sex=m hp=256 atk=193 def=120 spe=176 s_atk=144 s_def=198 item=メタルコート moves=みらいよち,じわれ,ダブルニードル,タマゴうみ happiness=13 hidden_power=ひこう/54
+バンギラス type=いわ/あく lv=50 sex=m hp=182 atk=146 def=157 spe=125 s_atk=184 s_def=97 item=はかいのいでんし moves=みらいよち,がまん,まるくなる happiness=84 hidden_power=どく/56
+フシギソウ type=くさ/どく lv=50 sex=m hp=179 atk=79 def=82 spe=122 s_atk=107 s_def=125 moves=みらいよち,バリアー,へんしん,じごくぐるま happiness=45 hidden_power=ゴースト/33
+
+party 2p: 2
+カブトプス type=みず/いわ lv=50 sex=m hp=202 atk=181 def=79 spe=101 s_atk=90 s_def=68 item=みずたまリボン moves=まもる,ゴッドバード hidden_power=ゴースト/51
+モルフォン type=どく/むし lv=50 sex=m hp=222 atk=111 def=68 spe=171 s_atk=171 s_def=110 item=きあいのハチマキ moves=まもる,しっぽをふる,たきのぼり,いあいぎり hidden_power=ドラゴン/57
+
+turn 1
+choose: 1p=move1 2p=move1
+2p protect: 30/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 15/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p protect: 64/255 => no
+1p future_damage: 6/39 => 222
+1p future_accuracy: 68/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p protect: 151/255 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p protect: 14/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p protect: 76/255 => no
+1p future_damage: 20/39 => 236
+1p future_accuracy: 147/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+2p protect: 227/255 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p protect: 182/255 => no

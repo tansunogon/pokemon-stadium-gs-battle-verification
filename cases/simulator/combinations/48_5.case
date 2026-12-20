@@ -1,0 +1,50 @@
+format: 1
+# 組み合わせ: みらいよち 対 まもる
+rule: normal
+
+party 1p: 3
+ワニノコ type=みず lv=50 sex=m hp=193 atk=63 def=131 spe=70 s_atk=132 s_def=169 item=せんせいのツメ moves=みらいよち,れんぞくぎり,からにこもる,こうそくスピン hidden_power=こおり/33
+クヌギダマ type=むし lv=50 sex=m hp=242 atk=193 def=182 spe=103 s_atk=164 s_def=133 item=するどいくちばし moves=みらいよち,ねむる,いびき,ネコにこばん hidden_power=はがね/54
+マリル type=みず lv=50 sex=m hp=215 atk=66 def=84 spe=84 s_atk=185 s_def=139 item=たべのこし moves=みらいよち,きしかいせい happiness=223 hidden_power=ドラゴン/65
+
+party 2p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=258 atk=185 def=193 spe=88 s_atk=78 s_def=144 item=きあいのハチマキ moves=まもる,カウンター,したでなめる,にほんばれ hidden_power=エスパー/49
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=234 atk=174 def=85 spe=182 s_atk=100 s_def=193 item=ピントレンズ moves=まもる,れいとうパンチ,たまなげ,どくばり hidden_power=じめん/70
+
+turn 1
+choose: 1p=move1 2p=move1
+2p protect: 81/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 99/255 => yes
+
+turn 3
+choose: 1p=move4 2p=move1
+2p protect: 181/255 => no
+1p crit: 13/256 => yes
+1p damage: 1/39 => 217
+1p future_damage: 22/39 => 238
+1p future_accuracy: 114/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p protect: 6/255 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p protect: 53/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p protect: 61/255 => yes
+1p future_damage: 26/39 => 242
+1p future_accuracy: 230/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p protect: 141/255 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p protect: 120/255 => yes

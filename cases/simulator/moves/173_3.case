@@ -1,0 +1,67 @@
+format: 1
+# 技: いびき
+rule: normal
+
+party 1p: 3
+イーブイ type=ノーマル lv=50 sex=f hp=153 atk=138 def=99 spe=114 s_atk=197 s_def=115 item=おうごんのみ moves=いびき,ねむる,かえんほうしゃ,へんしん hidden_power=かくとう/46
+レディアン type=ひこう/むし lv=50 sex=f hp=235 atk=115 def=186 spe=196 s_atk=152 s_def=64 moves=いびき,ねむる,まきびし,かみくだく hidden_power=みず/47
+ワンリキー type=かくとう lv=50 sex=m hp=253 atk=183 def=149 spe=152 s_atk=148 s_def=150 item=はっかのみ moves=いびき,ねむる,こごえるかぜ,クモのす happiness=59 hidden_power=くさ/36
+
+party 2p: 3
+ドククラゲ type=みず/どく lv=50 sex=f hp=236 atk=140 def=127 spe=147 s_atk=138 s_def=71 moves=かえんほうしゃ,でんこうせっか hidden_power=ひこう/39
+ポリゴン２ type=ノーマル lv=50 sex=none hp=202 atk=62 def=152 spe=163 s_atk=172 s_def=79 item=くろいメガネ moves=フラッシュ,こわいかお happiness=84 hidden_power=どく/62
+ドガース type=どく lv=50 sex=f hp=240 atk=64 def=175 spe=130 s_atk=144 s_def=126 moves=じたばた,とける,ハイドロポンプ,ずつき hidden_power=ほのお/36
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 8/256 => yes
+2p damage: 1/39 => 217
+1p crit: 79/256 => no
+1p damage: 29/39 => 245
+1p secondary: 48/256 => yes
+
+turn 2
+choose: 1p=move1 2p=switch3
+1p crit: 48/256 => no
+1p damage: 26/39 => 242
+1p secondary: 194/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 30/256 => no
+1p damage: 18/39 => 234
+1p secondary: 256/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 205/256 => no
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 75/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 38/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 5/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 12/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 49/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+2p crit: 1/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 114/256 => yes
+replace: 1p=3

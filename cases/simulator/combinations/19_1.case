@@ -1,0 +1,66 @@
+format: 1
+# 組み合わせ: じしん 対 あなをほる
+rule: normal
+
+party 1p: 2
+オドシシ type=ノーマル lv=50 sex=f hp=179 atk=97 def=155 spe=118 s_atk=103 s_def=140 item=みずたまリボン moves=じしん,ヘドロばくだん,のしかかり,やつあたり hidden_power=じめん/41
+ビリリダマ type=でんき lv=50 sex=none hp=165 atk=147 def=107 spe=150 s_atk=90 s_def=184 item=きあいのハチマキ moves=じしん,こうそくいどう,こうごうせい,ちきゅうなげ hidden_power=ほのお/69
+
+party 2p: 2
+ピクシー type=ノーマル lv=50 sex=f hp=237 atk=163 def=89 spe=74 s_atk=91 s_def=66 item=まひなおしのみ moves=あなをほる,みがわり,ネコにこばん,ねむりごな hidden_power=ひこう/66
+コンパン type=どく/むし lv=50 sex=f hp=234 atk=107 def=120 spe=83 s_atk=80 s_def=129 item=はっかのみ moves=あなをほる,ひかりのかべ,どくばり,クモのす hidden_power=ひこう/31
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 242/256 => no
+
+turn 2
+choose: 1p=move1 2p=none
+1p crit: 40/256 => no
+1p damage: 26/39 => 242
+1p secondary: 108/256 => no
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 6/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 94/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 194/256 => no
+
+turn 5
+choose: 1p=move1 2p=none
+1p crit: 81/256 => no
+1p damage: 35/39 => 251
+1p secondary: 172/256 => no
+2p crit: 40/256 => no
+2p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+1p secondary: 204/256 => no
+
+turn 7
+choose: 1p=move2 2p=none
+1p crit: 16/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 69/256 => yes
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 223/256 => no

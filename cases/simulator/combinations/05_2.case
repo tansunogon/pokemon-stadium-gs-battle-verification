@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: ラッキー・ラッキーパンチ・のしかかり 対 なし
+rule: normal
+
+party 1p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=166 atk=154 def=87 spe=66 s_atk=94 s_def=106 item=ラッキーパンチ moves=のしかかり,えんまく,ゆびをふる,ねごと hidden_power=ゴースト/38
+ブルー type=ノーマル lv=50 sex=f hp=188 atk=144 def=123 spe=149 s_atk=67 s_def=163 item=ラッキーパンチ moves=のしかかり,あばれる,サイコウェーブ,りゅうのいかり hidden_power=みず/68
+
+party 2p: 2
+キュウコン type=ほのお lv=50 sex=f hp=153 atk=79 def=183 spe=195 s_atk=149 s_def=168 item=きあいのハチマキ moves=バブルこうせん,けたぐり,テレポート,うたう hidden_power=じめん/46
+ニドクイン type=どく/じめん lv=50 sex=f hp=148 atk=179 def=70 spe=113 s_atk=82 s_def=89 item=ふといホネ moves=でんこうせっか,はがねのつばさ,あまえる,あまごい happiness=138 hidden_power=むし/59
+
+turn 1
+choose: 1p=move4 2p=move4
+2p accuracy: 235/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 57/256 => yes
+2p sleep: 18/19 => 3
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 8/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 70/256 => yes
+2p secondary: 112/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 10/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 25/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 153/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 250/256 => no
+2p secondary: 76/256 => yes
+1p crit: 111/256 => no
+1p damage: 29/39 => 245
+1p secondary: 111/256 => no
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 82/256 => yes
+2p sleep: 16/19 => 3

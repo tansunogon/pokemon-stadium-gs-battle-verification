@@ -1,0 +1,43 @@
+format: 1
+# 技: せいなるほのお
+rule: normal
+
+party 1p: 2
+バタフリー type=ひこう/むし lv=50 sex=m hp=238 atk=132 def=160 spe=158 s_atk=141 s_def=159 item=きあいのハチマキ moves=せいなるほのお,はなびらのまい hidden_power=エスパー/66
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=209 atk=141 def=177 spe=179 s_atk=183 s_def=162 item=ラッキーパンチ moves=せいなるほのお,ねむる,いびき,だましうち hidden_power=ドラゴン/34
+
+party 2p: 2
+ディグダ type=じめん lv=50 sex=m hp=223 atk=193 def=96 spe=153 s_atk=169 s_def=62 item=まひなおしのみ moves=しんそく,いあいぎり,じこさいせい,はたく happiness=163 hidden_power=エスパー/51
+コクーン type=どく/むし lv=50 sex=f hp=167 atk=177 def=108 spe=74 s_atk=193 s_def=138 item=とけないこおり moves=れいとうビーム hidden_power=ドラゴン/46
+
+turn 1
+choose: 1p=switch2 2p=move1
+2p crit: 1/256 => yes
+2p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 243/256 => no
+1p secondary: 196/256 => no
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 48/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 159/256 => no
+2p damage: 21/39 => 237
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 237/256 => yes
+1p secondary: 118/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 122/256 => yes
+1p secondary: 140/256 => no

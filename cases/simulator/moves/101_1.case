@@ -1,0 +1,58 @@
+format: 1
+# 技: ナイトヘッド
+rule: normal
+
+party 1p: 2
+ダグトリオ type=じめん lv=50 sex=m hp=166 atk=69 def=101 spe=156 s_atk=103 s_def=150 item=のろいのおふだ moves=ナイトヘッド,はたく,でんきショック hidden_power=どく/52
+アリアドス type=どく/むし lv=50 sex=f hp=217 atk=169 def=197 spe=132 s_atk=69 s_def=98 item=おうごんのみ moves=ナイトヘッド,ゴッドバード,うらみ,へんしん hidden_power=ドラゴン/36
+
+party 2p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=230 atk=108 def=111 spe=61 s_atk=69 s_def=168 moves=れいとうパンチ hidden_power=ゴースト/63
+ニョロモ type=みず lv=50 sex=f hp=163 atk=100 def=121 spe=191 s_atk=194 s_def=84 item=やけたきのみ moves=へびにらみ,みきり,じばく,うたう hidden_power=むし/36
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p secondary: 24/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 10/256 => yes
+2p damage: 1/39 => 217
+2p secondary: 26/256 => no
+1p thaw: 16/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p secondary: 123/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 25/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+2p secondary: 17/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 227/256 => no
+2p damage: 12/39 => 228
+2p secondary: 24/256 => yes
+1p thaw: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move2
+2p protect: 237/255 => yes

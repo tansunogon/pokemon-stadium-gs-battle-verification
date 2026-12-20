@@ -1,0 +1,61 @@
+format: 1
+# 組み合わせ: どくどく 対 しんぴのまもり
+rule: normal
+
+party 1p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=246 atk=181 def=195 spe=105 s_atk=98 s_def=180 item=きあいのハチマキ moves=どくどく,げきりん,ゴッドバード,わたほうし happiness=184 hidden_power=はがね/48
+ゴルバット type=どく/ひこう lv=50 sex=m hp=233 atk=83 def=75 spe=89 s_atk=65 s_def=182 item=きのみ moves=どくどく,スプーンまげ,スパーク,つきのひかり hidden_power=でんき/53
+バクフーン type=ほのお lv=50 sex=m hp=239 atk=68 def=89 spe=100 s_atk=172 s_def=140 item=ピントレンズ moves=どくどく,とびひざげり,だいもんじ,トリプルキック happiness=121 hidden_power=みず/66
+
+party 2p: 2
+ゴルダック type=みず lv=50 sex=f hp=142 atk=124 def=180 spe=198 s_atk=168 s_def=195 moves=しんぴのまもり,みねうち,はがねのつばさ,からてチョップ hidden_power=エスパー/46
+カイリキー type=かくとう lv=50 sex=m hp=187 atk=133 def=113 spe=107 s_atk=151 s_def=116 item=ピンクのリボン moves=しんぴのまもり,いわなだれ,どろぼう,みちづれ hidden_power=でんき/39
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 8/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 153/256 => yes
+2p secondary: 68/256 => no
+1p accuracy: 223/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 181/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+2p crit: 65/256 => no
+2p damage: 37/39 => 253
+2p accuracy: 156/256 => yes
+2p secondary: 13/256 => yes
+1p rampage_turns: 1/2 => 2
+1p crit: 15/256 => yes
+1p damage: 18/39 => 234
+
+turn 4
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 203/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 144/256 => yes
+2p secondary: 16/256 => yes
+1p confusion: 2/2 => no
+1p accuracy: 57/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 217/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 93/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 3/256 => yes

@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: れんぞくぎり 対 のろい
+rule: normal
+
+party 1p: 3
+エレキッド type=でんき lv=50 sex=m hp=147 atk=169 def=181 spe=76 s_atk=177 s_def=134 item=はかいのいでんし moves=れんぞくぎり,はっぱカッター,ドリルくちばし happiness=110 hidden_power=あく/56
+ヒノアラシ type=ほのお lv=50 sex=m hp=221 atk=125 def=98 spe=181 s_atk=114 s_def=151 moves=れんぞくぎり,ゆびをふる,つるぎのまい,きゅうけつ hidden_power=どく/55
+カイロス type=むし lv=50 sex=f hp=230 atk=112 def=85 spe=170 s_atk=135 s_def=60 moves=れんぞくぎり,タマゴばくだん hidden_power=ひこう/48
+
+party 2p: 3
+バクフーン type=ほのお lv=50 sex=m hp=170 atk=65 def=143 spe=170 s_atk=77 s_def=63 item=おうじゃのしるし moves=のろい,こうそくいどう,とげキャノン hidden_power=こおり/39
+サニーゴ type=みず/いわ lv=50 sex=f hp=237 atk=197 def=68 spe=121 s_atk=131 s_def=76 item=きせきのタネ moves=のろい,こうそくいどう,けたぐり hidden_power=むし/35
+サンド type=じめん lv=50 sex=m hp=177 atk=133 def=181 spe=192 s_atk=85 s_def=190 item=にがいきのみ moves=のろい,こうそくいどう,かみなり,ゴッドバード hidden_power=かくとう/64
+
+turn 1
+choose: 1p=move2 2p=move1
+1p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p confusion: 2/2 => no
+1p crit: 12/256 => yes
+1p accuracy: 208/256 => yes
+1p damage: 18/39 => 234
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 228/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 90/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p accuracy: 92/256 => yes
+1p damage: 16/39 => 232
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 199/256 => no
+1p damage: 14/39 => 230
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 6/256 => yes
+1p accuracy: 97/256 => yes
+1p damage: 7/39 => 223

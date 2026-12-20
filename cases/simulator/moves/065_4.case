@@ -1,0 +1,57 @@
+format: 1
+# 技: ドリルくちばし
+rule: normal
+
+party 1p: 2
+デリバード type=こおり/ひこう lv=50 sex=f hp=223 atk=175 def=125 spe=193 s_atk=77 s_def=118 moves=ドリルくちばし,テクスチャー,まわしげり,ものまね happiness=210 hidden_power=ほのお/41
+エアームド type=ひこう/はがね lv=50 sex=f hp=257 atk=131 def=147 spe=200 s_atk=98 s_def=103 item=でんきだま moves=ドリルくちばし,かえんぐるま,いびき,したでなめる happiness=186 hidden_power=ほのお/35
+
+party 2p: 2
+スターミー type=みず/エスパー lv=50 sex=none hp=148 atk=119 def=74 spe=152 s_atk=82 s_def=80 item=きあいのハチマキ moves=おいうち,あさのひざし,おんがえし,ひかりのかべ happiness=217 hidden_power=でんき/40
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=167 atk=117 def=183 spe=152 s_atk=134 s_def=162 moves=はっぱカッター,しろいきり,すいとる,いかりのまえば hidden_power=ゴースト/50
+
+turn 1
+choose: 1p=move2 2p=move2
+1p conversion: 3
+
+turn 2
+choose: 1p=move4 2p=move3
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+
+turn 3
+choose: 1p=move2 2p=move3
+1p conversion: 2
+2p crit: 8/256 => yes
+2p damage: 36/39 => 252
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+2p crit: 1/256 => yes
+2p damage: 20/39 => 236
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 8/256 => yes
+1p damage: 5/39 => 221
+2p focus_band: 26/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 53/256 => no
+1p damage: 26/39 => 242
+2p focus_band: 230/256 => no
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move4
+1p crit: 15/256 => yes
+1p damage: 25/39 => 241
+2p accuracy: 192/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move4
+1p conversion: 1
+2p accuracy: 230/256 => no

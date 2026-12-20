@@ -1,0 +1,68 @@
+format: 1
+# 技: わたほうし
+rule: normal
+
+party 1p: 2
+オムナイト type=みず/いわ lv=50 sex=f hp=188 atk=125 def=181 spe=109 s_atk=113 s_def=103 item=しんぴのしずく moves=わたほうし,たきのぼり,いばる,つのでつく hidden_power=かくとう/39
+プクリン type=ノーマル lv=50 sex=f hp=176 atk=102 def=62 spe=128 s_atk=118 s_def=130 item=にがいきのみ moves=わたほうし,ちきゅうなげ,こうそくいどう hidden_power=いわ/36
+
+party 2p: 2
+メタモン type=ノーマル lv=50 sex=none hp=174 atk=170 def=134 spe=73 s_atk=198 s_def=198 item=おうごんのみ moves=せいなるほのお,みだれづき happiness=115 hidden_power=でんき/56
+アリゲイツ type=みず lv=50 sex=f hp=177 atk=157 def=104 spe=200 s_atk=64 s_def=117 item=せんせいのツメ moves=いわくだき,メタルクロー,みだれひっかき,はかいこうせん hidden_power=いわ/32
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 5/256 => yes
+1p confuse_turns: 4/4 => 5
+2p confusion: 2/2 => no
+2p accuracy: 123/256 => yes
+2p crit: 1/256 => yes
+2p damage: 15/39 => 231
+2p multi_hit: 1/8 => 2
+2p crit: 241/256 => no
+2p damage: 26/39 => 242
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 107/256 => yes
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 217/256 => no
+2p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p crit: 224/256 => no
+1p damage: 38/39 => 254
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 160/256 => yes
+2p crit: 12/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 242/256 => yes
+2p secondary: 140/256 => no
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p accuracy: 213/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 35/256 => yes
+2p crit: 8/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 45/256 => yes
+2p secondary: 65/256 => yes
+1p accuracy: 59/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+2p quick_claw: 8/256 => yes
+2p crit: 6/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 200/256 => yes
+1p accuracy: 151/256 => yes

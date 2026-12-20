@@ -1,0 +1,38 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+フーディン type=エスパー lv=100 sex=m hp=227 atk=217 def=198 spe=281 s_atk=229 s_def=86 item=やわらかいすな moves=かたくなる,けたぐり,キノコのほうし hidden_power=かくとう/70 ppup=0,3,0
+リザードン type=ほのお/ひこう lv=100 sex=m hp=212 atk=123 def=94 spe=94 s_atk=55 s_def=278 item=きあいのハチマキ moves=ちょうおんぱ,ハイドロポンプ hidden_power=こおり/31
+バクフーン type=ほのお lv=100 sex=m hp=163 atk=231 def=192 spe=153 s_atk=173 s_def=243 item=どくバリ moves=へびにらみ,たつまき,ナイトヘッド,みきり hidden_power=じめん/52 ppup=3,3,1,0
+
+party 2p: 1
+パルシェン type=みず/こおり lv=100 sex=f hp=352 atk=112 def=144 spe=109 s_atk=283 s_def=246 item=おうごんのみ moves=とびげり hidden_power=くさ/32
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 14/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 172/256 => yes
+1p secondary: 10/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 200/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 181/256 => yes
+1p secondary: 6/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 176/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 157/256 => yes
+1p secondary: 48/256 => yes

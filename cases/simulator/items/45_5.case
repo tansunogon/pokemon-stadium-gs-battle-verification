@@ -1,0 +1,68 @@
+format: 1
+# 持ち物: おうごんのみ
+rule: normal
+
+party 1p: 2
+フリーザー type=こおり/ひこう lv=50 sex=none hp=183 atk=86 def=81 spe=156 s_atk=86 s_def=104 item=おうごんのみ moves=ドリルくちばし,とびひざげり,しびれごな,からてチョップ hidden_power=エスパー/59
+ドンファン type=じめん lv=50 sex=f hp=180 atk=70 def=114 spe=185 s_atk=100 s_def=77 item=おうごんのみ moves=みずでっぽう,しめつける,マッハパンチ happiness=254 hidden_power=ほのお/40
+
+party 2p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=220 atk=140 def=109 spe=93 s_atk=188 s_def=129 moves=のしかかり,ひっさつまえば,いかり,ハサミギロチン hidden_power=こおり/51
+シェルダー type=みず lv=50 sex=f hp=226 atk=178 def=107 spe=151 s_atk=166 s_def=173 item=ふしぎなきのみ moves=のしかかり,ふみつけ,ふきとばし,しびれごな hidden_power=ほのお/38
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 176/256 => no
+1p damage: 27/39 => 243
+2p crit: 116/256 => no
+2p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 10/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 133/256 => yes
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p secondary: 77/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 77/256 => yes
+2p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move1
+1p crit: 20/256 => yes
+1p damage: 3/39 => 219
+2p paralysis: 195/256 => no
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+2p secondary: 180/256 => no
+replace: 1p=2
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 34/256 => no
+1p damage: 14/39 => 230
+2p paralysis: 64/256 => no
+2p accuracy: 77/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+2p paralysis: 5/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move4
+1p accuracy: 192/256 => no
+1p crit: 7/256 => yes
+1p damage: 33/39 => 249
+2p paralysis: 39/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 21/256 => no
+1p damage: 28/39 => 244
+2p paralysis: 49/256 => yes

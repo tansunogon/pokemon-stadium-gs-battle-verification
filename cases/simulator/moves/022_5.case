@@ -1,0 +1,66 @@
+format: 1
+# 技: つるのムチ
+rule: normal
+
+party 1p: 2
+スピアー type=どく/むし lv=50 sex=m hp=193 atk=92 def=135 spe=97 s_atk=178 s_def=95 item=するどいくちばし moves=つるのムチ,ハサミギロチン happiness=244 hidden_power=いわ/51
+エレキッド type=でんき lv=50 sex=m hp=221 atk=85 def=183 spe=171 s_atk=127 s_def=62 moves=つるのムチ,きしかいせい,サイケこうせん hidden_power=ひこう/55
+
+party 2p: 3
+ビリリダマ type=でんき lv=50 sex=none hp=152 atk=97 def=95 spe=185 s_atk=159 s_def=115 item=けむりだま moves=こなゆき,クラブハンマー,かみなり,あくまのキッス hidden_power=いわ/67
+ピチュー type=でんき lv=50 sex=f hp=244 atk=175 def=91 spe=168 s_atk=94 s_def=186 item=きのみジュース moves=プレゼント,オウムがえし,どくガス hidden_power=あく/35
+カメックス type=みず lv=50 sex=m hp=173 atk=109 def=72 spe=115 s_atk=84 s_def=115 moves=いとをはく,からてチョップ,ギガドレイン,かみなり hidden_power=ドラゴン/39
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 130/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 181/256 => yes
+1p crit: 44/256 => no
+1p damage: 35/39 => 251
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 191/256 => yes
+2p sleep: 14/19 => 3
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 65/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 166/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 125/256 => no
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 58/256 => yes
+1p crit: 165/256 => no
+1p damage: 4/39 => 220
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 87/256 => no
+2p accuracy: 179/256 => no
+2p secondary: 2/256 => yes
+1p accuracy: 223/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 186/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 217/256 => no
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p accuracy: 4/256 => yes
+2p secondary: 50/256 => yes
+2p damage: 22/39 => 238
+replace: 1p=2

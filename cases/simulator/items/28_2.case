@@ -1,0 +1,77 @@
+format: 1
+# 持ち物: のろいのおふだ
+rule: normal
+
+party 1p: 3
+ラプラス type=みず/こおり lv=50 sex=m hp=256 atk=70 def=108 spe=162 s_atk=182 s_def=145 item=のろいのおふだ moves=シャドーボール,ハイドロポンプ,あばれる,まわしげり hidden_power=ドラゴン/60
+ナッシー type=くさ/エスパー lv=50 sex=m hp=252 atk=149 def=150 spe=104 s_atk=90 s_def=80 item=のろいのおふだ moves=シャドーボール,どくどく,れいとうパンチ,テレポート hidden_power=どく/52
+ウツボット type=くさ/どく lv=50 sex=m hp=200 atk=124 def=75 spe=115 s_atk=191 s_def=126 item=のろいのおふだ moves=シャドーボール,ねむりごな,トリプルキック,あなをほる hidden_power=くさ/56
+
+party 2p: 2
+モンジャラ type=くさ lv=50 sex=m hp=213 atk=72 def=67 spe=198 s_atk=126 s_def=133 item=じしゃく moves=バブルこうせん,とっしん,あてみなげ,スモッグ hidden_power=ドラゴン/66
+ノコッチ type=ノーマル lv=50 sex=m hp=153 atk=133 def=89 spe=60 s_atk=155 s_def=183 item=かたいいし moves=リフレクター hidden_power=ほのお/66
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 177/256 => no
+2p damage: 35/39 => 251
+2p secondary: 11/256 => yes
+1p crit: 212/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 22/256 => yes
+1p secondary: 172/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 57/256 => no
+1p damage: 15/39 => 231
+1p secondary: 182/256 => no
+2p crit: 9/256 => yes
+2p damage: 25/39 => 241
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 30/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 113/256 => yes
+1p secondary: 128/256 => no
+2p crit: 6/256 => yes
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 252/256 => no
+2p damage: 35/39 => 251
+2p secondary: 18/256 => yes
+1p crit: 46/256 => no
+1p damage: 37/39 => 253
+1p secondary: 32/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 145/256 => no
+2p damage: 27/39 => 243
+2p secondary: 26/256 => no
+1p crit: 14/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 10/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 165/256 => yes
+1p crit: 6/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 91/256 => no
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p secondary: 186/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p secondary: 244/256 => no

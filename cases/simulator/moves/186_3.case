@@ -1,0 +1,64 @@
+format: 1
+# 技: てんしのキッス
+rule: normal
+
+party 1p: 2
+ワニノコ type=みず lv=50 sex=f hp=231 atk=110 def=168 spe=110 s_atk=66 s_def=87 item=せんせいのツメ moves=てんしのキッス,くろいきり,ひのこ,あまえる hidden_power=ひこう/33
+ポリゴン type=ノーマル lv=50 sex=none hp=146 atk=128 def=138 spe=88 s_atk=187 s_def=123 item=おうじゃのしるし moves=てんしのキッス,あてみなげ,どろぼう,あばれる hidden_power=みず/50
+
+party 2p: 2
+ゴマゾウ type=じめん lv=50 sex=f hp=205 atk=115 def=190 spe=159 s_atk=109 s_def=62 item=メタルパウダー moves=ものまね,みねうち,いわくだき hidden_power=こおり/38
+ハリーセン type=みず/どく lv=50 sex=f hp=234 atk=156 def=85 spe=182 s_atk=155 s_def=182 item=はかいのいでんし moves=みがわり hidden_power=はがね/36
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 48/256 => yes
+1p accuracy: 171/256 => yes
+1p confuse_turns: 3/4 => 4
+2p confusion: 1/2 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p quick_claw: 172/256 => no
+2p confusion: 1/2 => yes
+1p accuracy: 192/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p quick_claw: 178/256 => no
+2p confusion: 2/2 => no
+2p crit: 250/256 => no
+2p damage: 10/39 => 226
+2p secondary: 230/256 => no
+2p secondary: 128/256 => no
+1p accuracy: 191/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p quick_claw: 52/256 => yes
+1p accuracy: 192/256 => no
+2p crit: 76/256 => no
+2p damage: 36/39 => 252
+2p secondary: 91/256 => yes
+2p secondary: 114/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p quick_claw: 65/256 => no
+1p accuracy: 191/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 3/256 => yes
+1p accuracy: 192/256 => no
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+1p quick_claw: 210/256 => no
+2p confusion: 2/2 => no

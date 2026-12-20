@@ -1,0 +1,47 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+バルキー type=かくとう lv=50 sex=m hp=226 atk=32 def=50 spe=49 s_atk=77 s_def=89 item=メタルコート moves=スモッグ,みきり,ねむりごな,ダブルニードル hidden_power=ひこう/45 ppup=0,0,1,0
+
+party 2p: 1
+カイロス type=むし lv=50 sex=f hp=195 atk=149 def=108 spe=44 s_atk=39 s_def=65 item=かたいいし moves=こなゆき,にほんばれ,しんそく,すなあらし hidden_power=いわ/39 ppup=0,3,0,0
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 101/256 => yes
+1p secondary: 93/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 111/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 120/256 => yes
+1p secondary: 103/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+1p protect: 172/255 => yes
+2p crit: 52/256 => no
+2p damage: 17/39 => 233
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 33/256 => yes
+1p secondary: 77/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+1p protect: 23/255 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+1p protect: 64/255 => yes
+2p crit: 3/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 8/256 => yes

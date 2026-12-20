@@ -1,0 +1,64 @@
+format: 1
+# 技: つのでつく
+rule: normal
+
+party 1p: 2
+ナッシー type=くさ/エスパー lv=50 sex=f hp=216 atk=161 def=188 spe=100 s_atk=125 s_def=196 item=せんせいのツメ moves=つのでつく,ほろびのうた,みやぶる,ひっさつまえば happiness=164 hidden_power=どく/43
+ブーバー type=ほのお lv=50 sex=f hp=227 atk=64 def=96 spe=126 s_atk=197 s_def=183 moves=つのでつく,ねむる,ねごと,あまえる hidden_power=ひこう/46
+
+party 2p: 2
+ドククラゲ type=みず/どく lv=50 sex=f hp=224 atk=185 def=133 spe=115 s_atk=108 s_def=96 item=はかいのいでんし moves=くろいまなざし,マッハパンチ,てんしのキッス hidden_power=はがね/47
+オムスター type=みず/いわ lv=50 sex=f hp=232 atk=156 def=188 spe=60 s_atk=194 s_def=67 item=くろいメガネ moves=はたく,クラブハンマー,じわれ,つのドリル hidden_power=どく/34
+
+turn 1
+choose: 1p=move1 2p=move1
+2p confuse_turns: 2/4 => 3
+1p quick_claw: 239/256 => no
+2p confusion: 2/2 => no
+1p crit: 105/256 => no
+1p damage: 14/39 => 230
+
+turn 2
+choose: 1p=move1 2p=move3
+1p quick_claw: 60/256 => yes
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 13/256 => yes
+2p damage: 6/39 => 222
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 14/256 => yes
+1p damage: 25/39 => 241
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move3
+1p quick_claw: 166/256 => no
+2p accuracy: 216/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+1p quick_claw: 201/256 => no
+1p crit: 18/256 => no
+1p damage: 17/39 => 233
+2p accuracy: 1/256 => yes
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 3/256 => yes
+1p damage: 17/39 => 233
+2p crit: 201/256 => no
+2p damage: 38/39 => 254
+
+turn 8
+choose: 1p=move3 2p=move4
+2p accuracy: 57/256 => yes

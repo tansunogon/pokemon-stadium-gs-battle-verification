@@ -1,0 +1,70 @@
+format: 1
+# 技: ふみつけ
+rule: normal
+
+party 1p: 2
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=219 atk=160 def=189 spe=150 s_atk=189 s_def=155 item=きあいのハチマキ moves=ふみつけ,たつまき,とける,じごくぐるま happiness=26 hidden_power=はがね/41
+シェルダー type=みず lv=50 sex=f hp=143 atk=91 def=199 spe=101 s_atk=180 s_def=144 item=やわらかいすな moves=ふみつけ,ロックオン,おいうち happiness=154 hidden_power=むし/43
+
+party 2p: 2
+ワニノコ type=みず lv=50 sex=m hp=214 atk=62 def=167 spe=94 s_atk=63 s_def=101 item=りゅうのキバ moves=つのドリル,あまいかおり,ひかりのかべ,はたく hidden_power=くさ/57
+リングマ type=ノーマル lv=50 sex=f hp=231 atk=72 def=191 spe=68 s_atk=191 s_def=60 item=かたいいし moves=アイアンテール hidden_power=はがね/33
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 196/256 => no
+1p damage: 3/39 => 219
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move4
+1p crit: 2/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 39/256 => yes
+2p crit: 2/256 => yes
+2p damage: 10/39 => 226
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 4/256 => yes
+1p damage: 19/39 => 235
+1p secondary: 20/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 73/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 6/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 35/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p secondary: 106/256 => no
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+2p accuracy: 164/256 => yes
+2p secondary: 222/256 => no
+2p secondary: 48/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 141/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 192/256 => no
+2p secondary: 2/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 86/256 => yes
+2p secondary: 190/256 => no
+2p secondary: 76/256 => yes

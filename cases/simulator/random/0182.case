@@ -1,0 +1,58 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 6
+カブト type=みず/いわ lv=50 sex=m hp=61 atk=72 def=73 spe=117 s_atk=143 s_def=92 item=しんぴのしずく moves=かいりき,へびにらみ,カウンター,スピードスター hidden_power=ゴースト/60
+カビゴン type=ノーマル lv=50 sex=m hp=86 atk=58 def=37 spe=146 s_atk=153 s_def=126 item=きあいのハチマキ moves=つきのひかり,おいうち hidden_power=エスパー/43 ppup=0,1
+ノコッチ type=ノーマル lv=50 sex=f hp=69 atk=98 def=98 spe=149 s_atk=42 s_def=159 moves=したでなめる,みだれづき,ひっかく happiness=100 hidden_power=はがね/35 pp=17,12,8
+ニドリーナ type=どく lv=50 sex=f hp=205 atk=94 def=148 spe=55 s_atk=89 s_def=31 item=とけないこおり moves=せいちょう,れいとうパンチ hidden_power=あく/39 ppup=0,3
+バルキー type=かくとう lv=50 sex=m hp=92 atk=91 def=139 spe=121 s_atk=130 s_def=104 item=きせきのタネ moves=でんこうせっか,メタルクロー,たまなげ,あまいかおり hidden_power=かくとう/34 pp=24,33,12,9 ppup=3,0,0,1
+ツボツボ type=むし/いわ lv=50 sex=m hp=192 atk=121 def=59 spe=70 s_atk=69 s_def=110 moves=ほのおのパンチ,おんがえし,ひっさつまえば,あくむ hidden_power=でんき/51 ppup=1,1,1,0
+
+party 2p: 1
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=229 atk=63 def=132 spe=56 s_atk=138 s_def=112 item=りゅうのキバ moves=しめつける,くろいまなざし hidden_power=ドラゴン/31 pp=1,0 ppup=0,3
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 1/39 => 217
+2p accuracy: 15/256 => yes
+2p crit: 146/256 => no
+2p damage: 31/39 => 247
+2p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move2 2p=struggle
+1p accuracy: 61/256 => yes
+2p paralysis: 225/256 => no
+2p crit: 6/256 => yes
+2p damage: 21/39 => 237
+
+turn 3
+choose: 1p=move4 2p=struggle
+1p crit: 32/256 => no
+1p damage: 3/39 => 219
+2p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move4 2p=struggle
+1p crit: 160/256 => no
+1p damage: 3/39 => 219
+2p paralysis: 65/256 => no
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+replace: 1p=4
+
+turn 5
+choose: 1p=move2 2p=struggle
+1p crit: 44/256 => no
+1p damage: 33/39 => 249
+1p secondary: 11/256 => yes
+2p paralysis: 13/256 => yes
+
+turn 6
+choose: 1p=move2 2p=struggle
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 1/256 => yes

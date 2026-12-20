@@ -1,0 +1,60 @@
+format: 1
+# 技: うらみ
+rule: normal
+
+party 1p: 2
+ゴース type=どく/ゴースト lv=50 sex=m hp=203 atk=124 def=103 spe=146 s_atk=161 s_def=73 item=みずたまリボン moves=うらみ,クロスチョップ,テクスチャー,ねごと hidden_power=みず/51
+ヤドラン type=みず/エスパー lv=50 sex=f hp=230 atk=169 def=176 spe=63 s_atk=195 s_def=82 moves=うらみ,じばく,ほのおのうず,いとをはく hidden_power=みず/38
+
+party 2p: 2
+スリーパー type=エスパー lv=50 sex=f hp=221 atk=130 def=74 spe=91 s_atk=200 s_def=67 item=きあいのハチマキ moves=ねむる,いびき,からではさむ,しんそく hidden_power=ドラゴン/36
+アンノーン type=エスパー lv=50 sex=none hp=180 atk=144 def=194 spe=94 s_atk=66 s_def=116 item=まがったスプーン moves=プレゼント,ふぶき,みやぶる,ハイドロポンプ hidden_power=いわ/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move1
+1p spite: 2/4 => 3
+
+turn 3
+choose: 1p=move3 2p=move2
+1p conversion: 3
+2p crit: 15/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 231/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+1p spite: 3/4 => 4
+2p accuracy: 114/256 => yes
+2p crit: 47/256 => no
+2p damage: 7/39 => 223
+2p trap_turns: 4/4 => 6
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 58/256 => no
+2p damage: 36/39 => 252
+1p spite: 3/4 => 4
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 33/256 => yes
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 76/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 191/256 => yes
+2p crit: 5/256 => yes
+2p damage: 28/39 => 244
+2p trap_turns: 3/4 => 5
+1p spite: 2/4 => 3

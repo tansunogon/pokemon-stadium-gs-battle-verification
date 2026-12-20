@@ -1,0 +1,54 @@
+format: 1
+# 技: とける
+rule: normal
+
+party 1p: 2
+ランターン type=みず/でんき lv=50 sex=f hp=257 atk=74 def=68 spe=188 s_atk=158 s_def=82 item=しんぴのしずく moves=とける,あくむ,かいりき hidden_power=エスパー/32
+ヒメグマ type=ノーマル lv=50 sex=f hp=214 atk=164 def=81 spe=164 s_atk=66 s_def=137 item=りゅうのウロコ moves=とける,みだれひっかき,しめつける,はかいこうせん hidden_power=むし/36
+
+party 2p: 2
+ミニリュウ type=ドラゴン lv=50 sex=f hp=166 atk=102 def=65 spe=140 s_atk=132 s_def=172 item=きのみジュース moves=まもる,まわしげり,たきのぼり,さいみんじゅつ happiness=221 hidden_power=みず/34
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=233 atk=148 def=147 spe=127 s_atk=151 s_def=154 item=ひかりのこな moves=トライアタック,スパーク,はたく happiness=69 hidden_power=ひこう/39
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 153/256 => yes
+2p sleep: 10/19 => 2
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 4/256 => yes
+2p damage: 20/39 => 236
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 217/256 => no
+2p secondary: 77/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 69/256 => no
+2p damage: 6/39 => 222
+2p accuracy: 216/256 => yes
+2p secondary: 6/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 153/256 => yes
+2p sleep: 4/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p protect: 109/255 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 18/39 => 234

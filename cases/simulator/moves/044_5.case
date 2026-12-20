@@ -1,0 +1,66 @@
+format: 1
+# 技: かみつく
+rule: normal
+
+party 1p: 3
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=258 atk=69 def=188 spe=81 s_atk=160 s_def=127 item=ピントレンズ moves=かみつく,ばくれつパンチ,きあいだめ,かたくなる hidden_power=ドラゴン/48
+ニドキング type=どく/じめん lv=50 sex=m hp=218 atk=70 def=190 spe=174 s_atk=194 s_def=199 item=けむりだま moves=かみつく,げんしのちから,いやなおと,こうそくスピン hidden_power=エスパー/38
+アンノーン type=エスパー lv=50 sex=none hp=181 atk=91 def=155 spe=132 s_atk=190 s_def=66 item=のろいのおふだ moves=かみつく,やつあたり,プレゼント,アンコール hidden_power=じめん/56
+
+party 2p: 2
+カイリキー type=かくとう lv=50 sex=f hp=160 atk=186 def=120 spe=141 s_atk=192 s_def=135 item=メタルパウダー moves=ヨガのポーズ,すいとる,れいとうビーム hidden_power=ほのお/37
+ニョロトノ type=みず lv=50 sex=f hp=157 atk=108 def=112 spe=165 s_atk=72 s_def=156 moves=あくむ,いたみわけ happiness=140 hidden_power=でんき/50
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 168/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 232/256 => no
+1p damage: 27/39 => 243
+1p secondary: 76/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+1p crit: 12/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 55/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 13/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 53/256 => no
+2p damage: 15/39 => 231
+2p secondary: 128/256 => no
+1p thaw: 7/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 8/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 7/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 18/256 => no
+2p damage: 12/39 => 228
+1p encore_turns: 2/4 => 4
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 216/256 => no
+2p damage: 9/39 => 225
+1p crit: 8/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 76/256 => yes

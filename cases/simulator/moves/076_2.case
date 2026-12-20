@@ -1,0 +1,48 @@
+format: 1
+# 技: ソーラービーム
+rule: normal
+
+party 1p: 2
+ユンゲラー type=エスパー lv=50 sex=f hp=219 atk=169 def=107 spe=101 s_atk=149 s_def=153 item=きよめのおふだ moves=ソーラービーム,にほんばれ,ねむる,ねごと hidden_power=ひこう/38
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=160 atk=133 def=95 spe=87 s_atk=71 s_def=150 item=メタルコート moves=ソーラービーム,にほんばれ,いやしのすず,いとをはく hidden_power=はがね/46
+
+party 2p: 2
+イワーク type=じめん/いわ lv=50 sex=f hp=215 atk=182 def=92 spe=90 s_atk=127 s_def=78 item=とけないこおり moves=キノコのほうし,はかいこうせん hidden_power=みず/35
+ヤドラン type=みず/エスパー lv=50 sex=f hp=151 atk=93 def=64 spe=143 s_atk=168 s_def=97 item=くろおび moves=バブルこうせん hidden_power=でんき/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p sleep: 16/19 => 3
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 5/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 99/256 => yes
+
+turn 3
+choose: 1p=move1 2p=none
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move2
+2p crit: 50/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 29/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=none
+
+turn 7
+choose: 1p=none 2p=move2
+2p crit: 160/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 136/256 => yes
+1p crit: 201/256 => no
+1p damage: 9/39 => 225
+
+turn 8
+choose: 1p=move3 2p=none

@@ -1,0 +1,71 @@
+format: 1
+# 技: こらえる
+rule: normal
+
+party 1p: 2
+ブラッキー type=あく lv=50 sex=m hp=242 atk=65 def=154 spe=156 s_atk=89 s_def=74 item=はっかのみ moves=こらえる,きしかいせい,マグニチュード,いかりのまえば happiness=112 hidden_power=はがね/66
+サンダース type=でんき lv=50 sex=m hp=200 atk=78 def=145 spe=68 s_atk=77 s_def=96 item=おうじゃのしるし moves=こらえる,きしかいせい,スプーンまげ,トリプルキック hidden_power=エスパー/41
+
+party 2p: 3
+ウツドン type=くさ/どく lv=50 sex=f hp=219 atk=146 def=119 spe=122 s_atk=181 s_def=82 item=はっかのみ moves=エアロブラスト,あわ,たたきつける,あまごい hidden_power=ひこう/34
+イノムー type=こおり/じめん lv=50 sex=m hp=254 atk=127 def=152 spe=173 s_atk=107 s_def=114 moves=ねむる,げきりん,シャドーボール hidden_power=ゴースト/59
+ドククラゲ type=みず/どく lv=50 sex=f hp=197 atk=129 def=84 spe=108 s_atk=97 s_def=145 item=のろいのおふだ moves=アイアンテール,しめつける,みねうち,れんぞくぎり hidden_power=エスパー/32
+
+turn 1
+choose: 1p=move1 2p=move3
+1p protect: 135/255 => yes
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 81/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+1p crit: 235/256 => no
+1p magnitude: 86/256 => 6
+1p damage: 26/39 => 242
+2p crit: 15/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 76/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p protect: 6/255 => yes
+2p crit: 3/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 18/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p protect: 81/255 => yes
+2p crit: 28/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move1 2p=move3
+1p protect: 22/255 => yes
+2p crit: 4/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 106/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p protect: 31/255 => yes
+2p crit: 14/256 => yes
+2p damage: 12/39 => 228
+2p secondary: 238/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p protect: 113/255 => no
+2p crit: 216/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 162/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 39/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 130/256 => yes
+1p accuracy: 95/256 => yes

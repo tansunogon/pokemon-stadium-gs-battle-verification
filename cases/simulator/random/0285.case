@@ -1,0 +1,92 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+ゲンガー type=どく/ゴースト lv=30 sex=f hp=90 atk=82 def=101 spe=67 s_atk=44 s_def=59 item=きあいのハチマキ moves=じばく,へんしん,いやなおと hidden_power=ほのお/41 ppup=1,1,1
+ガルーラ type=ノーマル lv=30 sex=f hp=66 atk=83 def=81 spe=87 s_atk=67 s_def=44 moves=がまん,スケッチ,からではさむ,のろい hidden_power=かくとう/60 ppup=0,3,1,0
+ギャロップ type=ほのお lv=30 sex=f hp=88 atk=100 def=66 spe=45 s_atk=38 s_def=91 item=きせきのみ moves=つるぎのまい,ダブルニードル,いあいぎり hidden_power=でんき/34 pp=3,10,21 ppup=0,0,1
+
+party 2p: 3
+オオタチ type=ノーマル lv=30 sex=m hp=121 atk=61 def=57 spe=66 s_atk=47 s_def=20 moves=にらみつける,おんがえし,りゅうのいぶき,のしかかり hidden_power=はがね/62 ppup=0,1,1,0
+ニョロトノ type=みず lv=30 sex=m hp=53 atk=88 def=59 spe=65 s_atk=98 s_def=69 item=おうじゃのしるし moves=あやしいひかり,こうそくいどう,いばる,ほのおのパンチ happiness=124 hidden_power=ひこう/51 pp=6,3,6,0 ppup=0,0,1,3
+カブトプス type=みず/いわ lv=30 sex=m hp=140 atk=101 def=96 spe=29 s_atk=29 s_def=36 moves=スパーク,ロケットずつき,つるぎのまい,とける happiness=60 hidden_power=ひこう/61 ppup=0,0,0,3
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 85/256 => yes
+2p crit: 141/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 109/256 => yes
+1p crit: 12/256 => yes
+1p damage: 13/39 => 229
+1p trap_turns: 4/4 => 6
+2p confuse_turns: 4/4 => 5
+
+turn 4
+choose: 1p=switch3 2p=move1
+2p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 228/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 69/256 => yes
+1p confusion: 1/2 => yes
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p bide_turns: 1/2 => 3
+2p confuse_turns: 2/4 => 3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p confusion: 2/2 => no
+2p accuracy: 230/256 => no
+
+turn 9
+choose: 1p=move2 2p=move3
+1p confusion: 1/2 => yes
+2p accuracy: 222/256 => yes
+
+turn 10
+choose: 1p=move3 2p=move1
+1p accuracy: 89/256 => yes
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p trap_turns: 1/4 => 3
+2p confuse_turns: 2/4 => 3
+
+turn 11
+choose: 1p=move4 2p=move2
+1p confusion: 2/2 => no
+
+turn 12
+choose: 1p=move2 2p=move2
+1p confusion: 1/2 => yes
+
+turn 13
+choose: 1p=move4 2p=move2
+
+turn 14
+choose: 1p=move2 2p=move3
+2p accuracy: 56/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 15
+choose: 1p=move4 2p=move1
+1p confusion: 1/2 => yes

@@ -1,0 +1,60 @@
+format: 1
+# 技: かなしばり
+rule: normal
+
+party 1p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=161 atk=133 def=66 spe=89 s_atk=101 s_def=108 item=きのみ moves=かなしばり,でんこうせっか,スパーク,タマゴばくだん hidden_power=はがね/61
+ゴースト type=どく/ゴースト lv=50 sex=f hp=256 atk=95 def=103 spe=104 s_atk=70 s_def=162 moves=かなしばり,テレポート,ふぶき happiness=66 hidden_power=ゴースト/41
+
+party 2p: 2
+フォレトス type=むし/はがね lv=50 sex=m hp=197 atk=155 def=178 spe=193 s_atk=95 s_def=142 item=くろいメガネ moves=みらいよち,まきびし,いかり,れんぞくパンチ hidden_power=こおり/68
+ゴース type=どく/ゴースト lv=50 sex=m hp=159 atk=117 def=121 spe=170 s_atk=168 s_def=129 moves=たいあたり,みやぶる,あくむ,れんぞくパンチ hidden_power=こおり/67
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 6/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 171/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 140/256 => yes
+2p future_damage: 15/39 => 231
+2p future_accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 140/256 => yes
+2p crit: 119/256 => no
+2p damage: 26/39 => 242
+2p multi_hit: 1/8 => 2
+2p crit: 145/256 => no
+2p damage: 8/39 => 224
+1p accuracy: 141/256 => no
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p accuracy: 129/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 25/256 => no
+2p damage: 23/39 => 239
+2p accuracy: 100/256 => yes
+1p crit: 124/256 => no
+1p damage: 1/39 => 217
+1p secondary: 24/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+1p accuracy: 66/256 => yes
+1p disable_turns: 3/7 => 3
+2p paralysis: 56/256 => yes

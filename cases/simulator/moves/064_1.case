@@ -1,0 +1,63 @@
+format: 1
+# 技: つつく
+rule: normal
+
+party 1p: 2
+ライコウ type=でんき lv=50 sex=none hp=174 atk=75 def=61 spe=113 s_atk=135 s_def=76 item=きのみジュース moves=つつく,つきのひかり,ねむる,てんしのキッス hidden_power=くさ/66
+フーディン type=エスパー lv=50 sex=f hp=189 atk=152 def=194 spe=105 s_atk=190 s_def=91 item=どくけしのみ moves=つつく,ソニックブーム,うらみ,わたほうし happiness=95 hidden_power=くさ/47
+
+party 2p: 2
+バタフリー type=ひこう/むし lv=50 sex=f hp=215 atk=94 def=94 spe=106 s_atk=60 s_def=187 item=するどいくちばし moves=ずつき,かえんほうしゃ,１０まんボルト,ハサミギロチン happiness=236 hidden_power=じめん/49
+ニドリーナ type=どく lv=50 sex=f hp=202 atk=103 def=176 spe=151 s_atk=158 s_def=77 item=はっかのみ moves=サイコウェーブ hidden_power=でんき/42
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 8/256 => yes
+1p damage: 1/39 => 217
+2p crit: 13/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 229/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 235/256 => no
+1p damage: 1/39 => 217
+2p accuracy: 77/256 => no
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 10/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 150/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 1/256 => yes
+2p damage: 10/39 => 226
+2p secondary: 11/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 2/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 216/256 => no
+2p damage: 22/39 => 238
+2p secondary: 65/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 8/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 39/256 => no
+1p accuracy: 152/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+2p secondary: 25/256 => yes
+1p paralysis: 227/256 => no
+1p spite: 2/4 => 3

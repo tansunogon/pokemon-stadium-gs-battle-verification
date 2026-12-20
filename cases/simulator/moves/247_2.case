@@ -1,0 +1,66 @@
+format: 1
+# 技: シャドーボール
+rule: normal
+
+party 1p: 2
+ズバット type=どく/ひこう lv=50 sex=m hp=235 atk=125 def=75 spe=116 s_atk=194 s_def=157 item=きあいのハチマキ moves=シャドーボール,ちきゅうなげ,いわおとし,とびげり hidden_power=みず/59
+ワニノコ type=みず lv=50 sex=m hp=165 atk=143 def=189 spe=173 s_atk=128 s_def=147 item=はっかのみ moves=シャドーボール,ねむりごな,みねうち,こうごうせい hidden_power=じめん/62
+
+party 2p: 2
+スイクン type=みず lv=50 sex=none hp=176 atk=103 def=145 spe=181 s_atk=148 s_def=169 item=おうごんのみ moves=てんしのキッス,じこさいせい,いあいぎり,みずでっぽう hidden_power=ゴースト/60
+メガニウム type=くさ lv=50 sex=m hp=167 atk=156 def=177 spe=198 s_atk=123 s_def=122 item=もくたん moves=とっしん hidden_power=こおり/65
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 121/256 => no
+1p damage: 23/39 => 239
+1p secondary: 46/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p accuracy: 191/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 192/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 135/256 => yes
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+2p crit: 40/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 193/256 => yes
+1p confusion: 2/2 => no
+1p crit: 13/256 => yes
+1p damage: 15/39 => 231
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 255/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 242/256 => yes
+1p confusion: 2/2 => no
+1p crit: 112/256 => no
+1p damage: 23/39 => 239
+1p secondary: 194/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+2p accuracy: 191/256 => yes
+1p confusion: 2/2 => no
+1p accuracy: 55/256 => yes
+1p sleep: 14/19 => 3
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 46/256 => no
+1p damage: 38/39 => 254
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 8/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 13/256 => yes

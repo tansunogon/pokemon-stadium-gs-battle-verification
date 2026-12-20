@@ -1,0 +1,37 @@
+format: 1
+# 技: しろいきり
+rule: normal
+
+party 1p: 2
+エンテイ type=ほのお lv=50 sex=none hp=234 atk=190 def=158 spe=80 s_atk=172 s_def=62 moves=しろいきり,クモのす,じしん,バリアー hidden_power=ほのお/49
+アズマオウ type=みず lv=50 sex=f hp=241 atk=77 def=63 spe=189 s_atk=171 s_def=174 item=やわらかいすな moves=しろいきり,ねむる,ねごと,クモのす hidden_power=ゴースト/48
+
+party 2p: 3
+メガニウム type=くさ lv=50 sex=m hp=175 atk=143 def=190 spe=194 s_atk=185 s_def=60 item=きあいのハチマキ moves=じしん,だいばくはつ,スパーク,どろぼう hidden_power=ほのお/60
+エレブー type=でんき lv=50 sex=f hp=237 atk=172 def=129 spe=112 s_atk=198 s_def=135 item=とけないこおり moves=はっぱカッター hidden_power=どく/41
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=221 atk=103 def=72 spe=78 s_atk=152 s_def=70 item=ピントレンズ moves=オクタンほう hidden_power=じめん/60
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 31/39 => 247
+2p secondary: 10/256 => yes
+1p paralysis: 9/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 2/256 => yes
+2p damage: 12/39 => 228
+2p secondary: 15/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 157/256 => no
+2p damage: 11/39 => 227
+2p secondary: 39/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+2p crit: 45/256 => no
+2p damage: 17/39 => 233

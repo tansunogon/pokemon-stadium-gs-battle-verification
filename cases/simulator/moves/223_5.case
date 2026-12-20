@@ -1,0 +1,87 @@
+format: 1
+# 技: ばくれつパンチ
+rule: normal
+
+party 1p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=201 atk=127 def=187 spe=65 s_atk=76 s_def=68 item=たべのこし moves=ばくれつパンチ,ゆびをふる,メガホーン,ものまね hidden_power=くさ/64
+エーフィ type=エスパー lv=50 sex=m hp=176 atk=72 def=172 spe=173 s_atk=79 s_def=85 item=きせきのみ moves=ばくれつパンチ,せいちょう,たたきつける,はらだいこ hidden_power=ドラゴン/41
+
+party 2p: 2
+コクーン type=どく/むし lv=50 sex=f hp=209 atk=144 def=102 spe=109 s_atk=186 s_def=169 item=せんせいのツメ moves=こうそくスピン,きゅうけつ hidden_power=どく/39
+モルフォン type=どく/むし lv=50 sex=m hp=239 atk=109 def=165 spe=144 s_atk=137 s_def=109 item=おうじゃのしるし moves=からにこもる,テクスチャー２,オーロラビーム hidden_power=みず/67
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 49/256 => no
+2p damage: 20/39 => 236
+1p crit: 194/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 160/256 => no
+1p secondary: 46/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 18/256 => no
+2p damage: 10/39 => 226
+1p crit: 18/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 96/256 => yes
+1p secondary: 256/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+2p quick_claw: 17/256 => yes
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+1p metronome: アンコール
+1p encore_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move1 2p=move2
+2p quick_claw: 110/256 => no
+2p crit: 222/256 => no
+2p damage: 26/39 => 242
+1p crit: 8/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 124/256 => yes
+1p secondary: 34/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move1 2p=move2
+2p quick_claw: 13/256 => yes
+2p confusion: 1/2 => yes
+1p crit: 6/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 132/256 => no
+1p secondary: 155/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 7/256 => yes
+2p confusion: 1/2 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 223/256 => no
+1p secondary: 255/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p quick_claw: 2/256 => yes
+2p confusion: 2/2 => no
+2p crit: 13/256 => yes
+2p damage: 10/39 => 226
+1p crit: 114/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 216/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+2p quick_claw: 128/256 => no
+2p crit: 198/256 => no
+2p damage: 10/39 => 226
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 129/256 => yes

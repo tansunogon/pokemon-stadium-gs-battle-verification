@@ -1,0 +1,46 @@
+format: 1
+# 技: はねる
+rule: normal
+
+party 1p: 2
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=204 atk=96 def=85 spe=193 s_atk=195 s_def=190 item=ラッキーパンチ moves=はねる,ねむる,いびき,どくのこな hidden_power=いわ/33
+ヌオー type=みず/じめん lv=50 sex=f hp=242 atk=94 def=128 spe=95 s_atk=155 s_def=109 item=ピンクのリボン moves=はねる,しっぽをふる,どろぼう,のしかかり hidden_power=みず/42
+
+party 2p: 2
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=157 atk=190 def=145 spe=119 s_atk=141 s_def=128 item=ピンクのリボン moves=とける,ものまね,ねむりごな happiness=231 hidden_power=じめん/31
+ウリムー type=こおり/じめん lv=50 sex=f hp=204 atk=92 def=124 spe=173 s_atk=87 s_def=96 item=せんせいのツメ moves=ヘドロこうげき happiness=240 hidden_power=エスパー/45
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=switch1
+1p crit: 11/256 => yes
+1p damage: 17/39 => 233
+1p secondary: 220/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p accuracy: 186/256 => yes
+2p sleep: 7/19 => 2
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 81/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 14/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 39/256 => yes
+2p accuracy: 181/256 => yes
+2p sleep: 9/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move2

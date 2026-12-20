@@ -1,0 +1,64 @@
+format: 1
+# 技: サイコウェーブ
+rule: normal
+
+party 1p: 2
+サニーゴ type=みず/いわ lv=50 sex=f hp=142 atk=175 def=157 spe=73 s_atk=168 s_def=72 item=にがいきのみ moves=サイコウェーブ,ヘドロこうげき,つきのひかり,にほんばれ hidden_power=あく/34
+ニョロボン type=みず/かくとう lv=50 sex=f hp=185 atk=127 def=90 spe=135 s_atk=192 s_def=99 item=とけないこおり moves=サイコウェーブ,でんじほう,しびれごな,こころのめ happiness=35 hidden_power=くさ/34
+
+party 2p: 2
+モンジャラ type=くさ lv=50 sex=f hp=226 atk=157 def=144 spe=99 s_atk=147 s_def=142 item=まひなおしのみ moves=キノコのほうし,とびひざげり,まきびし,ころがる hidden_power=エスパー/47
+カイロス type=むし lv=50 sex=f hp=245 atk=84 def=200 spe=178 s_atk=173 s_def=134 moves=いとをはく,みだれづき,ようかいえき,がまん hidden_power=くさ/40
+
+turn 1
+choose: 1p=move1 2p=move3
+1p psywave: 30/75 => 30
+1p accuracy: 43/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move3
+
+turn 3
+choose: 1p=move4 2p=move2
+2p crit: 60/256 => no
+2p damage: 32/39 => 248
+2p accuracy: 126/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p accuracy: 82/256 => yes
+2p damage: 3/39 => 219
+1p psywave: 46/75 => 46
+1p accuracy: 205/256 => no
+
+turn 5
+choose: 1p=move1 2p=none
+2p crit: 34/256 => no
+2p accuracy: 233/256 => no
+1p psywave: 6/75 => 6
+1p accuracy: 252/256 => no
+
+turn 6
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p accuracy: 138/256 => yes
+2p damage: 2/39 => 218
+1p crit: 18/256 => no
+1p damage: 26/39 => 242
+1p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=none
+2p crit: 137/256 => no
+2p accuracy: 126/256 => yes
+2p damage: 37/39 => 253
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=none
+1p psywave: 57/75 => 57
+1p accuracy: 44/256 => yes
+2p crit: 5/256 => yes
+2p accuracy: 52/256 => yes
+2p damage: 33/39 => 249

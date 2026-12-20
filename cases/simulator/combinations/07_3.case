@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: ピカチュウ・でんきだま・１０まんボルト 対 なし
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=50 sex=f hp=195 atk=172 def=195 spe=174 s_atk=177 s_def=134 item=でんきだま moves=１０まんボルト,スピードスター,けたぐり,ちょうおんぱ happiness=28 hidden_power=みず/46
+オーダイル type=みず lv=50 sex=f hp=199 atk=159 def=180 spe=200 s_atk=106 s_def=163 item=でんきだま moves=１０まんボルト,どくのこな,じたばた,いとをはく hidden_power=はがね/34
+パルシェン type=みず/こおり lv=50 sex=f hp=217 atk=137 def=64 spe=171 s_atk=160 s_def=148 item=でんきだま moves=１０まんボルト,じしん,スパーク,しっぽをふる hidden_power=じめん/42
+
+party 2p: 2
+コイキング type=みず lv=50 sex=f hp=228 atk=152 def=169 spe=131 s_atk=146 s_def=187 item=かたいいし moves=みずでっぽう,かえんぐるま,めざめるパワー,れんぞくパンチ hidden_power=ゴースト/46
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=179 atk=120 def=152 spe=168 s_atk=99 s_def=102 item=ひかりのこな moves=しめつける,ねむりごな,つのでつく,はなびらのまい hidden_power=いわ/70
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 16/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 4/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 34/256 => no
+1p damage: 9/39 => 225
+1p accuracy: 241/256 => no
+1p secondary: 74/256 => no
+2p accuracy: 5/256 => yes
+2p sleep: 4/19 => 2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 62/256 => yes
+2p crit: 13/256 => yes
+2p damage: 24/39 => 240
+2p trap_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 192/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 14/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 32/256 => yes
+1p secondary: 20/256 => yes

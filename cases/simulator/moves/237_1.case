@@ -1,0 +1,60 @@
+format: 1
+# 技: めざめるパワー
+rule: normal
+
+party 1p: 2
+ロコン type=ほのお lv=50 sex=f hp=149 atk=178 def=175 spe=135 s_atk=155 s_def=183 item=きのみジュース moves=めざめるパワー,いかり,くろいまなざし,ばくれつパンチ hidden_power=こおり/32
+オムナイト type=みず/いわ lv=50 sex=f hp=215 atk=139 def=184 spe=93 s_atk=64 s_def=94 item=するどいくちばし moves=めざめるパワー,あさのひざし,タマゴうみ happiness=30 hidden_power=じめん/36
+
+party 2p: 2
+ドガース type=どく lv=50 sex=f hp=200 atk=133 def=180 spe=115 s_atk=156 s_def=144 item=おうじゃのしるし moves=めざめるパワー,はねる happiness=57 hidden_power=むし/45
+ヤドラン type=みず/エスパー lv=50 sex=f hp=230 atk=71 def=180 spe=144 s_atk=189 s_def=132 item=はかいのいでんし moves=でんこうせっか,おいうち,でんじほう,クラブハンマー hidden_power=ドラゴン/39
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p kings_rock: 31/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 82/256 => no
+1p damage: 10/39 => 226
+
+turn 3
+choose: 1p=move3 2p=move1
+2p crit: 9/256 => yes
+2p damage: 13/39 => 229
+2p kings_rock: 135/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 10/256 => yes
+1p damage: 28/39 => 244
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 221/256 => no
+1p damage: 31/39 => 247
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 240/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 151/256 => no
+1p secondary: 205/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 222/256 => no
+1p damage: 16/39 => 232
+2p crit: 10/256 => yes
+2p damage: 19/39 => 235
+2p kings_rock: 2/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 13/256 => yes
+1p damage: 39/39 => 255

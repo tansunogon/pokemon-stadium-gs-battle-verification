@@ -1,0 +1,46 @@
+format: 1
+# 技: ねごと
+rule: normal
+
+party 1p: 3
+ミュウ type=エスパー lv=50 sex=none hp=165 atk=120 def=150 spe=160 s_atk=68 s_def=69 item=メタルパウダー moves=ねごと,ねむる,いかり,こころのめ hidden_power=むし/36
+アーボック type=どく lv=50 sex=f hp=253 atk=119 def=105 spe=154 s_atk=167 s_def=86 moves=ねごと,ねむる,かみなり,ミルクのみ hidden_power=みず/40
+カポエラー type=かくとう lv=50 sex=m hp=197 atk=63 def=114 spe=107 s_atk=177 s_def=113 item=じしゃく moves=ねごと,ねむる,じばく,つのでつく hidden_power=あく/69
+
+party 2p: 2
+スピアー type=どく/むし lv=50 sex=m hp=144 atk=122 def=106 spe=170 s_atk=166 s_def=129 moves=かみくだく,くろいまなざし,かたくなる happiness=20 hidden_power=かくとう/55
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=207 atk=82 def=80 spe=77 s_atk=126 s_def=181 item=こおったきのみ moves=たつまき,カウンター,かたくなる,ミラーコート happiness=234 hidden_power=はがね/56
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p secondary: 77/256 => no
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move3
+1p sleep_talk: いかり
+1p crit: 3/256 => yes
+1p damage: 12/39 => 228
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 15/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 8/256 => yes
+replace: 1p=3

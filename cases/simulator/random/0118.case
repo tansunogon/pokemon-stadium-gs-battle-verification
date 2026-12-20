@@ -1,0 +1,60 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+イトマル type=どく/むし lv=100 sex=f hp=147 atk=247 def=86 spe=201 s_atk=104 s_def=223 item=くろいメガネ moves=みらいよち,つのドリル,こうそくいどう,リフレクター happiness=79 hidden_power=みず/36 ppup=3,1,3,0
+オムナイト type=みず/いわ lv=55 sex=m hp=130 atk=171 def=43 spe=53 s_atk=112 s_def=161 item=ラッキーパンチ moves=うずしお happiness=192 hidden_power=ドラゴン/56
+イノムー type=こおり/じめん lv=55 sex=m hp=86 atk=145 def=51 spe=148 s_atk=81 s_def=138 item=りゅうのキバ moves=サイコキネシス,まきびし,はたく,シャドーボール hidden_power=いわ/66 ppup=1,0,0,3
+
+party 2p: 3
+サニーゴ type=みず/いわ lv=55 sex=f hp=240 atk=70 def=137 spe=39 s_atk=109 s_def=148 item=おまもりこばん moves=ちょうおんぱ happiness=111 hidden_power=ほのお/62 ppup=3
+ポリゴン２ type=ノーマル lv=55 sex=none hp=163 atk=160 def=92 spe=153 s_atk=72 s_def=87 item=じしゃく moves=つきのひかり,みずでっぽう,りゅうのいかり happiness=197 hidden_power=ドラゴン/46
+ベロリンガ type=ノーマル lv=55 sex=f hp=168 atk=116 def=94 spe=119 s_atk=108 s_def=144 item=おうじゃのしるし moves=いわくだき,とびげり,でんじは,バトンタッチ happiness=90 hidden_power=いわ/38 pp=3,12,18,39 ppup=0,1,3,0
+
+turn 1
+choose: 1p=move2 2p=move1
+1p accuracy: 109/256 => yes
+replace: 2p=3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 12/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 242/256 => yes
+2p kings_rock: 5/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 88/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 42/256 => no
+2p damage: 30/39 => 246
+1p future_damage: 4/39 => 220
+1p future_accuracy: 211/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 72/256 => no
+2p damage: 12/39 => 228
+
+turn 7
+choose: 1p=move2 2p=move2
+1p accuracy: 167/256 => no
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+
+turn 8
+choose: 1p=move4 2p=move3
+
+turn 9
+choose: 1p=move2 2p=move1
+1p accuracy: 166/256 => yes

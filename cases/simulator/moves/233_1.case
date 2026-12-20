@@ -1,0 +1,63 @@
+format: 1
+# 技: あてみなげ
+rule: normal
+
+party 1p: 2
+エレブー type=でんき lv=50 sex=m hp=154 atk=115 def=148 spe=127 s_atk=191 s_def=124 item=にがいきのみ moves=あてみなげ,こころのめ,タマゴばくだん,だましうち hidden_power=みず/39
+ブルー type=ノーマル lv=50 sex=f hp=141 atk=89 def=61 spe=159 s_atk=71 s_def=123 item=けむりだま moves=あてみなげ,ふくろだたき,きゅうけつ,しんそく hidden_power=くさ/54
+
+party 2p: 3
+ゼニガメ type=みず lv=50 sex=m hp=191 atk=120 def=151 spe=166 s_atk=69 s_def=83 item=じしゃく moves=トリプルキック,トライアタック,かくばる happiness=128 hidden_power=でんき/67
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=143 atk=127 def=139 spe=138 s_atk=121 s_def=105 item=どくけしのみ moves=いかり,はさむ,せいちょう,とびひざげり hidden_power=ドラゴン/60
+バルキー type=かくとう lv=50 sex=m hp=209 atk=127 def=91 spe=114 s_atk=147 s_def=105 item=おうじゃのしるし moves=マッハパンチ,ほのおのパンチ,がまん hidden_power=あく/47
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 52/256 => no
+1p crit: 170/256 => no
+1p damage: 23/39 => 239
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 239/256 => no
+1p damage: 14/39 => 230
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 155/256 => no
+2p damage: 37/39 => 253
+2p secondary: 103/256 => no
+
+turn 4
+choose: 1p=move4 2p=move3
+1p crit: 15/256 => yes
+1p damage: 17/39 => 233
+
+turn 5
+choose: 1p=move4 2p=move1
+2p accuracy: 229/256 => yes
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p triple_kick: 1/3 => 1
+1p crit: 90/256 => no
+1p damage: 30/39 => 246
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p bide_turns: 1/2 => 3
+1p crit: 15/256 => yes
+1p damage: 4/39 => 220
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 5/256 => yes
+1p damage: 3/39 => 219
+
+turn 8
+choose: 1p=move4 2p=move1
+1p crit: 9/256 => yes
+1p damage: 9/39 => 225
+replace: 1p=2

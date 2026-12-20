@@ -1,0 +1,40 @@
+format: 1
+# 技: じわれ
+rule: normal
+
+party 1p: 2
+マルマイン type=でんき lv=50 sex=none hp=256 atk=179 def=70 spe=166 s_atk=119 s_def=161 moves=じわれ,ギガドレイン,ふきとばし,スモッグ hidden_power=ひこう/32
+ヒトデマン type=みず lv=50 sex=none hp=220 atk=123 def=71 spe=82 s_atk=111 s_def=127 item=おうじゃのしるし moves=じわれ,はなびらのまい,せいなるほのお,ソニックブーム happiness=110 hidden_power=はがね/56
+
+party 2p: 2
+カブト type=みず/いわ lv=50 sex=m hp=166 atk=79 def=108 spe=93 s_atk=135 s_def=108 item=やわらかいすな moves=きゅうけつ,とける hidden_power=エスパー/70
+ゴース type=どく/ゴースト lv=50 sex=f hp=202 atk=150 def=141 spe=172 s_atk=171 s_def=87 item=りゅうのウロコ moves=うらみ,キノコのほうし,りゅうのいかり,ほのおのパンチ happiness=91 hidden_power=でんき/32
+
+turn 1
+choose: 1p=move3 2p=move2
+1p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move3
+1p accuracy: 76/256 => yes
+replace: 2p=1
+
+turn 3
+choose: 1p=move3 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 181/256 => no
+2p crit: 10/256 => yes
+2p damage: 2/39 => 218
+
+turn 5
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 168/256 => yes
+1p secondary: 82/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 9/256 => yes

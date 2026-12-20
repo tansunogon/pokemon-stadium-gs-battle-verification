@@ -1,0 +1,43 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 6
+イノムー type=こおり/じめん lv=30 sex=m hp=96 atk=63 def=95 spe=82 s_atk=103 s_def=28 moves=ホネブーメラン,かみなり,くろいまなざし,まわしげり happiness=177 hidden_power=くさ/67 pp=2,9,3,11 ppup=3,1,0,0
+ウリムー type=こおり/じめん lv=55 sex=f hp=191 atk=157 def=120 spe=124 s_atk=162 s_def=111 item=りゅうのキバ moves=くろいきり,やつあたり,かぜおこし,ひっさつまえば hidden_power=でんき/37 ppup=0,3,1,3
+ポリゴン type=ノーマル lv=30 sex=none hp=141 atk=61 def=96 spe=97 s_atk=23 s_def=20 item=でんきだま moves=どくのこな,すなかけ,じたばた,どろかけ hidden_power=はがね/33
+ナゾノクサ type=くさ/どく lv=30 sex=f hp=55 atk=75 def=32 spe=36 s_atk=29 s_def=65 item=せんせいのツメ moves=つるぎのまい,すなあらし,ねごと,どくどく hidden_power=でんき/40 ppup=0,0,1,0
+セレビィ type=くさ/エスパー lv=30 sex=none hp=99 atk=72 def=74 spe=51 s_atk=97 s_def=100 item=もくたん moves=たたきつける,きゅうけつ,れんぞくぎり,ハサミギロチン happiness=223 hidden_power=エスパー/61 pp=16,1,7,4 ppup=0,1,0,0
+ミニリュウ type=ドラゴン lv=30 sex=f hp=66 atk=98 def=58 spe=61 s_atk=47 s_def=23 item=きよめのおふだ moves=ほのおのパンチ,りゅうのいかり,みらいよち,じしん hidden_power=ドラゴン/34 ppup=0,0,1,0
+
+party 2p: 2
+ワンリキー type=かくとう lv=30 sex=m hp=69 atk=66 def=80 spe=21 s_atk=82 s_def=75 item=おうじゃのしるし moves=かみなりパンチ,ヘドロばくだん,へびにらみ,テクスチャー hidden_power=むし/62 pp=9,9,26,25
+ゴルバット type=どく/ひこう lv=30 sex=f hp=122 atk=26 def=36 spe=93 s_atk=103 s_def=28 item=はかいのいでんし moves=どろかけ,おんがえし happiness=139 hidden_power=どく/42
+
+turn 1
+choose: 1p=move2 2p=move4
+1p crit: 143/256 => no
+1p accuracy: 169/256 => yes
+1p secondary: 20/256 => yes
+1p damage: 29/39 => 245
+2p paralysis: 63/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p accuracy: 56/256 => yes
+1p secondary: 30/256 => yes
+1p damage: 39/39 => 255
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move1
+2p confuse_turns: 1/4 => 2
+2p confusion: 2/2 => no
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 30/256 => yes
+1p crit: 1/256 => yes
+1p accuracy: 2/256 => yes
+1p secondary: 143/256 => no
+1p damage: 5/39 => 221

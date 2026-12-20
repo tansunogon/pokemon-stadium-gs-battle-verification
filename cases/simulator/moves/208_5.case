@@ -1,0 +1,39 @@
+format: 1
+# 技: ミルクのみ
+rule: normal
+
+party 1p: 2
+サニーゴ type=みず/いわ lv=50 sex=f hp=224 atk=146 def=139 spe=137 s_atk=160 s_def=143 item=ながねぎ moves=ミルクのみ,ねむる,ねごと,はたく hidden_power=ひこう/36
+コンパン type=どく/むし lv=50 sex=f hp=260 atk=197 def=92 spe=75 s_atk=91 s_def=191 item=おうじゃのしるし moves=ミルクのみ,いかり,テクスチャー２,てんしのキッス hidden_power=くさ/48
+
+party 2p: 2
+オタチ type=ノーマル lv=50 sex=f hp=196 atk=181 def=142 spe=118 s_atk=135 s_def=178 item=ピントレンズ moves=すなかけ,ドわすれ,わたほうし,いやなおと hidden_power=ゴースト/44
+ピィ type=ノーマル lv=50 sex=f hp=152 atk=139 def=150 spe=122 s_atk=118 s_def=151 item=とけないこおり moves=タマゴばくだん,ひっさつまえば,ピヨピヨパンチ,ふぶき hidden_power=くさ/42
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 26/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move3 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 217/256 => no
+
+turn 7
+choose: 1p=move3 2p=move3
+2p accuracy: 41/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 162/256 => yes

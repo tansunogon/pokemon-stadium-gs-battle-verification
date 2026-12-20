@@ -1,0 +1,84 @@
+format: 1
+# 技: にどげり
+rule: normal
+
+party 1p: 2
+ヒトカゲ type=ほのお lv=50 sex=m hp=184 atk=138 def=184 spe=150 s_atk=171 s_def=105 moves=にどげり,ばくれつパンチ,つるのムチ,あやしいひかり hidden_power=じめん/47
+カメール type=みず lv=50 sex=m hp=149 atk=156 def=115 spe=112 s_atk=114 s_def=139 moves=にどげり,ねむる,ねごと,こうそくいどう hidden_power=じめん/44
+
+party 2p: 3
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=215 atk=107 def=120 spe=112 s_atk=92 s_def=126 item=おうじゃのしるし moves=からみつく,くろいまなざし,かいりき,トライアタック hidden_power=あく/42
+コイキング type=みず lv=50 sex=m hp=254 atk=153 def=140 spe=97 s_atk=121 s_def=66 item=みずたまリボン moves=キノコのほうし,しびれごな,いかり,オウムがえし hidden_power=ほのお/63
+ポニータ type=ほのお lv=50 sex=m hp=193 atk=73 def=60 spe=128 s_atk=152 s_def=184 item=せんせいのツメ moves=きしかいせい,どろかけ,じわれ,せいなるほのお hidden_power=むし/68
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 77/256 => no
+1p damage: 17/39 => 233
+1p crit: 146/256 => no
+1p damage: 38/39 => 254
+2p crit: 251/256 => no
+2p damage: 3/39 => 219
+2p secondary: 221/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+1p crit: 13/256 => yes
+1p damage: 3/39 => 219
+2p crit: 2/256 => yes
+2p damage: 29/39 => 245
+2p kings_rock: 30/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p damage: 26/39 => 242
+1p crit: 6/256 => yes
+1p damage: 13/39 => 229
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+2p secondary: 177/256 => no
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 7/256 => yes
+1p damage: 35/39 => 251
+1p crit: 2/256 => yes
+1p damage: 29/39 => 245
+2p crit: 177/256 => no
+2p damage: 22/39 => 238
+2p secondary: 141/256 => no
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 7/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+2p quick_claw: 127/256 => no
+1p crit: 44/256 => no
+1p damage: 33/39 => 249
+
+turn 7
+choose: 1p=move2 2p=move2
+2p quick_claw: 20/256 => yes
+2p crit: 92/256 => no
+2p damage: 3/39 => 219
+2p secondary: 30/256 => yes
+1p crit: 8/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 27/256 => yes
+1p secondary: 27/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 8
+choose: 1p=move1 2p=move2
+2p quick_claw: 165/256 => no
+1p accuracy: 53/256 => yes
+1p crit: 199/256 => no
+1p damage: 37/39 => 253
+replace: 2p=2

@@ -1,0 +1,38 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+シャワーズ type=みず lv=50 sex=f hp=74 atk=94 def=124 spe=126 s_atk=96 s_def=45 item=やわらかいすな moves=ちいさくなる,きゅうけつ,いやなおと,きしかいせい hidden_power=ひこう/37 ppup=3,3,1,0
+ギャラドス type=みず/ひこう lv=50 sex=m hp=228 atk=142 def=56 spe=62 s_atk=165 s_def=59 item=こおったきのみ moves=ナイトヘッド,てんしのキッス,ちいさくなる,くろいきり hidden_power=いわ/57 ppup=1,0,1,1
+
+party 2p: 1
+レディアン type=ひこう/むし lv=50 sex=m hp=65 atk=135 def=116 spe=75 s_atk=69 s_def=65 moves=スパーク,かいりき happiness=118 hidden_power=ゴースト/57
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 1/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 238/256 => no
+2p secondary: 34/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 12/256 => yes
+1p damage: 13/39 => 229
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 76/256 => yes
+2p secondary: 6/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p secondary: 173/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+2p crit: 6/256 => yes
+2p damage: 21/39 => 237

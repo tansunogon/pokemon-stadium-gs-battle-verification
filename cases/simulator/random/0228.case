@@ -1,0 +1,72 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 6
+ハクリュー type=ドラゴン lv=30 sex=f hp=81 atk=21 def=33 spe=72 s_atk=34 s_def=63 moves=あやしいひかり,のろい happiness=228 hidden_power=ドラゴン/35 ppup=3,3
+キマワリ type=くさ lv=100 sex=m hp=247 atk=253 def=168 spe=210 s_atk=293 s_def=146 item=おうじゃのしるし moves=きゅうけつ,げきりん,いわなだれ,てんしのキッス hidden_power=ドラゴン/69 ppup=0,0,3,3
+ゴルバット type=どく/ひこう lv=100 sex=f hp=126 atk=260 def=62 spe=197 s_atk=195 s_def=306 item=メタルコート moves=オウムがえし,ひかりのかべ,とびげり hidden_power=でんき/36 pp=0,14,4
+ライチュウ type=でんき lv=100 sex=f hp=153 atk=137 def=162 spe=248 s_atk=243 s_def=65 moves=まきつく,いとをはく,ホネブーメラン hidden_power=はがね/32 pp=4,26,1 ppup=0,0,3
+ニドラン♀ type=どく lv=100 sex=f hp=254 atk=166 def=205 spe=310 s_atk=221 s_def=70 item=きあいのハチマキ moves=ずつき,トリプルキック,くろいきり,つるのムチ hidden_power=でんき/56 pp=12,10,11,4 ppup=3,0,3,0
+マダツボミ type=くさ/どく lv=50 sex=f hp=133 atk=110 def=157 spe=118 s_atk=129 s_def=34 item=きせきのタネ moves=キノコのほうし,げんしのちから,はがねのつばさ hidden_power=ほのお/46 ppup=0,0,3
+
+party 2p: 3
+メリープ type=でんき lv=100 sex=m hp=309 atk=183 def=112 spe=56 s_atk=133 s_def=236 item=のろいのおふだ moves=タマゴばくだん,いかりのまえば,かげぶんしん,やどりぎのタネ hidden_power=エスパー/66 ppup=0,1,3,0
+カブト type=みず/いわ lv=100 sex=m hp=112 atk=235 def=163 spe=215 s_atk=72 s_def=240 item=きのみジュース moves=ねむる,いびき,はなびらのまい,いたみわけ hidden_power=ほのお/52
+オムナイト type=みず/いわ lv=100 sex=m hp=180 atk=179 def=123 spe=55 s_atk=133 s_def=168 item=ピントレンズ moves=ソニックブーム hidden_power=エスパー/42 pp=19
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 238/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 76/256 => yes
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+1p accuracy: 7/256 => yes
+2p crit: 18/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 56/256 => yes
+replace: 1p=5
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 18/256 => no
+1p damage: 2/39 => 218
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 4/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 139/256 => yes
+1p secondary: 231/256 => no
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move1
+1p crit: 7/256 => yes
+1p damage: 1/39 => 217
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 125/256 => no
+1p damage: 30/39 => 246
+1p secondary: 14/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 97/256 => no
+2p rampage_turns: 1/2 => 2
+2p crit: 239/256 => no
+2p damage: 39/39 => 255
+
+turn 8
+choose: 1p=move4 2p=none
+1p crit: 18/256 => no
+1p damage: 31/39 => 247

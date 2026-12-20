@@ -1,0 +1,68 @@
+format: 1
+# 技: とっしん
+rule: normal
+
+party 1p: 3
+ニョロモ type=みず lv=50 sex=f hp=185 atk=188 def=85 spe=77 s_atk=150 s_def=197 moves=とっしん,からではさむ,ほのおのうず,からにこもる happiness=95 hidden_power=エスパー/49
+ハガネール type=じめん/はがね lv=50 sex=m hp=212 atk=168 def=142 spe=185 s_atk=155 s_def=123 item=どくバリ moves=とっしん,なきごえ hidden_power=むし/52
+エビワラー type=かくとう lv=50 sex=m hp=204 atk=111 def=157 spe=139 s_atk=136 s_def=192 item=せんせいのツメ moves=とっしん,どくのこな,じばく,ねむりごな hidden_power=こおり/38
+
+party 2p: 3
+ハッサム type=むし/はがね lv=50 sex=m hp=211 atk=184 def=106 spe=137 s_atk=199 s_def=173 item=やわらかいすな moves=こうそくスピン,じばく,あなをほる,とげキャノン happiness=134 hidden_power=かくとう/57
+バクフーン type=ほのお lv=50 sex=m hp=221 atk=157 def=200 spe=173 s_atk=147 s_def=93 item=おうじゃのしるし moves=メロメロ,ミラーコート,みがわり,いやなおと hidden_power=どく/32
+スリーパー type=エスパー lv=50 sex=m hp=199 atk=138 def=131 spe=100 s_atk=173 s_def=176 item=どくけしのみ moves=プレゼント,りゅうのいかり,クロスチョップ,あわ hidden_power=あく/61
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 232/256 => no
+2p damage: 11/39 => 227
+2p multi_hit: 4/8 => 3
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p crit: 7/256 => yes
+2p damage: 30/39 => 246
+1p crit: 184/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 88/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 205/256 => no
+2p damage: 8/39 => 224
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+2p accuracy: 17/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 185/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 175/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 192/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 234/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 109/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 216/256 => yes
+2p accuracy: 162/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 177/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 216/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 217/256 => no
+2p accuracy: 216/256 => yes

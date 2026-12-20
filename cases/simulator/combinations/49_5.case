@@ -1,0 +1,59 @@
+format: 1
+# 組み合わせ: こらえる・きしかいせい 対 はかいこうせん
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=f hp=227 atk=181 def=64 spe=187 s_atk=198 s_def=155 item=くろいメガネ moves=こらえる,きしかいせい,オウムがえし,みだれひっかき happiness=236 hidden_power=エスパー/49
+ギャラドス type=みず/ひこう lv=50 sex=f hp=200 atk=84 def=176 spe=184 s_atk=143 s_def=190 item=やけたきのみ moves=こらえる,きしかいせい,こうそくいどう,ロケットずつき happiness=88 hidden_power=じめん/31
+
+party 2p: 2
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=229 atk=111 def=94 spe=133 s_atk=69 s_def=187 item=きあいのハチマキ moves=はかいこうせん,だいもんじ,そらをとぶ,いやしのすず hidden_power=ほのお/49
+マンタイン type=みず/ひこう lv=50 sex=f hp=179 atk=171 def=190 spe=102 s_atk=124 s_def=180 item=きせきのみ moves=はかいこうせん,でんこうせっか,あまごい hidden_power=あく/41
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 230/256 => no
+
+turn 2
+choose: 1p=move2 2p=move1
+2p crit: 73/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 93/256 => yes
+
+turn 3
+choose: 1p=move1 2p=none
+1p protect: 50/255 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p protect: 95/255 => yes
+2p crit: 52/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 251/256 => no
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 221/256 => yes
+2p focus_band: 88/256 => no
+replace: 2p=2
+
+turn 6
+choose: 1p=none 2p=move1
+2p crit: 18/256 => no
+2p damage: 31/39 => 247
+2p accuracy: 230/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p protect: 211/255 => yes
+2p crit: 3/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 125/256 => yes
+
+turn 8
+choose: 1p=move1 2p=none
+1p protect: 18/255 => yes

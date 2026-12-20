@@ -1,0 +1,53 @@
+format: 1
+# 技: テレポート
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=228 atk=163 def=70 spe=101 s_atk=188 s_def=101 item=するどいくちばし moves=テレポート,からではさむ,かみなり,はかいこうせん happiness=9 hidden_power=こおり/45
+マンキー type=かくとう lv=50 sex=f hp=223 atk=127 def=172 spe=123 s_atk=119 s_def=156 item=ぎんのこな moves=テレポート,ネコにこばん,のしかかり,いやしのすず hidden_power=かくとう/39
+
+party 2p: 2
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=157 atk=156 def=130 spe=131 s_atk=136 s_def=138 item=じしゃく moves=クロスチョップ,いとをはく,ナイトヘッド,ずつき happiness=55 hidden_power=じめん/31
+プクリン type=ノーマル lv=50 sex=f hp=252 atk=80 def=187 spe=96 s_atk=168 s_def=174 moves=メガホーン,マッハパンチ,うらみ,つるぎのまい hidden_power=ひこう/46
+
+turn 1
+choose: 1p=move1 2p=move2
+2p accuracy: 243/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 64/256 => yes
+2p damage: 5/39 => 221
+2p accuracy: 185/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 170/256 => yes
+
+turn 4
+choose: 1p=move3 2p=switch2
+1p crit: 12/256 => yes
+1p accuracy: 34/256 => yes
+1p secondary: 75/256 => yes
+1p damage: 29/39 => 245
+
+turn 5
+choose: 1p=move1 2p=move3
+2p paralysis: 34/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p paralysis: 52/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p paralysis: 160/256 => no
+2p spite: 1/4 => 2
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 185/256 => yes
+1p crit: 18/256 => no
+1p damage: 4/39 => 220
+1p trap_turns: 2/4 => 4
+2p paralysis: 28/256 => yes

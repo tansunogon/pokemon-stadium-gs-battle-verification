@@ -1,0 +1,25 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+ピクシー type=ノーマル lv=55 sex=m hp=149 atk=72 def=79 spe=78 s_atk=56 s_def=143 item=せんせいのツメ moves=ねむる,ねごと,がまん,おいうち hidden_power=ほのお/52 ppup=0,0,0,3
+ベトベトン type=どく lv=55 sex=f hp=101 atk=142 def=155 spe=71 s_atk=80 s_def=180 item=ピントレンズ moves=こうそくいどう,ホネブーメラン,かえんぐるま,ちきゅうなげ hidden_power=でんき/45 pp=13,2,3,9 ppup=3,0,0,0
+ドーブル type=ノーマル lv=55 sex=f hp=127 atk=160 def=144 spe=62 s_atk=129 s_def=126 item=ふしぎなきのみ moves=にらみつける,ふみつけ,みきり,だいばくはつ hidden_power=はがね/40 pp=29,8,5,3 ppup=0,0,0,3
+
+party 2p: 1
+ベロリンガ type=ノーマル lv=55 sex=f hp=91 atk=167 def=93 spe=132 s_atk=114 s_def=54 item=きせきのみ moves=テクスチャー２ hidden_power=くさ/43
+
+turn 1
+choose: 1p=move4 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 9/256 => yes
+1p damage: 19/39 => 235
+
+turn 2
+choose: 1p=switch3 2p=move1
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 5/256 => yes
+1p damage: 39/39 => 255

@@ -1,0 +1,74 @@
+format: 1
+# 技: はさむ
+rule: normal
+
+party 1p: 2
+ヒマナッツ type=くさ lv=50 sex=f hp=229 atk=170 def=66 spe=152 s_atk=162 s_def=119 item=こおったきのみ moves=はさむ,こうごうせい,くろいきり,めざめるパワー happiness=107 hidden_power=いわ/39
+マルマイン type=でんき lv=50 sex=none hp=212 atk=162 def=197 spe=143 s_atk=84 s_def=142 item=みずたまリボン moves=はさむ,みきり,バリアー,テレポート hidden_power=ひこう/32
+
+party 2p: 3
+ラフレシア type=くさ/どく lv=50 sex=m hp=222 atk=133 def=183 spe=181 s_atk=71 s_def=198 item=せんせいのツメ moves=ゆめくい,すてみタックル hidden_power=くさ/57
+モココ type=でんき lv=50 sex=m hp=251 atk=159 def=168 spe=119 s_atk=191 s_def=104 item=のろいのおふだ moves=アイアンテール,いとをはく,でんじは,きゅうけつ happiness=118 hidden_power=はがね/54
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=198 atk=185 def=161 spe=123 s_atk=162 s_def=197 item=こおったきのみ moves=とびげり,メガトンパンチ,かえんぐるま,へんしん hidden_power=エスパー/44
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 207/256 => no
+2p crit: 17/256 => yes
+2p damage: 6/39 => 222
+1p crit: 9/256 => yes
+1p damage: 9/39 => 225
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 7/256 => yes
+2p crit: 117/256 => no
+2p damage: 31/39 => 247
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 72/256 => no
+2p crit: 89/256 => no
+2p damage: 35/39 => 251
+1p crit: 245/256 => no
+1p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+2p crit: 6/256 => yes
+2p damage: 12/39 => 228
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 51/256 => yes
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+1p crit: 14/256 => yes
+1p damage: 28/39 => 244
+
+turn 6
+choose: 1p=move1 2p=move2
+2p quick_claw: 26/256 => yes
+2p crit: 15/256 => yes
+2p damage: 34/39 => 250
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move3
+1p protect: 81/255 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 3/256 => yes
+1p damage: 5/39 => 221
+2p crit: 11/256 => yes
+2p damage: 6/39 => 222
+2p accuracy: 91/256 => yes
+2p secondary: 76/256 => yes
+2p secondary: 77/256 => no

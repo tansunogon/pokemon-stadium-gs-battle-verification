@@ -1,0 +1,18 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ペルシアン type=ノーマル lv=5 sex=f hp=35 atk=18 def=20 spe=20 s_atk=9 s_def=18 item=きあいのハチマキ moves=めざめるパワー,しんそく,いとをはく hidden_power=じめん/31 ppup=0,3,3
+
+party 2p: 1
+エンテイ type=ほのお lv=50 sex=none hp=87 atk=99 def=40 spe=75 s_atk=144 s_def=118 item=おうじゃのしるし moves=フラッシュ,ひっかく,げんしのちから,トライアタック hidden_power=ドラゴン/39
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+2p crit: 248/256 => no
+2p damage: 38/39 => 254
+2p secondary: 70/256 => no
+1p focus_band: 176/256 => no

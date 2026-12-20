@@ -1,0 +1,74 @@
+format: 1
+# 技: とける
+rule: normal
+
+party 1p: 3
+アーボ type=どく lv=50 sex=f hp=236 atk=108 def=61 spe=187 s_atk=97 s_def=130 moves=とける,くろいまなざし happiness=161 hidden_power=エスパー/31
+アリゲイツ type=みず lv=50 sex=m hp=225 atk=127 def=98 spe=132 s_atk=158 s_def=84 item=りゅうのウロコ moves=とける,ねむる,にどげり,つばさでうつ hidden_power=ほのお/59
+ゴーリキー type=かくとう lv=50 sex=m hp=172 atk=135 def=68 spe=61 s_atk=132 s_def=62 item=きのみ moves=とける,ひかりのかべ,すなかけ,ソニックブーム happiness=137 hidden_power=いわ/68
+
+party 2p: 2
+パラス type=くさ/むし lv=50 sex=f hp=208 atk=112 def=111 spe=163 s_atk=116 s_def=174 item=おうじゃのしるし moves=ヨガのポーズ,しんそく,れんぞくぎり,おうふくビンタ hidden_power=かくとう/34
+オーダイル type=みず lv=50 sex=m hp=211 atk=195 def=119 spe=102 s_atk=107 s_def=88 item=ふといホネ moves=マッハパンチ,あくむ,どくばり,サイコキネシス hidden_power=いわ/67
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p kings_rock: 5/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p accuracy: 149/256 => yes
+2p crit: 3/256 => yes
+2p damage: 36/39 => 252
+2p multi_hit: 2/8 => 2
+2p crit: 13/256 => yes
+2p damage: 24/39 => 240
+2p kings_rock: 9/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+2p accuracy: 62/256 => yes
+2p crit: 91/256 => no
+2p damage: 4/39 => 220
+2p multi_hit: 7/8 => 4
+2p crit: 1/256 => yes
+2p damage: 33/39 => 249
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p crit: 72/256 => no
+2p damage: 18/39 => 234
+replace: 1p=3
+
+turn 4
+choose: 1p=move3 2p=move4
+2p accuracy: 217/256 => no
+2p crit: 146/256 => no
+2p damage: 10/39 => 226
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 1/256 => yes
+2p accuracy: 61/256 => yes
+2p damage: 26/39 => 242
+2p kings_rock: 23/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move4
+2p accuracy: 3/256 => yes
+2p crit: 15/256 => yes
+2p damage: 37/39 => 253
+2p multi_hit: 2/8 => 2
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p kings_rock: 31/256 => no
+
+turn 8
+choose: 1p=move4 2p=move3
+2p crit: 207/256 => no
+2p accuracy: 244/256 => no
+1p accuracy: 50/256 => yes

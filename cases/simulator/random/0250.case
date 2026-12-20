@@ -1,0 +1,98 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=30 sex=m hp=121 atk=93 def=53 spe=78 s_atk=50 s_def=82 item=やけたきのみ moves=けたぐり,メガドレイン,ギガドレイン,かえんほうしゃ hidden_power=むし/35 ppup=0,3,0,0
+ガルーラ type=ノーマル lv=30 sex=f hp=130 atk=21 def=66 spe=81 s_atk=84 s_def=70 item=ピントレンズ moves=はっぱカッター,はなびらのまい,いたみわけ,マグニチュード hidden_power=ゴースト/47 ppup=0,3,0,0
+フォレトス type=むし/はがね lv=50 sex=m hp=208 atk=156 def=106 spe=32 s_atk=68 s_def=53 item=するどいくちばし moves=いかり,ゆびをふる,いやしのすず hidden_power=でんき/69 ppup=0,0,3
+
+party 2p: 3
+ゴース type=どく/ゴースト lv=30 sex=m hp=139 atk=32 def=80 spe=85 s_atk=73 s_def=73 moves=こごえるかぜ,おいうち,ピヨピヨパンチ,ほのおのパンチ happiness=216 hidden_power=くさ/63 ppup=3,0,1,3
+ドードリオ type=ノーマル/ひこう lv=30 sex=m hp=63 atk=32 def=84 spe=38 s_atk=54 s_def=58 moves=ばくれつパンチ,からではさむ hidden_power=ドラゴン/53
+オクタン type=みず lv=5 sex=f hp=25 atk=18 def=20 spe=22 s_atk=8 s_def=14 item=やわらかいすな moves=いとをはく hidden_power=ひこう/38 pp=2
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 4/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 152/256 => yes
+2p secondary: 230/256 => yes
+1p crit: 17/256 => yes
+1p accuracy: 213/256 => yes
+1p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move4 2p=switch2
+1p crit: 2/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 24/256 => yes
+
+turn 3
+choose: 1p=move3 2p=switch3
+1p crit: 246/256 => no
+1p damage: 11/39 => 227
+replace: 2p=1
+
+turn 4
+choose: 1p=move4 2p=move3
+2p crit: 72/256 => no
+2p damage: 14/39 => 230
+2p secondary: 49/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 241/256 => yes
+2p secondary: 236/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move3 2p=move4
+2p crit: 6/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 25/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move2 2p=move3
+2p crit: 4/256 => yes
+2p damage: 34/39 => 250
+2p secondary: 14/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 9
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 16/256 => yes
+1p confusion: 2/2 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 33/256 => no
+1p damage: 25/39 => 241
+
+turn 10
+choose: 1p=none 2p=move3
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p secondary: 52/256 => no
+1p confusion: 2/2 => no
+1p crit: 27/256 => yes
+1p damage: 8/39 => 224
+
+turn 11
+choose: 1p=none 2p=move1
+2p crit: 11/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 57/256 => yes
+2p secondary: 3/256 => yes

@@ -1,0 +1,67 @@
+format: 1
+# 技: キノコのほうし
+rule: normal
+
+party 1p: 3
+モルフォン type=どく/むし lv=50 sex=f hp=164 atk=76 def=120 spe=198 s_atk=84 s_def=149 moves=キノコのほうし,れんぞくぎり,たきのぼり,プレゼント hidden_power=あく/40
+パラス type=くさ/むし lv=50 sex=f hp=166 atk=107 def=158 spe=127 s_atk=80 s_def=155 item=きのみ moves=キノコのほうし,つばさでうつ,ねごと,かげぶんしん hidden_power=でんき/42
+ユンゲラー type=エスパー lv=50 sex=m hp=191 atk=175 def=181 spe=167 s_atk=197 s_def=142 item=たべのこし moves=キノコのほうし,はがねのつばさ,つるぎのまい,ひっかく hidden_power=エスパー/51
+
+party 2p: 3
+ケーシィ type=エスパー lv=50 sex=m hp=223 atk=78 def=120 spe=120 s_atk=161 s_def=98 item=おうじゃのしるし moves=ハサミギロチン,あくまのキッス,たたきつける,ねんりき hidden_power=くさ/58
+シャワーズ type=みず lv=50 sex=m hp=148 atk=88 def=60 spe=173 s_atk=85 s_def=145 item=メタルパウダー moves=ずつき,スパーク,いばる,へんしん hidden_power=いわ/62
+トゲピー type=ノーマル lv=50 sex=m hp=225 atk=146 def=139 spe=93 s_atk=167 s_def=130 item=もくたん moves=あまいかおり happiness=215 hidden_power=ほのお/51
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 95/256 => no
+1p accuracy: 15/256 => yes
+1p damage: 29/39 => 245
+2p crit: 39/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 55/256 => yes
+2p kings_rock: 64/256 => no
+
+turn 2
+choose: 1p=move4 2p=move3
+1p accuracy: 195/256 => yes
+1p crit: 17/256 => yes
+1p present: 124/256 => 80
+1p damage: 4/39 => 220
+2p crit: 12/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 146/256 => yes
+2p kings_rock: 31/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+1p sleep: 17/19 => 3
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 182/256 => no
+1p damage: 23/39 => 239
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 15/256 => yes
+1p damage: 15/39 => 231
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p accuracy: 137/256 => yes
+1p damage: 10/39 => 226
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 191/256 => yes
+2p kings_rock: 89/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+1p sleep: 4/19 => 2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p damage: 20/39 => 236

@@ -1,0 +1,67 @@
+format: 1
+# 技: メガトンキック
+rule: normal
+
+party 1p: 2
+クサイハナ type=くさ/どく lv=50 sex=f hp=152 atk=125 def=76 spe=171 s_atk=134 s_def=170 item=きあいのハチマキ moves=メガトンキック,きしかいせい,みだれひっかき happiness=85 hidden_power=はがね/39
+サイドン type=じめん/いわ lv=50 sex=f hp=191 atk=93 def=158 spe=189 s_atk=151 s_def=189 item=まひなおしのみ moves=メガトンキック,つつく,マグニチュード,アイアンテール happiness=252 hidden_power=むし/39
+
+party 2p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=192 atk=195 def=172 spe=122 s_atk=82 s_def=71 item=きあいのハチマキ moves=ねむる,いびき,おいうち,サイコウェーブ hidden_power=ひこう/42
+ムウマ type=ゴースト lv=50 sex=f hp=212 atk=77 def=193 spe=82 s_atk=150 s_def=82 item=けむりだま moves=つきのひかり,りゅうのいぶき,いとをはく,メタルクロー happiness=171 hidden_power=どく/49
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 16/256 => yes
+1p damage: 33/39 => 249
+1p accuracy: 43/256 => yes
+2p crit: 9/256 => yes
+2p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 8/256 => yes
+1p damage: 18/39 => 234
+1p accuracy: 224/256 => no
+2p crit: 8/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 49/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 70/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 46/256 => yes
+2p psywave: 66/75 => 66
+2p accuracy: 163/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 13/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 39/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 191/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move3
+1p accuracy: 204/256 => yes
+1p crit: 1/256 => yes
+1p damage: 17/39 => 233
+1p multi_hit: 4/8 => 3
+1p crit: 18/256 => no
+1p damage: 38/39 => 254
+1p crit: 14/256 => yes
+1p damage: 34/39 => 250
+2p crit: 12/256 => yes
+2p damage: 5/39 => 221
+
+turn 8
+choose: 1p=move2 2p=move1

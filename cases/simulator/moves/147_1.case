@@ -1,0 +1,56 @@
+format: 1
+# 技: キノコのほうし
+rule: normal
+
+party 1p: 2
+アリゲイツ type=みず lv=50 sex=m hp=217 atk=94 def=79 spe=68 s_atk=162 s_def=167 item=こおったきのみ moves=キノコのほうし,サイコキネシス happiness=150 hidden_power=こおり/62
+イワーク type=じめん/いわ lv=50 sex=f hp=143 atk=133 def=105 spe=162 s_atk=150 s_def=98 item=ふしぎなきのみ moves=キノコのほうし,すなあらし,からにこもる,はらだいこ hidden_power=いわ/39
+
+party 2p: 2
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=154 atk=122 def=186 spe=100 s_atk=90 s_def=95 item=きあいのハチマキ moves=ねむる,ねごと,タマゴばくだん,たきのぼり hidden_power=むし/38
+フシギダネ type=くさ/どく lv=50 sex=m hp=172 atk=116 def=112 spe=66 s_atk=77 s_def=102 item=せんせいのツメ moves=れんぞくパンチ,からではさむ,ねむりごな,すなあらし hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 33/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 180/256 => yes
+1p sleep: 18/19 => 3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p sleep_talk: ねむる
+
+turn 3
+choose: 1p=move1 2p=move2
+2p sleep_talk: タマゴばくだん
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p accuracy: 98/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p sleep_talk: ねむる
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 239/256 => no
+2p damage: 28/39 => 244
+1p sleep: 13/19 => 3
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 52/256 => no
+1p damage: 21/39 => 237
+1p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p sleep_talk: タマゴばくだん
+2p crit: 7/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 53/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move3

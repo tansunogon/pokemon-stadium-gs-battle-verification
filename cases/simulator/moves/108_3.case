@@ -1,0 +1,51 @@
+format: 1
+# 技: えんまく
+rule: normal
+
+party 1p: 2
+ニューラ type=こおり/あく lv=50 sex=m hp=198 atk=142 def=119 spe=174 s_atk=160 s_def=169 moves=えんまく,あやしいひかり,ボーンラッシュ,ずつき happiness=13 hidden_power=くさ/53
+ユンゲラー type=エスパー lv=50 sex=m hp=140 atk=193 def=113 spe=94 s_atk=142 s_def=65 item=おうじゃのしるし moves=えんまく,こわいかお happiness=126 hidden_power=ドラゴン/56
+
+party 2p: 2
+ソーナンス type=エスパー lv=50 sex=m hp=183 atk=125 def=166 spe=160 s_atk=61 s_def=187 item=ひかりのこな moves=かげぶんしん,あまえる hidden_power=エスパー/65
+キングラー type=みず lv=50 sex=m hp=182 atk=148 def=112 spe=116 s_atk=103 s_def=99 item=するどいくちばし moves=はなびらのまい,ほえる,ひっさつまえば,まるくなる hidden_power=ほのお/52
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 8/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 67/256 => yes
+2p accuracy: 153/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 158/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 188/256 => no
+1p crit: 6/256 => yes
+1p damage: 29/39 => 245
+2p accuracy: 128/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p accuracy: 8/256 => yes
+2p accuracy: 18/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 8/256 => yes
+2p accuracy: 92/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 134/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 54/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes

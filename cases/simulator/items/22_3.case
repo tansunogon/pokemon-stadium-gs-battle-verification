@@ -1,0 +1,68 @@
+format: 1
+# 持ち物: ピンクのリボン
+rule: normal
+
+party 1p: 2
+カブト type=みず/いわ lv=50 sex=f hp=247 atk=136 def=60 spe=167 s_atk=162 s_def=85 item=ピンクのリボン moves=のしかかり,じばく hidden_power=かくとう/36
+フリーザー type=こおり/ひこう lv=50 sex=none hp=182 atk=109 def=191 spe=107 s_atk=89 s_def=180 item=ピンクのリボン moves=のしかかり,こごえるかぜ hidden_power=みず/64
+
+party 2p: 3
+ズバット type=どく/ひこう lv=50 sex=f hp=156 atk=70 def=79 spe=130 s_atk=114 s_def=86 item=はっかのみ moves=きりさく hidden_power=こおり/31
+リザード type=ほのお lv=50 sex=m hp=145 atk=98 def=103 spe=92 s_atk=124 s_def=181 item=メタルパウダー moves=あくまのキッス,ほろびのうた,すいとる,みやぶる hidden_power=あく/43
+ガラガラ type=じめん lv=50 sex=f hp=253 atk=104 def=134 spe=125 s_atk=80 s_def=158 moves=かみなりパンチ,みらいよち,でんこうせっか,ミサイルばり hidden_power=こおり/41
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 9/39 => 225
+1p secondary: 246/256 => no
+2p crit: 230/256 => no
+2p damage: 6/39 => 222
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 6/256 => yes
+1p damage: 26/39 => 242
+replace: 1p=2 2p=3
+
+turn 3
+choose: 1p=move2 2p=move1
+2p crit: 90/256 => no
+2p damage: 34/39 => 250
+2p secondary: 15/256 => yes
+1p paralysis: 1/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 227/256 => no
+2p damage: 34/39 => 250
+2p secondary: 170/256 => no
+1p paralysis: 113/256 => no
+1p crit: 15/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 13/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p paralysis: 30/256 => yes
+1p paralysis: 20/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+2p paralysis: 137/256 => no
+1p paralysis: 45/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p paralysis: 1/256 => yes
+1p paralysis: 171/256 => no
+1p crit: 247/256 => no
+1p damage: 13/39 => 229
+1p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p paralysis: 63/256 => yes
+1p paralysis: 45/256 => yes
+2p future_damage: 31/39 => 247
+2p future_accuracy: 158/256 => yes

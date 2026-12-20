@@ -1,0 +1,50 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+オオタチ type=ノーマル lv=100 sex=f hp=199 atk=130 def=264 spe=139 s_atk=200 s_def=116 item=きのみジュース moves=どろかけ,ヨガのポーズ,シャドーボール hidden_power=はがね/34 pp=10,29,15 ppup=3,0,0
+
+party 2p: 3
+ゴーリキー type=かくとう lv=100 sex=m hp=196 atk=86 def=55 spe=136 s_atk=164 s_def=79 item=まがったスプーン moves=どくのこな,ヨガのポーズ,せいちょう,じたばた hidden_power=かくとう/59 ppup=0,1,0,0
+ゴローン type=じめん/いわ lv=100 sex=m hp=164 atk=278 def=75 spe=285 s_atk=87 s_def=97 item=どくけしのみ moves=まるくなる,とげキャノン,ソーラービーム,どくのこな happiness=99 hidden_power=ほのお/57 pp=13,14,9,10 ppup=0,0,0,1
+キャタピー type=むし lv=5 sex=m hp=22 atk=10 def=11 spe=30 s_atk=19 s_def=16 moves=かげぶんしん happiness=83 hidden_power=ゴースト/69
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 6/256 => yes
+1p damage: 9/39 => 225
+1p secondary: 115/256 => yes
+2p accuracy: 143/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+1p crit: 15/256 => yes
+1p damage: 24/39 => 240
+1p secondary: 235/256 => no
+replace: 2p=3
+
+turn 3
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+1p secondary: 14/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 78/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move3
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 138/256 => yes
+1p crit: 10/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 255/256 => yes

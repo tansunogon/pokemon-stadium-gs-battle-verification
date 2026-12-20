@@ -1,0 +1,77 @@
+format: 1
+# 持ち物: みずたまリボン
+rule: normal
+
+party 1p: 3
+サナギラス type=じめん/いわ lv=50 sex=f hp=253 atk=128 def=137 spe=167 s_atk=192 s_def=123 item=みずたまリボン moves=のしかかり,どろかけ,アイアンテール hidden_power=むし/31
+マリル type=みず lv=50 sex=m hp=217 atk=199 def=63 spe=98 s_atk=61 s_def=161 item=みずたまリボン moves=のしかかり,えんまく,ころがる,オーロラビーム hidden_power=ひこう/62
+ドーブル type=ノーマル lv=50 sex=m hp=241 atk=138 def=137 spe=137 s_atk=162 s_def=87 item=みずたまリボン moves=のしかかり,バブルこうせん,かげぶんしん hidden_power=いわ/54
+
+party 2p: 2
+コラッタ type=ノーマル lv=50 sex=m hp=219 atk=157 def=179 spe=156 s_atk=177 s_def=174 item=はっかのみ moves=どくばり,たいあたり,ばくれつパンチ,ハイドロポンプ hidden_power=じめん/62
+エレキッド type=でんき lv=50 sex=m hp=234 atk=109 def=79 spe=185 s_atk=69 s_def=86 item=くろいメガネ moves=わたほうし hidden_power=かくとう/32
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 11/256 => yes
+1p damage: 27/39 => 243
+1p secondary: 77/256 => no
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 127/256 => yes
+2p secondary: 176/256 => yes
+2p confuse_turns: 2/4 => 3
+
+turn 2
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p crit: 212/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 166/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p crit: 4/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 14/256 => yes
+1p damage: 5/39 => 221
+1p secondary: 77/256 => no
+2p crit: 4/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 125/256 => yes
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 14/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 148/256 => yes
+1p crit: 2/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+2p crit: 113/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 205/256 => no
+1p crit: 124/256 => no
+1p damage: 11/39 => 227
+1p secondary: 3/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move3 2p=move1
+2p accuracy: 217/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 42/256 => yes
+1p crit: 12/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 77/256 => no

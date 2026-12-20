@@ -1,0 +1,58 @@
+format: 1
+# 技: つるのムチ
+rule: normal
+
+party 1p: 2
+ベイリーフ type=くさ lv=50 sex=m hp=165 atk=156 def=157 spe=135 s_atk=65 s_def=103 item=せんせいのツメ moves=つるのムチ,くろいまなざし happiness=102 hidden_power=むし/49
+コクーン type=どく/むし lv=50 sex=m hp=221 atk=193 def=166 spe=152 s_atk=175 s_def=110 item=くろいメガネ moves=つるのムチ,アンコール,にどげり happiness=93 hidden_power=ドラゴン/61
+
+party 2p: 2
+ドガース type=どく lv=50 sex=f hp=253 atk=142 def=74 spe=106 s_atk=111 s_def=185 item=きせきのタネ moves=ミサイルばり,みちづれ,あなをほる,のしかかり happiness=19 hidden_power=はがね/47
+ムチュール type=こおり/エスパー lv=50 sex=f hp=227 atk=119 def=152 spe=183 s_atk=163 s_def=137 moves=ずつき,リフレクター,へびにらみ,のしかかり hidden_power=じめん/37
+
+turn 1
+choose: 1p=move1 2p=move4
+1p quick_claw: 19/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+2p secondary: 72/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 239/256 => no
+1p damage: 17/39 => 233
+2p crit: 15/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 34/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p paralysis: 59/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+1p paralysis: 3/256 => yes
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 9/256 => yes
+2p damage: 14/39 => 230
+1p paralysis: 59/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+2p crit: 11/256 => yes
+2p damage: 27/39 => 243
+2p secondary: 15/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+
+turn 8
+choose: 1p=move1 2p=move3
+1p paralysis: 40/256 => yes

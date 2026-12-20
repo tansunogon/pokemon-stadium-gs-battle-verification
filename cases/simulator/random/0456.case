@@ -1,0 +1,48 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+プクリン type=ノーマル lv=5 sex=f hp=16 atk=29 def=18 spe=10 s_atk=26 s_def=17 item=せんせいのツメ moves=こうそくスピン,ゆびをふる,どろぼう,けたぐり happiness=0 hidden_power=あく/54 ppup=3,0,3,0
+
+party 2p: 3
+ムウマ type=ゴースト lv=5 sex=f hp=25 atk=18 def=8 spe=14 s_atk=16 s_def=27 item=りゅうのキバ moves=メロメロ,サイケこうせん,しろいきり,へんしん hidden_power=いわ/39
+ビードル type=どく/むし lv=5 sex=f hp=19 atk=28 def=17 spe=12 s_atk=8 s_def=23 item=きあいのハチマキ moves=あくまのキッス,きりさく happiness=205 hidden_power=はがね/39 ppup=0,3
+オムスター type=みず/いわ lv=5 sex=m hp=33 atk=12 def=13 spe=12 s_atk=21 s_def=13 item=ぎんのこな moves=ねむる,いびき,すてみタックル,おうふくビンタ hidden_power=ほのお/67 ppup=3,0,3,0
+
+turn 1
+choose: 1p=move3 2p=move4
+1p quick_claw: 34/256 => yes
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p secondary: 20/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p quick_claw: 237/256 => no
+both speed_tie: 1/2 => 1p
+1p crit: 16/256 => yes
+1p damage: 9/39 => 225
+1p secondary: 255/256 => yes
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 248/256 => no
+2p secondary: 76/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p quick_claw: 61/256 => no
+both speed_tie: 2/2 => 2p
+2p crit: 1/256 => yes
+2p damage: 21/39 => 237
+2p secondary: 24/256 => yes
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 4
+choose: 1p=move3 2p=move3
+1p quick_claw: 248/256 => no
+both speed_tie: 2/2 => 2p
+2p crit: 6/256 => yes
+2p damage: 11/39 => 227
+2p secondary: 215/256 => yes

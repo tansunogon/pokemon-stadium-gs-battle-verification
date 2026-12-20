@@ -1,0 +1,32 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+ピチュー type=でんき lv=30 sex=m hp=69 atk=21 def=45 spe=63 s_atk=90 s_def=55 item=りゅうのウロコ moves=スモッグ,いたみわけ,ふきとばし,かぜおこし happiness=95 hidden_power=じめん/64 ppup=1,0,0,0
+カイリュー type=ひこう/ドラゴン lv=30 sex=f hp=105 atk=60 def=72 spe=49 s_atk=64 s_def=104 moves=でんこうせっか,サイケこうせん,つのドリル,でんじほう happiness=61 hidden_power=いわ/39 pp=21,4,5,4 ppup=1,1,1,1
+
+party 2p: 2
+チョンチー type=みず/でんき lv=100 sex=f hp=148 atk=191 def=291 spe=206 s_atk=309 s_def=102 moves=ばくれつパンチ,ミラーコート,まきびし happiness=132 hidden_power=あく/49 ppup=1,0,0
+ピカチュウ type=でんき lv=30 sex=m hp=123 atk=52 def=47 spe=79 s_atk=84 s_def=92 item=はかいのいでんし moves=クモのす,ずつき,かみなりパンチ,あまごい hidden_power=みず/53 pp=3,10,7,1 ppup=0,0,0,3
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 3/256 => yes
+2p secondary: 57/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 22/256 => yes
+2p secondary: 256/256 => no

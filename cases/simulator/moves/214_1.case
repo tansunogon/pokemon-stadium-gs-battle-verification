@@ -1,0 +1,60 @@
+format: 1
+# 技: ねごと
+rule: normal
+
+party 1p: 3
+キマワリ type=くさ lv=50 sex=f hp=236 atk=64 def=120 spe=172 s_atk=184 s_def=174 item=しんぴのしずく moves=ねごと,ねむる,やつあたり,とびひざげり hidden_power=エスパー/41
+コンパン type=どく/むし lv=50 sex=m hp=212 atk=146 def=147 spe=63 s_atk=179 s_def=126 item=みずたまリボン moves=ねごと,ねむる,シャドーボール,うずしお hidden_power=エスパー/63
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=195 atk=114 def=85 spe=156 s_atk=103 s_def=66 item=けむりだま moves=ねごと,ねむる,はなびらのまい,にらみつける hidden_power=ドラゴン/39
+
+party 2p: 2
+ゴース type=どく/ゴースト lv=50 sex=f hp=174 atk=126 def=192 spe=108 s_atk=109 s_def=161 item=おうじゃのしるし moves=どくのこな,みきり,１０まんボルト,くろいまなざし happiness=74 hidden_power=でんき/46
+ディグダ type=じめん lv=50 sex=m hp=163 atk=115 def=109 spe=114 s_atk=62 s_def=113 item=やけたきのみ moves=とっしん,こなゆき,れんぞくパンチ,みねうち hidden_power=ひこう/53
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+2p secondary: 36/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+2p protect: 22/255 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p protect: 32/255 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p sleep_talk: とびひざげり
+1p crit: 194/256 => no
+1p accuracy: 230/256 => no
+2p accuracy: 122/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 223/256 => no
+2p damage: 21/39 => 237
+2p secondary: 19/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 1/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 20/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 52/256 => no
+2p damage: 7/39 => 223
+2p secondary: 112/256 => no
+1p paralysis: 64/256 => no
+
+turn 8
+choose: 1p=move1 2p=move3
+1p sleep_talk: やつあたり
+1p crit: 17/256 => yes
+2p crit: 8/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 23/256 => yes

@@ -1,0 +1,65 @@
+format: 1
+# 技: はかいこうせん
+rule: normal
+
+party 1p: 3
+ブビィ type=ほのお lv=50 sex=f hp=259 atk=71 def=60 spe=111 s_atk=158 s_def=127 moves=はかいこうせん,こわいかお hidden_power=くさ/37
+タッツー type=みず lv=50 sex=m hp=174 atk=184 def=156 spe=138 s_atk=146 s_def=83 item=こおったきのみ moves=はかいこうせん,くろいまなざし,れいとうビーム,かみくだく happiness=253 hidden_power=いわ/54
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=258 atk=100 def=114 spe=180 s_atk=74 s_def=179 item=せんせいのツメ moves=はかいこうせん,すなあらし,ヨガのポーズ happiness=41 hidden_power=はがね/60
+
+party 2p: 3
+カブト type=みず/いわ lv=50 sex=m hp=174 atk=106 def=101 spe=70 s_atk=190 s_def=100 moves=ほろびのうた,かみなり,てんしのキッス,がまん happiness=62 hidden_power=ほのお/32
+ラプラス type=みず/こおり lv=50 sex=m hp=240 atk=196 def=88 spe=122 s_atk=129 s_def=177 moves=ソニックブーム,とびげり,キノコのほうし,ナイトヘッド hidden_power=でんき/67
+パウワウ type=みず lv=50 sex=m hp=230 atk=117 def=134 spe=114 s_atk=199 s_def=84 item=きのみジュース moves=ふくろだたき,ひのこ,いあいぎり hidden_power=あく/61
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 177/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 253/256 => no
+2p crit: 132/256 => no
+2p accuracy: 133/256 => yes
+2p secondary: 220/256 => no
+2p damage: 7/39 => 223
+
+turn 2
+choose: 1p=move2 2p=move3
+1p accuracy: 50/256 => yes
+2p accuracy: 118/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 3
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 246/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 212/256 => yes
+
+turn 5
+choose: 1p=none 2p=move4
+2p bide_turns: 1/2 => 3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 21/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 144/256 => yes
+replace: 1p=3 2p=2
+
+turn 7
+choose: 1p=move1 2p=move2
+1p quick_claw: 4/256 => yes
+1p crit: 10/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 131/256 => yes
+2p crit: 10/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 138/256 => yes
+
+turn 8
+choose: 1p=none 2p=move3
+1p quick_claw: 15/256 => yes
+2p sleep: 2/19 => 2

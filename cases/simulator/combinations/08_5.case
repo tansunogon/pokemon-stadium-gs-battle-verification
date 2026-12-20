@@ -1,0 +1,65 @@
+format: 1
+# 組み合わせ: ピカチュウ・でんきだま・たいあたり 対 なし
+rule: normal
+
+party 1p: 2
+ピカチュウ type=でんき lv=50 sex=m hp=160 atk=100 def=173 spe=160 s_atk=66 s_def=169 item=でんきだま moves=たいあたり,かみくだく,きりさく,じしん hidden_power=ドラゴン/67
+ニョロボン type=みず/かくとう lv=50 sex=f hp=210 atk=126 def=197 spe=144 s_atk=120 s_def=128 item=でんきだま moves=たいあたり,タマゴうみ,バトンタッチ,みらいよち hidden_power=エスパー/31
+
+party 2p: 2
+スターミー type=みず/エスパー lv=50 sex=none hp=214 atk=115 def=137 spe=80 s_atk=96 s_def=102 item=ふしぎなきのみ moves=しろいきり,ピヨピヨパンチ,みきり,かぜおこし happiness=243 hidden_power=むし/62
+クヌギダマ type=むし lv=50 sex=f hp=164 atk=76 def=191 spe=117 s_atk=194 s_def=154 moves=キノコのほうし,うずしお,オーロラビーム,とびひざげり happiness=254 hidden_power=こおり/50
+
+turn 1
+choose: 1p=move1 2p=move3
+2p protect: 44/255 => yes
+1p crit: 201/256 => no
+1p damage: 11/39 => 227
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 103/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 136/256 => yes
+2p crit: 199/256 => no
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move1 2p=move3
+2p protect: 85/255 => yes
+1p crit: 7/256 => yes
+1p damage: 30/39 => 246
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 6/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 51/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 95/256 => no
+1p damage: 17/39 => 233
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 180/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 132/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 1/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 254/256 => no
+2p crit: 58/256 => no
+2p damage: 22/39 => 238
+2p secondary: 15/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 3/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 242/256 => yes
+2p sleep: 12/19 => 3

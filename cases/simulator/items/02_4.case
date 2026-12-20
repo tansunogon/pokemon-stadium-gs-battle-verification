@@ -1,0 +1,65 @@
+format: 1
+# 持ち物: ラッキーパンチ
+rule: normal
+
+party 1p: 2
+ズバット type=どく/ひこう lv=50 sex=m hp=250 atk=176 def=193 spe=68 s_atk=92 s_def=158 item=ラッキーパンチ moves=つるのムチ,ふみつけ hidden_power=みず/61
+ケーシィ type=エスパー lv=50 sex=m hp=242 atk=158 def=186 spe=162 s_atk=129 s_def=112 item=ラッキーパンチ moves=かいりき,にほんばれ,ピヨピヨパンチ,したでなめる happiness=137 hidden_power=ゴースト/59
+
+party 2p: 2
+エアームド type=ひこう/はがね lv=50 sex=f hp=171 atk=72 def=109 spe=143 s_atk=182 s_def=141 item=せんせいのツメ moves=つるのムチ happiness=233 hidden_power=でんき/34
+ニドキング type=どく/じめん lv=50 sex=m hp=176 atk=200 def=100 spe=106 s_atk=168 s_def=105 moves=しびれごな,ねんりき,にほんばれ happiness=84 hidden_power=でんき/67
+
+turn 1
+choose: 1p=move2 2p=move1
+2p quick_claw: 19/256 => yes
+2p crit: 254/256 => no
+2p damage: 10/39 => 226
+1p crit: 8/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 46/256 => yes
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255
+1p crit: 17/256 => yes
+1p damage: 13/39 => 229
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 100/256 => no
+2p crit: 35/256 => no
+2p damage: 37/39 => 253
+1p crit: 40/256 => no
+1p damage: 38/39 => 254
+
+turn 4
+choose: 1p=move2 2p=switch2
+1p crit: 43/256 => no
+1p damage: 5/39 => 221
+1p secondary: 200/256 => no
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 47/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 219/256 => no
+1p damage: 24/39 => 240
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 7/256 => yes
+1p damage: 37/39 => 253
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 10/256 => yes
+1p damage: 36/39 => 252
+1p secondary: 76/256 => yes
+replace: 2p=1

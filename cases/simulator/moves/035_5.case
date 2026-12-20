@@ -1,0 +1,72 @@
+format: 1
+# 技: まきつく
+rule: normal
+
+party 1p: 2
+ミルタンク type=ノーマル lv=50 sex=f hp=253 atk=113 def=76 spe=125 s_atk=85 s_def=181 item=じしゃく moves=まきつく,たきのぼり,ロケットずつき,オーロラビーム hidden_power=こおり/50
+レディバ type=ひこう/むし lv=50 sex=f hp=226 atk=125 def=194 spe=162 s_atk=135 s_def=91 item=おうじゃのしるし moves=まきつく,くろいきり,いやしのすず,すてみタックル happiness=76 hidden_power=かくとう/37
+
+party 2p: 2
+ギャロップ type=ほのお lv=50 sex=m hp=146 atk=92 def=149 spe=75 s_atk=142 s_def=118 item=きよめのおふだ moves=ロケットずつき,はっぱカッター,かくばる,みだれづき hidden_power=かくとう/64
+ヤドキング type=みず/エスパー lv=50 sex=f hp=254 atk=155 def=86 spe=179 s_atk=138 s_def=127 item=おうじゃのしるし moves=ロケットずつき hidden_power=どく/37
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 4/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 123/256 => no
+2p accuracy: 49/256 => yes
+2p crit: 75/256 => no
+2p damage: 28/39 => 244
+2p multi_hit: 7/8 => 4
+2p crit: 215/256 => no
+2p damage: 9/39 => 225
+2p crit: 226/256 => no
+2p damage: 37/39 => 253
+2p crit: 31/256 => no
+2p damage: 20/39 => 236
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=none 2p=none
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+2p crit: 235/256 => no
+2p damage: 29/39 => 245
+
+turn 4
+choose: 1p=move1 2p=move3
+1p accuracy: 27/256 => yes
+1p crit: 13/256 => yes
+1p damage: 8/39 => 224
+1p trap_turns: 1/4 => 3
+
+turn 5
+choose: 1p=move3 2p=move4
+2p accuracy: 121/256 => yes
+2p crit: 195/256 => no
+2p damage: 36/39 => 252
+2p multi_hit: 3/8 => 2
+2p crit: 91/256 => no
+2p damage: 4/39 => 220
+
+turn 6
+choose: 1p=none 2p=move3
+1p crit: 1/256 => yes
+1p damage: 39/39 => 255
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 4/256 => yes
+1p crit: 13/256 => yes
+1p damage: 16/39 => 232
+1p trap_turns: 3/4 => 5
+
+turn 8
+choose: 1p=move1 2p=none
+2p crit: 56/256 => no
+2p damage: 17/39 => 233
+2p kings_rock: 30/256 => yes

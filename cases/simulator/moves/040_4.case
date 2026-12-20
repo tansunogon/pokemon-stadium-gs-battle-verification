@@ -1,0 +1,61 @@
+format: 1
+# 技: どくばり
+rule: normal
+
+party 1p: 2
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=224 atk=187 def=127 spe=137 s_atk=155 s_def=156 moves=どくばり,あくむ,はっぱカッター,あわ hidden_power=はがね/34
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=202 atk=191 def=118 spe=117 s_atk=195 s_def=70 moves=どくばり,のしかかり,いとをはく,どくガス happiness=183 hidden_power=ほのお/41
+
+party 2p: 3
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=256 atk=139 def=94 spe=171 s_atk=60 s_def=114 item=けむりだま moves=つのでつく,あくまのキッス,みらいよち hidden_power=あく/47
+メリープ type=でんき lv=50 sex=f hp=171 atk=172 def=98 spe=146 s_atk=148 s_def=162 item=ピントレンズ moves=すなかけ happiness=9 hidden_power=ゴースト/43
+ランターン type=みず/でんき lv=50 sex=f hp=160 atk=124 def=186 spe=114 s_atk=185 s_def=115 moves=しびれごな,じしん,ころがる,たつまき hidden_power=どく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 3/256 => yes
+2p damage: 4/39 => 220
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 27/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 86/256 => yes
+2p sleep: 13/19 => 3
+
+turn 3
+choose: 1p=move4 2p=move3
+
+turn 4
+choose: 1p=move3 2p=move2
+2p accuracy: 191/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 53/256 => yes
+1p crit: 9/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 76/256 => yes
+2p future_damage: 1/39 => 217
+2p future_accuracy: 166/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 5/256 => yes
+1p damage: 30/39 => 246
+1p secondary: 56/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+replace: 2p=3
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 79/256 => no
+1p damage: 6/39 => 222
+1p secondary: 79/256 => no
+2p crit: 96/256 => no
+2p secondary: 233/256 => no
+2p future_damage: 37/39 => 253
+2p future_accuracy: 113/256 => yes

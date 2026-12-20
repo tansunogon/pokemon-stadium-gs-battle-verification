@@ -1,0 +1,79 @@
+format: 1
+# 組み合わせ: メタモン・メタルパウダー・たいあたり 対 じしん
+rule: normal
+
+party 1p: 2
+メタモン type=ノーマル lv=50 sex=none hp=202 atk=161 def=181 spe=159 s_atk=173 s_def=195 item=メタルパウダー moves=たいあたり,いびき,ものまね,いとをはく hidden_power=むし/33
+キュウコン type=ほのお lv=50 sex=f hp=201 atk=116 def=139 spe=192 s_atk=132 s_def=106 item=メタルパウダー moves=たいあたり,からではさむ,かえんぐるま hidden_power=どく/65
+
+party 2p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=196 atk=112 def=141 spe=151 s_atk=119 s_def=150 item=おまもりこばん moves=じしん,たきのぼり,あばれる happiness=76 hidden_power=エスパー/34
+ラプラス type=みず/こおり lv=50 sex=f hp=230 atk=130 def=70 spe=189 s_atk=180 s_def=131 moves=じしん,じばく,たいあたり,あまごい happiness=250 hidden_power=ドラゴン/37
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 32/256 => no
+1p damage: 25/39 => 241
+1p accuracy: 165/256 => yes
+2p crit: 209/256 => no
+2p damage: 7/39 => 223
+2p secondary: 166/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 165/256 => yes
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 1/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 51/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 41/256 => yes
+2p crit: 10/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 224/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 250/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 120/256 => yes
+2p crit: 82/256 => no
+2p damage: 29/39 => 245
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 95/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 242/256 => yes
+2p crit: 15/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 141/256 => no
+
+turn 6
+choose: 1p=move4 2p=move3
+1p accuracy: 23/256 => yes
+2p rampage_turns: 1/2 => 2
+2p crit: 154/256 => no
+2p damage: 31/39 => 247
+
+turn 7
+choose: 1p=move1 2p=none
+1p crit: 111/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 149/256 => yes
+2p rampage_confuse: 2/2 => 3
+2p crit: 9/256 => yes
+2p damage: 5/39 => 221
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move3
+1p crit: 6/256 => yes
+1p damage: 33/39 => 249
+1p accuracy: 72/256 => yes
+2p confusion: 1/2 => yes

@@ -1,0 +1,64 @@
+format: 1
+# 組み合わせ: ものまね 対 スケッチ
+rule: normal
+
+party 1p: 2
+ポッポ type=ノーマル/ひこう lv=50 sex=m hp=254 atk=65 def=76 spe=105 s_atk=173 s_def=188 item=りゅうのキバ moves=ものまね,だいもんじ hidden_power=ドラゴン/62
+カブト type=みず/いわ lv=50 sex=m hp=199 atk=132 def=122 spe=187 s_atk=167 s_def=84 item=みずたまリボン moves=ものまね,ソーラービーム,そらをとぶ,かげぶんしん happiness=119 hidden_power=どく/59
+
+party 2p: 2
+アンノーン type=エスパー lv=50 sex=none hp=147 atk=147 def=190 spe=154 s_atk=183 s_def=158 item=たべのこし moves=スケッチ,ゆめくい,リフレクター,こうそくいどう happiness=132 hidden_power=どく/37
+ベトベター type=どく lv=50 sex=f hp=256 atk=142 def=126 spe=143 s_atk=154 s_def=129 item=ピンクのリボン moves=スケッチ,ロケットずつき,メタルクロー,キノコのほうし happiness=194 hidden_power=ひこう/42
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 10/256 => yes
+2p damage: 15/39 => 231
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 15/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 1/256 => yes
+2p damage: 38/39 => 254
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 163/256 => no
+2p damage: 23/39 => 239
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 2/256 => yes
+2p damage: 10/39 => 226
+1p crit: 91/256 => no
+1p damage: 25/39 => 241
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 7/256 => yes
+1p damage: 27/39 => 243
+1p accuracy: 24/256 => yes
+1p secondary: 14/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+2p crit: 205/256 => no
+2p damage: 30/39 => 246
+1p crit: 246/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 102/256 => yes
+1p secondary: 203/256 => no
+replace: 2p=2

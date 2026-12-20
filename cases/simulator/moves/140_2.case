@@ -1,0 +1,62 @@
+format: 1
+# 技: たまなげ
+rule: normal
+
+party 1p: 3
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=156 atk=172 def=165 spe=120 s_atk=92 s_def=138 item=きせきのタネ moves=たまなげ,のろい,かみなりパンチ,ねむる happiness=131 hidden_power=かくとう/67
+ヤドラン type=みず/エスパー lv=50 sex=m hp=226 atk=118 def=165 spe=198 s_atk=196 s_def=190 moves=たまなげ,メガトンパンチ,ずつき,スケッチ happiness=178 hidden_power=でんき/67
+ニョロモ type=みず lv=50 sex=f hp=211 atk=108 def=67 spe=129 s_atk=147 s_def=172 item=おうごんのみ moves=たまなげ,はさむ,ヘドロばくだん happiness=3 hidden_power=ほのお/39
+
+party 2p: 2
+シードラ type=みず lv=50 sex=f hp=251 atk=135 def=135 spe=82 s_atk=78 s_def=108 item=せんせいのツメ moves=アンコール,しびれごな,でんじほう,キノコのほうし happiness=31 hidden_power=くさ/31
+ニョロトノ type=みず lv=50 sex=m hp=197 atk=142 def=108 spe=72 s_atk=174 s_def=81 item=おうじゃのしるし moves=ロックオン,かくばる,オーロラビーム,ボーンラッシュ happiness=200 hidden_power=あく/51
+
+turn 1
+choose: 1p=move2 2p=move3
+2p quick_claw: 176/256 => no
+2p crit: 5/256 => yes
+2p damage: 11/39 => 227
+2p accuracy: 127/256 => yes
+2p secondary: 130/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+2p quick_claw: 194/256 => no
+1p paralysis: 63/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 170/256 => no
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 195/256 => no
+2p secondary: 184/256 => yes
+1p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p quick_claw: 189/256 => no
+1p paralysis: 63/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p quick_claw: 47/256 => yes
+2p accuracy: 128/256 => yes
+1p paralysis: 63/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 52/256 => yes
+2p encore_turns: 1/4 => 3
+1p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move2
+2p quick_claw: 209/256 => no
+2p accuracy: 192/256 => no
+1p paralysis: 11/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p paralysis: 211/256 => no

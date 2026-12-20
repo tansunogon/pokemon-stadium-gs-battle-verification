@@ -1,0 +1,39 @@
+format: 1
+# 技: れいとうパンチ
+rule: normal
+
+party 1p: 2
+レディアン type=ひこう/むし lv=50 sex=f hp=224 atk=197 def=176 spe=69 s_atk=83 s_def=157 moves=れいとうパンチ,くろいきり,ロケットずつき hidden_power=あく/43
+プクリン type=ノーマル lv=50 sex=f hp=239 atk=108 def=163 spe=72 s_atk=65 s_def=75 item=きあいのハチマキ moves=れいとうパンチ,こうごうせい,ミルクのみ,わたほうし hidden_power=エスパー/57
+
+party 2p: 2
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=199 atk=108 def=96 spe=125 s_atk=60 s_def=139 item=おまもりこばん moves=ものまね,めざめるパワー,とける,ふきとばし hidden_power=くさ/42
+イワーク type=じめん/いわ lv=50 sex=f hp=181 atk=182 def=91 spe=174 s_atk=148 s_def=72 moves=くろいきり hidden_power=ドラゴン/31
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 6/256 => yes
+1p damage: 20/39 => 236
+1p secondary: 16/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move3
+2p thaw: 8/256 => yes
+
+turn 3
+choose: 1p=none 2p=move1
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 104/256 => no
+1p damage: 39/39 => 255
+1p secondary: 175/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+1p secondary: 2/256 => yes

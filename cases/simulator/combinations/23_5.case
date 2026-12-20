@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: ふみつけ 対 ちいさくなる
+rule: normal
+
+party 1p: 2
+ニョロゾ type=みず lv=50 sex=f hp=159 atk=93 def=113 spe=128 s_atk=130 s_def=96 item=ピントレンズ moves=ふみつけ,ひかりのかべ hidden_power=じめん/41
+ナッシー type=くさ/エスパー lv=50 sex=m hp=226 atk=131 def=158 spe=141 s_atk=158 s_def=76 item=きあいのハチマキ moves=ふみつけ,つばさでうつ,いかり,いとをはく hidden_power=エスパー/58
+
+party 2p: 2
+マンタイン type=みず/ひこう lv=50 sex=m hp=161 atk=130 def=178 spe=155 s_atk=170 s_def=194 item=ラッキーパンチ moves=ちいさくなる,テレポート,ホネこんぼう hidden_power=いわ/62
+サイホーン type=じめん/いわ lv=50 sex=f hp=201 atk=199 def=85 spe=120 s_atk=105 s_def=63 moves=ちいさくなる,じわれ,オウムがえし,フラッシュ hidden_power=ほのお/41
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 153/256 => yes
+1p secondary: 210/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 233/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 128/256 => no
+1p secondary: 98/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 21/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 97/256 => yes
+1p secondary: 42/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 23/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 56/256 => yes
+1p secondary: 234/256 => no
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 214/256 => no
+1p damage: 37/39 => 253
+1p secondary: 76/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 246/256 => no
+1p damage: 2/39 => 218
+1p secondary: 211/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 32/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 192/256 => no
+1p secondary: 166/256 => no

@@ -1,0 +1,75 @@
+format: 1
+# 技: ホネブーメラン
+rule: normal
+
+party 1p: 2
+キャタピー type=むし lv=50 sex=f hp=151 atk=65 def=91 spe=76 s_atk=127 s_def=64 item=きあいのハチマキ moves=ホネブーメラン,ミルクのみ,かたくなる,のしかかり hidden_power=ゴースト/41
+グライガー type=じめん/ひこう lv=50 sex=f hp=140 atk=158 def=188 spe=110 s_atk=107 s_def=135 item=おまもりこばん moves=ホネブーメラン,テクスチャー hidden_power=こおり/44
+
+party 2p: 2
+ニョロモ type=みず lv=50 sex=f hp=200 atk=137 def=77 spe=122 s_atk=79 s_def=127 item=どくけしのみ moves=ねむる,ねごと,じたばた,じごくぐるま happiness=9 hidden_power=ドラゴン/43
+モココ type=でんき lv=50 sex=f hp=245 atk=89 def=152 spe=60 s_atk=178 s_def=79 item=もくたん moves=のろい,いわおとし,フラッシュ,ロケットずつき hidden_power=みず/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 140/256 => yes
+1p crit: 37/256 => no
+1p damage: 18/39 => 234
+1p crit: 14/256 => yes
+1p damage: 8/39 => 224
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 103/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 205/256 => no
+1p accuracy: 203/256 => yes
+1p crit: 31/256 => no
+1p damage: 35/39 => 251
+1p crit: 209/256 => no
+1p damage: 8/39 => 224
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 84/256 => yes
+1p crit: 228/256 => no
+1p damage: 17/39 => 233
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 104/256 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p crit: 183/256 => no
+1p damage: 34/39 => 250
+
+turn 6
+choose: 1p=move1 2p=move3
+1p accuracy: 175/256 => yes
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+
+turn 7
+choose: 1p=move1 2p=move3
+1p accuracy: 218/256 => yes
+1p crit: 161/256 => no
+1p damage: 20/39 => 236
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+
+turn 8
+choose: 1p=move4 2p=move4
+2p crit: 5/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 122/256 => yes
+1p crit: 18/256 => no
+1p damage: 35/39 => 251
+1p secondary: 76/256 => yes
+replace: 2p=2

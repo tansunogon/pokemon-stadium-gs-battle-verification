@@ -1,0 +1,64 @@
+format: 1
+# 技: とびひざげり
+rule: normal
+
+party 1p: 2
+カメックス type=みず lv=50 sex=m hp=243 atk=96 def=126 spe=196 s_atk=90 s_def=119 item=するどいくちばし moves=とびひざげり,みらいよち,すいとる,はっぱカッター hidden_power=みず/66
+ペルシアン type=ノーマル lv=50 sex=f hp=174 atk=106 def=173 spe=97 s_atk=194 s_def=169 item=きあいのハチマキ moves=とびひざげり,ミサイルばり,ナイトヘッド,きしかいせい happiness=250 hidden_power=むし/31
+
+party 2p: 3
+ヌオー type=みず/じめん lv=50 sex=m hp=236 atk=68 def=102 spe=161 s_atk=140 s_def=116 item=やけたきのみ moves=テクスチャー,がまん,いやしのすず,せいちょう hidden_power=いわ/62
+パラス type=くさ/むし lv=50 sex=f hp=225 atk=124 def=106 spe=126 s_atk=194 s_def=84 item=のろいのおふだ moves=がまん hidden_power=じめん/31
+サナギラス type=じめん/いわ lv=50 sex=m hp=208 atk=196 def=172 spe=190 s_atk=179 s_def=118 moves=せいなるほのお,ドリルくちばし,メガドレイン happiness=149 hidden_power=かくとう/70
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 190/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 14/256 => yes
+1p damage: 33/39 => 249
+1p accuracy: 22/256 => yes
+2p bide_turns: 1/2 => 3
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 169/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 71/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 102/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 18/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 188/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 125/256 => yes
+2p bide_turns: 1/2 => 3
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 195/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 128/256 => yes
+2p bide_turns: 2/2 => 4
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p accuracy: 172/256 => yes

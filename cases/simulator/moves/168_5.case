@@ -1,0 +1,62 @@
+format: 1
+# 技: どろぼう
+rule: normal
+
+party 1p: 2
+ソーナンス type=エスパー lv=50 sex=m hp=145 atk=90 def=127 spe=187 s_atk=167 s_def=164 item=のろいのおふだ moves=どろぼう,ちきゅうなげ,サイコキネシス,ピヨピヨパンチ hidden_power=ドラゴン/56
+オコリザル type=かくとう lv=50 sex=f hp=258 atk=151 def=136 spe=67 s_atk=97 s_def=108 moves=どろぼう,かたくなる,こうそくいどう,だいばくはつ hidden_power=くさ/39
+
+party 2p: 2
+イシツブテ type=じめん/いわ lv=50 sex=m hp=220 atk=128 def=100 spe=149 s_atk=105 s_def=60 item=みずたまリボン moves=のしかかり,こうそくスピン,いやしのすず,ヨガのポーズ hidden_power=でんき/63
+ミュウツー type=エスパー lv=50 sex=none hp=253 atk=192 def=131 spe=62 s_atk=86 s_def=184 item=どくけしのみ moves=とびげり,だいもんじ,いばる,みやぶる hidden_power=はがね/63
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 9/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 140/256 => no
+2p crit: 10/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 56/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p paralysis: 53/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+1p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+2p secondary: 180/256 => no
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p secondary: 54/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 110/256 => no
+1p damage: 15/39 => 231
+1p secondary: 256/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p secondary: 203/256 => no
+1p crit: 12/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 40/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+1p crit: 6/256 => yes
+1p damage: 24/39 => 240
+1p secondary: 255/256 => yes

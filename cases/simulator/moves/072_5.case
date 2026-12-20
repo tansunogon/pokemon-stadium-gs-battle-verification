@@ -1,0 +1,68 @@
+format: 1
+# 技: メガドレイン
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=f hp=207 atk=159 def=118 spe=109 s_atk=112 s_def=115 item=おうごんのみ moves=メガドレイン,ずつき,たきのぼり,くろいきり hidden_power=ゴースト/32
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=184 atk=121 def=196 spe=160 s_atk=160 s_def=154 item=おうじゃのしるし moves=メガドレイン,サイコキネシス happiness=58 hidden_power=くさ/42
+
+party 2p: 2
+キャタピー type=むし lv=50 sex=f hp=228 atk=190 def=132 spe=112 s_atk=62 s_def=169 item=きのみ moves=つるぎのまい,のろい,こごえるかぜ,オーロラビーム happiness=189 hidden_power=あく/38
+スリーパー type=エスパー lv=50 sex=f hp=245 atk=119 def=166 spe=168 s_atk=194 s_def=175 item=やわらかいすな moves=１０まんボルト,バトンタッチ hidden_power=みず/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 194/256 => no
+1p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 11/256 => yes
+2p damage: 27/39 => 243
+2p secondary: 9/256 => yes
+1p crit: 11/256 => yes
+1p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 223/256 => yes
+2p secondary: 255/256 => yes
+1p crit: 2/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 52/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 143/256 => yes
+2p secondary: 207/256 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 12/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 26/256 => no
+1p crit: 5/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 55/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 97/256 => no
+1p damage: 9/39 => 225
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move3
+2p crit: 5/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 9/256 => yes
+2p secondary: 255/256 => yes
+replace: 1p=2

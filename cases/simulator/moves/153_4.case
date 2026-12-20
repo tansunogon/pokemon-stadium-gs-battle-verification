@@ -1,0 +1,25 @@
+format: 1
+# 技: だいばくはつ
+rule: normal
+
+party 1p: 2
+エビワラー type=かくとう lv=50 sex=m hp=189 atk=169 def=69 spe=191 s_atk=161 s_def=141 item=きあいのハチマキ moves=だいばくはつ,どくどく,せいなるほのお,にほんばれ hidden_power=ゴースト/45
+タマタマ type=くさ/エスパー lv=50 sex=m hp=159 atk=186 def=198 spe=71 s_atk=129 s_def=173 item=にがいきのみ moves=だいばくはつ,にほんばれ hidden_power=かくとう/56
+
+party 2p: 3
+アズマオウ type=みず lv=50 sex=m hp=228 atk=116 def=91 spe=155 s_atk=109 s_def=197 item=にがいきのみ moves=ずつき,ギガドレイン hidden_power=あく/64
+ヤドン type=みず/エスパー lv=50 sex=f hp=153 atk=101 def=109 spe=135 s_atk=75 s_def=186 item=どくけしのみ moves=みずでっぽう,ひっかく,スケッチ,どろかけ hidden_power=はがね/44
+バタフリー type=ひこう/むし lv=50 sex=f hp=164 atk=156 def=199 spe=129 s_atk=188 s_def=79 item=はかいのいでんし moves=くろいきり,しんそく,かみなりパンチ,にほんばれ hidden_power=みず/37
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 29/39 => 245
+replace: 1p=2 2p=3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227

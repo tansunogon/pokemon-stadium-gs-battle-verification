@@ -1,0 +1,85 @@
+format: 1
+# 技: せいなるほのお
+rule: normal
+
+party 1p: 3
+ニョロモ type=みず lv=50 sex=f hp=186 atk=180 def=184 spe=119 s_atk=164 s_def=151 moves=せいなるほのお,がまん,かえんぐるま,ミサイルばり hidden_power=ドラゴン/41
+エレキッド type=でんき lv=50 sex=m hp=260 atk=188 def=148 spe=75 s_atk=191 s_def=192 item=せんせいのツメ moves=せいなるほのお,ふくろだたき hidden_power=ゴースト/52
+イーブイ type=ノーマル lv=50 sex=m hp=157 atk=197 def=173 spe=180 s_atk=192 s_def=140 item=きせきのタネ moves=せいなるほのお,あまごい,みやぶる,ほえる hidden_power=こおり/43
+
+party 2p: 2
+ハピナス type=ノーマル lv=50 sex=f hp=192 atk=126 def=105 spe=191 s_atk=132 s_def=160 moves=キノコのほうし,でんこうせっか,いびき,とびひざげり hidden_power=ひこう/47
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=216 atk=115 def=176 spe=161 s_atk=139 s_def=130 item=おうじゃのしるし moves=れいとうビーム,おうふくビンタ,にらみつける,ソニックブーム hidden_power=ドラゴン/55
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 12/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 151/256 => yes
+1p crit: 8/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 239/256 => yes
+1p secondary: 128/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 125/256 => no
+2p damage: 11/39 => 227
+2p secondary: 220/256 => no
+1p crit: 209/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 25/256 => yes
+1p secondary: 49/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+1p bide_turns: 1/2 => 3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p sleep: 9/19 => 2
+
+turn 5
+choose: 1p=move4 2p=move4
+2p crit: 7/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 175/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p accuracy: 216/256 => yes
+2p crit: 46/256 => no
+2p damage: 25/39 => 241
+2p multi_hit: 6/8 => 3
+2p crit: 10/256 => yes
+2p damage: 39/39 => 255
+2p crit: 216/256 => no
+2p damage: 20/39 => 236
+2p kings_rock: 30/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p accuracy: 216/256 => yes
+2p crit: 166/256 => no
+2p damage: 31/39 => 247
+2p multi_hit: 2/8 => 2
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p kings_rock: 232/256 => no
+1p crit: 29/256 => no
+1p damage: 12/39 => 228
+1p accuracy: 126/256 => yes
+1p secondary: 128/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 93/256 => no
+2p damage: 34/39 => 250
+2p secondary: 167/256 => no
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 126/256 => yes
+1p secondary: 61/256 => yes

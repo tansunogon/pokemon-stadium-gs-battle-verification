@@ -1,0 +1,70 @@
+format: 1
+# 持ち物: どくバリ
+rule: normal
+
+party 1p: 2
+コダック type=みず lv=50 sex=m hp=194 atk=66 def=135 spe=195 s_atk=83 s_def=126 item=どくバリ moves=ヘドロばくだん,ずつき,にらみつける,バトンタッチ hidden_power=むし/51
+グランブル type=ノーマル lv=50 sex=f hp=229 atk=75 def=193 spe=72 s_atk=196 s_def=172 item=どくバリ moves=ヘドロばくだん,かくばる,のしかかり happiness=100 hidden_power=あく/63
+
+party 2p: 2
+アリゲイツ type=みず lv=50 sex=m hp=159 atk=141 def=139 spe=191 s_atk=148 s_def=172 item=きあいのハチマキ moves=いわくだき,こうそくスピン,タマゴばくだん,せいなるほのお happiness=216 hidden_power=ドラゴン/58
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=180 atk=68 def=194 spe=86 s_atk=139 s_def=120 item=ピントレンズ moves=バトンタッチ,とっしん,めざめるパワー happiness=49 hidden_power=ひこう/66
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+1p secondary: 77/256 => no
+2p crit: 13/256 => yes
+2p damage: 7/39 => 223
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 17/256 => yes
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+
+turn 3
+choose: 1p=move4 2p=move1
+replace: 1p=2
+2p crit: 8/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 21/256 => yes
+2p secondary: 27/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 11/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 166/256 => yes
+2p secondary: 127/256 => yes
+1p crit: 13/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 76/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 13/256 => yes
+2p damage: 38/39 => 254
+replace: 2p=2
+
+turn 6
+choose: 1p=move2 2p=move2
+2p crit: 159/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 216/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 24/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 105/256 => yes
+replace: 1p=1
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 39/256 => yes

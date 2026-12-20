@@ -1,0 +1,39 @@
+format: 1
+# 技: ロックオン
+rule: normal
+
+party 1p: 2
+サイホーン type=じめん/いわ lv=50 sex=f hp=155 atk=172 def=112 spe=160 s_atk=189 s_def=154 moves=ロックオン,でんじほう,いわおとし,ねごと hidden_power=あく/46
+ゴース type=どく/ゴースト lv=50 sex=f hp=250 atk=119 def=109 spe=191 s_atk=164 s_def=172 item=でんきだま moves=ロックオン,でんじほう,ねむる,とける hidden_power=ゴースト/50
+
+party 2p: 2
+オドシシ type=ノーマル lv=50 sex=f hp=207 atk=165 def=77 spe=190 s_atk=173 s_def=173 item=やわらかいすな moves=れいとうビーム,マグニチュード,せいなるほのお,キノコのほうし hidden_power=いわ/42
+メリープ type=でんき lv=50 sex=f hp=255 atk=74 def=132 spe=152 s_atk=65 s_def=181 item=きのみ moves=みきり,りゅうのいかり,れいとうパンチ,いわなだれ hidden_power=どく/42
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 81/256 => yes
+2p secondary: 127/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p magnitude: 32/256 => 5
+2p damage: 11/39 => 227
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 113/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+2p paralysis: 15/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p paralysis: 200/256 => no
+2p crit: 17/256 => yes
+2p magnitude: 213/256 => 8
+2p damage: 39/39 => 255

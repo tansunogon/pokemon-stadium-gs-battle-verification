@@ -1,0 +1,51 @@
+format: 1
+# 持ち物: かたいいし
+rule: normal
+
+party 1p: 2
+スターミー type=みず/エスパー lv=50 sex=none hp=140 atk=65 def=169 spe=187 s_atk=200 s_def=121 item=かたいいし moves=いわなだれ,こらえる,でんきショック,まわしげり hidden_power=どく/70
+トランセル type=むし lv=50 sex=m hp=161 atk=194 def=175 spe=113 s_atk=102 s_def=82 item=かたいいし moves=いわなだれ,みらいよち,サイコキネシス hidden_power=みず/70
+
+party 2p: 2
+サンドパン type=じめん lv=50 sex=f hp=219 atk=70 def=146 spe=98 s_atk=103 s_def=193 item=おうじゃのしるし moves=せいちょう,みきり,でんじは hidden_power=ドラゴン/49
+イシツブテ type=じめん/いわ lv=50 sex=f hp=155 atk=143 def=80 spe=115 s_atk=200 s_def=88 item=はかいのいでんし moves=こうごうせい,テクスチャー,りゅうのいぶき,ボーンラッシュ hidden_power=こおり/47
+
+turn 1
+choose: 1p=move4 2p=move3
+1p crit: 13/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 216/256 => yes
+1p secondary: 106/256 => no
+
+turn 2
+choose: 1p=move4 2p=move1
+1p paralysis: 6/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p paralysis: 31/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p paralysis: 64/256 => no
+1p crit: 2/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 159/256 => yes
+1p secondary: 76/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p paralysis: 50/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p paralysis: 58/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p protect: 103/255 => yes
+1p paralysis: 19/256 => yes

@@ -1,0 +1,61 @@
+format: 1
+# 技: こわいかお
+rule: normal
+
+party 1p: 2
+トランセル type=むし lv=50 sex=m hp=221 atk=130 def=118 spe=100 s_atk=178 s_def=195 item=きせきのタネ moves=こわいかお,みだれひっかき hidden_power=ドラゴン/52
+ニドラン♀ type=どく lv=50 sex=f hp=163 atk=168 def=146 spe=131 s_atk=147 s_def=117 item=おうごんのみ moves=こわいかお,じたばた happiness=42 hidden_power=ひこう/50
+
+party 2p: 2
+ヒトデマン type=みず lv=50 sex=none hp=178 atk=103 def=174 spe=98 s_atk=134 s_def=82 item=じしゃく moves=かたくなる,でんじは,ねむりごな,ミサイルばり hidden_power=エスパー/44
+イシツブテ type=じめん/いわ lv=50 sex=m hp=163 atk=132 def=93 spe=172 s_atk=83 s_def=143 item=もくたん moves=いやなおと,ひかりのかべ,タマゴばくだん,スモッグ happiness=30 hidden_power=はがね/54
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 229/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p paralysis: 27/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p paralysis: 58/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p paralysis: 64/256 => no
+1p accuracy: 98/256 => yes
+1p crit: 5/256 => yes
+1p damage: 10/39 => 226
+1p multi_hit: 3/8 => 2
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+
+turn 5
+choose: 1p=move2 2p=move1
+1p paralysis: 52/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+1p paralysis: 129/256 => no
+1p accuracy: 205/256 => no
+1p crit: 9/256 => yes
+1p damage: 24/39 => 240
+
+turn 7
+choose: 1p=move2 2p=move1
+1p paralysis: 27/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+2p accuracy: 24/256 => yes
+1p paralysis: 67/256 => no
+1p accuracy: 160/256 => yes
+1p crit: 68/256 => no
+1p damage: 38/39 => 254
+1p multi_hit: 6/8 => 3
+1p crit: 9/256 => yes
+1p damage: 27/39 => 243
+1p crit: 2/256 => yes
+1p damage: 19/39 => 235

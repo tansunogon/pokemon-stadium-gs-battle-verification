@@ -1,0 +1,83 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=50 sex=m hp=69 atk=48 def=52 spe=84 s_atk=61 s_def=72 item=りゅうのキバ moves=やつあたり,けたぐり,かぜおこし happiness=51 hidden_power=みず/52 ppup=0,0,1
+カメックス type=みず lv=50 sex=m hp=212 atk=74 def=46 spe=92 s_atk=38 s_def=161 item=みずたまリボン moves=ナイトヘッド,からてチョップ,ふくろだたき,かえんほうしゃ hidden_power=ドラゴン/54
+メノクラゲ type=みず/どく lv=50 sex=m hp=185 atk=119 def=159 spe=122 s_atk=158 s_def=149 moves=いかりのまえば happiness=119 hidden_power=みず/69 ppup=1
+
+party 2p: 2
+ベトベトン type=どく lv=50 sex=m hp=91 atk=69 def=105 spe=88 s_atk=42 s_def=40 item=りゅうのキバ moves=やつあたり,テレポート,まきびし,ソニックブーム happiness=14 hidden_power=むし/64 ppup=0,0,1,1
+フォレトス type=むし/はがね lv=50 sex=m hp=108 atk=95 def=49 spe=76 s_atk=128 s_def=163 moves=なみのり,にどげり,じこあんじ,テクスチャー２ happiness=90 hidden_power=みず/57 pp=13,28,10,30 ppup=3,0,0,0
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 5/256 => yes
+1p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 227/256 => no
+1p damage: 36/39 => 252
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 128/256 => no
+1p damage: 25/39 => 241
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 4/256 => yes
+1p damage: 9/39 => 225
+
+turn 5
+choose: 1p=move3 2p=move1
+2p crit: 128/256 => no
+2p damage: 4/39 => 220
+1p crit: 18/256 => no
+1p damage: 10/39 => 226
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 133/256 => yes
+1p secondary: 76/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 2/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 229/256 => yes
+1p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move4
+1p crit: 255/256 => no
+1p damage: 25/39 => 241
+2p conversion2: いわ
+
+turn 9
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+2p conversion2: いわ
+
+turn 10
+choose: 1p=move3 2p=move1
+1p crit: 6/256 => yes
+1p damage: 16/39 => 232
+2p crit: 13/256 => yes
+2p damage: 10/39 => 226
+replace: 1p=2
+
+turn 11
+choose: 1p=move4 2p=move3
+1p crit: 200/256 => no
+1p damage: 37/39 => 253
+1p secondary: 41/256 => no
+
+turn 12
+choose: 1p=move1 2p=move4

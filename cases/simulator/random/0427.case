@@ -1,0 +1,151 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 3
+ヒメグマ type=ノーマル lv=30 sex=m hp=128 atk=22 def=75 spe=96 s_atk=93 s_def=77 item=せんせいのツメ moves=みがわり,みずでっぽう hidden_power=ゴースト/69 ppup=1,0
+ミュウツー type=エスパー lv=30 sex=none hp=50 atk=80 def=70 spe=21 s_atk=48 s_def=47 item=きあいのハチマキ moves=ちきゅうなげ,くろいまなざし,こわいかお,スモッグ happiness=104 hidden_power=はがね/61 ppup=0,0,3,0
+ドガース type=どく lv=50 sex=f hp=222 atk=99 def=110 spe=119 s_atk=118 s_def=133 moves=きしかいせい,まきびし,いばる,つきのひかり hidden_power=あく/34 pp=5,7,15,1 ppup=0,3,0,3
+
+party 2p: 3
+ロコン type=ほのお lv=30 sex=f hp=144 atk=88 def=70 spe=30 s_atk=83 s_def=70 item=ピントレンズ moves=ねむる,いびき,こわいかお,どくどく hidden_power=あく/48
+ポリゴン type=ノーマル lv=30 sex=none hp=121 atk=103 def=53 spe=79 s_atk=70 s_def=84 moves=ソニックブーム,たいあたり,しんそく,ふみつけ happiness=172 hidden_power=はがね/32 ppup=1,0,1,0
+ウツボット type=くさ/どく lv=100 sex=m hp=313 atk=91 def=254 spe=80 s_atk=91 s_def=231 item=メタルパウダー moves=ダブルニードル,つのでつく,ものまね,れいとうパンチ happiness=177 hidden_power=みず/66 ppup=3,0,3,0
+
+turn 1
+choose: 1p=move1 2p=move3
+1p quick_claw: 19/256 => yes
+2p accuracy: 80/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p quick_claw: 100/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+1p quick_claw: 254/256 => no
+2p crit: 223/256 => no
+2p damage: 23/39 => 239
+
+turn 4
+choose: 1p=move2 2p=move1
+1p quick_claw: 61/256 => no
+1p crit: 252/256 => no
+1p damage: 27/39 => 243
+
+turn 5
+choose: 1p=move2 2p=move1
+1p quick_claw: 30/256 => yes
+1p crit: 201/256 => no
+1p damage: 27/39 => 243
+
+turn 6
+choose: 1p=move1 2p=move4
+1p quick_claw: 3/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move3
+2p accuracy: 211/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+1p crit: 11/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 157/256 => yes
+1p secondary: 103/256 => no
+
+turn 9
+choose: 1p=move4 2p=move3
+1p crit: 1/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 175/256 => yes
+1p secondary: 190/256 => no
+
+turn 10
+choose: 1p=move2 2p=switch3
+
+turn 11
+choose: 1p=move3 2p=move4
+2p crit: 84/256 => no
+2p damage: 9/39 => 225
+2p secondary: 25/256 => yes
+1p focus_band: 147/256 => no
+replace: 1p=1
+
+turn 12
+choose: 1p=move1 2p=move3
+1p quick_claw: 22/256 => yes
+
+turn 13
+choose: 1p=move1 2p=move1
+1p quick_claw: 236/256 => no
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p crit: 228/256 => no
+2p damage: 14/39 => 230
+
+turn 14
+choose: 1p=move2 2p=move3
+1p quick_claw: 61/256 => no
+1p crit: 94/256 => no
+1p damage: 17/39 => 233
+
+turn 15
+choose: 1p=move1 2p=move3
+1p quick_claw: 46/256 => yes
+
+turn 16
+choose: 1p=move1 2p=move2
+1p quick_claw: 91/256 => no
+2p crit: 244/256 => no
+2p damage: 39/39 => 255
+
+turn 17
+choose: 1p=move2 2p=move4
+1p quick_claw: 60/256 => yes
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+2p crit: 16/256 => yes
+2p damage: 2/39 => 218
+2p secondary: 14/256 => yes
+replace: 1p=3
+
+turn 18
+choose: 1p=move1 2p=move3
+
+turn 19
+choose: 1p=move2 2p=move3
+
+turn 20
+choose: 1p=move1 2p=move1
+2p secondary: 24/256 => yes
+2p crit: 6/256 => yes
+2p damage: 21/39 => 237
+2p crit: 236/256 => no
+2p damage: 33/39 => 249
+
+turn 21
+choose: 1p=move3 2p=move1
+1p accuracy: 7/256 => yes
+2p secondary: 52/256 => no
+2p crit: 199/256 => no
+2p damage: 24/39 => 240
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+
+turn 22
+choose: 1p=move1 2p=move1
+2p secondary: 16/256 => yes
+2p crit: 66/256 => no
+2p damage: 13/39 => 229
+2p crit: 4/256 => yes
+2p damage: 17/39 => 233
+
+turn 23
+choose: 1p=move2 2p=move3
+
+turn 24
+choose: 1p=move3 2p=move2
+1p accuracy: 111/256 => yes
+2p crit: 1/256 => yes
+2p damage: 27/39 => 243

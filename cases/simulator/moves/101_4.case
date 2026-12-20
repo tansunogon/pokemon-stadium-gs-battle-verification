@@ -1,0 +1,64 @@
+format: 1
+# 技: ナイトヘッド
+rule: normal
+
+party 1p: 2
+ブビィ type=ほのお lv=50 sex=f hp=181 atk=179 def=194 spe=134 s_atk=62 s_def=114 item=おうじゃのしるし moves=ナイトヘッド,きりさく,だいもんじ,はなびらのまい hidden_power=どく/47
+コイル type=でんき/はがね lv=50 sex=none hp=242 atk=188 def=85 spe=148 s_atk=176 s_def=154 item=おまもりこばん moves=ナイトヘッド,にどげり,かみくだく hidden_power=いわ/62
+
+party 2p: 2
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=245 atk=76 def=95 spe=171 s_atk=155 s_def=150 item=せんせいのツメ moves=こうそくスピン,きしかいせい,みちづれ,せいなるほのお hidden_power=あく/32
+コンパン type=どく/むし lv=50 sex=m hp=224 atk=160 def=133 spe=99 s_atk=99 s_def=131 item=どくバリ moves=１０まんボルト,つつく,からではさむ,メガトンキック hidden_power=どく/70
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 49/256 => yes
+1p kings_rock: 19/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p quick_claw: 38/256 => yes
+1p kings_rock: 4/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p quick_claw: 60/256 => yes
+1p kings_rock: 198/256 => no
+
+turn 4
+choose: 1p=move3 2p=move2
+2p quick_claw: 12/256 => yes
+1p crit: 11/256 => yes
+1p damage: 34/39 => 250
+1p accuracy: 83/256 => yes
+1p secondary: 26/256 => no
+
+turn 5
+choose: 1p=move4 2p=move2
+2p quick_claw: 80/256 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 1/256 => yes
+1p damage: 29/39 => 245
+1p kings_rock: 228/256 => no
+
+turn 6
+choose: 1p=none 2p=move2
+2p quick_claw: 60/256 => yes
+1p crit: 137/256 => no
+1p damage: 36/39 => 252
+1p kings_rock: 30/256 => yes
+
+turn 7
+choose: 1p=none 2p=move2
+2p quick_claw: 43/256 => yes
+1p rampage_confuse: 1/2 => 2
+1p crit: 18/256 => no
+1p damage: 24/39 => 240
+1p kings_rock: 103/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+2p quick_claw: 179/256 => no
+2p crit: 52/256 => no
+2p damage: 14/39 => 230
+1p confusion: 1/2 => yes

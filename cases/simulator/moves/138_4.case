@@ -1,0 +1,65 @@
+format: 1
+# 技: ゆめくい
+rule: normal
+
+party 1p: 3
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=166 atk=192 def=129 spe=139 s_atk=160 s_def=129 item=おまもりこばん moves=ゆめくい,ねむりごな,ねむる,ねごと hidden_power=ドラゴン/32
+パウワウ type=みず lv=50 sex=m hp=189 atk=192 def=70 spe=90 s_atk=132 s_def=73 item=おうじゃのしるし moves=ゆめくい,ねむりごな,れいとうパンチ,にほんばれ hidden_power=どく/52
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=230 atk=192 def=177 spe=171 s_atk=151 s_def=63 item=しんぴのしずく moves=ゆめくい,ねむりごな,かくばる,うらみ hidden_power=むし/44
+
+party 2p: 2
+マリル type=みず lv=50 sex=f hp=232 atk=180 def=60 spe=132 s_atk=156 s_def=136 item=まひなおしのみ moves=つつく,ほのおのパンチ,１０まんボルト,きしかいせい hidden_power=みず/42
+ワンリキー type=かくとう lv=50 sex=m hp=199 atk=132 def=127 spe=185 s_atk=98 s_def=142 item=のろいのおふだ moves=ねごと,すてみタックル hidden_power=エスパー/36
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+2p crit: 243/256 => no
+2p damage: 37/39 => 253
+2p secondary: 248/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+2p crit: 13/256 => yes
+2p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move4 2p=move3
+2p crit: 54/256 => no
+2p damage: 33/39 => 249
+2p secondary: 26/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 15/256 => yes
+1p damage: 37/39 => 253
+2p crit: 9/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 14/256 => yes
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+2p crit: 141/256 => no
+2p damage: 1/39 => 217
+2p secondary: 202/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+1p crit: 145/256 => no
+1p damage: 17/39 => 233
+
+turn 7
+choose: 1p=move4 2p=move4
+1p spite: 2/4 => 3
+
+turn 8
+choose: 1p=move4 2p=move1
+1p spite: 3/4 => 4
+2p crit: 199/256 => no
+2p damage: 14/39 => 230

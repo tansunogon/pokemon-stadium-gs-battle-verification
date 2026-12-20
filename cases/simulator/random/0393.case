@@ -1,0 +1,54 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+ミュウツー type=エスパー lv=100 sex=none hp=367 atk=214 def=250 spe=91 s_atk=234 s_def=238 item=じしゃく moves=せいなるほのお,あてみなげ,プレゼント,おいうち happiness=33 hidden_power=いわ/39 ppup=0,3,3,0
+アズマオウ type=みず lv=100 sex=m hp=304 atk=186 def=216 spe=299 s_atk=141 s_def=282 item=にがいきのみ moves=あくまのキッス,あてみなげ,いやしのすず,スケッチ hidden_power=いわ/52 pp=5,3,4,1 ppup=1,1,0,3
+
+party 2p: 3
+マグマッグ type=ほのお lv=100 sex=f hp=319 atk=235 def=60 spe=220 s_atk=179 s_def=87 item=けむりだま moves=どくのこな,しろいきり happiness=8 hidden_power=じめん/49 ppup=1,0
+シードラ type=みず lv=50 sex=f hp=150 atk=146 def=62 spe=128 s_atk=93 s_def=142 item=おうごんのみ moves=あやしいひかり,じしん hidden_power=あく/37
+アズマオウ type=みず lv=50 sex=m hp=113 atk=119 def=134 spe=56 s_atk=118 s_def=58 item=どくけしのみ moves=まるくなる,ちょうおんぱ,スパーク,ふくろだたき hidden_power=エスパー/63 ppup=0,1,0,0
+
+turn 1
+choose: 1p=switch2 2p=move2
+
+turn 2
+choose: 1p=move4 2p=move1
+2p accuracy: 90/256 => yes
+
+turn 3
+choose: 1p=switch1 2p=move1
+2p accuracy: 73/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p accuracy: 7/256 => yes
+1p crit: 16/256 => yes
+1p damage: 7/39 => 223
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+1p crit: 28/256 => no
+1p damage: 35/39 => 251
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 243/256 => no
+2p damage: 9/39 => 225
+2p secondary: 179/256 => no
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p accuracy: 149/256 => yes
+1p secondary: 6/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 204/256 => no
+2p damage: 37/39 => 253
+2p secondary: 99/256 => no
+1p crit: 184/256 => no
+1p damage: 39/39 => 255

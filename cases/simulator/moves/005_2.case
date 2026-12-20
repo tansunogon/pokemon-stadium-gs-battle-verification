@@ -1,0 +1,62 @@
+format: 1
+# 技: メガトンパンチ
+rule: normal
+
+party 1p: 2
+パルシェン type=みず/こおり lv=50 sex=f hp=200 atk=195 def=195 spe=125 s_atk=170 s_def=159 item=ひかりのこな moves=メガトンパンチ,はがねのつばさ,こうそくいどう,マグニチュード hidden_power=こおり/45
+ブルー type=ノーマル lv=50 sex=f hp=221 atk=113 def=171 spe=103 s_atk=91 s_def=90 item=おうじゃのしるし moves=メガトンパンチ,ころがる,いばる,そらをとぶ happiness=14 hidden_power=ドラゴン/44
+
+party 2p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=212 atk=73 def=85 spe=97 s_atk=114 s_def=162 item=おうじゃのしるし moves=あばれる,おうふくビンタ,かげぶんしん,こうそくスピン happiness=98 hidden_power=あく/32
+ニョロゾ type=みず lv=50 sex=f hp=202 atk=149 def=100 spe=71 s_atk=164 s_def=128 moves=みちづれ,クモのす,ふみつけ,そらをとぶ happiness=33 hidden_power=エスパー/44
+ドンファン type=じめん lv=50 sex=f hp=248 atk=108 def=109 spe=154 s_atk=196 s_def=168 moves=みやぶる,ねむりごな,つのドリル,じこあんじ hidden_power=じめん/32
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 173/256 => no
+1p magnitude: 77/256 => 6
+1p damage: 6/39 => 222
+2p crit: 225/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 126/256 => yes
+2p kings_rock: 28/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 4/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 182/256 => yes
+1p secondary: 25/256 => yes
+replace: 2p=3
+
+turn 3
+choose: 1p=move4 2p=move4
+1p crit: 18/256 => no
+1p magnitude: 119/256 => 7
+1p damage: 29/39 => 245
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 235/256 => yes
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 46/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 83/256 => yes
+2p sleep: 15/19 => 3
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 17/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 216/256 => yes
+replace: 2p=2

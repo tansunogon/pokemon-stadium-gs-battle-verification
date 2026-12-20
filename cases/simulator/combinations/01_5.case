@@ -1,0 +1,63 @@
+format: 1
+# 組み合わせ: ゲンガー・のろい 対 たいあたり
+rule: normal
+
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=204 atk=130 def=74 spe=99 s_atk=87 s_def=171 item=きよめのおふだ moves=のろい,こうそくいどう,ミルクのみ,にほんばれ hidden_power=くさ/35
+ユンゲラー type=エスパー lv=50 sex=m hp=160 atk=175 def=115 spe=117 s_atk=132 s_def=135 item=おうじゃのしるし moves=のろい,こうそくいどう,いかりのまえば,りゅうのいぶき happiness=97 hidden_power=ドラゴン/56
+
+party 2p: 3
+ソーナンス type=エスパー lv=50 sex=m hp=198 atk=65 def=97 spe=150 s_atk=138 s_def=193 item=せんせいのツメ moves=たいあたり,だいばくはつ,きゅうけつ,みねうち happiness=24 hidden_power=むし/60
+トランセル type=むし lv=50 sex=f hp=250 atk=95 def=90 spe=93 s_atk=166 s_def=170 item=せんせいのツメ moves=たいあたり,スピードスター,あなをほる,だましうち happiness=7 hidden_power=くさ/44
+メノクラゲ type=みず/どく lv=50 sex=f hp=145 atk=117 def=76 spe=165 s_atk=158 s_def=177 item=りゅうのウロコ moves=たいあたり,どくどく,じばく hidden_power=はがね/45
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 33/256 => yes
+2p crit: 18/256 => no
+2p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 197/256 => no
+2p crit: 12/256 => yes
+2p accuracy: 184/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 22/256 => yes
+2p crit: 18/256 => no
+2p accuracy: 126/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 220/256 => no
+2p crit: 13/256 => yes
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 17/256 => yes
+2p accuracy: 243/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 216/256 => no
+2p crit: 18/256 => no
+2p accuracy: 120/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 10/256 => yes
+2p accuracy: 70/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p crit: 2/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 242/256 => yes

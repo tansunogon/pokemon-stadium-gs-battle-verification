@@ -1,0 +1,65 @@
+format: 1
+# 技: タマゴうみ
+rule: normal
+
+party 1p: 3
+ベロリンガ type=ノーマル lv=50 sex=f hp=257 atk=102 def=65 spe=138 s_atk=198 s_def=148 item=みずたまリボン moves=タマゴうみ,かみくだく,メガトンパンチ,はなびらのまい hidden_power=ゴースト/42
+カメックス type=みず lv=50 sex=m hp=152 atk=111 def=68 spe=78 s_atk=180 s_def=133 moves=タマゴうみ,かえんほうしゃ,からみつく,すてみタックル hidden_power=むし/39
+プリン type=ノーマル lv=50 sex=f hp=141 atk=175 def=118 spe=100 s_atk=129 s_def=171 item=たべのこし moves=タマゴうみ,とける,だましうち,だいばくはつ hidden_power=かくとう/67
+
+party 2p: 3
+カメール type=みず lv=50 sex=f hp=198 atk=97 def=89 spe=182 s_atk=93 s_def=78 item=けむりだま moves=あてみなげ,からではさむ,したでなめる,ホネブーメラン hidden_power=かくとう/48
+ソーナンス type=エスパー lv=50 sex=m hp=171 atk=165 def=83 spe=193 s_atk=133 s_def=75 item=じしゃく moves=とびげり,じごくぐるま,からではさむ hidden_power=ひこう/65
+バタフリー type=ひこう/むし lv=50 sex=m hp=163 atk=119 def=76 spe=171 s_atk=149 s_def=178 item=りゅうのキバ moves=こうそくスピン hidden_power=みず/64
+
+turn 1
+choose: 1p=move3 2p=move2
+2p accuracy: 40/256 => yes
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+2p trap_turns: 2/4 => 4
+1p crit: 44/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 75/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 192/256 => no
+2p crit: 193/256 => no
+2p damage: 19/39 => 235
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 86/256 => yes
+2p crit: 85/256 => no
+2p damage: 15/39 => 231
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 253/256 => no
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 192/256 => no
+2p crit: 11/256 => yes
+2p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 229/256 => yes
+2p crit: 15/256 => yes
+2p damage: 29/39 => 245
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p secondary: 45/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 3/256 => yes
+2p secondary: 17/256 => yes

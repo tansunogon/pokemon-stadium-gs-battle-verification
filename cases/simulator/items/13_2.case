@@ -1,0 +1,63 @@
+format: 1
+# 持ち物: にがいきのみ
+rule: normal
+
+party 1p: 3
+ラプラス type=みず/こおり lv=50 sex=m hp=177 atk=150 def=142 spe=79 s_atk=102 s_def=78 item=にがいきのみ moves=つるぎのまい,メタルクロー,トリプルキック happiness=58 hidden_power=ゴースト/60
+ブーバー type=ほのお lv=50 sex=f hp=159 atk=96 def=115 spe=138 s_atk=136 s_def=131 item=にがいきのみ moves=りゅうのいかり,ゴッドバード hidden_power=どく/37
+オクタン type=みず lv=50 sex=f hp=141 atk=86 def=62 spe=63 s_atk=91 s_def=196 item=にがいきのみ moves=ロケットずつき,ほのおのうず,のしかかり hidden_power=ドラゴン/49
+
+party 2p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=250 atk=90 def=124 spe=186 s_atk=118 s_def=162 item=みずたまリボン moves=あやしいひかり,まきつく,あまいかおり,ホネブーメラン happiness=150 hidden_power=こおり/53
+プリン type=ノーマル lv=50 sex=f hp=164 atk=61 def=187 spe=179 s_atk=116 s_def=132 item=きよめのおふだ moves=あやしいひかり,かみつく,ものまね,ほろびのうた hidden_power=ほのお/46
+
+turn 1
+choose: 1p=move1 2p=move1
+2p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move3 2p=move1
+2p confuse_turns: 2/4 => 3
+1p confusion: 2/2 => no
+1p accuracy: 22/256 => yes
+1p crit: 130/256 => no
+1p damage: 22/39 => 238
+1p triple_kick: 1/3 => 1
+
+turn 3
+choose: 1p=move2 2p=move1
+1p confusion: 2/2 => no
+1p crit: 14/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 54/256 => yes
+1p secondary: 158/256 => no
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 5/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 25/256 => yes
+1p secondary: 26/256 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=switch3 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move1
+2p confuse_turns: 1/4 => 2
+1p accuracy: 179/256 => no
+1p crit: 202/256 => no
+1p damage: 21/39 => 237
+
+turn 7
+choose: 1p=move1 2p=move1
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 129/256 => yes
+1p crit: 64/256 => no
+1p damage: 8/39 => 224
+1p trap_turns: 3/4 => 5

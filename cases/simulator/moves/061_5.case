@@ -1,0 +1,63 @@
+format: 1
+# 技: バブルこうせん
+rule: normal
+
+party 1p: 2
+ビードル type=どく/むし lv=50 sex=m hp=246 atk=196 def=188 spe=191 s_atk=103 s_def=110 moves=バブルこうせん,ころがる,ヘドロばくだん,どくガス hidden_power=どく/68
+スイクン type=みず lv=50 sex=none hp=186 atk=114 def=147 spe=161 s_atk=73 s_def=141 item=きあいのハチマキ moves=バブルこうせん,クラブハンマー,しんぴのまもり,プレゼント hidden_power=いわ/50
+
+party 2p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=187 atk=96 def=64 spe=120 s_atk=145 s_def=88 item=りゅうのウロコ moves=とげキャノン,オクタンほう,サイケこうせん hidden_power=エスパー/46
+マグマッグ type=ほのお lv=50 sex=m hp=207 atk=101 def=148 spe=75 s_atk=139 s_def=178 item=するどいくちばし moves=トライアタック,がまん,スモッグ,ゴッドバード hidden_power=いわ/69
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 4/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 21/256 => yes
+2p crit: 6/256 => yes
+2p damage: 38/39 => 254
+2p multi_hit: 5/8 => 3
+2p crit: 6/256 => yes
+2p damage: 3/39 => 219
+2p crit: 56/256 => no
+2p damage: 25/39 => 241
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 16/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 67/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 7/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 55/256 => no
+2p bide_turns: 1/2 => 3
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+1p secondary: 25/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 5/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 203/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 131/256 => no
+1p accuracy: 132/256 => yes
+1p damage: 25/39 => 241
+2p bide_turns: 2/2 => 4
+
+turn 7
+choose: 1p=none 2p=move4
+1p crit: 2/256 => yes
+1p accuracy: 205/256 => yes
+1p damage: 34/39 => 250

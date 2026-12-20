@@ -1,0 +1,32 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 1
+ヘルガー type=ほのお/あく lv=5 sex=m hp=24 atk=24 def=8 spe=10 s_atk=26 s_def=19 item=ピントレンズ moves=はなびらのまい,しんそく,ほろびのうた,きあいだめ hidden_power=あく/70 ppup=0,0,0,1
+
+party 2p: 3
+ゴマゾウ type=じめん lv=5 sex=f hp=38 atk=18 def=22 spe=22 s_atk=25 s_def=21 moves=メガトンキック,りゅうのいかり,きしかいせい,キノコのほうし happiness=53 hidden_power=ドラゴン/39 ppup=0,0,1,0
+セレビィ type=くさ/エスパー lv=5 sex=none hp=17 atk=10 def=26 spe=9 s_atk=16 s_def=25 item=ふしぎなきのみ moves=ネコにこばん,からてチョップ,ほえる,かたくなる hidden_power=みず/59 pp=13,21,0,6 ppup=3,0,0,0
+カビゴン type=ノーマル lv=5 sex=m hp=22 atk=15 def=7 spe=21 s_atk=15 s_def=14 item=もくたん moves=いかりのまえば,かえんほうしゃ,メタルクロー,ねむりごな hidden_power=ほのお/47 pp=4,13,3,8 ppup=3,0,0,0
+
+turn 1
+choose: 1p=move1 2p=move4
+2p sleep: 16/19 => 3
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 5/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 192/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 50/256 => yes
+1p damage: 26/39 => 242

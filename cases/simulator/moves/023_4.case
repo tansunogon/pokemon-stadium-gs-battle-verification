@@ -1,0 +1,68 @@
+format: 1
+# 技: ふみつけ
+rule: normal
+
+party 1p: 3
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=148 atk=63 def=191 spe=136 s_atk=84 s_def=99 item=どくけしのみ moves=ふみつけ,つるぎのまい,ヨガのポーズ,まきつく happiness=38 hidden_power=ほのお/60
+コイル type=でんき/はがね lv=50 sex=none hp=158 atk=176 def=158 spe=117 s_atk=63 s_def=121 item=きよめのおふだ moves=ふみつけ,きりさく,みだれひっかき,スモッグ happiness=207 hidden_power=むし/49
+アリアドス type=どく/むし lv=50 sex=m hp=142 atk=161 def=137 spe=154 s_atk=190 s_def=177 item=ひかりのこな moves=ふみつけ,こころのめ,てんしのキッス,たきのぼり happiness=222 hidden_power=ひこう/57
+
+party 2p: 3
+コイキング type=みず lv=50 sex=m hp=164 atk=117 def=196 spe=80 s_atk=61 s_def=188 moves=いわくだき,ピヨピヨパンチ,ねんりき,つのでつく hidden_power=くさ/64
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=163 atk=200 def=75 spe=198 s_atk=165 s_def=78 moves=バリアー,みちづれ hidden_power=あく/32
+パラス type=くさ/むし lv=50 sex=m hp=197 atk=170 def=135 spe=113 s_atk=122 s_def=127 item=きあいのハチマキ moves=こうそくスピン happiness=142 hidden_power=むし/52
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p secondary: 197/256 => no
+2p crit: 148/256 => no
+2p damage: 28/39 => 244
+2p secondary: 27/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+1p secondary: 88/256 => no
+2p crit: 170/256 => no
+2p damage: 33/39 => 249
+2p secondary: 85/256 => yes
+2p secondary: 127/256 => yes
+
+turn 3
+choose: 1p=move2 2p=switch3
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246
+1p secondary: 37/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 9/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 173/256 => no
+2p focus_band: 30/256 => yes
+2p crit: 161/256 => no
+2p damage: 9/39 => 225
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 15/256 => yes
+2p damage: 12/39 => 228
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 102/256 => no
+1p damage: 32/39 => 248
+1p secondary: 242/256 => no
+2p focus_band: 31/256 => no
+replace: 2p=1

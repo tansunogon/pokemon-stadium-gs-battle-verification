@@ -1,0 +1,24 @@
+format: 1
+# 組み合わせ: だいばくはつ 対 まもる
+rule: normal
+
+party 1p: 2
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=257 atk=190 def=177 spe=168 s_atk=82 s_def=108 item=こおったきのみ moves=だいばくはつ,せいちょう,カウンター,にらみつける happiness=245 hidden_power=エスパー/33
+フリーザー type=こおり/ひこう lv=50 sex=none hp=197 atk=111 def=112 spe=107 s_atk=170 s_def=65 item=どくけしのみ moves=だいばくはつ,はさむ,たまなげ,たつまき happiness=143 hidden_power=むし/69
+
+party 2p: 2
+ドンファン type=じめん lv=50 sex=f hp=167 atk=139 def=179 spe=163 s_atk=126 s_def=149 item=きあいのハチマキ moves=まもる,れいとうビーム happiness=145 hidden_power=いわ/33
+サナギラス type=じめん/いわ lv=50 sex=f hp=212 atk=180 def=91 spe=188 s_atk=73 s_def=67 item=にがいきのみ moves=まもる,ようかいえき,こらえる happiness=46 hidden_power=ドラゴン/44
+
+turn 1
+choose: 1p=move1 2p=move1
+2p protect: 152/255 => yes
+1p crit: 9/256 => yes
+1p damage: 12/39 => 228
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 66/255 => yes
+1p crit: 152/256 => no
+1p damage: 31/39 => 247

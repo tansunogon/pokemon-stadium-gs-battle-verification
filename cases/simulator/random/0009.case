@@ -1,0 +1,61 @@
+format: 1
+# ランダムな対戦
+rule: normal
+
+party 1p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=216 atk=108 def=39 spe=136 s_atk=85 s_def=162 item=きあいのハチマキ moves=メガホーン,あわ,みがわり,なきごえ happiness=16 hidden_power=こおり/47 ppup=0,3,0,1
+エレキッド type=でんき lv=50 sex=m hp=167 atk=76 def=89 spe=99 s_atk=152 s_def=52 moves=メガトンキック,かいりき,バリアー,きゅうけつ hidden_power=でんき/56 ppup=1,0,3,3
+
+party 2p: 3
+デンリュウ type=でんき lv=50 sex=f hp=141 atk=33 def=70 spe=158 s_atk=75 s_def=58 item=こおったきのみ moves=テレポート hidden_power=ドラゴン/35 pp=15 ppup=3
+パルシェン type=みず/こおり lv=50 sex=f hp=74 atk=50 def=104 spe=89 s_atk=151 s_def=111 item=きせきのタネ moves=ばくれつパンチ,いやしのすず,メガホーン,かみなり hidden_power=みず/31 ppup=1,0,1,0
+コイキング type=みず lv=50 sex=m hp=64 atk=130 def=103 spe=141 s_atk=50 s_def=104 item=くろいメガネ moves=１０まんボルト,かくばる,あばれる,みずでっぽう hidden_power=むし/68 ppup=0,3,0,0
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 8/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 25/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 2/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+1p crit: 211/256 => no
+1p damage: 7/39 => 223
+1p secondary: 25/256 => yes
+2p crit: 245/256 => no
+2p accuracy: 110/256 => yes
+2p secondary: 180/256 => no
+2p damage: 25/39 => 241
+
+turn 4
+choose: 1p=move2 2p=move4
+1p crit: 142/256 => no
+1p damage: 32/39 => 248
+1p secondary: 26/256 => no
+2p crit: 228/256 => no
+2p accuracy: 154/256 => yes
+2p secondary: 157/256 => no
+2p damage: 30/39 => 246
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 116/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 52/256 => no
+2p damage: 31/39 => 247
+2p secondary: 50/256 => no
+1p crit: 111/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 108/256 => yes

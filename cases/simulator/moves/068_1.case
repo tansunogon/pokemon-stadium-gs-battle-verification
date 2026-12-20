@@ -1,0 +1,55 @@
+format: 1
+# 技: カウンター
+rule: normal
+
+party 1p: 3
+バルキー type=かくとう lv=50 sex=m hp=234 atk=155 def=179 spe=66 s_atk=74 s_def=168 moves=カウンター,せいちょう,ほろびのうた,でんきショック hidden_power=はがね/64
+ベトベトン type=どく lv=50 sex=f hp=200 atk=81 def=196 spe=61 s_atk=159 s_def=91 item=せんせいのツメ moves=カウンター,じこあんじ,やつあたり,はねる happiness=235 hidden_power=でんき/46
+クサイハナ type=くさ/どく lv=50 sex=f hp=153 atk=173 def=154 spe=106 s_atk=198 s_def=86 moves=カウンター,すてみタックル,えんまく,ハサミギロチン hidden_power=ゴースト/45
+
+party 2p: 3
+カイリキー type=かくとう lv=50 sex=f hp=180 atk=113 def=186 spe=174 s_atk=131 s_def=73 item=せんせいのツメ moves=いたみわけ,すなかけ,でんこうせっか happiness=232 hidden_power=みず/36
+バンギラス type=いわ/あく lv=50 sex=f hp=172 atk=129 def=146 spe=160 s_atk=190 s_def=98 item=きあいのハチマキ moves=わたほうし,いたみわけ,きしかいせい happiness=246 hidden_power=ほのお/46
+ハクリュー type=ドラゴン lv=50 sex=f hp=209 atk=153 def=177 spe=60 s_atk=161 s_def=150 moves=まきびし,どろぼう happiness=69 hidden_power=あく/33
+
+turn 1
+choose: 1p=move3 2p=move2
+2p quick_claw: 9/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p quick_claw: 211/256 => no
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=2 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 60/256 => yes
+1p crit: 219/256 => no
+1p damage: 33/39 => 249
+
+turn 6
+choose: 1p=move3 2p=move2
+1p quick_claw: 60/256 => yes
+1p crit: 13/256 => yes
+1p damage: 39/39 => 255
+2p crit: 93/256 => no
+2p damage: 27/39 => 243
+2p secondary: 148/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+2p quick_claw: 242/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 73/256 => no
+2p damage: 2/39 => 218
+2p secondary: 217/256 => yes
