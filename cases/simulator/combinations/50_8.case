@@ -1,0 +1,24 @@
+format: 1
+# 組み合わせ: だいばくはつ 対 まもる
+rule: normal
+
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=236 atk=104 def=172 spe=76 s_atk=102 s_def=73 item=ふしぎなきのみ moves=だいばくはつ,ほろびのうた,からではさむ happiness=78 hidden_power=いわ/63
+マリル type=みず lv=50 sex=m hp=156 atk=153 def=92 spe=121 s_atk=65 s_def=136 item=けむりだま moves=だいばくはつ,でんこうせっか,うずしお,ひのこ happiness=134 hidden_power=むし/61
+
+party 2p: 2
+シードラ type=みず lv=50 sex=f hp=185 atk=132 def=114 spe=123 s_atk=66 s_def=142 moves=まもる,ダブルニードル,１０まんボルト,どくガス hidden_power=はがね/44
+ニドラン♂ type=どく lv=50 sex=m hp=235 atk=194 def=191 spe=189 s_atk=125 s_def=147 item=せんせいのツメ moves=まもる,ミサイルばり,すなかけ,はなびらのまい happiness=40 hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p protect: 79/255 => yes
+1p crit: 215/256 => no
+1p damage: 39/39 => 255
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 208/255 => no
+1p crit: 183/256 => no
+1p damage: 2/39 => 218

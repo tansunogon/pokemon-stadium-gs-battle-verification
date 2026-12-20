@@ -1,0 +1,63 @@
+format: 1
+# 組み合わせ: にほんばれ・かみなり 対 なし
+rule: normal
+
+party 1p: 2
+マグマラシ type=ほのお lv=50 sex=f hp=149 atk=82 def=92 spe=112 s_atk=150 s_def=173 item=にがいきのみ moves=にほんばれ,かみなり,こころのめ hidden_power=かくとう/49
+ロコン type=ほのお lv=50 sex=f hp=231 atk=128 def=81 spe=75 s_atk=63 s_def=147 moves=にほんばれ,かみなり,ミサイルばり,じばく happiness=145 hidden_power=こおり/51
+
+party 2p: 3
+アリアドス type=どく/むし lv=50 sex=m hp=165 atk=185 def=79 spe=136 s_atk=117 s_def=62 item=おうごんのみ moves=オーロラビーム,ホネブーメラン,しめつける,しんそく hidden_power=くさ/67
+シャワーズ type=みず lv=50 sex=f hp=215 atk=71 def=103 spe=115 s_atk=158 s_def=198 item=やわらかいすな moves=でんじは,ころがる,あばれる,あやしいひかり hidden_power=じめん/39
+ライチュウ type=でんき lv=50 sex=m hp=232 atk=82 def=95 spe=183 s_atk=152 s_def=195 item=ラッキーパンチ moves=まきつく,じこさいせい,やどりぎのタネ hidden_power=でんき/52
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 132/256 => no
+2p damage: 18/39 => 234
+2p secondary: 26/256 => no
+1p crit: 11/256 => yes
+1p accuracy: 133/256 => yes
+1p secondary: 39/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p rampage_turns: 1/2 => 2
+2p crit: 7/256 => yes
+2p damage: 22/39 => 238
+
+turn 3
+choose: 1p=move2 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 95/256 => no
+2p damage: 9/39 => 225
+1p crit: 13/256 => yes
+1p accuracy: 170/256 => no
+1p secondary: 36/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move1 2p=switch3
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p accuracy: 115/256 => yes
+1p secondary: 6/256 => yes
+1p damage: 39/39 => 255
+
+turn 7
+choose: 1p=move1 2p=move1
+2p paralysis: 34/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 236/256 => no
+1p accuracy: 242/256 => no
+1p secondary: 52/256 => yes
+2p paralysis: 40/256 => yes

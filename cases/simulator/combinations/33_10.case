@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: カウンター 対 めざめるパワー
+rule: normal
+
+party 1p: 2
+ダグトリオ type=じめん lv=50 sex=f hp=226 atk=102 def=193 spe=94 s_atk=132 s_def=73 item=りゅうのキバ moves=カウンター,キノコのほうし,ミサイルばり,とびひざげり happiness=146 hidden_power=じめん/47
+ズバット type=どく/ひこう lv=50 sex=f hp=154 atk=87 def=78 spe=136 s_atk=99 s_def=68 item=もくたん moves=カウンター,エアロブラスト,せいなるほのお,メロメロ hidden_power=くさ/49
+
+party 2p: 2
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=234 atk=72 def=65 spe=83 s_atk=86 s_def=85 item=まがったスプーン moves=めざめるパワー,エアロブラスト,ひのこ,からではさむ hidden_power=でんき/46
+ポリゴン２ type=ノーマル lv=50 sex=none hp=176 atk=150 def=71 spe=117 s_atk=116 s_def=149 moves=めざめるパワー,いびき,からではさむ,みだれひっかき hidden_power=じめん/36
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p secondary: 64/256 => no
+
+turn 2
+choose: 1p=move3 2p=move1
+1p accuracy: 202/256 => yes
+1p crit: 98/256 => no
+1p damage: 27/39 => 243
+1p multi_hit: 8/8 => 5
+1p crit: 13/256 => yes
+1p damage: 39/39 => 255
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+1p crit: 238/256 => no
+1p damage: 32/39 => 248
+2p crit: 10/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 15/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 179/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 222/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 3/256 => yes

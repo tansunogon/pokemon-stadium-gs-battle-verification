@@ -1,0 +1,63 @@
+format: 1
+# 組み合わせ: きせきのみ・ねむる 対 あやしいひかり・たいあたり
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=50 sex=m hp=394 atk=192 def=179 spe=154 s_atk=190 s_def=129 item=きせきのみ moves=ねむる,いびき,バブルこうせん,あまえる hidden_power=じめん/52
+ワンリキー type=かくとう lv=50 sex=m hp=269 atk=176 def=153 spe=69 s_atk=130 s_def=127 item=きせきのみ moves=ねむる,きゅうけつ,たいあたり,みねうち hidden_power=でんき/57
+ヤドキング type=みず/エスパー lv=50 sex=f hp=222 atk=180 def=164 spe=99 s_atk=169 s_def=188 item=きせきのみ moves=ねむる,ほえる,ソニックブーム,けたぐり hidden_power=ほのお/47
+
+party 2p: 3
+マダツボミ type=くさ/どく lv=50 sex=m hp=299 atk=156 def=163 spe=121 s_atk=78 s_def=198 item=しんぴのしずく moves=あやしいひかり,たいあたり,やどりぎのタネ,のろい happiness=6 hidden_power=みず/62
+カイロス type=むし lv=50 sex=m hp=201 atk=196 def=100 spe=68 s_atk=141 s_def=166 item=きあいのハチマキ moves=あやしいひかり,たいあたり,うたう,クモのす hidden_power=ひこう/52
+ワンリキー type=かくとう lv=50 sex=m hp=351 atk=123 def=123 spe=90 s_atk=148 s_def=61 item=きよめのおふだ moves=あやしいひかり,たいあたり,こらえる,オクタンほう hidden_power=エスパー/50
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 8/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 64/256 => yes
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 3/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 26/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 162/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+
+turn 4
+choose: 1p=move4 2p=move2
+2p crit: 15/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 234/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 220/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 9/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+1p crit: 2/256 => yes
+1p damage: 30/39 => 246
+1p secondary: 6/256 => yes
+2p confuse_turns: 2/4 => 3
+
+turn 7
+choose: 1p=move1 2p=move2
+1p confusion: 2/2 => no
+2p crit: 145/256 => no
+2p damage: 38/39 => 254
+2p accuracy: 199/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 38/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 243/256 => no

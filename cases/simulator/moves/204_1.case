@@ -3,53 +3,70 @@ format: 1
 rule: normal
 
 party 1p: 2
-ピィ type=ノーマル lv=50 sex=f hp=239 atk=116 def=157 spe=168 s_atk=95 s_def=158 item=メタルパウダー moves=あまえる,うらみ hidden_power=いわ/51
-コンパン type=どく/むし lv=50 sex=m hp=220 atk=177 def=73 spe=171 s_atk=179 s_def=148 item=まひなおしのみ moves=あまえる,れんぞくぎり,シャドーボール,からみつく hidden_power=でんき/53
+メリープ type=でんき lv=50 sex=m hp=194 atk=67 def=93 spe=129 s_atk=133 s_def=144 item=せんせいのツメ moves=あまえる,からではさむ,ホネこんぼう,げんしのちから happiness=1 hidden_power=どく/68
+マンキー type=かくとう lv=50 sex=f hp=244 atk=61 def=109 spe=63 s_atk=91 s_def=170 item=おうじゃのしるし moves=あまえる,まきびし hidden_power=ひこう/39
 
 party 2p: 2
-サンダー type=でんき/ひこう lv=50 sex=none hp=221 atk=96 def=178 spe=75 s_atk=169 s_def=181 moves=てんしのキッス,みねうち hidden_power=じめん/34
-ギャロップ type=ほのお lv=50 sex=f hp=216 atk=181 def=93 spe=178 s_atk=168 s_def=65 moves=てんしのキッス,まきつく,みねうち,おいうち happiness=164 hidden_power=ひこう/46
+リングマ type=ノーマル lv=50 sex=m hp=158 atk=183 def=161 spe=135 s_atk=83 s_def=125 item=ひかりのこな moves=いあいぎり,オーロラビーム hidden_power=むし/66
+コラッタ type=ノーマル lv=50 sex=m hp=157 atk=183 def=92 spe=109 s_atk=97 s_def=141 moves=メガドレイン,でんきショック,トライアタック hidden_power=ほのお/70
 
 turn 1
-choose: 1p=move1 2p=move1
-2p accuracy: 191/256 => yes
-2p confuse_turns: 2/4 => 3
+choose: 1p=move1 2p=move2
+1p quick_claw: 60/256 => yes
+1p accuracy: 59/256 => yes
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+2p secondary: 51/256 => no
 
 turn 2
-choose: 1p=move1 2p=move1
-1p confusion: 1/2 => yes
-2p accuracy: 130/256 => yes
+choose: 1p=move1 2p=move2
+1p quick_claw: 215/256 => no
+2p crit: 4/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 25/256 => yes
+1p accuracy: 233/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move2
-1p confusion: 1/2 => yes
-2p crit: 7/256 => yes
-2p damage: 33/39 => 249
+choose: 1p=move1 2p=move1
+1p quick_claw: 2/256 => yes
+1p accuracy: 219/256 => yes
+2p crit: 124/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 83/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p accuracy: 170/256 => yes
-2p confuse_turns: 4/4 => 5
+1p quick_claw: 34/256 => yes
+1p accuracy: 160/256 => yes
+2p crit: 9/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 43/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move2
-1p confusion: 1/2 => yes
-2p crit: 10/256 => yes
-2p damage: 34/39 => 250
+1p quick_claw: 47/256 => yes
+1p accuracy: 210/256 => yes
+2p crit: 124/256 => no
+2p damage: 28/39 => 244
+2p secondary: 175/256 => no
+replace: 1p=2
 
 turn 6
 choose: 1p=move1 2p=move2
-1p confusion: 1/2 => yes
-2p crit: 17/256 => yes
+2p crit: 10/256 => yes
 2p damage: 26/39 => 242
+2p secondary: 4/256 => yes
+1p accuracy: 117/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move2
-1p confusion: 1/2 => yes
-2p crit: 131/256 => no
-2p damage: 15/39 => 231
+choose: 1p=move2 2p=move2
+2p crit: 118/256 => no
+2p damage: 9/39 => 225
+2p secondary: 58/256 => no
 
 turn 8
 choose: 1p=move1 2p=move1
-1p confusion: 2/2 => no
-2p accuracy: 44/256 => yes
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 243/256 => no
+1p accuracy: 131/256 => yes

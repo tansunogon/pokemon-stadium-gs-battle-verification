@@ -1,0 +1,63 @@
+format: 1
+# 組み合わせ: まるくなる・バトンタッチ・ころがる 対 はねる
+rule: normal
+
+party 1p: 2
+ゼニガメ type=みず lv=50 sex=m hp=292 atk=168 def=169 spe=141 s_atk=90 s_def=133 item=くろおび moves=まるくなる,バトンタッチ,ころがる,したでなめる hidden_power=くさ/51
+フォレトス type=むし/はがね lv=50 sex=f hp=307 atk=91 def=105 spe=168 s_atk=85 s_def=167 item=せんせいのツメ moves=まるくなる,バトンタッチ,ころがる,いかりのまえば happiness=160 hidden_power=かくとう/37
+
+party 2p: 2
+ハクリュー type=ドラゴン lv=50 sex=m hp=336 atk=66 def=79 spe=178 s_atk=155 s_def=194 item=のろいのおふだ moves=はねる,スピードスター,はらだいこ,メガトンキック happiness=68 hidden_power=むし/64
+デンリュウ type=でんき lv=50 sex=f hp=367 atk=146 def=196 spe=177 s_atk=192 s_def=80 item=おうじゃのしるし moves=はねる,かみつく,まきびし,つのドリル hidden_power=むし/44
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 30/256 => no
+1p accuracy: 64/256 => yes
+1p damage: 2/39 => 218
+
+turn 2
+choose: 1p=none 2p=move1
+1p crit: 13/256 => yes
+1p accuracy: 230/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+1p quick_claw: 48/256 => yes
+2p crit: 86/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 72/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 60/256 => yes
+1p crit: 121/256 => no
+1p accuracy: 229/256 => yes
+1p damage: 26/39 => 242
+
+turn 6
+choose: 1p=none 2p=move1
+1p quick_claw: 41/256 => yes
+1p crit: 17/256 => yes
+1p accuracy: 198/256 => yes
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=none 2p=move1
+1p quick_claw: 159/256 => no
+1p crit: 16/256 => yes
+1p accuracy: 95/256 => yes
+1p damage: 19/39 => 235
+replace: 2p=2
+
+turn 8
+choose: 1p=none 2p=move4
+1p quick_claw: 26/256 => yes
+1p crit: 17/256 => yes
+1p accuracy: 229/256 => yes
+1p damage: 25/39 => 241
+2p accuracy: 78/256 => no

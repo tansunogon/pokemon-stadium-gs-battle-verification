@@ -1,0 +1,64 @@
+format: 1
+# 組み合わせ: れいとうビーム 対 あなをほる
+rule: normal
+
+party 1p: 2
+マダツボミ type=くさ/どく lv=50 sex=f hp=250 atk=67 def=173 spe=126 s_atk=151 s_def=144 item=くろいメガネ moves=れいとうビーム,つるのムチ,ハサミギロチン,ねむる hidden_power=ほのお/39
+ハリーセン type=みず/どく lv=50 sex=f hp=257 atk=164 def=195 spe=198 s_atk=141 s_def=167 item=きあいのハチマキ moves=れいとうビーム,テレポート,みだれづき,りゅうのいぶき hidden_power=ひこう/32
+
+party 2p: 3
+ハッサム type=むし/はがね lv=50 sex=f hp=235 atk=189 def=161 spe=117 s_atk=69 s_def=144 moves=あなをほる,マグニチュード hidden_power=ほのお/47
+ウツボット type=くさ/どく lv=50 sex=f hp=236 atk=69 def=84 spe=118 s_atk=76 s_def=193 item=きあいのハチマキ moves=あなをほる,ねむる,いびき,ようかいえき hidden_power=いわ/32
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=191 atk=164 def=83 spe=83 s_atk=165 s_def=62 item=じしゃく moves=あなをほる,こなゆき,いかりのまえば,スパーク hidden_power=かくとう/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 20/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 28/39 => 244
+1p secondary: 1/256 => yes
+2p thaw: 26/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+2p thaw: 19/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 20/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 172/256 => no
+1p damage: 20/39 => 236
+1p secondary: 201/256 => no
+2p thaw: 18/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 5/39 => 221
+1p secondary: 120/256 => no
+
+turn 7
+choose: 1p=move1 2p=none
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+1p secondary: 21/256 => yes
+2p crit: 18/256 => no
+2p damage: 31/39 => 247
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p secondary: 24/256 => yes

@@ -1,0 +1,66 @@
+format: 1
+# 組み合わせ: へんしん・ふくろだたき 対 ふくろだたき・はねる
+rule: normal
+
+party 1p: 2
+ブルー type=ノーマル lv=50 sex=f hp=202 atk=147 def=83 spe=118 s_atk=63 s_def=162 moves=へんしん,ふくろだたき,たいあたり,きりさく happiness=22 hidden_power=くさ/48
+ミュウ type=エスパー lv=50 sex=none hp=147 atk=138 def=156 spe=106 s_atk=137 s_def=142 item=おまもりこばん moves=へんしん,ふくろだたき,フラッシュ,じこさいせい hidden_power=はがね/39
+
+party 2p: 2
+ピクシー type=ノーマル lv=50 sex=f hp=180 atk=102 def=195 spe=88 s_atk=68 s_def=150 item=きのみ moves=ふくろだたき,はねる,かみくだく,ねんりき hidden_power=ゴースト/34
+キレイハナ type=くさ lv=50 sex=f hp=140 atk=102 def=138 spe=104 s_atk=170 s_def=135 item=きあいのハチマキ moves=ふくろだたき,はねる,メガトンパンチ,きりさく happiness=202 hidden_power=かくとう/45
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move2
+both speed_tie: 2/2 => 2p
+
+turn 3
+choose: 1p=move2 2p=move2
+both speed_tie: 2/2 => 2p
+
+turn 4
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 11/256 => yes
+2p damage: 15/39 => 231
+2p crit: 96/256 => no
+2p damage: 15/39 => 231
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p crit: 18/256 => no
+1p damage: 10/39 => 226
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+2p crit: 16/256 => yes
+2p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 7
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p crit: 10/256 => yes
+2p damage: 35/39 => 251
+
+turn 8
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 251/256 => no
+1p damage: 20/39 => 236
+1p crit: 220/256 => no
+1p damage: 28/39 => 244
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+2p crit: 202/256 => no
+2p damage: 26/39 => 242

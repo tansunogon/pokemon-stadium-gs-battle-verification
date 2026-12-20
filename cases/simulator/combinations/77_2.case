@@ -1,0 +1,70 @@
+format: 1
+# 組み合わせ: にほんばれ・かみなり 対 なし
+rule: normal
+
+party 1p: 2
+コラッタ type=ノーマル lv=50 sex=f hp=229 atk=154 def=189 spe=170 s_atk=76 s_def=102 item=たべのこし moves=にほんばれ,かみなり,どくのこな hidden_power=でんき/36
+リザード type=ほのお lv=50 sex=m hp=209 atk=74 def=178 spe=78 s_atk=127 s_def=115 item=メタルパウダー moves=にほんばれ,かみなり,まるくなる hidden_power=ドラゴン/47
+
+party 2p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=177 atk=121 def=113 spe=186 s_atk=168 s_def=177 moves=オーロラビーム,はたく,スプーンまげ,こなゆき happiness=170 hidden_power=じめん/31
+プクリン type=ノーマル lv=50 sex=f hp=195 atk=181 def=64 spe=117 s_atk=75 s_def=185 item=にがいきのみ moves=ねむる,いびき,ねんりき,メガトンキック hidden_power=ほのお/57
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 14/256 => yes
+2p damage: 12/39 => 228
+2p secondary: 8/256 => yes
+1p accuracy: 84/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p secondary: 219/256 => no
+1p crit: 13/256 => yes
+1p accuracy: 118/256 => yes
+1p secondary: 87/256 => no
+1p damage: 31/39 => 247
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 10/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 10/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+2p secondary: 16/256 => yes
+1p thaw: 11/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 1/256 => yes
+2p damage: 19/39 => 235
+replace: 2p=2
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 178/256 => yes
+1p secondary: 64/256 => yes
+1p damage: 32/39 => 248
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 17/256 => yes
+1p accuracy: 179/256 => no
+1p secondary: 31/256 => yes
+2p paralysis: 30/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 73/256 => no
+1p accuracy: 178/256 => yes
+1p secondary: 164/256 => no
+1p damage: 19/39 => 235
+2p paralysis: 46/256 => yes

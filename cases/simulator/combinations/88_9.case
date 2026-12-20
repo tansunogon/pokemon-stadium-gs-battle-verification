@@ -1,0 +1,86 @@
+format: 1
+# 組み合わせ: 持ち物なし・どろぼう 対 おうじゃのしるし・どろぼう・たいあたり
+rule: normal
+
+party 1p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=205 atk=83 def=135 spe=175 s_atk=174 s_def=72 moves=どろぼう,はなびらのまい,プレゼント,きあいだめ hidden_power=むし/49
+ハクリュー type=ドラゴン lv=50 sex=f hp=183 atk=64 def=90 spe=125 s_atk=96 s_def=152 moves=どろぼう,じごくぐるま,じばく,からにこもる hidden_power=かくとう/41
+
+party 2p: 2
+コイル type=でんき/はがね lv=50 sex=none hp=248 atk=163 def=161 spe=183 s_atk=161 s_def=170 item=おうじゃのしるし moves=どろぼう,たいあたり,みだれひっかき,すてみタックル hidden_power=でんき/59
+ストライク type=ひこう/むし lv=50 sex=f hp=159 atk=163 def=149 spe=141 s_atk=166 s_def=194 item=おうじゃのしるし moves=どろぼう,たいあたり,ころがる,きあいだめ hidden_power=ゴースト/32
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 112/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 243/256 => no
+1p crit: 3/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 248/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 109/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 70/256 => yes
+1p crit: 169/256 => no
+1p damage: 17/39 => 233
+1p secondary: 165/256 => yes
+1p kings_rock: 30/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 181/256 => yes
+1p crit: 1/256 => yes
+1p damage: 38/39 => 254
+1p secondary: 147/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+2p crit: 5/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 3/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 16/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 91/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 144/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 130/256 => yes
+2p kings_rock: 173/256 => no
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 203/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 130/256 => yes
+1p crit: 194/256 => no
+1p damage: 25/39 => 241
+1p secondary: 7/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 162/256 => yes
+2p crit: 7/256 => yes
+2p damage: 27/39 => 243
+2p multi_hit: 5/8 => 3
+2p crit: 12/256 => yes
+2p damage: 22/39 => 238
+2p crit: 50/256 => no
+2p damage: 30/39 => 246
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p secondary: 167/256 => yes
+1p kings_rock: 7/256 => yes

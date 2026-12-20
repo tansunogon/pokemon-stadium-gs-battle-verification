@@ -1,0 +1,38 @@
+format: 1
+# 組み合わせ: ほろびのうた 対 交代
+rule: normal
+
+party 1p: 2
+スピアー type=どく/むし lv=50 sex=f hp=216 atk=129 def=127 spe=85 s_atk=127 s_def=87 item=くろおび moves=ほろびのうた,せいなるほのお,いわおとし,にほんばれ hidden_power=かくとう/47
+アンノーン type=エスパー lv=50 sex=none hp=224 atk=128 def=98 spe=134 s_atk=162 s_def=150 item=りゅうのウロコ moves=ほろびのうた,はさむ,ねごと,あまえる hidden_power=むし/44
+
+party 2p: 2
+マンタイン type=みず/ひこう lv=50 sex=m hp=250 atk=178 def=138 spe=146 s_atk=193 s_def=131 item=くろおび moves=かくばる,テレポート,りゅうのいかり,こうそくスピン hidden_power=どく/52
+ニューラ type=こおり/あく lv=50 sex=f hp=149 atk=119 def=122 spe=80 s_atk=195 s_def=70 item=とけないこおり moves=マッハパンチ,あくむ,ヘドロこうげき,がまん happiness=179 hidden_power=くさ/31
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=switch1
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=switch1
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=switch2
+
+turn 6
+choose: 1p=move1 2p=switch1
+
+turn 7
+choose: 1p=move2 2p=switch2
+1p crit: 156/256 => no
+1p damage: 13/39 => 229
+
+turn 8
+choose: 1p=move1 2p=switch1

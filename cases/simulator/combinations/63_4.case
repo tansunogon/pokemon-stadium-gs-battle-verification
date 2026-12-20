@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: いびき・いばる 対 じたばた・まもる
+rule: normal
+
+party 1p: 3
+ヘルガー type=ほのお/あく lv=50 sex=f hp=345 atk=119 def=113 spe=165 s_atk=172 s_def=69 item=みずたまリボン moves=いびき,いばる,いわくだき,ねんりき hidden_power=エスパー/44
+ニドリーノ type=どく lv=50 sex=m hp=370 atk=168 def=157 spe=135 s_atk=123 s_def=183 item=けむりだま moves=いびき,いばる,ボーンラッシュ,だいもんじ hidden_power=かくとう/54
+ランターン type=みず/でんき lv=50 sex=f hp=215 atk=117 def=80 spe=179 s_atk=162 s_def=129 item=きあいのハチマキ moves=いびき,いばる,いやなおと,はたく hidden_power=どく/38
+
+party 2p: 2
+ライチュウ type=でんき lv=50 sex=f hp=373 atk=155 def=82 spe=163 s_atk=106 s_def=126 item=もくたん moves=じたばた,まもる,ハサミギロチン,あまえる happiness=20 hidden_power=ドラゴン/50
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=227 atk=87 def=179 spe=130 s_atk=180 s_def=140 item=みずたまリボン moves=じたばた,まもる,みやぶる,みちづれ happiness=86 hidden_power=むし/31
+
+turn 1
+choose: 1p=move1 2p=move2
+2p protect: 208/255 => yes
+1p crit: 8/256 => yes
+1p damage: 15/39 => 231
+1p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move2 2p=move3
+1p accuracy: 181/256 => yes
+1p confuse_turns: 2/4 => 3
+2p confusion: 2/2 => no
+2p accuracy: 163/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p confusion: 2/2 => no
+2p protect: 179/255 => yes
+1p crit: 46/256 => no
+1p damage: 17/39 => 233
+1p secondary: 159/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+2p protect: 60/255 => yes
+
+turn 5
+choose: 1p=move4 2p=move1
+1p crit: 235/256 => no
+1p damage: 2/39 => 218
+1p secondary: 243/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 234/256 => no
+1p damage: 20/39 => 236
+1p secondary: 73/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 15/39 => 231
+1p secondary: 1/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+1p secondary: 76/256 => yes

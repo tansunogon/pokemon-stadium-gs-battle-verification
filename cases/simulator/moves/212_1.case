@@ -2,61 +2,52 @@ format: 1
 # 技: くろいまなざし
 rule: normal
 
-party 1p: 2
-ヤミカラス type=ひこう/あく lv=50 sex=f hp=169 atk=93 def=113 spe=181 s_atk=66 s_def=91 item=しんぴのしずく moves=くろいまなざし,ちいさくなる,ピヨピヨパンチ,しんそく hidden_power=いわ/39
-キングドラ type=みず/ドラゴン lv=50 sex=m hp=248 atk=67 def=119 spe=115 s_atk=140 s_def=160 item=ひかりのこな moves=くろいまなざし,どくガス,おんがえし,へびにらみ happiness=33 hidden_power=でんき/56
+party 1p: 3
+ゴルダック type=みず lv=50 sex=m hp=189 atk=177 def=193 spe=161 s_atk=66 s_def=199 item=くろいメガネ moves=くろいまなざし,かくばる,ほえる,テレポート hidden_power=はがね/69
+パウワウ type=みず lv=50 sex=f hp=141 atk=88 def=70 spe=188 s_atk=99 s_def=77 item=もくたん moves=くろいまなざし,いかりのまえば hidden_power=じめん/43
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=254 atk=72 def=60 spe=136 s_atk=184 s_def=182 item=メタルパウダー moves=くろいまなざし,どろぼう,テレポート,ゴッドバード hidden_power=みず/47
 
-party 2p: 2
-クロバット type=どく/ひこう lv=50 sex=f hp=173 atk=130 def=151 spe=129 s_atk=93 s_def=196 item=ぎんのこな moves=たたきつける,したでなめる,すてみタックル,マグニチュード hidden_power=むし/33
-アリアドス type=どく/むし lv=50 sex=f hp=255 atk=109 def=90 spe=154 s_atk=149 s_def=107 moves=したでなめる hidden_power=でんき/44
+party 2p: 3
+ギャロップ type=ほのお lv=50 sex=m hp=223 atk=96 def=143 spe=102 s_atk=61 s_def=60 item=もくたん moves=とっしん,あまえる happiness=85 hidden_power=むし/52
+キングラー type=みず lv=50 sex=m hp=242 atk=193 def=128 spe=172 s_atk=139 s_def=168 moves=トライアタック,はっぱカッター,すなあらし,ホネこんぼう happiness=5 hidden_power=でんき/70
+グライガー type=じめん/ひこう lv=50 sex=f hp=173 atk=114 def=123 spe=93 s_atk=145 s_def=102 item=くろいメガネ moves=しっぽをふる,ものまね,からてチョップ,はなびらのまい happiness=83 hidden_power=エスパー/35
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 16/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 189/256 => yes
+choose: 1p=switch3 2p=move2
 
 turn 2
 choose: 1p=move1 2p=move2
-2p crit: 211/256 => no
-2p damage: 38/39 => 254
-2p secondary: 145/256 => no
 
 turn 3
-choose: 1p=move3 2p=move3
-1p crit: 5/256 => yes
-1p damage: 4/39 => 220
-1p secondary: 6/256 => yes
-1p confuse_turns: 3/4 => 4
-2p confusion: 1/2 => yes
+choose: 1p=move1 2p=move1
+2p crit: 229/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 38/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p confusion: 1/2 => yes
+2p crit: 112/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 138/256 => yes
 
 turn 5
-choose: 1p=move1 2p=move4
-2p confusion: 1/2 => yes
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 216/256 => yes
 
 turn 6
-choose: 1p=move3 2p=move3
-1p crit: 17/256 => yes
-1p damage: 22/39 => 238
-1p secondary: 51/256 => yes
-2p crit: 11/256 => yes
-2p damage: 23/39 => 239
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 6/256 => yes
 replace: 1p=2
 
 turn 7
-choose: 1p=move2 2p=move3
-2p crit: 83/256 => no
-2p damage: 23/39 => 239
-2p accuracy: 235/256 => yes
-1p accuracy: 220/256 => no
+choose: 1p=move1 2p=move2
 
 turn 8
-choose: 1p=move1 2p=move2
-2p crit: 17/256 => yes
-2p damage: 13/39 => 229
-2p accuracy: 236/256 => no
-2p secondary: 18/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 1/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 56/256 => yes

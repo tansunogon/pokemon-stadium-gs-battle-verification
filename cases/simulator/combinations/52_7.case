@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: でんこうせっか 対 しんそく
+rule: normal
+
+party 1p: 2
+トサキント type=みず lv=50 sex=m hp=221 atk=63 def=118 spe=168 s_atk=200 s_def=195 item=ラッキーパンチ moves=でんこうせっか,ゆめくい,ピヨピヨパンチ,はがねのつばさ happiness=66 hidden_power=ひこう/60
+ヒトカゲ type=ほのお lv=50 sex=m hp=254 atk=155 def=61 spe=66 s_atk=119 s_def=198 item=くろおび moves=でんこうせっか,あやしいひかり hidden_power=エスパー/54
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=50 sex=m hp=183 atk=65 def=95 spe=103 s_atk=60 s_def=63 item=はかいのいでんし moves=しんそく,ねむる,ねごと,こうごうせい hidden_power=くさ/45
+タマタマ type=くさ/エスパー lv=50 sex=f hp=245 atk=97 def=108 spe=130 s_atk=109 s_def=168 item=おうじゃのしるし moves=しんそく,のろい,あくむ,どくガス hidden_power=ひこう/39
+
+turn 1
+choose: 1p=move3 2p=move1
+2p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+1p crit: 9/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 51/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
+2p confusion: 2/2 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 187/256 => no
+1p damage: 12/39 => 228
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 14/256 => yes
+1p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 126/256 => no
+1p damage: 27/39 => 243
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 229/256 => no
+1p damage: 15/39 => 231
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 17/39 => 233
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 23/39 => 239

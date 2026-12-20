@@ -1,0 +1,60 @@
+format: 1
+# 組み合わせ: スケッチ・ものまね・へんしん 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 2
+プリン type=ノーマル lv=50 sex=f hp=249 atk=162 def=195 spe=139 s_atk=112 s_def=198 item=おうじゃのしるし moves=スケッチ,ものまね,へんしん,トライアタック hidden_power=はがね/47
+マルマイン type=でんき lv=50 sex=none hp=260 atk=119 def=63 spe=62 s_atk=153 s_def=200 moves=スケッチ,ものまね,へんしん,スモッグ hidden_power=どく/57
+
+party 2p: 2
+ケーシィ type=エスパー lv=50 sex=f hp=148 atk=110 def=95 spe=140 s_atk=154 s_def=102 item=やけたきのみ moves=アンコール,かなしばり,うらみ,まわしげり hidden_power=こおり/41
+ヒノアラシ type=ほのお lv=50 sex=f hp=155 atk=168 def=72 spe=178 s_atk=175 s_def=147 item=きせきのみ moves=アンコール,かなしばり,うらみ,つばさでうつ hidden_power=ゴースト/36
+
+turn 1
+choose: 1p=move3 2p=move2
+2p accuracy: 141/256 => no
+
+turn 2
+choose: 1p=move3 2p=move2
+both speed_tie: 2/2 => 2p
+2p accuracy: 6/256 => yes
+1p spite: 3/4 => 4
+
+turn 3
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p encore_turns: 1/4 => 3
+2p accuracy: 253/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+2p accuracy: 234/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p accuracy: 130/256 => yes
+2p disable_turns: 6/7 => 6
+1p accuracy: 23/256 => yes
+1p disable_turns: 6/7 => 6
+
+turn 6
+choose: 1p=move3 2p=move3
+both speed_tie: 2/2 => 2p
+2p spite: 3/4 => 4
+1p spite: 2/4 => 3
+
+turn 7
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+1p spite: 2/4 => 3
+2p spite: 2/4 => 3
+
+turn 8
+choose: 1p=move4 2p=move3
+both speed_tie: 2/2 => 2p
+1p crit: 29/256 => no
+1p damage: 9/39 => 225
+1p accuracy: 216/256 => yes
+1p secondary: 77/256 => no

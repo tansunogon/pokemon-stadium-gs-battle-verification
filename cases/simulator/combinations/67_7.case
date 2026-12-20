@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: ねむる・ねごと 対 あくむ・たいあたり
+rule: normal
+
+party 1p: 2
+メタモン type=ノーマル lv=50 sex=none hp=238 atk=156 def=177 spe=147 s_atk=117 s_def=199 item=するどいくちばし moves=ねむる,ねごと,しんそく,しめつける happiness=58 hidden_power=みず/40
+オドシシ type=ノーマル lv=50 sex=f hp=324 atk=89 def=157 spe=120 s_atk=62 s_def=190 moves=ねむる,ねごと,こうごうせい,アイアンテール hidden_power=あく/42
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=f hp=294 atk=102 def=187 spe=81 s_atk=79 s_def=196 item=ピンクのリボン moves=あくむ,たいあたり,ねむる,いびき hidden_power=あく/37
+ストライク type=ひこう/むし lv=50 sex=f hp=331 atk=166 def=66 spe=119 s_atk=166 s_def=125 moves=あくむ,たいあたり,れいとうビーム,ホネブーメラン hidden_power=みず/36
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+2p accuracy: 6/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+1p sleep_talk: しめつける
+1p accuracy: 28/256 => yes
+1p crit: 246/256 => no
+1p damage: 14/39 => 230
+1p trap_turns: 2/4 => 4
+2p crit: 9/256 => yes
+2p damage: 8/39 => 224
+2p accuracy: 207/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p sleep_talk: ねむる
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 42/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 253/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 15/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 128/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 7/256 => yes

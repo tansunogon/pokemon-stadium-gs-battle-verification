@@ -1,0 +1,58 @@
+format: 1
+# 組み合わせ: おうじゃのしるし・ふくろだたき・きしかいせい 対 でんじは・たいあたり
+rule: normal
+
+party 1p: 1
+ワンリキー type=かくとう lv=50 sex=m hp=185 atk=168 def=110 spe=185 s_atk=165 s_def=75 item=おうじゃのしるし moves=ふくろだたき,きしかいせい,みやぶる,しっぽをふる hidden_power=ゴースト/49
+
+party 2p: 3
+モルフォン type=どく/むし lv=50 sex=m hp=246 atk=159 def=193 spe=114 s_atk=76 s_def=134 moves=でんじは,たいあたり,どろぼう hidden_power=くさ/56
+ピカチュウ type=でんき lv=50 sex=f hp=177 atk=86 def=94 spe=73 s_atk=106 s_def=79 item=やわらかいすな moves=でんじは,たいあたり,ミルクのみ,みねうち hidden_power=じめん/47
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=159 atk=142 def=60 spe=117 s_atk=103 s_def=96 item=きあいのハチマキ moves=でんじは,たいあたり,かげぶんしん,いわくだき hidden_power=かくとう/68
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 157/256 => no
+1p damage: 14/39 => 230
+
+turn 2
+choose: 1p=move1 2p=move1
+1p paralysis: 33/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 52/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 123/256 => yes
+1p paralysis: 6/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p paralysis: 63/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p paralysis: 33/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+2p crit: 9/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 242/256 => yes
+1p paralysis: 87/256 => no
+1p kings_rock: 121/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 11/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 242/256 => yes
+1p paralysis: 64/256 => no
+1p crit: 146/256 => no
+
+turn 8
+choose: 1p=move2 2p=move2
+2p crit: 81/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 101/256 => yes
+1p paralysis: 2/256 => yes

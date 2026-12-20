@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: ガラガラ・ふといホネ・はねる 対 あやしいひかり
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=m hp=190 atk=71 def=111 spe=69 s_atk=106 s_def=101 item=ふといホネ moves=はねる,どろかけ,オーロラビーム happiness=6 hidden_power=あく/63
+イシツブテ type=じめん/いわ lv=50 sex=m hp=250 atk=121 def=168 spe=95 s_atk=170 s_def=107 item=ふといホネ moves=はねる,かみくだく,いやなおと,ねごと hidden_power=はがね/61
+
+party 2p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=196 atk=197 def=164 spe=156 s_atk=137 s_def=185 item=せんせいのツメ moves=あやしいひかり,まわしげり,みきり,せいちょう hidden_power=エスパー/67
+マンタイン type=みず/ひこう lv=50 sex=m hp=189 atk=193 def=173 spe=194 s_atk=146 s_def=180 item=しんぴのしずく moves=あやしいひかり,いわなだれ,どくばり,タマゴうみ hidden_power=みず/52
+サイドン type=じめん/いわ lv=50 sex=f hp=230 atk=65 def=176 spe=111 s_atk=193 s_def=90 item=かたいいし moves=あやしいひかり,とっしん,ひっさつまえば hidden_power=むし/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 27/256 => yes
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 19/256 => yes
+1p confusion: 2/2 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p quick_claw: 35/256 => yes
+2p crit: 15/256 => yes
+2p damage: 23/39 => 239
+2p accuracy: 127/256 => yes
+2p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 32/256 => yes
+1p confusion: 2/2 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p confusion: 1/2 => yes

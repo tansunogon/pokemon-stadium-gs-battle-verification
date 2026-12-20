@@ -1,0 +1,63 @@
+format: 1
+# 組み合わせ: トライアタック・しめつける 対 みがわり
+rule: normal
+
+party 1p: 2
+マリル type=みず lv=50 sex=m hp=99 atk=170 def=144 spe=141 s_atk=192 s_def=62 item=きのみ moves=トライアタック,しめつける,ほのおのうず,スパーク hidden_power=あく/56
+フーディン type=エスパー lv=50 sex=m hp=50 atk=186 def=77 spe=67 s_atk=84 s_def=98 moves=トライアタック,しめつける,あさのひざし,はねる hidden_power=ゴースト/59
+
+party 2p: 2
+ニドリーノ type=どく lv=50 sex=m hp=89 atk=95 def=167 spe=134 s_atk=78 s_def=164 item=おうじゃのしるし moves=みがわり,どくどく,たたきつける,かえんぐるま happiness=34 hidden_power=どく/54
+アズマオウ type=みず lv=50 sex=m hp=120 atk=125 def=73 spe=161 s_atk=170 s_def=191 moves=みがわり,どくどく,けたぐり,しっぽをふる hidden_power=でんき/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 152/256 => no
+1p damage: 15/39 => 231
+1p secondary: 43/256 => yes
+1p tri_attack: こおり
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 10/39 => 226
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move1
+1p accuracy: 46/256 => yes
+1p crit: 229/256 => no
+1p damage: 20/39 => 236
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 7/256 => yes
+1p crit: 113/256 => no
+1p damage: 28/39 => 244
+1p trap_turns: 1/4 => 3
+
+turn 5
+choose: 1p=move2 2p=move1
+1p accuracy: 71/256 => yes
+1p crit: 2/256 => yes
+1p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move3 2p=move1
+1p accuracy: 96/256 => yes
+1p crit: 233/256 => no
+1p damage: 28/39 => 244
+1p trap_turns: 3/4 => 5
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 232/256 => no
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 171/256 => no
+1p damage: 12/39 => 228
+1p secondary: 25/256 => yes
+1p tri_attack: こおり

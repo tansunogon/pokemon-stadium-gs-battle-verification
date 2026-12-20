@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: でんこうせっか 対 しんそく
+rule: normal
+
+party 1p: 2
+ピィ type=ノーマル lv=50 sex=f hp=182 atk=104 def=140 spe=62 s_atk=168 s_def=89 item=きあいのハチマキ moves=でんこうせっか,わたほうし,まもる,こわいかお hidden_power=どく/44
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=217 atk=109 def=139 spe=103 s_atk=167 s_def=143 moves=でんこうせっか,ひかりのかべ,とびげり hidden_power=いわ/50
+
+party 2p: 2
+アーボ type=どく lv=50 sex=f hp=260 atk=110 def=152 spe=188 s_atk=195 s_def=159 item=じしゃく moves=しんそく,めざめるパワー,あさのひざし,はかいこうせん happiness=119 hidden_power=いわ/32
+アリゲイツ type=みず lv=50 sex=f hp=185 atk=126 def=193 spe=191 s_atk=116 s_def=150 item=かたいいし moves=しんそく,うらみ,メガホーン happiness=162 hidden_power=いわ/37
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 68/256 => no
+2p damage: 6/39 => 222
+1p crit: 15/256 => yes
+1p damage: 35/39 => 251
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 10/256 => yes
+2p damage: 7/39 => 223
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+
+turn 3
+choose: 1p=move3 2p=move1
+1p protect: 5/255 => yes
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 227/256 => no
+1p damage: 4/39 => 220
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+1p crit: 151/256 => no
+1p damage: 11/39 => 227
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 11/256 => yes
+2p damage: 14/39 => 230
+1p crit: 248/256 => no
+1p damage: 31/39 => 247
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 3/256 => yes
+1p damage: 27/39 => 243
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 128/256 => no
+1p damage: 31/39 => 247
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217

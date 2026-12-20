@@ -1,0 +1,55 @@
+format: 1
+# 組み合わせ: れいとうビーム 対 あなをほる
+rule: normal
+
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=151 atk=140 def=160 spe=146 s_atk=142 s_def=140 item=おうじゃのしるし moves=れいとうビーム,へんしん,いあいぎり hidden_power=かくとう/42
+モココ type=でんき lv=50 sex=m hp=206 atk=91 def=168 spe=200 s_atk=175 s_def=72 item=きあいのハチマキ moves=れいとうビーム,かみつく,かみなり,けたぐり hidden_power=むし/66
+
+party 2p: 2
+スイクン type=みず lv=50 sex=none hp=180 atk=134 def=147 spe=154 s_atk=89 s_def=121 item=おまもりこばん moves=あなをほる,あやしいひかり,ばくれつパンチ,でんじほう hidden_power=こおり/56
+アンノーン type=エスパー lv=50 sex=none hp=249 atk=126 def=84 spe=111 s_atk=122 s_def=131 item=もくたん moves=あなをほる,ようかいえき,メガドレイン,みやぶる happiness=253 hidden_power=かくとう/53
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move2 2p=none
+2p crit: 17/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=none 2p=none
+both speed_tie: 1/2 => 1p
+1p crit: 1/256 => yes
+1p damage: 25/39 => 241
+2p crit: 101/256 => no
+2p damage: 20/39 => 236
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 6
+choose: 1p=none 2p=none
+both speed_tie: 2/2 => 2p
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+1p crit: 9/256 => yes
+1p damage: 19/39 => 235
+1p kings_rock: 84/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 8
+choose: 1p=none 2p=none
+both speed_tie: 1/2 => 1p
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+2p crit: 203/256 => no
+2p damage: 25/39 => 241

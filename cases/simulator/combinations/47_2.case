@@ -2,56 +2,47 @@ format: 1
 # 組み合わせ: ひかりのかべ 対 なみのり
 rule: normal
 
-party 1p: 3
-ドククラゲ type=みず/どく lv=50 sex=f hp=145 atk=63 def=103 spe=127 s_atk=170 s_def=68 item=まがったスプーン moves=ひかりのかべ,くろいきり,スモッグ,やどりぎのタネ hidden_power=エスパー/45
-ゴルバット type=どく/ひこう lv=50 sex=m hp=162 atk=119 def=135 spe=60 s_atk=150 s_def=157 item=やわらかいすな moves=ひかりのかべ,くろいきり,プレゼント hidden_power=むし/59
-コラッタ type=ノーマル lv=50 sex=m hp=151 atk=171 def=118 spe=164 s_atk=127 s_def=146 item=りゅうのウロコ moves=ひかりのかべ,くろいきり,どくばり,へんしん hidden_power=こおり/54
+party 1p: 2
+ゴースト type=どく/ゴースト lv=50 sex=f hp=193 atk=182 def=92 spe=168 s_atk=93 s_def=145 item=はっかのみ moves=ひかりのかべ,くろいきり,げきりん,カウンター hidden_power=みず/32
+オムナイト type=みず/いわ lv=50 sex=m hp=155 atk=166 def=129 spe=179 s_atk=74 s_def=178 item=おうじゃのしるし moves=ひかりのかべ,くろいきり,しろいきり,かなしばり hidden_power=みず/64
 
 party 2p: 2
-ウパー type=みず/じめん lv=50 sex=f hp=245 atk=63 def=93 spe=164 s_atk=179 s_def=169 item=じしゃく moves=なみのり,いとをはく,きしかいせい happiness=218 hidden_power=ドラゴン/41
-エイパム type=ノーマル lv=50 sex=f hp=191 atk=106 def=119 spe=110 s_atk=168 s_def=152 item=くろいメガネ moves=なみのり,リフレクター,はたく,しっぽをふる hidden_power=でんき/46
+リングマ type=ノーマル lv=50 sex=f hp=242 atk=76 def=103 spe=168 s_atk=132 s_def=122 moves=なみのり,たいあたり,リフレクター,へんしん hidden_power=あく/34
+オオタチ type=ノーマル lv=50 sex=f hp=199 atk=176 def=130 spe=63 s_atk=167 s_def=72 moves=なみのり,せいなるほのお,したでなめる,かみなりパンチ hidden_power=ゴースト/47
 
 turn 1
 choose: 1p=move1 2p=move1
-2p crit: 11/256 => yes
-2p damage: 35/39 => 251
-replace: 1p=2
+both speed_tie: 2/2 => 2p
+2p crit: 3/256 => yes
+2p damage: 1/39 => 217
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 27/256 => no
-2p damage: 32/39 => 248
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 65/256 => no
-2p damage: 19/39 => 235
+choose: 1p=move4 2p=move1
+2p crit: 13/256 => yes
+2p damage: 32/39 => 248
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 95/256 => no
-2p damage: 31/39 => 247
+both speed_tie: 1/2 => 1p
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+replace: 1p=2
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 7/256 => yes
-2p damage: 36/39 => 252
-replace: 1p=3
+2p crit: 12/256 => yes
+2p damage: 9/39 => 225
 
 turn 6
 choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
-2p crit: 224/256 => no
-2p damage: 7/39 => 223
+2p crit: 9/256 => yes
+2p damage: 35/39 => 251
 
 turn 7
 choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-2p crit: 237/256 => no
-2p damage: 24/39 => 240
-
-turn 8
-choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
 2p crit: 15/256 => yes
-2p damage: 22/39 => 238
+2p damage: 12/39 => 228

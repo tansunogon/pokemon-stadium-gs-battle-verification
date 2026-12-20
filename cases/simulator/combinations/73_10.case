@@ -1,0 +1,76 @@
+format: 1
+# 組み合わせ: へんしん・ふくろだたき 対 ふくろだたき・はねる
+rule: normal
+
+party 1p: 2
+イノムー type=こおり/じめん lv=50 sex=m hp=148 atk=131 def=90 spe=131 s_atk=85 s_def=111 item=もくたん moves=へんしん,ふくろだたき,ミラーコート,ねむる happiness=181 hidden_power=くさ/65
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=196 atk=76 def=139 spe=130 s_atk=176 s_def=72 item=やわらかいすな moves=へんしん,ふくろだたき,きりさく,とびひざげり happiness=1 hidden_power=こおり/31
+
+party 2p: 2
+ダグトリオ type=じめん lv=50 sex=f hp=232 atk=127 def=62 spe=182 s_atk=158 s_def=116 item=メタルコート moves=ふくろだたき,はねる,マッハパンチ,クラブハンマー happiness=185 hidden_power=じめん/48
+マリルリ type=みず lv=50 sex=m hp=201 atk=193 def=100 spe=174 s_atk=171 s_def=148 moves=ふくろだたき,はねる,いかりのまえば,みらいよち hidden_power=はがね/54
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+1p crit: 13/256 => yes
+1p damage: 7/39 => 223
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 37/39 => 253
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+
+turn 3
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 10/256 => yes
+1p damage: 2/39 => 218
+1p crit: 120/256 => no
+1p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+2p crit: 128/256 => no
+2p damage: 32/39 => 248
+2p crit: 14/256 => yes
+2p damage: 24/39 => 240
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 8/256 => yes
+1p damage: 3/39 => 219
+1p crit: 189/256 => no
+1p damage: 12/39 => 228
+2p crit: 2/256 => yes
+2p damage: 29/39 => 245
+2p crit: 103/256 => no
+2p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p crit: 5/256 => yes
+1p damage: 33/39 => 249
+2p crit: 18/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 217/256 => no
+
+turn 7
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 8
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 198/256 => no
+1p damage: 23/39 => 239
+1p crit: 18/256 => no
+1p damage: 27/39 => 243

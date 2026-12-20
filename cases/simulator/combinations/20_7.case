@@ -1,0 +1,43 @@
+format: 1
+# 組み合わせ: マグニチュード 対 あなをほる
+rule: normal
+
+party 1p: 2
+ニドラン♂ type=どく lv=50 sex=m hp=212 atk=105 def=112 spe=148 s_atk=116 s_def=178 item=きせきのタネ moves=マグニチュード,バトンタッチ,あまいかおり,こうそくスピン happiness=110 hidden_power=くさ/46
+メガニウム type=くさ lv=50 sex=f hp=210 atk=144 def=78 spe=102 s_atk=148 s_def=100 item=きよめのおふだ moves=マグニチュード,きあいだめ hidden_power=ひこう/37
+
+party 2p: 2
+ブルー type=ノーマル lv=50 sex=f hp=164 atk=62 def=98 spe=172 s_atk=141 s_def=158 moves=あなをほる,いやなおと,のろい,みきり happiness=41 hidden_power=ゴースト/39
+マグマラシ type=ほのお lv=50 sex=m hp=197 atk=171 def=91 spe=120 s_atk=131 s_def=84 item=どくバリ moves=あなをほる,つつく hidden_power=エスパー/34
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p magnitude: 144/256 => 7
+1p damage: 15/39 => 231
+
+turn 2
+choose: 1p=switch2 2p=none
+2p crit: 3/256 => yes
+2p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p magnitude: 59/256 => 6
+1p damage: 35/39 => 251
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 13/256 => yes
+2p damage: 15/39 => 231
+1p crit: 18/256 => no
+1p magnitude: 144/256 => 7
+1p damage: 35/39 => 251
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 9/256 => yes
+1p magnitude: 103/256 => 7
+1p damage: 5/39 => 221

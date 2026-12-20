@@ -2,21 +2,170 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-マタドガス type=どく lv=30 sex=f hp=52 atk=25 def=28 spe=48 s_atk=91 s_def=69 moves=おうふくビンタ,こうごうせい,ゴッドバード,バブルこうせん hidden_power=じめん/36 pp=8,5,5,7 ppup=0,0,1,3
+party 1p: 3
+バルキー type=かくとう lv=55 sex=m hp=159 atk=38 def=64 spe=145 s_atk=164 s_def=76 item=おうじゃのしるし moves=ゴッドバード,とっしん,つるのムチ happiness=106 hidden_power=エスパー/57 ppup=0,3,0
+オオタチ type=ノーマル lv=55 sex=m hp=238 atk=180 def=48 spe=73 s_atk=151 s_def=178 item=せんせいのツメ moves=こごえるかぜ,うらみ,オクタンほう,だいもんじ hidden_power=ひこう/62 ppup=0,3,0,3
+キリンリキ type=ノーマル/エスパー lv=55 sex=m hp=243 atk=87 def=64 spe=173 s_atk=177 s_def=138 item=しんぴのしずく moves=しんそく,オクタンほう,みきり,きりさく hidden_power=みず/69 ppup=0,0,1,0
 
-party 2p: 2
-マリル type=みず lv=30 sex=m hp=111 atk=46 def=85 spe=74 s_atk=57 s_def=38 item=じしゃく moves=かまいたち hidden_power=でんき/54 ppup=3
-リザード type=ほのお lv=30 sex=m hp=119 atk=33 def=42 spe=88 s_atk=49 s_def=47 item=やわらかいすな moves=タマゴうみ hidden_power=じめん/39
+party 2p: 1
+ピチュー type=でんき lv=55 sex=f hp=156 atk=41 def=164 spe=75 s_atk=108 s_def=88 item=おうじゃのしるし moves=つばさでうつ,メロメロ,メガドレイン,まきつく hidden_power=くさ/39 pp=16,12,9,12 ppup=0,0,1,0
 
 turn 1
-choose: 1p=move4 2p=move1
-1p crit: 118/256 => no
-1p damage: 12/39 => 228
-1p secondary: 130/256 => no
+choose: 1p=move1 2p=move4
+2p accuracy: 133/256 => yes
+2p crit: 3/256 => yes
+2p damage: 22/39 => 238
+2p trap_turns: 1/4 => 3
 
 turn 2
-choose: 1p=move3 2p=none
-2p crit: 15/256 => yes
-2p damage: 30/39 => 246
-2p accuracy: 191/256 => yes
+choose: 1p=none 2p=move3
+1p crit: 4/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 20/256 => yes
+1p secondary: 50/256 => no
+1p kings_rock: 31/256 => no
+2p crit: 73/256 => no
+2p damage: 26/39 => 242
+2p kings_rock: 103/256 => no
+
+turn 3
+choose: 1p=move3 2p=move3
+1p crit: 51/256 => no
+1p damage: 16/39 => 232
+1p kings_rock: 2/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 158/256 => no
+2p damage: 11/39 => 227
+2p kings_rock: 25/256 => yes
+
+turn 5
+choose: 1p=none 2p=move2
+1p crit: 207/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 86/256 => yes
+1p secondary: 158/256 => no
+1p kings_rock: 30/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 6/256 => yes
+2p damage: 16/39 => 232
+2p kings_rock: 30/256 => yes
+
+turn 7
+choose: 1p=none 2p=move4
+1p crit: 10/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 93/256 => yes
+1p secondary: 192/256 => no
+1p kings_rock: 31/256 => no
+2p accuracy: 208/256 => yes
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p trap_turns: 2/4 => 4
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=none 2p=move3
+1p attract: 1/2 => yes
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+replace: 1p=2
+
+turn 10
+choose: 1p=move3 2p=move1
+1p quick_claw: 34/256 => yes
+1p crit: 157/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 233/256 => no
+1p secondary: 109/256 => yes
+2p crit: 239/256 => no
+2p damage: 25/39 => 241
+2p kings_rock: 11/256 => yes
+
+turn 11
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+2p crit: 6/256 => yes
+2p damage: 25/39 => 241
+2p kings_rock: 8/256 => yes
+
+turn 12
+choose: 1p=move3 2p=move2
+1p quick_claw: 61/256 => no
+1p attract: 2/2 => no
+1p crit: 229/256 => no
+1p damage: 38/39 => 254
+1p accuracy: 217/256 => no
+1p secondary: 128/256 => no
+
+turn 13
+choose: 1p=move2 2p=move1
+1p quick_claw: 16/256 => yes
+1p attract: 1/2 => yes
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p kings_rock: 5/256 => yes
+
+turn 14
+choose: 1p=move4 2p=move3
+1p quick_claw: 61/256 => no
+2p crit: 24/256 => no
+2p damage: 9/39 => 225
+2p kings_rock: 8/256 => yes
+
+turn 15
+choose: 1p=move2 2p=move2
+1p quick_claw: 51/256 => yes
+1p attract: 1/2 => yes
+
+turn 16
+choose: 1p=move1 2p=move4
+1p quick_claw: 22/256 => yes
+1p attract: 2/2 => no
+1p crit: 12/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 167/256 => yes
+1p secondary: 206/256 => yes
+2p accuracy: 101/256 => yes
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p trap_turns: 4/4 => 6
+
+turn 17
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+1p attract: 2/2 => no
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 161/256 => yes
+1p secondary: 219/256 => yes
+2p crit: 61/256 => no
+2p damage: 36/39 => 252
+2p kings_rock: 23/256 => yes
+
+turn 18
+choose: 1p=move3 2p=move4
+1p quick_claw: 113/256 => no
+1p attract: 1/2 => yes
+2p accuracy: 217/256 => no
+2p crit: 250/256 => no
+2p damage: 10/39 => 226
+
+turn 19
+choose: 1p=move4 2p=move2
+1p quick_claw: 60/256 => yes
+1p attract: 1/2 => yes
+
+turn 20
+choose: 1p=move4 2p=move4
+1p quick_claw: 13/256 => yes
+1p attract: 2/2 => no
+1p crit: 18/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 156/256 => yes
+1p secondary: 20/256 => yes

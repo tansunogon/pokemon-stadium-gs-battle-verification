@@ -1,0 +1,49 @@
+format: 1
+# 組み合わせ: がまん 対 テクスチャー２・かなしばり・交代
+rule: normal
+
+party 1p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=253 atk=118 def=178 spe=128 s_atk=174 s_def=146 item=せんせいのツメ moves=がまん,からてチョップ,ほろびのうた,ソーラービーム happiness=219 hidden_power=ゴースト/54
+キャタピー type=むし lv=50 sex=f hp=222 atk=85 def=198 spe=164 s_atk=97 s_def=143 item=きあいのハチマキ moves=がまん,こうごうせい,ギガドレイン,そらをとぶ hidden_power=むし/48
+クサイハナ type=くさ/どく lv=50 sex=m hp=392 atk=75 def=160 spe=94 s_atk=142 s_def=168 moves=がまん,こうそくスピン,ほえる,バトンタッチ hidden_power=みず/67
+
+party 2p: 3
+ゼニガメ type=みず lv=50 sex=f hp=353 atk=104 def=101 spe=131 s_atk=65 s_def=118 moves=テクスチャー２,かなしばり,マグニチュード,スプーンまげ hidden_power=ひこう/46
+キングラー type=みず lv=50 sex=f hp=321 atk=124 def=163 spe=160 s_atk=64 s_def=120 item=ふしぎなきのみ moves=テクスチャー２,かなしばり,めざめるパワー,とげキャノン hidden_power=いわ/37
+マタドガス type=どく lv=50 sex=f hp=270 atk=154 def=180 spe=92 s_atk=186 s_def=92 item=はかいのいでんし moves=テクスチャー２,かなしばり,ふきとばし,しんぴのまもり hidden_power=くさ/43
+
+turn 1
+choose: 1p=move2 2p=move2
+1p quick_claw: 126/256 => no
+2p accuracy: 141/256 => no
+1p crit: 8/256 => yes
+1p damage: 4/39 => 220
+
+turn 2
+choose: 1p=move1 2p=switch3
+1p bide_turns: 2/2 => 4
+
+turn 3
+choose: 1p=move1 2p=move1
+2p confuse_turns: 3/4 => 4
+1p quick_claw: 4/256 => yes
+2p confusion: 2/2 => no
+2p conversion2: ゴースト
+
+turn 4
+choose: 1p=move1 2p=switch1
+
+turn 5
+choose: 1p=move1 2p=move2
+1p quick_claw: 196/256 => no
+2p accuracy: 140/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move1 2p=switch1
+1p bide_turns: 1/2 => 3
+
+turn 8
+choose: 1p=move4 2p=switch3

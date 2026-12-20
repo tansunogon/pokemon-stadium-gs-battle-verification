@@ -3,50 +3,64 @@ format: 1
 rule: normal
 
 party 1p: 3
-ウツボット type=くさ/どく lv=50 sex=m hp=162 atk=121 def=152 spe=129 s_atk=70 s_def=174 item=はかいのいでんし moves=スプーンまげ,ネコにこばん hidden_power=みず/62
-ナゾノクサ type=くさ/どく lv=50 sex=f hp=144 atk=85 def=113 spe=163 s_atk=66 s_def=147 item=はかいのいでんし moves=ロックオン,こわいかお,いわなだれ,カウンター hidden_power=みず/47
-アーボック type=どく lv=50 sex=m hp=168 atk=195 def=186 spe=138 s_atk=200 s_def=146 item=はかいのいでんし moves=あまごい,まもる,からみつく,はらだいこ hidden_power=あく/53
+セレビィ type=くさ/エスパー lv=50 sex=none hp=222 atk=115 def=85 spe=91 s_atk=113 s_def=109 item=はかいのいでんし moves=いわなだれ,たいあたり,かくばる,みちづれ happiness=112 hidden_power=あく/42
+アリゲイツ type=みず lv=50 sex=m hp=163 atk=155 def=84 spe=199 s_atk=159 s_def=91 item=はかいのいでんし moves=つのドリル,メガトンキック,しびれごな,みちづれ happiness=197 hidden_power=いわ/57
+ウツドン type=くさ/どく lv=50 sex=m hp=174 atk=89 def=130 spe=92 s_atk=170 s_def=182 item=はかいのいでんし moves=まもる,メガホーン,はらだいこ hidden_power=ひこう/52
 
 party 2p: 3
-メリープ type=でんき lv=50 sex=f hp=203 atk=64 def=119 spe=87 s_atk=177 s_def=101 item=とけないこおり moves=いたみわけ,じこさいせい,メロメロ hidden_power=くさ/50
-ニョロゾ type=みず lv=50 sex=m hp=216 atk=74 def=169 spe=64 s_atk=147 s_def=166 item=けむりだま moves=ダブルニードル,あくむ,クモのす,ものまね happiness=98 hidden_power=でんき/67
-ウツドン type=くさ/どく lv=50 sex=m hp=215 atk=101 def=175 spe=99 s_atk=193 s_def=119 item=くろいメガネ moves=がまん hidden_power=くさ/70
+キレイハナ type=くさ lv=50 sex=m hp=243 atk=166 def=104 spe=187 s_atk=178 s_def=172 item=じしゃく moves=まきびし,マッハパンチ,ちょうおんぱ,じわれ hidden_power=かくとう/69
+アリアドス type=どく/むし lv=50 sex=f hp=227 atk=92 def=96 spe=167 s_atk=158 s_def=180 item=みずたまリボン moves=くろいきり,うずしお,すなかけ,おいうち hidden_power=こおり/42
+テッポウオ type=みず lv=50 sex=f hp=206 atk=64 def=198 spe=178 s_atk=181 s_def=68 item=くろいメガネ moves=どくばり,なみのり,ゆびをふる hidden_power=みず/49
 
 turn 1
-choose: 1p=move2 2p=move2
+choose: 1p=move2 2p=move3
 1p confuse_turns: 1/4 => 2
-1p confusion: 1/2 => yes
+2p accuracy: 141/256 => no
+1p confusion: 2/2 => no
+1p crit: 1/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 49/256 => yes
 
 turn 2
-choose: 1p=move1 2p=switch3
-1p accuracy: 34/256 => yes
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p accuracy: 131/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move1
-1p crit: 2/256 => yes
-1p damage: 20/39 => 236
-2p bide_turns: 2/2 => 4
+choose: 1p=move3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 35/39 => 251
 
 turn 4
-choose: 1p=move2 2p=move1
-1p crit: 8/256 => yes
-1p damage: 9/39 => 225
+choose: 1p=move1 2p=move3
+2p accuracy: 121/256 => yes
+2p confuse_turns: 3/4 => 4
+1p confusion: 1/2 => yes
 
 turn 5
-choose: 1p=move1 2p=move1
-1p accuracy: 4/256 => yes
+choose: 1p=move3 2p=move1
+1p confusion: 1/2 => yes
 
 turn 6
-choose: 1p=move1 2p=move1
-1p accuracy: 53/256 => yes
-2p accuracy: 77/256 => yes
+choose: 1p=move1 2p=move3
+2p accuracy: 75/256 => yes
+1p confusion: 2/2 => no
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p accuracy: 78/256 => yes
+1p secondary: 236/256 => no
+replace: 2p=3
 
 turn 7
-choose: 1p=move2 2p=move1
-1p crit: 136/256 => no
-1p damage: 13/39 => 229
-2p bide_turns: 1/2 => 3
+choose: 1p=move3 2p=move3
+2p metronome: こうそくいどう
 
 turn 8
-choose: 1p=move1 2p=switch1
-1p accuracy: 205/256 => no
+choose: 1p=move4 2p=move1
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+2p secondary: 56/256 => yes
+replace: 1p=2

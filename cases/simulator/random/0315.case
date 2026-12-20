@@ -2,33 +2,100 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 3
-キングラー type=みず lv=50 sex=f hp=106 atk=80 def=57 spe=152 s_atk=84 s_def=75 item=どくバリ moves=みきり,じこさいせい,あやしいひかり,つるのムチ happiness=212 hidden_power=はがね/36 ppup=0,3,0,1
-ブビィ type=ほのお lv=50 sex=m hp=97 atk=116 def=146 spe=153 s_atk=96 s_def=101 item=こおったきのみ moves=ロケットずつき,かぜおこし hidden_power=あく/70
-スリープ type=エスパー lv=50 sex=f hp=94 atk=68 def=162 spe=151 s_atk=99 s_def=54 item=せんせいのツメ moves=ダブルニードル,どろかけ,オウムがえし,かえんほうしゃ hidden_power=ひこう/35 ppup=0,0,1,3
+party 1p: 6
+オドシシ type=ノーマル lv=50 sex=f hp=141 atk=80 def=130 spe=121 s_atk=111 s_def=96 item=きのみジュース moves=こころのめ,ひのこ,こなゆき,ものまね hidden_power=でんき/37 pp=3,14,13,8 ppup=3,3,0,0
+メガニウム type=くさ lv=50 sex=m hp=119 atk=30 def=105 spe=87 s_atk=151 s_def=156 item=きせきのみ moves=そらをとぶ,すてみタックル,あまごい,でんじほう hidden_power=エスパー/46 ppup=0,0,0,1
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=66 atk=131 def=98 spe=36 s_atk=140 s_def=109 item=きせきのタネ moves=あまいかおり,たいあたり,エアロブラスト,いとをはく happiness=25 hidden_power=むし/32 ppup=0,3,0,3
+デリバード type=こおり/ひこう lv=55 sex=m hp=163 atk=86 def=106 spe=105 s_atk=49 s_def=86 item=にがいきのみ moves=ドわすれ,すてみタックル,とっしん,きあいだめ happiness=185 hidden_power=どく/53 ppup=0,0,0,1
+ラプラス type=みず/こおり lv=50 sex=f hp=214 atk=77 def=43 spe=109 s_atk=44 s_def=82 moves=こなゆき hidden_power=むし/42 pp=24 ppup=1
+カビゴン type=ノーマル lv=50 sex=m hp=171 atk=120 def=109 spe=117 s_atk=62 s_def=143 item=みずたまリボン moves=れんぞくぎり,からてチョップ,すなあらし,とっしん happiness=51 hidden_power=エスパー/37
 
 party 2p: 1
-ヤドキング type=みず/エスパー lv=100 sex=f hp=304 atk=219 def=217 spe=247 s_atk=215 s_def=228 item=もくたん moves=あばれる,ドわすれ,うずしお,したでなめる happiness=75 hidden_power=くさ/50 ppup=0,3,1,0
+ベトベトン type=どく lv=50 sex=f hp=159 atk=133 def=156 spe=69 s_atk=100 s_def=126 item=のろいのおふだ moves=ねむりごな,マッハパンチ,ソニックブーム,オーロラビーム hidden_power=むし/34 ppup=1,3,0,0
 
 turn 1
-choose: 1p=move3 2p=move1
-2p rampage_turns: 2/2 => 3
-2p crit: 6/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 2/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 26/256 => no
+2p accuracy: 191/256 => yes
+2p sleep: 9/19 => 2
+
+turn 2
+choose: 1p=move2 2p=move3
+2p accuracy: 79/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 3/39 => 219
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 156/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 229/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 108/256 => no
 2p damage: 34/39 => 250
 replace: 1p=3
 
-turn 2
-choose: 1p=move4 2p=none
-1p quick_claw: 37/256 => yes
-1p crit: 40/256 => no
-1p damage: 15/39 => 231
-1p secondary: 45/256 => no
-2p crit: 5/256 => yes
-2p damage: 13/39 => 229
-replace: 1p=2
-
-turn 3
-choose: 1p=move2 2p=none
-2p rampage_confuse: 1/2 => 2
+turn 8
+choose: 1p=move3 2p=move4
 2p crit: 17/256 => yes
-2p damage: 9/39 => 225
+2p damage: 1/39 => 217
+2p secondary: 25/256 => yes
+replace: 1p=6
+
+turn 9
+choose: 1p=move1 2p=move2
+2p crit: 143/256 => no
+2p damage: 22/39 => 238
+1p crit: 11/256 => yes
+1p accuracy: 242/256 => yes
+1p damage: 30/39 => 246
+
+turn 10
+choose: 1p=move3 2p=move3
+2p accuracy: 80/256 => yes
+
+turn 11
+choose: 1p=move4 2p=move1
+1p crit: 249/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 114/256 => yes
+2p accuracy: 191/256 => yes
+2p sleep: 5/19 => 2
+
+turn 12
+choose: 1p=move3 2p=move1
+2p accuracy: 76/256 => yes
+
+turn 13
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 10/39 => 226
+replace: 1p=4
+
+turn 14
+choose: 1p=move3 2p=move2
+2p crit: 207/256 => no
+2p damage: 11/39 => 227
+1p crit: 142/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 217/256 => no
+
+turn 15
+choose: 1p=move2 2p=move2
+2p crit: 7/256 => yes
+2p damage: 32/39 => 248
+1p crit: 4/256 => yes
+1p damage: 25/39 => 241

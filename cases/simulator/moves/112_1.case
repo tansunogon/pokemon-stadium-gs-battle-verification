@@ -3,58 +3,50 @@ format: 1
 rule: normal
 
 party 1p: 2
-イワーク type=じめん/いわ lv=50 sex=m hp=210 atk=132 def=130 spe=134 s_atk=192 s_def=80 moves=バリアー,いかりのまえば,メガトンパンチ,はらだいこ hidden_power=むし/64
-グライガー type=じめん/ひこう lv=50 sex=m hp=234 atk=193 def=68 spe=143 s_atk=191 s_def=86 item=ピントレンズ moves=バリアー,ふきとばし,ヨガのポーズ,サイケこうせん hidden_power=ひこう/63
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=169 atk=118 def=163 spe=180 s_atk=140 s_def=92 item=まひなおしのみ moves=バリアー,かえんほうしゃ,がまん hidden_power=ドラゴン/54
+ププリン type=ノーマル lv=50 sex=f hp=172 atk=150 def=119 spe=100 s_atk=121 s_def=68 item=でんきだま moves=バリアー,ねむりごな,たきのぼり,メガドレイン hidden_power=むし/32
 
-party 2p: 3
-キングラー type=みず lv=50 sex=m hp=206 atk=75 def=184 spe=144 s_atk=190 s_def=75 item=せんせいのツメ moves=とける,かみくだく,だいばくはつ,へんしん hidden_power=ひこう/56
-ニャース type=ノーマル lv=50 sex=m hp=234 atk=186 def=125 spe=82 s_atk=162 s_def=191 item=でんきだま moves=ゆびをふる,げきりん,とげキャノン,のしかかり happiness=127 hidden_power=くさ/61
-ミルタンク type=ノーマル lv=50 sex=f hp=188 atk=148 def=102 spe=75 s_atk=104 s_def=92 item=まひなおしのみ moves=れんぞくパンチ,ほのおのうず,からみつく,あくむ hidden_power=ゴースト/44
+party 2p: 2
+キュウコン type=ほのお lv=50 sex=f hp=255 atk=102 def=109 spe=93 s_atk=135 s_def=143 item=きのみジュース moves=まきつく,しめつける,しんそく,フラッシュ hidden_power=ひこう/59
+コラッタ type=ノーマル lv=50 sex=m hp=148 atk=175 def=112 spe=108 s_atk=164 s_def=89 moves=えんまく,げきりん,じしん,きあいだめ happiness=197 hidden_power=むし/62
 
 turn 1
-choose: 1p=move4 2p=move4
-2p quick_claw: 60/256 => yes
+choose: 1p=move1 2p=move4
+2p accuracy: 179/256 => no
 
 turn 2
-choose: 1p=move1 2p=move3
-2p quick_claw: 1/256 => yes
-2p crit: 3/256 => yes
-2p damage: 21/39 => 237
-2p accuracy: 151/256 => yes
+choose: 1p=move1 2p=move4
+2p accuracy: 81/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move1
-2p quick_claw: 39/256 => yes
+choose: 1p=move1 2p=move4
+2p accuracy: 141/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move2
-2p quick_claw: 222/256 => no
-both speed_tie: 1/2 => 1p
-2p accuracy: 108/256 => yes
+choose: 1p=move1 2p=move4
+2p accuracy: 179/256 => no
 
 turn 5
-choose: 1p=move1 2p=move4
-2p quick_claw: 1/256 => yes
+choose: 1p=move2 2p=move4
+1p crit: 16/256 => yes
+1p damage: 34/39 => 250
+1p accuracy: 148/256 => yes
+1p secondary: 26/256 => no
+2p accuracy: 42/256 => yes
 
 turn 6
-choose: 1p=switch2 2p=move3
-2p crit: 64/256 => no
-2p damage: 27/39 => 243
-2p accuracy: 217/256 => no
+choose: 1p=move1 2p=move1
+2p accuracy: 216/256 => yes
+2p crit: 6/256 => yes
+2p damage: 15/39 => 231
+2p trap_turns: 4/4 => 6
 
 turn 7
-choose: 1p=move4 2p=move4
-2p quick_claw: 238/256 => no
-1p crit: 2/256 => yes
-1p damage: 10/39 => 226
-1p secondary: 26/256 => no
-replace: 2p=3
+choose: 1p=move1 2p=move1
+2p accuracy: 217/256 => no
+2p crit: 1/256 => yes
+2p damage: 15/39 => 231
 
 turn 8
-choose: 1p=move1 2p=move1
-2p accuracy: 103/256 => yes
-2p crit: 5/256 => yes
-2p damage: 20/39 => 236
-2p multi_hit: 3/8 => 2
-2p crit: 18/256 => no
-2p damage: 3/39 => 219
+choose: 1p=move1 2p=move4
+2p accuracy: 179/256 => no

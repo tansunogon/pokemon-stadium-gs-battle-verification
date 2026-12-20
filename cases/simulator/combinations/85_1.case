@@ -1,0 +1,73 @@
+format: 1
+# 組み合わせ: きせきのみ・でんじは・へんしん 対 でんじは・のしかかり
+rule: normal
+
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=175 atk=78 def=198 spe=155 s_atk=128 s_def=139 item=きせきのみ moves=でんじは,へんしん,ひっさつまえば,はかいこうせん hidden_power=はがね/44
+ライコウ type=でんき lv=50 sex=none hp=256 atk=198 def=169 spe=119 s_atk=116 s_def=152 item=きせきのみ moves=でんじは,へんしん,ちいさくなる,はたく hidden_power=あく/38
+
+party 2p: 2
+オドシシ type=ノーマル lv=50 sex=f hp=158 atk=193 def=116 spe=195 s_atk=108 s_def=110 item=どくバリ moves=でんじは,のしかかり,トリプルキック,ハイドロポンプ hidden_power=ゴースト/42
+イワーク type=じめん/いわ lv=50 sex=f hp=206 atk=125 def=181 spe=151 s_atk=167 s_def=154 item=のろいのおふだ moves=でんじは,のしかかり,はかいこうせん,ものまね hidden_power=いわ/50
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 36/256 => no
+2p damage: 31/39 => 247
+2p secondary: 30/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+2p paralysis: 8/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 8/39 => 224
+1p secondary: 27/256 => yes
+2p paralysis: 64/256 => no
+2p crit: 3/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 169/256 => no
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p paralysis: 65/256 => no
+2p accuracy: 162/256 => yes
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p triple_kick: 1/3 => 1
+
+turn 5
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+2p paralysis: 64/256 => no
+2p crit: 191/256 => no
+2p damage: 23/39 => 239
+2p secondary: 186/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 11/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 126/256 => no
+replace: 2p=2
+
+turn 7
+choose: 1p=move3 2p=move1
+1p accuracy: 20/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+1p triple_kick: 1/3 => 1
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 111/256 => no
+1p damage: 5/39 => 221
+1p secondary: 78/256 => no
+2p crit: 252/256 => no
+2p damage: 2/39 => 218
+2p secondary: 183/256 => no

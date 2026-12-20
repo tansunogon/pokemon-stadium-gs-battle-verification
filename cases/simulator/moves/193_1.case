@@ -3,45 +3,39 @@ format: 1
 rule: normal
 
 party 1p: 2
-ハッサム type=むし/はがね lv=50 sex=f hp=162 atk=123 def=99 spe=107 s_atk=146 s_def=182 moves=みやぶる,かげぶんしん,あまえる,にらみつける hidden_power=あく/45
-ポッポ type=ノーマル/ひこう lv=50 sex=m hp=256 atk=114 def=142 spe=73 s_atk=174 s_def=186 item=ふしぎなきのみ moves=みやぶる,かげぶんしん,つるぎのまい,ねんりき hidden_power=ドラゴン/54
+デリバード type=こおり/ひこう lv=50 sex=f hp=222 atk=122 def=159 spe=98 s_atk=128 s_def=192 item=みずたまリボン moves=みやぶる,かげぶんしん,ねむる,ねごと hidden_power=ドラゴン/36
+スターミー type=みず/エスパー lv=50 sex=none hp=256 atk=173 def=107 spe=169 s_atk=99 s_def=93 item=やわらかいすな moves=みやぶる,かげぶんしん,メガトンキック,かみくだく happiness=52 hidden_power=エスパー/56
 
-party 2p: 3
-ポニータ type=ほのお lv=50 sex=m hp=142 atk=199 def=105 spe=163 s_atk=105 s_def=69 item=きあいのハチマキ moves=ほえる,たたきつける,けたぐり,じばく hidden_power=どく/61
-ゲンガー type=どく/ゴースト lv=50 sex=m hp=249 atk=62 def=123 spe=187 s_atk=111 s_def=160 item=たべのこし moves=くろいきり,はたく happiness=69 hidden_power=ひこう/62
-ロコン type=ほのお lv=50 sex=f hp=259 atk=183 def=91 spe=156 s_atk=133 s_def=108 item=おうじゃのしるし moves=バリアー,ほのおのパンチ,ふきとばし,きゅうけつ happiness=101 hidden_power=こおり/32
+party 2p: 2
+エンテイ type=ほのお lv=50 sex=none hp=147 atk=194 def=185 spe=71 s_atk=76 s_def=64 item=どくけしのみ moves=キノコのほうし,からてチョップ,ナイトヘッド,しろいきり hidden_power=むし/31
+ヒトデマン type=みず lv=50 sex=none hp=183 atk=94 def=150 spe=175 s_atk=61 s_def=159 item=きあいのハチマキ moves=ドリルくちばし,はねる,にらみつける,バリアー hidden_power=エスパー/44
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 14/256 => yes
-2p damage: 2/39 => 218
-replace: 1p=2 2p=2
+choose: 1p=move1 2p=move1
+2p sleep: 2/19 => 2
 
 turn 2
-choose: 1p=move3 2p=switch3
+choose: 1p=move2 2p=move2
+2p crit: 235/256 => no
+2p damage: 38/39 => 254
 
 turn 3
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move1
 
 turn 4
-choose: 1p=move1 2p=move2
-2p crit: 191/256 => no
-2p damage: 18/39 => 234
+choose: 1p=move1 2p=move4
 
 turn 5
 choose: 1p=move1 2p=move1
+2p sleep: 13/19 => 3
 
 turn 6
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=move3
 
 turn 7
-choose: 1p=move4 2p=move1
-1p crit: 143/256 => no
-1p damage: 14/39 => 230
-1p secondary: 26/256 => no
+choose: 1p=move3 2p=move3
 
 turn 8
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
-1p damage: 7/39 => 223
-1p secondary: 118/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 65/256 => no
+2p damage: 1/39 => 217

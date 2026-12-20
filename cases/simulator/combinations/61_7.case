@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: いびき・カウンター・きしかいせい 対 たいあたり・ミラーコート・はねる
+rule: normal
+
+party 1p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=374 atk=97 def=151 spe=164 s_atk=199 s_def=107 item=おうじゃのしるし moves=いびき,カウンター,きしかいせい,じばく hidden_power=ドラゴン/62
+バンギラス type=いわ/あく lv=50 sex=m hp=395 atk=127 def=136 spe=186 s_atk=137 s_def=110 item=おうじゃのしるし moves=いびき,カウンター,きしかいせい,とっしん happiness=95 hidden_power=ひこう/54
+
+party 2p: 3
+ノコッチ type=ノーマル lv=50 sex=f hp=278 atk=169 def=113 spe=144 s_atk=162 s_def=155 item=とけないこおり moves=たいあたり,ミラーコート,はねる,サイコキネシス happiness=85 hidden_power=ほのお/33
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=333 atk=137 def=163 spe=170 s_atk=145 s_def=79 item=くろいメガネ moves=たいあたり,ミラーコート,はねる,カウンター hidden_power=エスパー/60
+ウソッキー type=いわ lv=50 sex=m hp=397 atk=143 def=98 spe=102 s_atk=155 s_def=168 moves=たいあたり,ミラーコート,はねる,いかりのまえば hidden_power=はがね/69
+
+turn 1
+choose: 1p=move3 2p=move1
+1p kings_rock: 142/256 => no
+2p crit: 144/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 243/256 => no
+
+turn 2
+choose: 1p=move3 2p=move2
+1p kings_rock: 31/256 => no
+
+turn 3
+choose: 1p=move3 2p=move2
+1p kings_rock: 15/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 97/256 => no
+1p damage: 23/39 => 239
+1p secondary: 174/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 250/256 => no
+1p damage: 26/39 => 242
+1p secondary: 4/256 => yes
+2p crit: 4/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 242/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 4/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 77/256 => no
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 212/256 => no
+1p damage: 16/39 => 232
+1p secondary: 236/256 => no

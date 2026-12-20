@@ -2,30 +2,128 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-ヨルノズク type=ノーマル/ひこう lv=55 sex=m hp=126 atk=36 def=129 spe=141 s_atk=34 s_def=59 item=きよめのおふだ moves=あまえる,みねうち,プレゼント,ずつき happiness=72 hidden_power=みず/61 pp=20,26,1,5 ppup=0,0,1,0
+party 1p: 3
+キングラー type=みず lv=50 sex=m hp=160 atk=40 def=156 spe=154 s_atk=77 s_def=117 item=くろおび moves=かげぶんしん,そらをとぶ,みねうち,いあいぎり hidden_power=くさ/69 pp=8,12,14,12 ppup=3,0,0,0
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=139 atk=35 def=91 spe=87 s_atk=59 s_def=78 item=ぎんのこな moves=ねむる,いびき,ナイトヘッド,こらえる hidden_power=くさ/44 ppup=0,0,1,1
+オーダイル type=みず lv=100 sex=m hp=328 atk=104 def=293 spe=62 s_atk=235 s_def=84 item=りゅうのキバ moves=ねむる,ねごと,サイケこうせん,ふぶき happiness=167 hidden_power=かくとう/61 pp=6,6,3,2 ppup=0,0,0,1
 
-party 2p: 3
-メガニウム type=くさ lv=55 sex=m hp=143 atk=112 def=42 spe=76 s_atk=45 s_def=101 moves=りゅうのいかり,つるのムチ,こうそくスピン,はさむ happiness=206 hidden_power=ひこう/34 ppup=3,0,3,3
-ゴマゾウ type=じめん lv=55 sex=m hp=97 atk=32 def=178 spe=126 s_atk=53 s_def=119 item=おうごんのみ moves=テレポート,クロスチョップ,ヨガのポーズ,どくガス happiness=206 hidden_power=ほのお/54 ppup=0,3,0,0
-ヒマナッツ type=くさ lv=55 sex=m hp=111 atk=119 def=154 spe=106 s_atk=153 s_def=178 moves=りゅうのいぶき,バトンタッチ,とっしん,きあいだめ hidden_power=どく/54 pp=5,19,16,16 ppup=0,0,1,1
+party 2p: 2
+サイホーン type=じめん/いわ lv=50 sex=m hp=62 atk=122 def=123 spe=48 s_atk=107 s_def=94 item=せんせいのツメ moves=ねんりき,つきのひかり,いわおとし hidden_power=じめん/61 pp=18,0,1 ppup=0,1,0
+ユンゲラー type=エスパー lv=50 sex=f hp=162 atk=141 def=128 spe=131 s_atk=136 s_def=122 item=りゅうのキバ moves=スモッグ,こうそくいどう,アイアンテール,さいみんじゅつ hidden_power=みず/49 ppup=3,0,0,0
 
 turn 1
 choose: 1p=move2 2p=move3
-1p crit: 29/256 => no
-1p damage: 14/39 => 230
-2p crit: 154/256 => no
-2p damage: 27/39 => 243
+2p quick_claw: 71/256 => no
+2p crit: 248/256 => no
+2p damage: 31/39 => 247
 
 turn 2
-choose: 1p=move1 2p=move4
-2p crit: 3/256 => yes
-2p damage: 33/39 => 249
+choose: 1p=none 2p=move1
+2p quick_claw: 34/256 => yes
+2p crit: 124/256 => no
+2p damage: 31/39 => 247
+2p secondary: 1/256 => yes
+1p crit: 18/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 252/256 => no
 
 turn 3
-choose: 1p=move1 2p=move1
+choose: 1p=move3 2p=move1
+2p quick_claw: 22/256 => yes
+2p crit: 12/256 => yes
+2p damage: 32/39 => 248
+2p secondary: 25/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 2/2 => no
+1p crit: 106/256 => no
+1p damage: 20/39 => 236
 
 turn 4
+choose: 1p=move3 2p=move1
+2p quick_claw: 134/256 => no
+1p confusion: 1/2 => yes
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 153/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 44/256 => yes
+2p crit: 6/256 => yes
+2p damage: 19/39 => 235
+2p secondary: 230/256 => no
+
+turn 6
+choose: 1p=move4 2p=move1
+2p quick_claw: 21/256 => yes
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 175/256 => yes
+2p secondary: 23/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move3 2p=move1
+2p quick_claw: 4/256 => yes
+2p crit: 8/256 => yes
+2p damage: 3/39 => 219
+2p secondary: 230/256 => no
+1p crit: 244/256 => no
+1p damage: 23/39 => 239
+1p secondary: 25/256 => yes
+replace: 2p=2
+
+turn 8
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 41/256 => no
+
+turn 9
 choose: 1p=move2 2p=move1
-1p crit: 8/256 => yes
-1p damage: 36/39 => 252
+2p crit: 12/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 70/256 => yes
+2p secondary: 182/256 => no
+
+turn 10
+choose: 1p=move1 2p=move1
+2p crit: 70/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 134/256 => yes
+2p secondary: 102/256 => yes
+
+turn 11
+choose: 1p=move2 2p=move1
+2p crit: 135/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 50/256 => yes
+2p secondary: 102/256 => yes
+1p sleep_talk: ねむる
+
+turn 12
+choose: 1p=move3 2p=move1
+2p crit: 5/256 => yes
+2p damage: 23/39 => 239
+2p accuracy: 164/256 => yes
+2p secondary: 52/256 => yes
+
+turn 13
+choose: 1p=move2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 191/256 => yes
+2p secondary: 7/256 => yes
+1p sleep_talk: ねむる
+
+turn 14
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 178/256 => yes
+2p secondary: 120/256 => no
+1p sleep_talk: ふぶき
+1p crit: 44/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 66/256 => yes
+1p secondary: 25/256 => yes

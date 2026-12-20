@@ -1,0 +1,77 @@
+format: 1
+# 組み合わせ: メタモン・メタルパウダー・たいあたり 対 なみのり
+rule: normal
+
+party 1p: 3
+メタモン type=ノーマル lv=50 sex=none hp=187 atk=180 def=73 spe=60 s_atk=96 s_def=163 item=メタルパウダー moves=たいあたり,アイアンテール,つきのひかり,ハサミギロチン hidden_power=こおり/66
+ガルーラ type=ノーマル lv=50 sex=f hp=179 atk=101 def=143 spe=142 s_atk=138 s_def=154 item=メタルパウダー moves=たいあたり,ようかいえき,かみなりパンチ,テクスチャー２ happiness=92 hidden_power=ゴースト/64
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=167 atk=184 def=162 spe=139 s_atk=184 s_def=65 item=メタルパウダー moves=たいあたり,しろいきり,テレポート,なみのり hidden_power=いわ/44
+
+party 2p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=180 atk=110 def=90 spe=147 s_atk=168 s_def=84 moves=なみのり,はなびらのまい,ちいさくなる,あてみなげ hidden_power=じめん/43
+パラス type=くさ/むし lv=50 sex=f hp=236 atk=79 def=63 spe=112 s_atk=140 s_def=60 item=せんせいのツメ moves=なみのり,こころのめ,げきりん,みちづれ hidden_power=でんき/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 35/256 => no
+2p damage: 25/39 => 241
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+1p accuracy: 173/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 4/256 => yes
+2p damage: 22/39 => 238
+1p crit: 252/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 100/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 7/256 => yes
+2p damage: 5/39 => 221
+1p crit: 20/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 138/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 132/256 => no
+2p damage: 17/39 => 233
+1p crit: 17/256 => yes
+1p damage: 17/39 => 233
+1p accuracy: 105/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 59/256 => yes
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+1p crit: 234/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 145/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 3/256 => yes
+2p crit: 8/256 => yes
+2p damage: 21/39 => 237
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move1
+2p quick_claw: 44/256 => yes
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+1p conversion2: ドラゴン
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 187/256 => no
+1p crit: 85/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 73/256 => yes
+2p crit: 6/256 => yes
+2p damage: 34/39 => 250

@@ -1,0 +1,50 @@
+format: 1
+# 組み合わせ: へんしん 対 へんしん
+rule: normal
+
+party 1p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=259 atk=84 def=177 spe=181 s_atk=137 s_def=145 item=おうじゃのしるし moves=へんしん,スモッグ,ひっかく,あまえる happiness=222 hidden_power=こおり/31
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=157 atk=108 def=163 spe=74 s_atk=176 s_def=69 item=ラッキーパンチ moves=へんしん,テクスチャー,ヨガのポーズ,あなをほる hidden_power=みず/42
+
+party 2p: 2
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=149 atk=139 def=84 spe=132 s_atk=189 s_def=88 moves=へんしん,まもる,メタルクロー,みやぶる hidden_power=エスパー/54
+イトマル type=どく/むし lv=50 sex=f hp=223 atk=162 def=111 spe=187 s_atk=147 s_def=151 item=おうじゃのしるし moves=へんしん,こらえる,まきつく,いびき hidden_power=むし/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 3
+choose: 1p=move4 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 7
+choose: 1p=move3 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 197/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 171/256 => yes
+1p secondary: 26/256 => no
+
+turn 8
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+2p crit: 7/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 26/256 => yes
+2p secondary: 7/256 => yes

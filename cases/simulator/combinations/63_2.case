@@ -1,0 +1,58 @@
+format: 1
+# 組み合わせ: いびき・いばる 対 じたばた・まもる
+rule: normal
+
+party 1p: 2
+ユンゲラー type=エスパー lv=50 sex=f hp=274 atk=159 def=146 spe=64 s_atk=168 s_def=189 moves=いびき,いばる,おいうち,しろいきり hidden_power=ひこう/47
+ダグトリオ type=じめん lv=50 sex=f hp=222 atk=108 def=82 spe=162 s_atk=95 s_def=83 item=くろいメガネ moves=いびき,いばる,からではさむ,テレポート hidden_power=どく/48
+
+party 2p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=306 atk=97 def=96 spe=118 s_atk=81 s_def=169 item=くろいメガネ moves=じたばた,まもる,つばさでうつ,そらをとぶ hidden_power=どく/55
+ゼニガメ type=みず lv=50 sex=m hp=303 atk=86 def=116 spe=187 s_atk=105 s_def=113 moves=じたばた,まもる,とげキャノン,タマゴうみ hidden_power=くさ/32
+
+turn 1
+choose: 1p=move2 2p=move2
+2p protect: 151/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 90/256 => no
+1p damage: 26/39 => 242
+1p secondary: 67/256 => yes
+
+turn 3
+choose: 1p=move1 2p=none
+2p crit: 18/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 242/256 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 29/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 78/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move2 2p=move1
+2p confusion: 1/2 => yes
+1p accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p confusion: 2/2 => no
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 76/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+2p confusion: 1/2 => yes
+1p accuracy: 229/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+2p protect: 15/255 => yes
+1p crit: 1/256 => yes
+1p damage: 37/39 => 253

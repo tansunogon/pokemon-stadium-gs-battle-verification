@@ -2,92 +2,56 @@ format: 1
 # 技: とびげり
 rule: normal
 
-party 1p: 3
-ラッキー type=ノーマル lv=50 sex=f hp=186 atk=198 def=74 spe=156 s_atk=64 s_def=142 item=おまもりこばん moves=とびげり,とびひざげり,ダブルニードル hidden_power=こおり/45
-パラセクト type=くさ/むし lv=50 sex=f hp=213 atk=156 def=122 spe=140 s_atk=89 s_def=188 item=せんせいのツメ moves=とびげり,はかいこうせん,ふぶき,かぜおこし hidden_power=あく/46
-ワニノコ type=みず lv=50 sex=f hp=253 atk=126 def=178 spe=117 s_atk=117 s_def=125 item=のろいのおふだ moves=とびげり,あなをほる,だいもんじ,バリアー hidden_power=どく/33
+party 1p: 2
+ヒトデマン type=みず lv=50 sex=none hp=260 atk=118 def=117 spe=104 s_atk=111 s_def=187 item=きせきのタネ moves=とびげり,きゅうけつ,からではさむ,ほのおのパンチ hidden_power=ほのお/42
+ムウマ type=ゴースト lv=50 sex=f hp=213 atk=90 def=135 spe=165 s_atk=198 s_def=123 item=くろおび moves=とびげり,キノコのほうし,あなをほる,ソーラービーム hidden_power=みず/34
 
 party 2p: 2
-ジュゴン type=みず/こおり lv=50 sex=f hp=150 atk=94 def=94 spe=134 s_atk=187 s_def=158 moves=たつまき,ダブルニードル,とびひざげり happiness=236 hidden_power=ゴースト/49
-リングマ type=ノーマル lv=50 sex=m hp=148 atk=131 def=166 spe=146 s_atk=195 s_def=179 item=きあいのハチマキ moves=タマゴばくだん,ゆびをふる,りゅうのいぶき hidden_power=ゴースト/52
+メガニウム type=くさ lv=50 sex=m hp=209 atk=83 def=98 spe=155 s_atk=130 s_def=119 item=おうじゃのしるし moves=どくガス happiness=121 hidden_power=こおり/64
+サイホーン type=じめん/いわ lv=50 sex=f hp=209 atk=131 def=60 spe=164 s_atk=131 s_def=112 item=おうじゃのしるし moves=つつく hidden_power=あく/35
 
 turn 1
-choose: 1p=move3 2p=move1
-1p secondary: 13/256 => yes
-1p crit: 14/256 => yes
-1p damage: 23/39 => 239
-1p crit: 17/256 => yes
-1p damage: 23/39 => 239
-2p crit: 6/256 => yes
-2p damage: 19/39 => 235
-2p secondary: 51/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 2/256 => yes
+1p crit: 9/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 103/256 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 5/39 => 221
-1p accuracy: 242/256 => yes
-replace: 2p=2
+2p accuracy: 28/256 => yes
+1p crit: 9/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 205/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 2/256 => yes
-1p damage: 37/39 => 253
-1p accuracy: 111/256 => yes
-2p metronome: わたほうし
-2p accuracy: 68/256 => yes
+choose: 1p=move1 2p=move1
+2p accuracy: 113/256 => yes
+1p crit: 3/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 68/256 => yes
 
 turn 4
 choose: 1p=move1 2p=move1
-2p crit: 18/256 => no
-2p damage: 19/39 => 235
-2p accuracy: 219/256 => no
-1p crit: 77/256 => no
-1p damage: 1/39 => 217
-1p accuracy: 241/256 => yes
-2p focus_band: 29/256 => yes
+2p accuracy: 76/256 => yes
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 184/256 => yes
+replace: 2p=2
 
 turn 5
-choose: 1p=move1 2p=move3
-2p crit: 17/256 => yes
-2p damage: 34/39 => 250
-2p secondary: 13/256 => yes
-1p paralysis: 63/256 => yes
+choose: 1p=move2 2p=move1
+2p crit: 177/256 => no
+2p damage: 35/39 => 251
+2p kings_rock: 153/256 => no
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
 
 turn 6
-choose: 1p=move1 2p=move3
-2p crit: 10/256 => yes
-2p damage: 29/39 => 245
-2p secondary: 77/256 => no
-replace: 1p=2
-
-turn 7
-choose: 1p=move4 2p=move1
-1p quick_claw: 60/256 => yes
-1p crit: 105/256 => no
-1p damage: 33/39 => 249
-2p focus_band: 18/256 => yes
-2p crit: 240/256 => no
-2p damage: 38/39 => 254
-2p accuracy: 191/256 => yes
-
-turn 8
-choose: 1p=move1 2p=move2
-1p quick_claw: 231/256 => no
-2p metronome: おうふくビンタ
-2p accuracy: 58/256 => yes
-2p crit: 76/256 => no
-2p damage: 12/39 => 228
-2p multi_hit: 8/8 => 5
-2p crit: 18/256 => no
-2p damage: 27/39 => 243
-2p crit: 91/256 => no
-2p damage: 10/39 => 226
-2p crit: 65/256 => no
-2p damage: 14/39 => 230
-2p crit: 12/256 => yes
-2p damage: 25/39 => 241
-1p crit: 12/256 => yes
-1p damage: 2/39 => 218
-1p accuracy: 90/256 => yes
-2p focus_band: 143/256 => no
+choose: 1p=move1 2p=move1
+2p crit: 201/256 => no
+2p damage: 34/39 => 250
+2p kings_rock: 31/256 => no
+1p crit: 10/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 112/256 => yes

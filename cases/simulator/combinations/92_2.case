@@ -1,0 +1,49 @@
+format: 1
+# 組み合わせ: スケッチ・ものまね・へんしん 対 オウムがえし・ものまね・テクスチャー２
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=m hp=157 atk=158 def=69 spe=81 s_atk=188 s_def=117 item=きよめのおふだ moves=スケッチ,ものまね,へんしん,かえんほうしゃ hidden_power=あく/51
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=155 atk=165 def=194 spe=112 s_atk=123 s_def=178 item=せんせいのツメ moves=スケッチ,ものまね,へんしん,みらいよち hidden_power=こおり/34
+
+party 2p: 2
+サイドン type=じめん/いわ lv=50 sex=f hp=198 atk=96 def=108 spe=178 s_atk=144 s_def=181 item=きあいのハチマキ moves=オウムがえし,ものまね,テクスチャー２,スパーク hidden_power=エスパー/41
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=220 atk=169 def=165 spe=121 s_atk=133 s_def=71 item=ひかりのこな moves=オウムがえし,ものまね,テクスチャー２,せいなるほのお happiness=97 hidden_power=ドラゴン/58
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 25/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move2
+both speed_tie: 2/2 => 2p
+2p crit: 16/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 26/256 => no
+
+turn 8
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 2/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 10/256 => yes
+2p crit: 30/256 => no
+2p damage: 34/39 => 250
+2p secondary: 4/256 => yes

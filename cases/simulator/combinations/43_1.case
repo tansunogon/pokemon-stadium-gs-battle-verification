@@ -3,18 +3,19 @@ format: 1
 rule: normal
 
 party 1p: 2
-ネイティ type=ひこう/エスパー lv=50 sex=f hp=172 atk=66 def=150 spe=89 s_atk=78 s_def=118 item=じしゃく moves=ほろびのうた,みらいよち hidden_power=あく/39
-イノムー type=こおり/じめん lv=50 sex=m hp=195 atk=153 def=126 spe=88 s_atk=189 s_def=60 moves=ほろびのうた,じわれ,こわいかお hidden_power=こおり/51
+ブラッキー type=あく lv=50 sex=m hp=217 atk=86 def=101 spe=68 s_atk=128 s_def=92 item=せんせいのツメ moves=ほろびのうた,なみのり,きしかいせい,いとをはく happiness=31 hidden_power=むし/63
+ハピナス type=ノーマル lv=50 sex=f hp=161 atk=94 def=98 spe=103 s_atk=145 s_def=103 item=きあいのハチマキ moves=ほろびのうた,にらみつける,かみくだく,どくどく hidden_power=かくとう/31
 
 party 2p: 2
-オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=148 atk=156 def=160 spe=69 s_atk=160 s_def=75 moves=どくばり,ダブルニードル,クモのす,くろいまなざし hidden_power=どく/53
-ドードー type=ノーマル/ひこう lv=50 sex=f hp=237 atk=63 def=173 spe=112 s_atk=133 s_def=61 item=じしゃく moves=みがわり,たつまき,とびげり,スモッグ happiness=232 hidden_power=かくとう/42
+ポリゴン２ type=ノーマル lv=50 sex=none hp=258 atk=151 def=137 spe=98 s_atk=100 s_def=132 item=ふしぎなきのみ moves=ミルクのみ,あなをほる,ドリルくちばし,すなあらし hidden_power=ひこう/31
+サイドン type=じめん/いわ lv=50 sex=f hp=239 atk=194 def=151 spe=193 s_atk=168 s_def=184 moves=みだれづき,こうごうせい,はらだいこ,ボーンラッシュ happiness=70 hidden_power=エスパー/44
 
 turn 1
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move4
+1p quick_claw: 8/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=switch2
 
 turn 3
 choose: 1p=move1 2p=switch1
@@ -27,14 +28,10 @@ turn 5
 choose: 1p=move1 2p=switch1
 
 turn 6
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move4
 
 turn 7
-choose: 1p=move1 2p=move4
-2p crit: 10/256 => yes
-2p damage: 22/39 => 238
-2p accuracy: 179/256 => no
-2p secondary: 29/256 => yes
+choose: 1p=move1 2p=switch2
 
 turn 8
 choose: 1p=move1 2p=switch1

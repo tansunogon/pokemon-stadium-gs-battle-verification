@@ -1,0 +1,59 @@
+format: 1
+# 組み合わせ: トライアタック・しめつける 対 みがわり
+rule: normal
+
+party 1p: 3
+スイクン type=みず lv=50 sex=none hp=65 atk=95 def=145 spe=86 s_atk=69 s_def=110 item=くろおび moves=トライアタック,しめつける,リフレクター,バトンタッチ hidden_power=みず/59
+ナッシー type=くさ/エスパー lv=50 sex=f hp=49 atk=143 def=158 spe=197 s_atk=77 s_def=129 moves=トライアタック,しめつける,やつあたり,ソーラービーム hidden_power=ドラゴン/40
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=105 atk=138 def=143 spe=146 s_atk=196 s_def=126 item=まひなおしのみ moves=トライアタック,しめつける,あくむ,こころのめ hidden_power=こおり/34
+
+party 2p: 2
+エアームド type=ひこう/はがね lv=50 sex=f hp=102 atk=147 def=101 spe=130 s_atk=123 s_def=64 moves=みがわり,どくどく,あてみなげ hidden_power=でんき/39
+ニドラン♂ type=どく lv=50 sex=m hp=86 atk=91 def=133 spe=118 s_atk=65 s_def=154 item=りゅうのウロコ moves=みがわり,どくどく,にほんばれ,でんきショック hidden_power=でんき/68
+
+turn 1
+choose: 1p=move2 2p=move1
+1p accuracy: 87/256 => yes
+1p crit: 4/256 => yes
+1p damage: 35/39 => 251
+
+turn 2
+choose: 1p=move2 2p=move1
+1p accuracy: 141/256 => yes
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+
+turn 3
+choose: 1p=move2 2p=move1
+1p accuracy: 196/256 => no
+1p crit: 10/256 => yes
+1p damage: 38/39 => 254
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 22/256 => no
+1p damage: 4/39 => 220
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 71/256 => no
+1p damage: 23/39 => 239
+1p secondary: 42/256 => yes
+1p tri_attack: こおり
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+1p secondary: 27/256 => yes
+1p tri_attack: こおり
+2p thaw: 17/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 166/256 => yes
+1p crit: 106/256 => no
+1p damage: 31/39 => 247

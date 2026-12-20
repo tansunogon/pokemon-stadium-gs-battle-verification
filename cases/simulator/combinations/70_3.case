@@ -1,0 +1,81 @@
+format: 1
+# 組み合わせ: はかいこうせん・みだれづき 対 きあいのハチマキ・みがわり・はねる
+rule: normal
+
+party 1p: 3
+ライチュウ type=でんき lv=50 sex=f hp=56 atk=197 def=69 spe=103 s_atk=187 s_def=95 item=くろいメガネ moves=はかいこうせん,みだれづき,ねごと hidden_power=くさ/33
+ニドリーノ type=どく lv=50 sex=m hp=75 atk=83 def=130 spe=77 s_atk=62 s_def=126 item=やわらかいすな moves=はかいこうせん,みだれづき,あくまのキッス,あなをほる hidden_power=いわ/35
+ラッキー type=ノーマル lv=50 sex=f hp=54 atk=121 def=139 spe=145 s_atk=185 s_def=181 item=きあいのハチマキ moves=はかいこうせん,みだれづき,ドわすれ,メガホーン hidden_power=かくとう/48
+
+party 2p: 2
+マリル type=みず lv=50 sex=f hp=28 atk=66 def=198 spe=189 s_atk=97 s_def=100 item=きあいのハチマキ moves=みがわり,はねる,ねごと,すいとる happiness=46 hidden_power=かくとう/46
+オムナイト type=みず/いわ lv=50 sex=f hp=69 atk=177 def=157 spe=174 s_atk=101 s_def=151 item=きあいのハチマキ moves=みがわり,はねる,まきつく,ほろびのうた hidden_power=いわ/36
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 101/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 209/256 => yes
+2p focus_band: 29/256 => yes
+
+turn 3
+choose: 1p=none 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 113/256 => yes
+1p crit: 14/256 => yes
+1p damage: 7/39 => 223
+2p focus_band: 30/256 => yes
+1p multi_hit: 5/8 => 3
+1p crit: 16/256 => yes
+1p damage: 26/39 => 242
+2p focus_band: 198/256 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move2
+1p accuracy: 74/256 => yes
+1p crit: 1/256 => yes
+1p damage: 10/39 => 226
+1p multi_hit: 6/8 => 3
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p crit: 10/256 => yes
+1p damage: 7/39 => 223
+
+turn 6
+choose: 1p=move2 2p=move2
+1p accuracy: 160/256 => yes
+1p crit: 11/256 => yes
+1p damage: 33/39 => 249
+1p multi_hit: 7/8 => 4
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p crit: 3/256 => yes
+1p damage: 22/39 => 238
+1p crit: 186/256 => no
+1p damage: 10/39 => 226
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 216/256 => yes
+1p crit: 105/256 => no
+1p damage: 29/39 => 245
+2p focus_band: 42/256 => no
+1p multi_hit: 5/8 => 3
+1p crit: 136/256 => no
+1p damage: 6/39 => 222
+2p focus_band: 31/256 => no
+1p crit: 13/256 => yes
+1p damage: 2/39 => 218
+2p focus_band: 28/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 217/256 => no
+1p crit: 44/256 => no
+1p damage: 14/39 => 230

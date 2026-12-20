@@ -1,0 +1,36 @@
+format: 1
+# 組み合わせ: きあいのハチマキ・みらいよち・はねる 対 ひかりのこな・たいあたり・はねる
+rule: normal
+
+party 1p: 2
+ヤドキング type=みず/エスパー lv=50 sex=f hp=49 atk=112 def=63 spe=85 s_atk=108 s_def=136 item=きあいのハチマキ moves=みらいよち,はねる,つのドリル,あさのひざし happiness=197 hidden_power=むし/50
+ケーシィ type=エスパー lv=50 sex=m hp=27 atk=137 def=87 spe=82 s_atk=176 s_def=143 item=きあいのハチマキ moves=みらいよち,はねる,れいとうビーム hidden_power=ドラゴン/67
+
+party 2p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=34 atk=195 def=101 spe=199 s_atk=182 s_def=60 item=ひかりのこな moves=たいあたり,はねる,ソーラービーム hidden_power=じめん/42
+リザードン type=ほのお/ひこう lv=50 sex=m hp=59 atk=81 def=73 spe=63 s_atk=145 s_def=91 item=ひかりのこな moves=たいあたり,はねる,テレポート,りゅうのいかり happiness=190 hidden_power=ゴースト/62
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 238/256 => yes
+1p focus_band: 31/256 => no
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 185/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 237/256 => yes
+1p focus_band: 18/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 4/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 124/256 => yes
+1p focus_band: 212/256 => no

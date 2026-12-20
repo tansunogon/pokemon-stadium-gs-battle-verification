@@ -1,0 +1,67 @@
+format: 1
+# 組み合わせ: おいうち 対 どくどく・やどりぎのタネ・交代
+rule: normal
+
+party 1p: 2
+サンド type=じめん lv=50 sex=f hp=27 atk=70 def=126 spe=118 s_atk=95 s_def=138 item=おうじゃのしるし moves=おいうち,あてみなげ,だいもんじ,ロックオン hidden_power=くさ/34
+スピアー type=どく/むし lv=50 sex=m hp=38 atk=198 def=165 spe=105 s_atk=184 s_def=75 item=じしゃく moves=おいうち,クモのす happiness=206 hidden_power=くさ/63
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=50 sex=m hp=39 atk=198 def=83 spe=137 s_atk=86 s_def=191 item=おうごんのみ moves=どくどく,やどりぎのタネ,ロックオン,おいうち hidden_power=ドラゴン/31
+ニドラン♀ type=どく lv=50 sex=f hp=66 atk=136 def=123 spe=164 s_atk=187 s_def=82 item=きあいのハチマキ moves=どくどく,やどりぎのタネ,ほのおのパンチ,いわおとし happiness=180 hidden_power=どく/55
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 26/256 => no
+2p damage: 30/39 => 246
+1p crit: 187/256 => no
+1p damage: 32/39 => 248
+1p kings_rock: 17/256 => yes
+
+turn 2
+choose: 1p=move1 2p=switch2
+1p crit: 135/256 => no
+1p damage: 16/39 => 232
+1p kings_rock: 2/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 230/256 => no
+1p crit: 135/256 => no
+1p damage: 5/39 => 221
+1p kings_rock: 7/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 62/256 => yes
+1p crit: 8/256 => yes
+1p damage: 18/39 => 234
+1p kings_rock: 19/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 213/256 => yes
+1p crit: 74/256 => no
+1p damage: 5/39 => 221
+2p focus_band: 31/256 => no
+replace: 2p=1
+
+turn 6
+choose: 1p=move1 2p=move4
+2p crit: 1/256 => yes
+2p damage: 34/39 => 250
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 155/256 => yes
+1p crit: 249/256 => no
+1p damage: 7/39 => 223
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 166/256 => yes
+1p crit: 7/256 => yes
+1p damage: 5/39 => 221

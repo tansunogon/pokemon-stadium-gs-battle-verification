@@ -1,0 +1,76 @@
+format: 1
+# 組み合わせ: メタモン・メタルパウダー・たいあたり 対 なみのり
+rule: normal
+
+party 1p: 3
+メタモン type=ノーマル lv=50 sex=none hp=198 atk=192 def=183 spe=139 s_atk=126 s_def=158 item=メタルパウダー moves=たいあたり,ねむる,ねごと,ふみつけ hidden_power=くさ/31
+バクフーン type=ほのお lv=50 sex=f hp=182 atk=199 def=135 spe=135 s_atk=145 s_def=154 item=メタルパウダー moves=たいあたり,リフレクター,タマゴばくだん,スピードスター hidden_power=かくとう/31
+カブトプス type=みず/いわ lv=50 sex=m hp=216 atk=95 def=177 spe=105 s_atk=177 s_def=141 item=メタルパウダー moves=たいあたり,かまいたち,オクタンほう,たきのぼり hidden_power=むし/58
+
+party 2p: 3
+ギャロップ type=ほのお lv=50 sex=f hp=192 atk=146 def=165 spe=194 s_atk=68 s_def=125 item=はっかのみ moves=なみのり,まるくなる,トライアタック,ねごと hidden_power=ゴースト/33
+ベロリンガ type=ノーマル lv=50 sex=f hp=232 atk=78 def=199 spe=78 s_atk=108 s_def=69 moves=なみのり,ボーンラッシュ,ねむりごな,かみなりパンチ hidden_power=ほのお/50
+ハガネール type=じめん/はがね lv=50 sex=f hp=228 atk=165 def=73 spe=190 s_atk=92 s_def=131 item=にがいきのみ moves=なみのり,かみなり,クロスチョップ,でんじほう happiness=244 hidden_power=じめん/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 6/256 => yes
+2p damage: 6/39 => 222
+1p crit: 11/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 217/256 => no
+2p damage: 39/39 => 255
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+1p accuracy: 242/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 16/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 100/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 48/256 => no
+2p damage: 15/39 => 231
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+1p accuracy: 192/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 163/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 242/256 => yes
+2p crit: 12/256 => yes
+2p damage: 2/39 => 218
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 191/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 166/256 => yes
+2p crit: 110/256 => no
+2p damage: 32/39 => 248
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 242/256 => yes
+2p crit: 105/256 => no
+2p damage: 27/39 => 243
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 16/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 239/256 => yes
+2p crit: 229/256 => no
+2p damage: 4/39 => 220

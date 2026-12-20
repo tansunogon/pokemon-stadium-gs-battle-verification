@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: かなしばり 対 はねる・たいあたり
+rule: normal
+
+party 1p: 2
+ミュウツー type=エスパー lv=50 sex=none hp=161 atk=188 def=182 spe=173 s_atk=198 s_def=167 moves=かなしばり,わたほうし hidden_power=ドラゴン/64
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=192 atk=141 def=130 spe=102 s_atk=121 s_def=188 item=やけたきのみ moves=かなしばり,ふきとばし,さいみんじゅつ,かぜおこし hidden_power=ドラゴン/70
+
+party 2p: 2
+イノムー type=こおり/じめん lv=50 sex=f hp=248 atk=136 def=125 spe=115 s_atk=90 s_def=192 item=きあいのハチマキ moves=はねる,たいあたり,いあいぎり,ハイドロポンプ hidden_power=どく/31
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=198 atk=151 def=127 spe=118 s_atk=142 s_def=133 moves=はねる,たいあたり,ねむる,いびき hidden_power=ドラゴン/42
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 17/256 => yes
+2p crit: 2/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 13/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 141/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 130/256 => yes
+1p disable_turns: 4/7 => 4
+
+turn 4
+choose: 1p=move1 2p=move2
+1p accuracy: 9/256 => yes
+2p crit: 16/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 236/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+1p accuracy: 133/256 => yes
+2p crit: 190/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 182/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 161/256 => no
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 242/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p accuracy: 66/256 => yes
+2p crit: 194/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 54/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p accuracy: 141/256 => no
+2p crit: 36/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 242/256 => yes

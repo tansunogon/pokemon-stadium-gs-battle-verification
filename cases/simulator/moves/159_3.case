@@ -3,50 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-ディグダ type=じめん lv=50 sex=m hp=222 atk=125 def=179 spe=135 s_atk=169 s_def=109 moves=かくばる,げんしのちから,にどげり,だいばくはつ hidden_power=はがね/70
-ハクリュー type=ドラゴン lv=50 sex=m hp=223 atk=106 def=170 spe=165 s_atk=62 s_def=193 item=はかいのいでんし moves=かくばる,ホネブーメラン,ハサミギロチン,はっぱカッター hidden_power=じめん/57
+カメックス type=みず lv=50 sex=m hp=258 atk=120 def=180 spe=117 s_atk=97 s_def=112 item=おうじゃのしるし moves=かくばる,ヘドロこうげき,そらをとぶ,いばる hidden_power=ドラゴン/34
+マリル type=みず lv=50 sex=m hp=144 atk=91 def=73 spe=165 s_atk=113 s_def=197 moves=かくばる,にらみつける,あまごい,みだれづき happiness=220 hidden_power=でんき/51
 
 party 2p: 2
-ヒトデマン type=みず lv=50 sex=none hp=240 atk=177 def=174 spe=115 s_atk=166 s_def=112 moves=でんこうせっか,バブルこうせん,どくばり,スパーク hidden_power=いわ/64
-ニドクイン type=どく/じめん lv=50 sex=f hp=235 atk=170 def=193 spe=96 s_atk=68 s_def=177 item=きあいのハチマキ moves=じわれ,りゅうのいぶき hidden_power=エスパー/53
+ヒメグマ type=ノーマル lv=50 sex=m hp=237 atk=133 def=105 spe=143 s_atk=149 s_def=159 item=くろいメガネ moves=れんぞくぎり,なきごえ,つきのひかり,テクスチャー２ happiness=79 hidden_power=じめん/65
+ブビィ type=ほのお lv=50 sex=m hp=180 atk=183 def=101 spe=192 s_atk=76 s_def=151 item=どくバリ moves=こうごうせい hidden_power=ゴースト/34
 
 turn 1
-choose: 1p=move4 2p=move2
-1p crit: 187/256 => no
-1p damage: 37/39 => 253
-replace: 1p=2
+choose: 1p=move1 2p=move4
 
 turn 2
-choose: 1p=move1 2p=move4
-1p confuse_turns: 4/4 => 5
-1p confusion: 1/2 => yes
-2p crit: 126/256 => no
-2p damage: 2/39 => 218
-2p secondary: 141/256 => no
+choose: 1p=move2 2p=move2
+1p crit: 2/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 32/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move3
-1p confusion: 1/2 => yes
-2p crit: 18/256 => no
-2p damage: 38/39 => 254
-2p secondary: 10/256 => yes
+choose: 1p=move1 2p=move2
 
 turn 4
 choose: 1p=move1 2p=move4
-1p confusion: 1/2 => yes
-2p crit: 16/256 => yes
-2p damage: 20/39 => 236
-2p secondary: 77/256 => no
+2p conversion2: はがね
 
 turn 5
-choose: 1p=move2 2p=move3
-1p confusion: 1/2 => yes
-2p crit: 3/256 => yes
-2p damage: 7/39 => 223
-2p secondary: 122/256 => no
+choose: 1p=move1 2p=move2
 
 turn 6
-choose: 1p=move4 2p=move3
-1p crit: 46/256 => yes
-1p damage: 3/39 => 219
-1p accuracy: 66/256 => yes
+choose: 1p=move4 2p=move2
+1p accuracy: 3/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 7
+choose: 1p=move1 2p=move4
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move1

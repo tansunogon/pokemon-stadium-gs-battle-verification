@@ -1,0 +1,47 @@
+format: 1
+# 組み合わせ: まきびし 対 交代
+rule: normal
+
+party 1p: 2
+キングラー type=みず lv=50 sex=m hp=81 atk=62 def=73 spe=83 s_atk=182 s_def=86 moves=まきびし,でんきショック happiness=83 hidden_power=でんき/65
+ニョロボン type=みず/かくとう lv=50 sex=f hp=23 atk=60 def=178 spe=114 s_atk=150 s_def=157 item=きのみジュース moves=まきびし,にほんばれ,いわおとし,ロックオン happiness=136 hidden_power=でんき/32
+
+party 2p: 3
+エビワラー type=かくとう lv=50 sex=m hp=33 atk=154 def=98 spe=165 s_atk=155 s_def=75 item=おうじゃのしるし moves=つのでつく,でんきショック,メガトンキック,おうふくビンタ happiness=44 hidden_power=いわ/49
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=85 atk=103 def=194 spe=96 s_atk=125 s_def=156 item=きあいのハチマキ moves=とびげり,ずつき,ヘドロばくだん,ほのおのパンチ happiness=230 hidden_power=ほのお/32
+メタモン type=ノーマル lv=50 sex=none hp=54 atk=127 def=111 spe=117 s_atk=113 s_def=155 item=せんせいのツメ moves=でんじほう,ふぶき hidden_power=ゴースト/44
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=switch3
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=switch1
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 20/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 16/256 => yes
+1p damage: 30/39 => 246
+1p secondary: 26/256 => no
+
+turn 6
+choose: 1p=move1 2p=switch2
+
+turn 7
+choose: 1p=move2 2p=switch3
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 165/256 => no
+2p damage: 30/39 => 246
+2p secondary: 252/256 => no

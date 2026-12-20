@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: うらみ 対 ふしぎなきのみ・たいあたり・なみのり
+rule: normal
+
+party 1p: 2
+エレブー type=でんき lv=50 sex=m hp=250 atk=65 def=121 spe=192 s_atk=68 s_def=158 item=でんきだま moves=うらみ,ハサミギロチン,キノコのほうし,れんぞくぎり hidden_power=こおり/62 pp=2,1,2,1 ppup=1,3,3,2
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=159 atk=74 def=156 spe=124 s_atk=68 s_def=60 item=するどいくちばし moves=うらみ,げんしのちから,かえんほうしゃ,ハサミギロチン hidden_power=みず/67 pp=4,3,1,2 ppup=3,1,3,3
+
+party 2p: 2
+ヒマナッツ type=くさ lv=50 sex=f hp=185 atk=176 def=182 spe=185 s_atk=135 s_def=68 item=ふしぎなきのみ moves=たいあたり,なみのり,ほえる,メガトンキック hidden_power=かくとう/36 pp=3,4,4,4 ppup=1,2,1,2
+ヒノアラシ type=ほのお lv=50 sex=m hp=152 atk=114 def=97 spe=76 s_atk=131 s_def=119 item=ふしぎなきのみ moves=たいあたり,なみのり,ダブルニードル,ふきとばし happiness=19 hidden_power=ほのお/52 pp=1,1,4,3 ppup=2,2,2,2
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 201/256 => no
+2p damage: 13/39 => 229
+
+turn 2
+choose: 1p=move1 2p=move2
+1p spite: 3/4 => 4
+
+turn 3
+choose: 1p=move3 2p=move4
+1p sleep: 18/19 => 3
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 53/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move4 2p=move2
+1p crit: 140/256 => no
+1p accuracy: 231/256 => yes
+1p damage: 20/39 => 236
+2p crit: 97/256 => no
+2p damage: 35/39 => 251
+
+turn 6
+choose: 1p=move3 2p=move1
+1p sleep: 15/19 => 3
+
+turn 7
+choose: 1p=struggle 2p=move1
+1p crit: 13/256 => yes
+1p damage: 35/39 => 251
+
+turn 8
+choose: 1p=struggle 2p=move1
+1p crit: 18/256 => no
+1p damage: 16/39 => 232

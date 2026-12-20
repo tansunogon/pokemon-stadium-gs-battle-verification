@@ -1,0 +1,42 @@
+format: 1
+# 組み合わせ: ゲンガー・のろい 対 みがわり
+rule: normal
+
+party 1p: 3
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=164 atk=99 def=98 spe=200 s_atk=139 s_def=126 item=おうじゃのしるし moves=のろい,こうそくいどう,ダブルニードル,アイアンテール happiness=6 hidden_power=ドラゴン/69
+クヌギダマ type=むし lv=50 sex=f hp=168 atk=110 def=115 spe=141 s_atk=107 s_def=89 item=ぎんのこな moves=のろい,こうそくいどう,つるぎのまい,ミサイルばり happiness=173 hidden_power=どく/34
+トゲピー type=ノーマル lv=50 sex=m hp=163 atk=81 def=198 spe=180 s_atk=103 s_def=169 item=おうじゃのしるし moves=のろい,こうそくいどう,なきごえ,ピヨピヨパンチ hidden_power=どく/36
+
+party 2p: 2
+ウインディ type=ほのお lv=50 sex=m hp=256 atk=145 def=149 spe=108 s_atk=108 s_def=195 item=のろいのおふだ moves=みがわり,どくどく,みずでっぽう,かたくなる hidden_power=いわ/64
+サンド type=じめん lv=50 sex=f hp=223 atk=100 def=178 spe=188 s_atk=174 s_def=187 item=きあいのハチマキ moves=みがわり,どくどく,ひのこ hidden_power=いわ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move4
+
+turn 3
+choose: 1p=move1 2p=move1
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 14/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p accuracy: 75/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1

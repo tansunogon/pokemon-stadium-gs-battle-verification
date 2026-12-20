@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: きせきのみ・ねむる 対 あやしいひかり・たいあたり
+rule: normal
+
+party 1p: 3
+ニョロゾ type=みず lv=50 sex=f hp=391 atk=93 def=172 spe=120 s_atk=166 s_def=82 item=きせきのみ moves=ねむる,オーロラビーム,どくばり,いわくだき hidden_power=ドラゴン/37
+ラプラス type=みず/こおり lv=50 sex=f hp=246 atk=122 def=96 spe=100 s_atk=131 s_def=172 item=きせきのみ moves=ねむる,うたう,ヨガのポーズ,ずつき hidden_power=ドラゴン/46
+キングラー type=みず lv=50 sex=m hp=378 atk=86 def=165 spe=114 s_atk=197 s_def=133 item=きせきのみ moves=ねむる,リフレクター,つのドリル,クモのす hidden_power=はがね/62
+
+party 2p: 3
+ヤドン type=みず/エスパー lv=50 sex=m hp=355 atk=82 def=129 spe=148 s_atk=110 s_def=182 item=おまもりこばん moves=あやしいひかり,たいあたり,みがわり,ホネブーメラン hidden_power=かくとう/56
+ニドリーナ type=どく lv=50 sex=f hp=216 atk=124 def=158 spe=60 s_atk=139 s_def=63 item=とけないこおり moves=あやしいひかり,たいあたり,かぜおこし,げんしのちから happiness=174 hidden_power=はがね/46
+ニョロボン type=みず/かくとう lv=50 sex=m hp=325 atk=112 def=166 spe=120 s_atk=185 s_def=75 moves=あやしいひかり,たいあたり,つつく,つるのムチ hidden_power=かくとう/67
+
+turn 1
+choose: 1p=move1 2p=move1
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 79/256 => yes
+2p crit: 188/256 => no
+2p damage: 10/39 => 226
+2p crit: 241/256 => no
+2p damage: 15/39 => 231
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 241/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confuse_turns: 1/4 => 2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move4 2p=move1
+2p confuse_turns: 2/4 => 3
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 1/256 => yes
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p crit: 178/256 => no
+2p damage: 11/39 => 227

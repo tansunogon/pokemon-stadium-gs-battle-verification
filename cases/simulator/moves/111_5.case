@@ -3,53 +3,67 @@ format: 1
 rule: normal
 
 party 1p: 2
-ヤミカラス type=ひこう/あく lv=50 sex=m hp=156 atk=111 def=150 spe=159 s_atk=196 s_def=181 item=きあいのハチマキ moves=まるくなる,ころがる,ひかりのかべ hidden_power=くさ/52
-ドククラゲ type=みず/どく lv=50 sex=f hp=163 atk=99 def=91 spe=147 s_atk=160 s_def=167 moves=まるくなる,ころがる,かみなりパンチ,だましうち hidden_power=いわ/31
+ツボツボ type=むし/いわ lv=50 sex=m hp=244 atk=194 def=127 spe=73 s_atk=170 s_def=172 item=せんせいのツメ moves=まるくなる,ころがる,じこあんじ,みねうち hidden_power=ドラゴン/59
+ランターン type=みず/でんき lv=50 sex=f hp=250 atk=187 def=168 spe=75 s_atk=64 s_def=182 item=ながねぎ moves=まるくなる,ころがる,いあいぎり,リフレクター hidden_power=くさ/50
 
 party 2p: 2
-キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=248 atk=183 def=111 spe=151 s_atk=188 s_def=68 item=ひかりのこな moves=ふくろだたき,ほろびのうた,こなゆき,てんしのキッス happiness=165 hidden_power=あく/40
-エレブー type=でんき lv=50 sex=m hp=181 atk=124 def=90 spe=173 s_atk=110 s_def=142 item=どくバリ moves=かたくなる,クモのす,オクタンほう,みちづれ hidden_power=ゴースト/50
+カビゴン type=ノーマル lv=50 sex=m hp=170 atk=187 def=88 spe=186 s_atk=106 s_def=169 item=はっかのみ moves=うずしお,みねうち,ひっさつまえば,わたほうし happiness=37 hidden_power=ひこう/44
+コラッタ type=ノーマル lv=50 sex=m hp=165 atk=194 def=82 spe=135 s_atk=199 s_def=139 moves=いわくだき,スケッチ,ひっかく,あわ hidden_power=くさ/57
 
 turn 1
-choose: 1p=move3 2p=move1
-2p crit: 227/256 => no
-2p damage: 9/39 => 225
-2p crit: 116/256 => no
-2p damage: 10/39 => 226
+choose: 1p=move4 2p=move3
+1p quick_claw: 61/256 => no
+2p crit: 244/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 189/256 => yes
+2p secondary: 11/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move1
+1p quick_claw: 118/256 => no
+2p accuracy: 179/256 => no
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
 
 turn 3
-choose: 1p=move1 2p=move1
-2p crit: 160/256 => no
-2p damage: 35/39 => 251
-2p crit: 1/256 => yes
-2p damage: 36/39 => 252
+choose: 1p=move1 2p=move3
+1p quick_claw: 61/256 => no
+2p crit: 8/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 240/256 => no
+2p secondary: 26/256 => no
 
 turn 4
-choose: 1p=move1 2p=move3
-2p crit: 1/256 => yes
-2p damage: 19/39 => 235
-2p secondary: 25/256 => yes
+choose: 1p=move1 2p=switch2
 
 turn 5
-choose: 1p=move1 2p=move2
-replace: 1p=2 2p=2
+choose: 1p=move1 2p=move1
+1p quick_claw: 119/256 => no
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p secondary: 128/256 => no
 
 turn 6
-choose: 1p=move2 2p=move2
-1p crit: 17/256 => yes
-1p accuracy: 100/256 => yes
-1p damage: 20/39 => 236
+choose: 1p=move2 2p=move4
+1p quick_claw: 31/256 => yes
+1p crit: 18/256 => no
+1p accuracy: 136/256 => yes
+1p damage: 33/39 => 249
+2p crit: 2/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 61/256 => no
 
 turn 7
-choose: 1p=none 2p=move1
-1p crit: 159/256 => no
-1p accuracy: 230/256 => no
+choose: 1p=none 2p=move4
+1p quick_claw: 18/256 => yes
+1p crit: 1/256 => yes
+1p accuracy: 94/256 => yes
+1p damage: 2/39 => 218
+replace: 2p=1
 
 turn 8
-choose: 1p=move3 2p=move1
-1p crit: 17/256 => yes
-1p damage: 6/39 => 222
-1p secondary: 23/256 => yes
+choose: 1p=none 2p=move3
+1p quick_claw: 21/256 => yes
+1p crit: 35/256 => no
+1p accuracy: 26/256 => yes
+1p damage: 27/39 => 243

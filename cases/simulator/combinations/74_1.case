@@ -1,0 +1,44 @@
+format: 1
+# 組み合わせ: がまん 対 カウンター・ミラーコート・たいあたり
+rule: normal
+
+party 1p: 2
+マタドガス type=どく lv=50 sex=m hp=344 atk=192 def=182 spe=115 s_atk=87 s_def=174 item=きあいのハチマキ moves=がまん,メガトンパンチ,ばくれつパンチ,ゆめくい happiness=27 hidden_power=どく/61
+フリーザー type=こおり/ひこう lv=50 sex=none hp=261 atk=91 def=105 spe=95 s_atk=96 s_def=185 item=かたいいし moves=がまん,ねむる,おいうち,あわ hidden_power=あく/36
+
+party 2p: 2
+モンジャラ type=くさ lv=50 sex=f hp=384 atk=69 def=103 spe=98 s_atk=77 s_def=156 item=きあいのハチマキ moves=カウンター,ミラーコート,たいあたり,たたきつける hidden_power=みず/44
+ブーバー type=ほのお lv=50 sex=f hp=200 atk=200 def=197 spe=108 s_atk=95 s_def=74 item=ピンクのリボン moves=カウンター,ミラーコート,たいあたり,がまん hidden_power=ひこう/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p bide_turns: 1/2 => 3
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 131/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 92/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 53/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p bide_turns: 1/2 => 3
+
+turn 5
+choose: 1p=move1 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move2
+1p bide_turns: 1/2 => 3
+
+turn 8
+choose: 1p=move1 2p=move2

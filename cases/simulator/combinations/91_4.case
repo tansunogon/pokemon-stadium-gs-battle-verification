@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: スケッチ・ものまね・へんしん 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+アンノーン type=エスパー lv=50 sex=none hp=181 atk=111 def=81 spe=144 s_atk=78 s_def=142 moves=スケッチ,ものまね,へんしん,さいみんじゅつ hidden_power=でんき/44
+ヒマナッツ type=くさ lv=50 sex=f hp=212 atk=109 def=192 spe=194 s_atk=156 s_def=74 item=きよめのおふだ moves=スケッチ,ものまね,へんしん,トリプルキック hidden_power=あく/42
+クロバット type=どく/ひこう lv=50 sex=f hp=166 atk=101 def=143 spe=71 s_atk=145 s_def=149 item=きのみ moves=スケッチ,ものまね,へんしん,なみのり hidden_power=じめん/47
+
+party 2p: 3
+クヌギダマ type=むし lv=50 sex=f hp=152 atk=182 def=110 spe=60 s_atk=106 s_def=76 item=はかいのいでんし moves=アンコール,かなしばり,うらみ,やどりぎのタネ happiness=205 hidden_power=はがね/50
+ズバット type=どく/ひこう lv=50 sex=f hp=221 atk=124 def=132 spe=154 s_atk=125 s_def=174 item=まひなおしのみ moves=アンコール,かなしばり,うらみ,いたみわけ happiness=95 hidden_power=はがね/44
+ナッシー type=くさ/エスパー lv=50 sex=f hp=220 atk=122 def=104 spe=161 s_atk=88 s_def=67 item=せんせいのツメ moves=アンコール,かなしばり,うらみ,ふくろだたき hidden_power=かくとう/37
+
+turn 1
+choose: 1p=move3 2p=move2
+2p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+2p confusion: 2/2 => no
+2p spite: 4/4 => 5
+
+turn 4
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+1p accuracy: 35/256 => yes
+1p disable_turns: 7/7 => 7
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move1
+2p encore_turns: 1/4 => 3
+1p accuracy: 126/256 => yes
+1p disable_turns: 7/7 => 7
+
+turn 6
+choose: 1p=move2 2p=move2
+2p accuracy: 74/256 => yes
+2p disable_turns: 3/7 => 3
+
+turn 7
+choose: 1p=move3 2p=move3
+2p spite: 2/4 => 3
+
+turn 8
+choose: 1p=move3 2p=move2
+2p accuracy: 99/256 => yes
+1p spite: 1/4 => 2

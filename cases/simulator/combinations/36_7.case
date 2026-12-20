@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: おいうち 対 交代
+rule: normal
+
+party 1p: 2
+イシツブテ type=じめん/いわ lv=50 sex=f hp=189 atk=173 def=125 spe=141 s_atk=130 s_def=183 item=きあいのハチマキ moves=おいうち,とびひざげり hidden_power=ゴースト/31
+ニドキング type=どく/じめん lv=50 sex=m hp=187 atk=176 def=148 spe=143 s_atk=166 s_def=117 item=りゅうのウロコ moves=おいうち,みきり,つのでつく hidden_power=はがね/39
+
+party 2p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=244 atk=169 def=110 spe=63 s_atk=117 s_def=60 item=ふといホネ moves=みねうち,はらだいこ,あまいかおり,ドリルくちばし hidden_power=ひこう/63
+ラフレシア type=くさ/どく lv=50 sex=m hp=150 atk=132 def=135 spe=168 s_atk=96 s_def=60 item=まひなおしのみ moves=スピードスター,メガホーン hidden_power=ほのお/64
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 217/256 => no
+1p crit: 11/256 => yes
+1p damage: 37/39 => 253
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 66/256 => no
+2p damage: 19/39 => 235
+1p crit: 59/256 => no
+1p damage: 26/39 => 242
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 226/256 => no
+2p damage: 12/39 => 228
+1p crit: 86/256 => no
+1p damage: 5/39 => 221
+
+turn 5
+choose: 1p=move1 2p=move2
+2p crit: 35/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 191/256 => yes
+1p crit: 10/256 => yes
+1p damage: 17/39 => 233

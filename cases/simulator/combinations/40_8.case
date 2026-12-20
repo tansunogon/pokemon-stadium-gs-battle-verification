@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: バトンタッチ・みがわり 対 やどりぎのタネ
+rule: normal
+
+party 1p: 3
+リザードン type=ほのお/ひこう lv=50 sex=m hp=196 atk=166 def=65 spe=138 s_atk=143 s_def=192 item=するどいくちばし moves=バトンタッチ,みがわり,ひっさつまえば,ミラーコート hidden_power=くさ/41
+バンギラス type=いわ/あく lv=50 sex=m hp=240 atk=144 def=178 spe=151 s_atk=135 s_def=134 moves=バトンタッチ,みがわり,だいもんじ,たいあたり hidden_power=あく/66
+サンド type=じめん lv=50 sex=f hp=144 atk=101 def=74 spe=72 s_atk=149 s_def=159 item=しんぴのしずく moves=バトンタッチ,みがわり,いあいぎり,フラッシュ hidden_power=むし/46
+
+party 2p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=231 atk=155 def=108 spe=128 s_atk=122 s_def=114 item=おうじゃのしるし moves=やどりぎのタネ,ねごと,ネコにこばん,のろい happiness=109 hidden_power=こおり/39
+ピチュー type=でんき lv=50 sex=m hp=224 atk=174 def=170 spe=179 s_atk=163 s_def=116 item=やわらかいすな moves=やどりぎのタネ,スモッグ,ちいさくなる,からみつく hidden_power=どく/62
+
+turn 1
+choose: 1p=move1 2p=move3
+replace: 1p=2
+2p crit: 8/256 => yes
+2p damage: 14/39 => 230
+2p kings_rock: 136/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+replace: 1p=1
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 141/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=2
+2p accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 201/256 => yes
+2p accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+2p accuracy: 230/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+replace: 1p=1
+2p accuracy: 137/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+replace: 1p=2

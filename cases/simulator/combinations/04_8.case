@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: カモネギ・ながねぎ・つばさでうつ 対 なし
+rule: normal
+
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=178 atk=96 def=137 spe=191 s_atk=196 s_def=157 item=ながねぎ moves=つばさでうつ,にらみつける,いとをはく,ゆめくい hidden_power=じめん/31
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=212 atk=86 def=163 spe=152 s_atk=178 s_def=94 item=ながねぎ moves=つばさでうつ,うずしお,アイアンテール,ミルクのみ hidden_power=ひこう/42
+
+party 2p: 3
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=170 atk=157 def=136 spe=156 s_atk=66 s_def=184 item=おうじゃのしるし moves=すてみタックル happiness=187 hidden_power=ほのお/33
+ニドラン♀ type=どく lv=50 sex=f hp=187 atk=129 def=163 spe=139 s_atk=144 s_def=195 item=せんせいのツメ moves=たつまき,シャドーボール,かみなり,メタルクロー hidden_power=むし/63
+ミュウ type=エスパー lv=50 sex=none hp=172 atk=121 def=73 spe=63 s_atk=72 s_def=90 item=きあいのハチマキ moves=あまえる,どくのこな,ヘドロこうげき,じしん happiness=94 hidden_power=はがね/46
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 52/256 => yes
+1p damage: 3/39 => 219
+2p crit: 200/256 => no
+2p damage: 25/39 => 241
+2p kings_rock: 31/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 37/39 => 253
+2p crit: 1/256 => yes
+2p damage: 11/39 => 227
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 39/39 => 255
+2p kings_rock: 63/256 => no
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+replace: 2p=3
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+2p crit: 78/256 => no
+2p damage: 28/39 => 244
+2p secondary: 199/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 182/256 => no
+1p damage: 39/39 => 255
+2p accuracy: 151/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 8/39 => 224

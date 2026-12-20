@@ -1,0 +1,55 @@
+format: 1
+# 組み合わせ: いびき・ソニックブーム 対 きしかいせい・まもる
+rule: normal
+
+party 1p: 2
+コンパン type=どく/むし lv=50 sex=f hp=311 atk=107 def=111 spe=125 s_atk=165 s_def=113 item=かたいいし moves=いびき,ソニックブーム,じわれ,こごえるかぜ happiness=174 hidden_power=ほのお/43
+ゴースト type=どく/ゴースト lv=50 sex=f hp=361 atk=62 def=102 spe=88 s_atk=107 s_def=85 item=たべのこし moves=いびき,ソニックブーム,だましうち hidden_power=かくとう/31
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=f hp=269 atk=101 def=72 spe=173 s_atk=186 s_def=156 item=にがいきのみ moves=きしかいせい,まもる,メガホーン,いかりのまえば hidden_power=いわ/68
+イシツブテ type=じめん/いわ lv=50 sex=f hp=317 atk=67 def=68 spe=124 s_atk=123 s_def=190 item=するどいくちばし moves=きしかいせい,まもる,でんじは happiness=204 hidden_power=くさ/44
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 85/256 => yes
+1p crit: 13/256 => yes
+1p damage: 11/39 => 227
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p accuracy: 229/256 => yes
+1p accuracy: 138/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+2p accuracy: 156/256 => yes
+1p accuracy: 219/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 229/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p protect: 178/255 => yes
+1p crit: 3/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 211/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+2p protect: 76/255 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p secondary: 56/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 182/256 => yes

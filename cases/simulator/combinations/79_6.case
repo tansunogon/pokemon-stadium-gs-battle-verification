@@ -1,0 +1,80 @@
+format: 1
+# 組み合わせ: いびき・こころのめ・ばくれつパンチ 対 なし
+rule: normal
+
+party 1p: 2
+フリーザー type=こおり/ひこう lv=50 sex=none hp=222 atk=76 def=120 spe=81 s_atk=142 s_def=134 item=とけないこおり moves=いびき,こころのめ,ばくれつパンチ,ソニックブーム hidden_power=エスパー/48
+ビリリダマ type=でんき lv=50 sex=none hp=170 atk=94 def=158 spe=124 s_atk=175 s_def=83 item=やわらかいすな moves=いびき,こころのめ,ばくれつパンチ,ピヨピヨパンチ hidden_power=ほのお/47
+
+party 2p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=250 atk=102 def=166 spe=144 s_atk=166 s_def=197 item=はっかのみ moves=しめつける,マグニチュード happiness=138 hidden_power=でんき/33
+ツボツボ type=むし/いわ lv=50 sex=m hp=142 atk=109 def=133 spe=97 s_atk=107 s_def=122 item=おうじゃのしるし moves=どろぼう,おいうち,スモッグ,きしかいせい hidden_power=どく/66
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 100/256 => yes
+2p crit: 3/256 => yes
+2p damage: 35/39 => 251
+2p trap_turns: 3/4 => 5
+1p crit: 1/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 250/256 => no
+1p secondary: 37/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 43/256 => no
+2p magnitude: 97/256 => 7
+1p crit: 14/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 106/256 => yes
+1p secondary: 178/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 3
+choose: 1p=move2 2p=move2
+2p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p accuracy: 191/256 => yes
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p magnitude: 100/256 => 7
+1p crit: 136/256 => no
+1p damage: 31/39 => 247
+1p secondary: 197/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p confusion: 2/2 => no
+2p crit: 59/256 => no
+2p magnitude: 204/256 => 8
+1p crit: 240/256 => no
+1p damage: 26/39 => 242
+1p secondary: 77/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p magnitude: 207/256 => 8
+1p crit: 13/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+2p accuracy: 191/256 => yes
+2p crit: 215/256 => no
+2p damage: 7/39 => 223
+2p trap_turns: 2/4 => 4
+1p crit: 109/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 1/256 => yes
+1p secondary: 255/256 => yes
+1p confuse_turns: 2/4 => 3

@@ -1,0 +1,33 @@
+format: 1
+# 組み合わせ: カモネギ・ながねぎ・つばさでうつ 対 なし
+rule: normal
+
+party 1p: 3
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=246 atk=177 def=173 spe=114 s_atk=131 s_def=170 item=ながねぎ moves=つばさでうつ,ヨガのポーズ,からにこもる,リフレクター happiness=215 hidden_power=あく/47
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=207 atk=172 def=178 spe=94 s_atk=153 s_def=88 item=ながねぎ moves=つばさでうつ,まわしげり,ずつき,ふみつけ happiness=104 hidden_power=こおり/46
+バルキー type=かくとう lv=50 sex=m hp=222 atk=153 def=162 spe=137 s_atk=190 s_def=129 item=ながねぎ moves=つばさでうつ,かみつく,ちょうおんぱ,あやしいひかり hidden_power=かくとう/32
+
+party 2p: 2
+ゴマゾウ type=じめん lv=50 sex=f hp=175 atk=163 def=70 spe=139 s_atk=196 s_def=71 item=まがったスプーン moves=ギガドレイン,みねうち,からてチョップ,げんしのちから happiness=84 hidden_power=じめん/42
+ナッシー type=くさ/エスパー lv=50 sex=m hp=147 atk=144 def=116 spe=118 s_atk=120 s_def=125 item=ピンクのリボン moves=きしかいせい,めざめるパワー,からてチョップ,あやしいひかり hidden_power=かくとう/61
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 63/256 => yes
+2p damage: 18/39 => 234
+1p crit: 65/256 => no
+1p damage: 30/39 => 246
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 216/256 => no
+2p damage: 12/39 => 228
+2p secondary: 153/256 => no
+1p crit: 64/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 36/256 => yes
+1p damage: 22/39 => 238

@@ -2,63 +2,48 @@ format: 1
 # 技: はかいこうせん
 rule: normal
 
-party 1p: 2
-キングラー type=みず lv=50 sex=f hp=150 atk=182 def=146 spe=89 s_atk=98 s_def=196 item=りゅうのキバ moves=はかいこうせん,りゅうのいぶき,でんじは,はらだいこ happiness=12 hidden_power=みず/35
-ライチュウ type=でんき lv=50 sex=m hp=169 atk=99 def=134 spe=122 s_atk=87 s_def=77 item=ふしぎなきのみ moves=はかいこうせん,はらだいこ,ゴッドバード hidden_power=ひこう/66
+party 1p: 3
+ラッタ type=ノーマル lv=50 sex=f hp=201 atk=194 def=60 spe=164 s_atk=75 s_def=199 moves=はかいこうせん,しびれごな,はっぱカッター,きりさく hidden_power=エスパー/44
+クヌギダマ type=むし lv=50 sex=f hp=163 atk=193 def=87 spe=127 s_atk=139 s_def=113 item=メタルコート moves=はかいこうせん,じしん,どろぼう,みねうち happiness=181 hidden_power=ゴースト/41
+ヒトカゲ type=ほのお lv=50 sex=m hp=222 atk=145 def=94 spe=145 s_atk=93 s_def=124 moves=はかいこうせん,ボーンラッシュ,どくどく,ハイドロポンプ hidden_power=ドラゴン/51
 
-party 2p: 2
-カメール type=みず lv=50 sex=m hp=146 atk=191 def=89 spe=120 s_atk=84 s_def=89 item=ながねぎ moves=ロケットずつき,へびにらみ,エアロブラスト,かみなりパンチ hidden_power=ほのお/61
-ヌオー type=みず/じめん lv=50 sex=m hp=154 atk=82 def=108 spe=143 s_atk=138 s_def=135 item=りゅうのウロコ moves=すてみタックル,はがねのつばさ,マグニチュード,ゆびをふる happiness=105 hidden_power=でんき/57
+party 2p: 3
+ドンファン type=じめん lv=50 sex=f hp=232 atk=177 def=111 spe=168 s_atk=170 s_def=98 item=きあいのハチマキ moves=キノコのほうし,ちきゅうなげ hidden_power=はがね/46
+スピアー type=どく/むし lv=50 sex=m hp=228 atk=161 def=131 spe=187 s_atk=75 s_def=175 moves=きしかいせい,いかりのまえば,オクタンほう,ヘドロこうげき happiness=87 hidden_power=こおり/62
+クロバット type=どく/ひこう lv=50 sex=f hp=209 atk=79 def=187 spe=195 s_atk=67 s_def=181 item=どくけしのみ moves=ドわすれ,にらみつける,げんしのちから,おんがえし happiness=109 hidden_power=ひこう/49
 
 turn 1
-choose: 1p=move1 2p=move4
-2p crit: 3/256 => yes
-2p damage: 23/39 => 239
-2p secondary: 11/256 => yes
-1p paralysis: 39/256 => yes
+choose: 1p=move3 2p=move2
+1p crit: 28/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 195/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move4
-2p crit: 16/256 => yes
-2p damage: 24/39 => 240
-2p secondary: 228/256 => no
-1p paralysis: 63/256 => yes
+choose: 1p=move1 2p=move1
+2p sleep: 11/19 => 3
 
 turn 3
-choose: 1p=move1 2p=move3
-2p crit: 65/256 => no
-2p damage: 11/39 => 227
-2p accuracy: 243/256 => no
-1p paralysis: 174/256 => no
-1p crit: 15/256 => yes
-1p damage: 7/39 => 223
-1p accuracy: 39/256 => yes
-replace: 2p=2
+choose: 1p=move1 2p=move2
 
 turn 4
-choose: 1p=none 2p=move1
-2p crit: 2/256 => yes
-2p damage: 5/39 => 221
-replace: 1p=2
+choose: 1p=move1 2p=move1
 
 turn 5
-choose: 1p=move1 2p=move4
-2p metronome: まわしげり
-2p crit: 4/256 => yes
-2p damage: 7/39 => 223
-2p accuracy: 177/256 => yes
-2p secondary: 14/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 105/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 230/256 => no
 
 turn 6
-choose: 1p=move1 2p=move3
-2p crit: 5/256 => yes
-2p magnitude: 181/256 => 8
-2p damage: 14/39 => 230
-1p crit: 16/256 => yes
-1p damage: 38/39 => 254
-1p accuracy: 93/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 229/256 => yes
 
 turn 7
 choose: 1p=none 2p=move1
-2p crit: 12/256 => yes
-2p damage: 2/39 => 218
+2p sleep: 19/19 => 3
+
+turn 8
+choose: 1p=move1 2p=move2
+replace: 1p=3

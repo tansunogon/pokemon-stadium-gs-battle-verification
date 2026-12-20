@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=152 atk=161 def=147 spe=134 s_atk=133 s_def=154 item=まひなおしのみ moves=ほえる,ふきとばし,のろい hidden_power=ほのお/37
+ニドラン♂ type=どく lv=50 sex=m hp=215 atk=83 def=140 spe=111 s_atk=167 s_def=131 moves=ほえる,ふきとばし,にどげり,まもる hidden_power=かくとう/51
+コイル type=でんき/はがね lv=50 sex=none hp=254 atk=160 def=72 spe=126 s_atk=166 s_def=161 moves=ほえる,ふきとばし,クラブハンマー,うらみ happiness=47 hidden_power=ドラゴン/53
+
+party 2p: 2
+ミュウツー type=エスパー lv=50 sex=none hp=151 atk=168 def=195 spe=183 s_atk=182 s_def=65 item=きあいのハチマキ moves=アンコール,かなしばり,うらみ,やつあたり hidden_power=はがね/31
+ゴルダック type=みず lv=50 sex=m hp=150 atk=138 def=183 spe=113 s_atk=71 s_def=189 item=きのみジュース moves=アンコール,かなしばり,うらみ,ナイトヘッド hidden_power=はがね/62
+
+turn 1
+choose: 1p=move2 2p=move3
+1p force_switch: 2
+
+turn 2
+choose: 1p=move2 2p=move4
+1p force_switch: 1
+
+turn 3
+choose: 1p=move2 2p=move3
+1p force_switch: 2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p force_switch: 1
+
+turn 5
+choose: 1p=move1 2p=move1
+1p force_switch: 2
+
+turn 6
+choose: 1p=move2 2p=move2
+2p accuracy: 150/256 => no
+1p force_switch: 1
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move3
+2p spite: 4/4 => 5
+1p force_switch: 2

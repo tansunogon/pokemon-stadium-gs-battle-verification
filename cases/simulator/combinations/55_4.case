@@ -2,60 +2,51 @@ format: 1
 # 組み合わせ: あばれる 対 しんぴのまもり
 rule: normal
 
-party 1p: 3
-プクリン type=ノーマル lv=50 sex=f hp=157 atk=84 def=174 spe=191 s_atk=128 s_def=140 moves=あばれる,したでなめる,ギガドレイン,げきりん hidden_power=あく/47
-デリバード type=こおり/ひこう lv=50 sex=f hp=202 atk=100 def=133 spe=138 s_atk=178 s_def=141 item=りゅうのウロコ moves=あばれる,ひかりのかべ,クモのす,やどりぎのタネ hidden_power=むし/50
-ドンファン type=じめん lv=50 sex=f hp=160 atk=103 def=172 spe=125 s_atk=63 s_def=100 item=たべのこし moves=あばれる,ねむる,ねごと,たいあたり hidden_power=くさ/31
+party 1p: 2
+レディバ type=ひこう/むし lv=50 sex=m hp=145 atk=76 def=140 spe=155 s_atk=128 s_def=74 item=おうじゃのしるし moves=あばれる,りゅうのいぶき,ねごと,マグニチュード hidden_power=みず/70
+ウインディ type=ほのお lv=50 sex=m hp=173 atk=149 def=90 spe=86 s_atk=79 s_def=182 moves=あばれる,ほえる,いわなだれ happiness=51 hidden_power=かくとう/36
 
-party 2p: 2
-ネイティ type=ひこう/エスパー lv=50 sex=f hp=141 atk=98 def=187 spe=98 s_atk=136 s_def=127 item=せんせいのツメ moves=しんぴのまもり,どろかけ,いばる,どくばり hidden_power=ほのお/34
-ヤミカラス type=ひこう/あく lv=50 sex=m hp=166 atk=197 def=86 spe=89 s_atk=158 s_def=76 item=おうごんのみ moves=しんぴのまもり,ひっかく happiness=242 hidden_power=こおり/59
+party 2p: 3
+ゴースト type=どく/ゴースト lv=50 sex=m hp=184 atk=90 def=168 spe=136 s_atk=199 s_def=145 moves=しんぴのまもり,アンコール,みらいよち,ほろびのうた hidden_power=ほのお/70
+ニドクイン type=どく/じめん lv=50 sex=f hp=211 atk=82 def=168 spe=145 s_atk=119 s_def=158 item=ピントレンズ moves=しんぴのまもり,げんしのちから,じこあんじ,ほえる hidden_power=あく/57
+ピィ type=ノーマル lv=50 sex=f hp=231 atk=164 def=183 spe=134 s_atk=77 s_def=168 moves=しんぴのまもり,ソーラービーム,くろいきり,プレゼント happiness=159 hidden_power=くさ/34
 
 turn 1
-choose: 1p=move1 2p=move1
-2p quick_claw: 34/256 => yes
-1p rampage_turns: 1/2 => 2
-1p crit: 16/256 => yes
-1p damage: 17/39 => 233
+choose: 1p=move3 2p=move1
 
 turn 2
-choose: 1p=none 2p=move3
-2p quick_claw: 210/256 => no
-1p rampage_confuse: 2/2 => 3
-1p crit: 177/256 => no
-1p damage: 19/39 => 235
-2p accuracy: 165/256 => yes
+choose: 1p=move1 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 232/256 => no
 
 turn 3
-choose: 1p=move1 2p=move1
-2p quick_claw: 206/256 => no
-1p confusion: 2/2 => no
-1p rampage_turns: 1/2 => 2
-1p crit: 18/256 => no
-1p damage: 4/39 => 220
+choose: 1p=none 2p=move1
+1p crit: 12/256 => yes
 
 turn 4
 choose: 1p=none 2p=move1
-2p quick_claw: 41/256 => yes
-1p confusion: 1/2 => yes
+1p rampage_confuse: 2/2 => 3
+1p crit: 1/256 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-2p quick_claw: 3/256 => yes
-1p rampage_turns: 2/2 => 3
-1p crit: 7/256 => yes
-1p damage: 19/39 => 235
-replace: 2p=2
+1p confusion: 2/2 => no
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
 
 turn 6
-choose: 1p=none 2p=move2
-1p crit: 213/256 => no
-1p damage: 23/39 => 239
-2p crit: 17/256 => yes
-2p damage: 28/39 => 244
+choose: 1p=none 2p=move1
+1p confusion: 2/2 => no
+1p rampage_confuse: 1/2 => 2
+1p crit: 2/256 => yes
 
 turn 7
-choose: 1p=none 2p=move1
-1p rampage_confuse: 2/2 => 3
-1p crit: 144/256 => no
-1p damage: 37/39 => 253
+choose: 1p=move1 2p=move1
+1p confusion: 2/2 => no
+1p rampage_turns: 1/2 => 2
+1p crit: 18/256 => no
+
+turn 8
+choose: 1p=none 2p=move4
+1p rampage_confuse: 1/2 => 2
+1p crit: 9/256 => yes

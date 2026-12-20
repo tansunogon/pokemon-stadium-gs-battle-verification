@@ -1,0 +1,52 @@
+format: 1
+# 組み合わせ: こらえる・きしかいせい 対 はかいこうせん
+rule: normal
+
+party 1p: 2
+エンテイ type=ほのお lv=50 sex=none hp=166 atk=103 def=113 spe=67 s_atk=147 s_def=173 moves=こらえる,きしかいせい,みねうち,ソニックブーム hidden_power=みず/66
+クラブ type=みず lv=50 sex=f hp=204 atk=151 def=180 spe=167 s_atk=86 s_def=95 item=せんせいのツメ moves=こらえる,きしかいせい,どくガス,つるぎのまい hidden_power=でんき/47
+
+party 2p: 3
+グランブル type=ノーマル lv=50 sex=f hp=167 atk=137 def=143 spe=88 s_atk=142 s_def=163 item=おうじゃのしるし moves=はかいこうせん,かみなり,タマゴばくだん,たきのぼり hidden_power=ひこう/64
+ソーナンス type=エスパー lv=50 sex=f hp=157 atk=173 def=78 spe=167 s_atk=63 s_def=81 item=じしゃく moves=はかいこうせん,うらみ,からではさむ,バリアー hidden_power=じめん/33
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=176 atk=183 def=183 spe=177 s_atk=194 s_def=104 item=ふしぎなきのみ moves=はかいこうせん,かげぶんしん,せいなるほのお,トリプルキック happiness=169 hidden_power=ほのお/32
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 7/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 40/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=none
+1p protect: 67/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p protect: 86/255 => yes
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 56/256 => yes
+
+turn 4
+choose: 1p=move4 2p=none
+1p quick_claw: 51/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p protect: 180/255 => yes
+2p crit: 230/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move1 2p=none
+1p protect: 128/255 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+1p quick_claw: 49/256 => yes
+2p crit: 209/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 21/256 => yes

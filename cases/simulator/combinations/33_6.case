@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: カウンター 対 めざめるパワー
+rule: normal
+
+party 1p: 2
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=231 atk=67 def=183 spe=112 s_atk=110 s_def=132 moves=カウンター,こわいかお happiness=182 hidden_power=エスパー/40
+カブト type=みず/いわ lv=50 sex=m hp=163 atk=61 def=172 spe=196 s_atk=74 s_def=122 item=はっかのみ moves=カウンター,からにこもる,そらをとぶ,まるくなる happiness=106 hidden_power=ほのお/52
+
+party 2p: 2
+カイロス type=むし lv=50 sex=m hp=228 atk=192 def=111 spe=106 s_atk=113 s_def=100 item=はっかのみ moves=めざめるパワー,たいあたり,フラッシュ,でんきショック hidden_power=ゴースト/59
+マグマッグ type=ほのお lv=50 sex=f hp=212 atk=162 def=76 spe=150 s_atk=195 s_def=197 item=きせきのみ moves=めざめるパワー,とげキャノン happiness=195 hidden_power=じめん/46
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 15/256 => yes
+2p damage: 6/39 => 222
+2p accuracy: 59/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 12/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 37/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 184/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 12/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no

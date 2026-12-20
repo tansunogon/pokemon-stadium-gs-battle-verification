@@ -2,28 +2,56 @@ format: 1
 # 技: ひっかく
 rule: normal
 
-party 1p: 2
-エーフィ type=エスパー lv=50 sex=m hp=246 atk=78 def=156 spe=133 s_atk=171 s_def=144 item=おうじゃのしるし moves=ひっかく,ずつき,へびにらみ hidden_power=ひこう/61
-ルギア type=ひこう/エスパー lv=50 sex=none hp=223 atk=154 def=126 spe=81 s_atk=66 s_def=150 item=にがいきのみ moves=ひっかく,ねむりごな happiness=163 hidden_power=みず/67
+party 1p: 3
+プクリン type=ノーマル lv=50 sex=m hp=229 atk=81 def=76 spe=183 s_atk=110 s_def=107 item=じしゃく moves=ひっかく,はがねのつばさ,サイコウェーブ,ピヨピヨパンチ happiness=135 hidden_power=エスパー/51
+クヌギダマ type=むし lv=50 sex=m hp=189 atk=78 def=171 spe=70 s_atk=130 s_def=181 item=きあいのハチマキ moves=ひっかく,だましうち,あばれる,からではさむ happiness=152 hidden_power=ゴースト/60
+ニョロトノ type=みず lv=50 sex=f hp=213 atk=95 def=189 spe=108 s_atk=180 s_def=184 moves=ひっかく,スプーンまげ,ねごと,メロメロ hidden_power=でんき/41
 
-party 2p: 2
-マグマラシ type=ほのお lv=50 sex=m hp=174 atk=132 def=148 spe=86 s_atk=142 s_def=157 item=ながねぎ moves=つのドリル,ロックオン,いわなだれ,ちいさくなる happiness=234 hidden_power=あく/62
-ミルタンク type=ノーマル lv=50 sex=f hp=152 atk=97 def=197 spe=109 s_atk=134 s_def=198 moves=いかりのまえば hidden_power=ドラゴン/37
+party 2p: 3
+テッポウオ type=みず lv=50 sex=f hp=178 atk=91 def=167 spe=172 s_atk=127 s_def=123 item=ピントレンズ moves=ひっさつまえば,こうそくいどう,ソーラービーム,とける hidden_power=ひこう/49
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=236 atk=144 def=87 spe=60 s_atk=174 s_def=188 item=どくバリ moves=かみなり,みずでっぽう,いかり,まきびし hidden_power=こおり/61
+メガニウム type=くさ lv=50 sex=m hp=184 atk=128 def=106 spe=161 s_atk=151 s_def=137 item=たべのこし moves=まわしげり,ばくれつパンチ,つつく,からにこもる hidden_power=ひこう/59
 
 turn 1
-choose: 1p=move2 2p=move1
-1p crit: 14/256 => yes
-1p damage: 28/39 => 244
-1p secondary: 202/256 => no
-2p accuracy: 47/256 => yes
-replace: 1p=2
+choose: 1p=move1 2p=move4
+1p crit: 3/256 => yes
+1p damage: 35/39 => 251
 
 turn 2
-choose: 1p=move1 2p=move1
-2p accuracy: 77/256 => no
-1p crit: 18/256 => no
-1p damage: 21/39 => 237
+choose: 1p=move1 2p=move2
+1p crit: 6/256 => yes
+1p damage: 4/39 => 220
 
 turn 3
-choose: 1p=move2 2p=move1
-2p accuracy: 69/256 => yes
+choose: 1p=move1 2p=move2
+1p crit: 2/256 => yes
+1p damage: 36/39 => 252
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 14/256 => yes
+1p damage: 36/39 => 252
+
+turn 5
+choose: 1p=move1 2p=move3
+1p crit: 106/256 => no
+1p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move2 2p=none
+2p crit: 32/256 => yes
+2p damage: 36/39 => 252
+1p crit: 2/256 => yes
+1p damage: 30/39 => 246
+1p accuracy: 154/256 => yes
+1p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 1/256 => yes
+1p damage: 3/39 => 219

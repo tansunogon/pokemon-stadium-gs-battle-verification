@@ -1,0 +1,55 @@
+format: 1
+# 組み合わせ: おいうち 対 交代
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=182 atk=70 def=96 spe=168 s_atk=73 s_def=103 moves=おいうち,しっぽをふる,とける,サイケこうせん happiness=209 hidden_power=エスパー/43
+ウツボット type=くさ/どく lv=50 sex=m hp=176 atk=87 def=195 spe=197 s_atk=98 s_def=152 item=ラッキーパンチ moves=おいうち,いわくだき,いばる,こなゆき hidden_power=むし/64
+
+party 2p: 3
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=144 atk=132 def=139 spe=151 s_atk=199 s_def=177 item=せんせいのツメ moves=ひのこ,ゴッドバード,まきつく,まるくなる hidden_power=かくとう/45
+エアームド type=ひこう/はがね lv=50 sex=f hp=215 atk=161 def=171 spe=79 s_atk=149 s_def=152 item=にがいきのみ moves=どくのこな hidden_power=あく/46
+ランターン type=みず/でんき lv=50 sex=f hp=219 atk=104 def=107 spe=69 s_atk=138 s_def=141 item=きよめのおふだ moves=あまごい,へんしん,バリアー,オウムがえし happiness=126 hidden_power=かくとう/31
+
+turn 1
+choose: 1p=move1 2p=switch3
+1p crit: 6/256 => yes
+1p damage: 2/39 => 218
+
+turn 2
+choose: 1p=move1 2p=switch1
+1p crit: 9/256 => yes
+1p damage: 11/39 => 227
+
+turn 3
+choose: 1p=move1 2p=switch2
+1p crit: 236/256 => no
+1p damage: 11/39 => 227
+
+turn 4
+choose: 1p=move1 2p=switch3
+1p crit: 3/256 => yes
+1p damage: 19/39 => 235
+
+turn 5
+choose: 1p=move1 2p=switch1
+1p crit: 214/256 => no
+1p damage: 16/39 => 232
+
+turn 6
+choose: 1p=move1 2p=move4
+2p quick_claw: 226/256 => no
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+
+turn 7
+choose: 1p=move1 2p=switch2
+1p crit: 46/256 => no
+1p damage: 25/39 => 241
+
+turn 8
+choose: 1p=move4 2p=switch1
+1p crit: 152/256 => no
+1p damage: 22/39 => 238
+1p secondary: 25/256 => yes
+1p confuse_turns: 1/4 => 2

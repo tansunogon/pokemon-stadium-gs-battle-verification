@@ -1,0 +1,49 @@
+format: 1
+# 組み合わせ: いびき・カウンター・きしかいせい 対 たいあたり・ミラーコート・はねる
+rule: normal
+
+party 1p: 2
+シェルダー type=みず lv=50 sex=f hp=297 atk=99 def=64 spe=85 s_atk=65 s_def=83 moves=いびき,カウンター,きしかいせい,けたぐり happiness=64 hidden_power=ゴースト/39
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=220 atk=166 def=120 spe=99 s_atk=194 s_def=111 item=ふしぎなきのみ moves=いびき,カウンター,きしかいせい,くろいまなざし hidden_power=ドラゴン/39
+
+party 2p: 2
+キングラー type=みず lv=50 sex=f hp=246 atk=145 def=181 spe=157 s_atk=73 s_def=139 moves=たいあたり,ミラーコート,はねる,おんがえし happiness=127 hidden_power=ひこう/37
+レディバ type=ひこう/むし lv=50 sex=f hp=262 atk=155 def=97 spe=68 s_atk=88 s_def=182 item=きせきのタネ moves=たいあたり,ミラーコート,はねる,バトンタッチ happiness=93 hidden_power=むし/44
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move3 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 16/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 35/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move1
+2p crit: 15/256 => yes
+2p damage: 9/39 => 225
+2p accuracy: 184/256 => yes
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 177/256 => yes
+1p secondary: 139/256 => no
+
+turn 6
+choose: 1p=move3 2p=move2
+
+turn 7
+choose: 1p=move4 2p=move2
+1p crit: 6/256 => yes
+1p damage: 6/39 => 222
+1p accuracy: 212/256 => yes
+1p secondary: 3/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2

@@ -1,0 +1,28 @@
+format: 1
+# 組み合わせ: だいばくはつ 対 まもる
+rule: normal
+
+party 1p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=184 atk=177 def=117 spe=131 s_atk=94 s_def=80 item=どくけしのみ moves=だいばくはつ,サイコキネシス,ロケットずつき,すなあらし happiness=179 hidden_power=じめん/31
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=250 atk=134 def=74 spe=81 s_atk=141 s_def=153 item=かたいいし moves=だいばくはつ,ようかいえき hidden_power=ドラゴン/69
+
+party 2p: 3
+メガニウム type=くさ lv=50 sex=m hp=252 atk=78 def=180 spe=104 s_atk=168 s_def=180 item=おまもりこばん moves=まもる,すてみタックル,あくむ,みちづれ hidden_power=ゴースト/67
+サンド type=じめん lv=50 sex=m hp=203 atk=151 def=120 spe=89 s_atk=112 s_def=138 item=おうごんのみ moves=まもる,ねむる,いびき,あなをほる happiness=170 hidden_power=かくとう/59
+アンノーン type=エスパー lv=50 sex=none hp=150 atk=131 def=94 spe=137 s_atk=86 s_def=106 item=おうごんのみ moves=まもる,ひかりのかべ,みずでっぽう,まるくなる happiness=23 hidden_power=むし/49
+
+turn 1
+choose: 1p=move4 2p=move1
+2p protect: 206/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p protect: 119/255 => yes
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 9/256 => yes
+1p damage: 29/39 => 245

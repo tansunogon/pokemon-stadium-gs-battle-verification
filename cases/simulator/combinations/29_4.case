@@ -3,34 +3,27 @@ format: 1
 rule: normal
 
 party 1p: 2
-モンジャラ type=くさ lv=50 sex=m hp=197 atk=154 def=73 spe=196 s_atk=191 s_def=163 item=おうじゃのしるし moves=しっぽをふる,つばさでうつ,オウムがえし,かみなり happiness=175 hidden_power=ゴースト/59
-エレキッド type=でんき lv=50 sex=f hp=145 atk=102 def=143 spe=172 s_atk=129 s_def=182 moves=しっぽをふる,こごえるかぜ,タマゴうみ hidden_power=ほのお/36
+ブーバー type=ほのお lv=50 sex=m hp=143 atk=67 def=106 spe=83 s_atk=64 s_def=148 item=きのみ moves=しっぽをふる,わたほうし,あまえる,みやぶる hidden_power=むし/65
+ストライク type=ひこう/むし lv=50 sex=f hp=177 atk=180 def=122 spe=116 s_atk=190 s_def=134 moves=しっぽをふる,じこあんじ,じしん hidden_power=エスパー/42
 
 party 2p: 2
-ヒメグマ type=ノーマル lv=50 sex=f hp=156 atk=165 def=108 spe=71 s_atk=187 s_def=105 item=にがいきのみ moves=しろいきり,じばく,とける,メガホーン hidden_power=ゴースト/41
-ピッピ type=ノーマル lv=50 sex=f hp=145 atk=156 def=112 spe=177 s_atk=148 s_def=128 item=とけないこおり moves=しろいきり,こらえる,れいとうビーム hidden_power=どく/46
+ピクシー type=ノーマル lv=50 sex=m hp=250 atk=135 def=185 spe=112 s_atk=149 s_def=184 item=きあいのハチマキ moves=しろいきり,そらをとぶ,にらみつける,フラッシュ hidden_power=かくとう/65
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=177 atk=103 def=143 spe=113 s_atk=189 s_def=85 item=もくたん moves=しろいきり,みねうち,みやぶる,しんぴのまもり hidden_power=じめん/50
 
 turn 1
-choose: 1p=move4 2p=move1
-1p crit: 228/256 => no
-1p accuracy: 169/256 => yes
-1p secondary: 63/256 => yes
-1p damage: 2/39 => 218
-2p paralysis: 63/256 => yes
+choose: 1p=move3 2p=move1
 
 turn 2
-choose: 1p=move1 2p=move3
-2p paralysis: 33/256 => yes
+choose: 1p=move1 2p=move1
 
 turn 3
 choose: 1p=move1 2p=move2
-2p paralysis: 181/256 => no
-2p crit: 18/256 => no
-2p damage: 13/39 => 229
-replace: 1p=2 2p=2
 
 turn 4
-choose: 1p=move1 2p=move1
+choose: 1p=move1 2p=none
+2p crit: 214/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 251/256 => no
 
 turn 5
 choose: 1p=move3 2p=move1

@@ -2,43 +2,55 @@ format: 1
 # 技: すなあらし
 rule: normal
 
-party 1p: 2
-メノクラゲ type=みず/どく lv=50 sex=f hp=204 atk=124 def=109 spe=125 s_atk=181 s_def=193 item=でんきだま moves=すなあらし,うたう,からてチョップ happiness=127 hidden_power=エスパー/47
-スリーパー type=エスパー lv=50 sex=f hp=218 atk=132 def=113 spe=98 s_atk=129 s_def=197 moves=すなあらし,ねむる,いびき,でんきショック hidden_power=はがね/31
+party 1p: 3
+ニョロゾ type=みず lv=50 sex=m hp=197 atk=74 def=188 spe=125 s_atk=165 s_def=106 item=きあいのハチマキ moves=すなあらし,きりさく,かいりき,ものまね hidden_power=こおり/54
+エビワラー type=かくとう lv=50 sex=m hp=241 atk=111 def=138 spe=186 s_atk=192 s_def=161 moves=すなあらし,みちづれ,ほのおのパンチ,あまごい happiness=132 hidden_power=いわ/52
+パラス type=くさ/むし lv=50 sex=m hp=169 atk=70 def=176 spe=91 s_atk=159 s_def=63 moves=すなあらし,どくガス happiness=66 hidden_power=くさ/54
 
-party 2p: 3
-キャタピー type=むし lv=50 sex=m hp=213 atk=101 def=162 spe=172 s_atk=111 s_def=79 item=おうじゃのしるし moves=トライアタック hidden_power=みず/65
-シードラ type=みず lv=50 sex=f hp=225 atk=107 def=60 spe=146 s_atk=110 s_def=188 item=ふといホネ moves=ねごと hidden_power=いわ/38
-ツボツボ type=むし/いわ lv=50 sex=f hp=196 atk=191 def=195 spe=96 s_atk=145 s_def=83 item=ひかりのこな moves=オーロラビーム,おうふくビンタ,はがねのつばさ,かまいたち hidden_power=ほのお/37
+party 2p: 2
+ベトベトン type=どく lv=50 sex=f hp=158 atk=77 def=172 spe=63 s_atk=115 s_def=199 item=きあいのハチマキ moves=みちづれ,こなゆき,ふきとばし,かぜおこし hidden_power=いわ/44
+ピクシー type=ノーマル lv=50 sex=f hp=240 atk=166 def=138 spe=94 s_atk=81 s_def=191 moves=ダブルニードル,ヨガのポーズ hidden_power=いわ/39
 
 turn 1
-choose: 1p=move1 2p=move1
-2p crit: 58/256 => no
-2p damage: 38/39 => 254
-2p secondary: 230/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 3/256 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 23/39 => 239
-2p secondary: 52/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 230/256 => no
+2p damage: 35/39 => 251
+2p secondary: 26/256 => no
+1p thaw: 25/256 => yes
 
 turn 3
-choose: 1p=move2 2p=move1
-2p crit: 11/256 => yes
-2p damage: 17/39 => 233
-replace: 1p=2
+choose: 1p=move1 2p=move3
+2p force_switch: 2
 
 turn 4
-choose: 1p=move1 2p=move1
-2p crit: 6/256 => yes
-2p damage: 13/39 => 229
-2p secondary: 2/256 => yes
-2p tri_attack: やけど
+choose: 1p=move1 2p=move3
+2p force_switch: 1
 
 turn 5
 choose: 1p=move1 2p=move1
-2p crit: 11/256 => yes
-2p damage: 8/39 => 224
-2p secondary: 10/256 => yes
-2p tri_attack: まひ
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 65/256 => no
+1p damage: 4/39 => 220
+2p crit: 4/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 91/256 => no
+2p damage: 2/39 => 218
+2p secondary: 1/256 => yes
+1p thaw: 15/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 248/256 => no
+2p damage: 30/39 => 246

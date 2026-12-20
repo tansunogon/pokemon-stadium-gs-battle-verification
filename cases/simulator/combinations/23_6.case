@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: ふみつけ 対 ちいさくなる
+rule: normal
+
+party 1p: 2
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=188 atk=185 def=136 spe=187 s_atk=62 s_def=100 item=ぎんのこな moves=ふみつけ,じこさいせい,じたばた,みちづれ hidden_power=こおり/35
+イワーク type=じめん/いわ lv=50 sex=f hp=238 atk=142 def=68 spe=167 s_atk=162 s_def=99 moves=ふみつけ,タマゴうみ,おいうち hidden_power=かくとう/41
+
+party 2p: 2
+ギャロップ type=ほのお lv=50 sex=f hp=159 atk=143 def=100 spe=130 s_atk=198 s_def=152 item=くろいメガネ moves=ちいさくなる,どろぼう,みらいよち,ヨガのポーズ hidden_power=こおり/35
+ガラガラ type=じめん lv=50 sex=m hp=243 atk=184 def=170 spe=73 s_atk=95 s_def=128 item=おうじゃのしるし moves=ちいさくなる,あやしいひかり hidden_power=むし/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 136/256 => no
+1p damage: 2/39 => 218
+1p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 2/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 42/256 => yes
+1p secondary: 77/256 => no
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 61/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 94/256 => no
+1p damage: 21/39 => 237
+1p secondary: 71/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 224/256 => no
+1p damage: 34/39 => 250
+1p secondary: 14/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+1p secondary: 76/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 222/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 231/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 131/256 => yes
+1p secondary: 186/256 => no

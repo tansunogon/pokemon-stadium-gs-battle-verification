@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: スケッチ・ものまね・へんしん 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+ミニリュウ type=ドラゴン lv=50 sex=f hp=240 atk=168 def=149 spe=63 s_atk=164 s_def=115 item=けむりだま moves=スケッチ,ものまね,へんしん,ネコにこばん hidden_power=こおり/41
+フーディン type=エスパー lv=50 sex=f hp=202 atk=146 def=105 spe=136 s_atk=119 s_def=68 item=ピントレンズ moves=スケッチ,ものまね,へんしん,とっしん hidden_power=かくとう/36
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=228 atk=156 def=135 spe=73 s_atk=110 s_def=169 item=たべのこし moves=スケッチ,ものまね,へんしん,テクスチャー hidden_power=いわ/47
+
+party 2p: 2
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=231 atk=61 def=144 spe=166 s_atk=184 s_def=188 moves=アンコール,かなしばり,うらみ,したでなめる happiness=31 hidden_power=あく/45
+ポリゴン２ type=ノーマル lv=50 sex=none hp=186 atk=164 def=85 spe=123 s_atk=112 s_def=151 item=ぎんのこな moves=アンコール,かなしばり,うらみ,かいりき hidden_power=むし/52
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move3 2p=move2
+both speed_tie: 2/2 => 2p
+2p accuracy: 20/256 => yes
+1p spite: 2/4 => 3
+
+turn 3
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+1p spite: 1/4 => 2
+2p encore_turns: 3/4 => 5
+
+turn 4
+choose: 1p=switch3 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move1
+1p conversion: 3
+
+turn 6
+choose: 1p=move3 2p=move1
+2p encore_turns: 2/4 => 4
+
+turn 7
+choose: 1p=move3 2p=move3
+2p spite: 2/4 => 3
+
+turn 8
+choose: 1p=move1 2p=move3
+2p spite: 2/4 => 3

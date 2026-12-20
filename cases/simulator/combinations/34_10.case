@@ -1,0 +1,50 @@
+format: 1
+# 組み合わせ: ミラーコート 対 なみのり
+rule: normal
+
+party 1p: 2
+スイクン type=みず lv=50 sex=none hp=185 atk=189 def=175 spe=130 s_atk=160 s_def=183 item=せんせいのツメ moves=ミラーコート,まもる happiness=153 hidden_power=どく/59
+トランセル type=むし lv=50 sex=f hp=246 atk=187 def=106 spe=151 s_atk=117 s_def=161 item=きのみ moves=ミラーコート,どろぼう,がまん,アンコール hidden_power=ひこう/31
+
+party 2p: 2
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=144 atk=169 def=101 spe=132 s_atk=101 s_def=80 item=するどいくちばし moves=なみのり,みがわり hidden_power=でんき/44
+ピクシー type=ノーマル lv=50 sex=f hp=194 atk=144 def=75 spe=115 s_atk=138 s_def=110 item=ピントレンズ moves=なみのり,くろいまなざし,ドわすれ,とびげり hidden_power=どく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 44/256 => no
+2p damage: 8/39 => 224
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 38/256 => no
+2p damage: 9/39 => 225
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 255/256 => no
+2p damage: 5/39 => 221
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 138/256 => no
+2p damage: 20/39 => 236
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 130/256 => no
+2p damage: 13/39 => 229

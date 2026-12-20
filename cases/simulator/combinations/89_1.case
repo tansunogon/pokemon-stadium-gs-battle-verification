@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+ギャラドス type=みず/ひこう lv=50 sex=f hp=208 atk=107 def=181 spe=188 s_atk=188 s_def=144 moves=ほえる,ふきとばし,つのドリル,とびげり hidden_power=はがね/44
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=233 atk=158 def=153 spe=82 s_atk=91 s_def=163 item=かたいいし moves=ほえる,ふきとばし,いばる,しめつける hidden_power=ひこう/62
+オムナイト type=みず/いわ lv=50 sex=m hp=173 atk=168 def=195 spe=146 s_atk=79 s_def=144 moves=ほえる,ふきとばし,つのでつく,たまなげ happiness=108 hidden_power=はがね/68
+
+party 2p: 3
+ムウマ type=ゴースト lv=50 sex=m hp=258 atk=182 def=114 spe=200 s_atk=164 s_def=154 item=せんせいのツメ moves=アンコール,かなしばり,うらみ,かいりき hidden_power=じめん/51
+マダツボミ type=くさ/どく lv=50 sex=f hp=150 atk=89 def=135 spe=121 s_atk=164 s_def=72 item=メタルパウダー moves=アンコール,かなしばり,うらみ,でんじほう hidden_power=でんき/44
+ゴマゾウ type=じめん lv=50 sex=f hp=195 atk=146 def=127 spe=158 s_atk=146 s_def=134 item=まひなおしのみ moves=アンコール,かなしばり,うらみ,ミサイルばり hidden_power=じめん/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p force_switch: 3
+
+turn 2
+choose: 1p=move2 2p=move3
+1p force_switch: 2
+
+turn 3
+choose: 1p=move1 2p=move3
+1p force_switch: 3
+
+turn 4
+choose: 1p=move2 2p=move1
+1p force_switch: 2
+
+turn 5
+choose: 1p=move2 2p=move3
+1p force_switch: 1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p force_switch: 2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p force_switch: 3
+
+turn 8
+choose: 1p=move1 2p=move3
+1p force_switch: 1

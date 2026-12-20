@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: とびげり・とびひざげり 対 カウンター・まもる
+rule: normal
+
+party 1p: 2
+ゴマゾウ type=じめん lv=50 sex=f hp=170 atk=74 def=153 spe=134 s_atk=114 s_def=66 item=みずたまリボン moves=とびげり,とびひざげり,こころのめ,こわいかお hidden_power=ほのお/43
+ロコン type=ほのお lv=50 sex=f hp=230 atk=144 def=177 spe=105 s_atk=125 s_def=124 item=けむりだま moves=とびげり,とびひざげり,メガホーン,リフレクター hidden_power=ほのお/32
+
+party 2p: 2
+ベトベトン type=どく lv=50 sex=f hp=154 atk=112 def=79 spe=174 s_atk=113 s_def=105 moves=カウンター,まもる,はがねのつばさ happiness=174 hidden_power=じめん/46
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=162 atk=131 def=199 spe=164 s_atk=62 s_def=159 moves=カウンター,まもる,あくむ,みがわり happiness=134 hidden_power=むし/40
+
+turn 1
+choose: 1p=move1 2p=move2
+2p protect: 224/255 => yes
+1p crit: 77/256 => no
+1p damage: 4/39 => 220
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 14/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 38/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p protect: 174/255 => yes
+1p crit: 145/256 => no
+1p damage: 3/39 => 219
+
+turn 4
+choose: 1p=move2 2p=move2
+2p protect: 199/255 => no
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+1p accuracy: 96/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move2
+2p protect: 162/255 => yes
+1p crit: 97/256 => no
+1p damage: 1/39 => 217
+
+turn 7
+choose: 1p=move2 2p=move2
+2p protect: 45/255 => yes
+1p crit: 124/256 => no
+1p damage: 33/39 => 249
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 137/256 => no
+1p damage: 35/39 => 251

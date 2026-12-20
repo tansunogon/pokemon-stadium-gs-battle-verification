@@ -1,0 +1,50 @@
+format: 1
+# 組み合わせ: どくどく 対 しんぴのまもり
+rule: normal
+
+party 1p: 3
+スターミー type=みず/エスパー lv=50 sex=none hp=230 atk=157 def=154 spe=145 s_atk=198 s_def=162 moves=どくどく,ふくろだたき,テクスチャー２,とびひざげり hidden_power=かくとう/65
+イーブイ type=ノーマル lv=50 sex=f hp=148 atk=140 def=175 spe=162 s_atk=88 s_def=125 item=せんせいのツメ moves=どくどく,タマゴうみ,にほんばれ hidden_power=かくとう/32
+セレビィ type=くさ/エスパー lv=50 sex=none hp=207 atk=116 def=88 spe=77 s_atk=145 s_def=64 moves=どくどく,じこあんじ happiness=86 hidden_power=ドラゴン/42
+
+party 2p: 2
+マリルリ type=みず lv=50 sex=f hp=177 atk=188 def=82 spe=113 s_atk=111 s_def=73 item=ぎんのこな moves=しんぴのまもり,メロメロ,みやぶる,メガホーン hidden_power=エスパー/39
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=250 atk=139 def=79 spe=61 s_atk=194 s_def=185 item=にがいきのみ moves=しんぴのまもり,でんじほう,うたう hidden_power=くさ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 216/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 58/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p accuracy: 96/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p accuracy: 211/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+1p conversion2: はがね
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 102/256 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 72/256 => no
+1p damage: 12/39 => 228
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+1p crit: 7/256 => yes
+1p damage: 10/39 => 226
+
+turn 8
+choose: 1p=move1 2p=move1
+1p accuracy: 216/256 => yes

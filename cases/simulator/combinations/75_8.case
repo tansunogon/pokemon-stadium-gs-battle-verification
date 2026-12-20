@@ -1,0 +1,46 @@
+format: 1
+# 組み合わせ: がまん 対 テクスチャー２・かなしばり・交代
+rule: normal
+
+party 1p: 2
+ドガース type=どく lv=50 sex=m hp=217 atk=166 def=151 spe=122 s_atk=106 s_def=135 moves=がまん,こらえる,メガホーン hidden_power=でんき/68
+エビワラー type=かくとう lv=50 sex=m hp=292 atk=135 def=96 spe=125 s_atk=159 s_def=142 item=おまもりこばん moves=がまん,しめつける,だましうち,すなあらし hidden_power=こおり/50
+
+party 2p: 3
+ゴマゾウ type=じめん lv=50 sex=m hp=369 atk=78 def=175 spe=109 s_atk=184 s_def=131 moves=テクスチャー２,かなしばり,たたきつける,はかいこうせん hidden_power=エスパー/69
+リザードン type=ほのお/ひこう lv=50 sex=m hp=227 atk=191 def=186 spe=188 s_atk=140 s_def=78 item=せんせいのツメ moves=テクスチャー２,かなしばり,でんじは happiness=172 hidden_power=ドラゴン/69
+ヒノアラシ type=ほのお lv=50 sex=m hp=376 atk=144 def=149 spe=122 s_atk=64 s_def=146 item=ラッキーパンチ moves=テクスチャー２,かなしばり,かみくだく,ハサミギロチン hidden_power=ほのお/52
+
+turn 1
+choose: 1p=move1 2p=move1
+1p bide_turns: 2/2 => 4
+2p conversion2: はがね
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 32/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 229/256 => yes
+
+turn 3
+choose: 1p=move1 2p=none
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 140/256 => yes
+2p disable_turns: 1/7 => 1
+
+turn 5
+choose: 1p=move2 2p=move2
+1p protect: 159/255 => yes
+2p accuracy: 74/256 => yes
+
+turn 6
+choose: 1p=move2 2p=switch3
+
+turn 7
+choose: 1p=move1 2p=switch2
+1p bide_turns: 2/2 => 4
+
+turn 8
+choose: 1p=move1 2p=switch1

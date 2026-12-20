@@ -1,0 +1,64 @@
+format: 1
+# 組み合わせ: まるくなる・バトンタッチ・ころがる 対 はねる
+rule: normal
+
+party 1p: 2
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=397 atk=60 def=121 spe=112 s_atk=131 s_def=139 item=はかいのいでんし moves=まるくなる,バトンタッチ,ころがる,でんきショック hidden_power=くさ/52
+ヤドキング type=みず/エスパー lv=50 sex=f hp=239 atk=88 def=83 spe=99 s_atk=163 s_def=129 item=きあいのハチマキ moves=まるくなる,バトンタッチ,ころがる,ふぶき hidden_power=ゴースト/42
+
+party 2p: 3
+ナッシー type=くさ/エスパー lv=50 sex=f hp=332 atk=93 def=80 spe=156 s_atk=144 s_def=181 item=せんせいのツメ moves=はねる,がまん,れいとうパンチ,こうごうせい happiness=87 hidden_power=ひこう/42
+デルビル type=ほのお/あく lv=50 sex=m hp=278 atk=170 def=85 spe=102 s_atk=118 s_def=141 item=きせきのタネ moves=はねる,ころがる,ロケットずつき hidden_power=じめん/52
+ラプラス type=みず/こおり lv=50 sex=f hp=253 atk=147 def=70 spe=126 s_atk=120 s_def=109 item=おうじゃのしるし moves=はねる,りゅうのいぶき,どくどく,どくガス hidden_power=いわ/47
+
+turn 1
+choose: 1p=move4 2p=move1
+1p confuse_turns: 3/4 => 4
+2p quick_claw: 49/256 => yes
+1p confusion: 2/2 => no
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 23/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+2p paralysis: 66/256 => no
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move2 2p=move1
+2p quick_claw: 43/256 => yes
+2p paralysis: 175/256 => no
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 49/256 => yes
+2p paralysis: 203/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 33/256 => yes
+2p paralysis: 39/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+2p quick_claw: 36/256 => yes
+2p paralysis: 64/256 => no
+replace: 1p=2
+
+turn 7
+choose: 1p=move3 2p=move1
+2p quick_claw: 222/256 => no
+1p crit: 18/256 => no
+1p accuracy: 229/256 => yes
+1p damage: 26/39 => 242
+2p paralysis: 255/256 => no
+
+turn 8
+choose: 1p=none 2p=move1
+2p quick_claw: 61/256 => no
+1p crit: 77/256 => no
+1p accuracy: 230/256 => no
+2p paralysis: 130/256 => no

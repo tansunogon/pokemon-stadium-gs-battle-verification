@@ -1,0 +1,39 @@
+format: 1
+# 組み合わせ: まきびし 対 交代
+rule: normal
+
+party 1p: 2
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=163 atk=128 def=113 spe=143 s_atk=188 s_def=96 item=やわらかいすな moves=まきびし,こうそくいどう,スプーンまげ,ギガドレイン hidden_power=かくとう/54
+アズマオウ type=みず lv=50 sex=f hp=244 atk=138 def=109 spe=82 s_atk=184 s_def=61 item=やわらかいすな moves=まきびし,テクスチャー,ミラーコート,しんぴのまもり happiness=251 hidden_power=かくとう/49
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=239 atk=165 def=184 spe=132 s_atk=99 s_def=68 item=ふしぎなきのみ moves=すてみタックル,たたきつける,かいりき,かみなり happiness=130 hidden_power=ひこう/50
+アーボック type=どく lv=50 sex=f hp=152 atk=157 def=65 spe=115 s_atk=158 s_def=113 item=するどいくちばし moves=じたばた,にほんばれ,すてみタックル,ナイトヘッド hidden_power=じめん/46
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=switch1
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 149/256 => no
+2p accuracy: 45/256 => yes
+2p secondary: 211/256 => no
+2p damage: 34/39 => 250
+
+turn 4
+choose: 1p=move1 2p=switch2
+
+turn 5
+choose: 1p=move1 2p=switch1
+
+turn 6
+choose: 1p=move1 2p=switch2
+
+turn 7
+choose: 1p=move1 2p=switch1
+
+turn 8
+choose: 1p=move1 2p=switch2

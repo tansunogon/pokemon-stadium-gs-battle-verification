@@ -3,61 +3,41 @@ format: 1
 rule: normal
 
 party 1p: 2
-マリルリ type=みず lv=50 sex=f hp=248 atk=74 def=156 spe=92 s_atk=65 s_def=148 item=せんせいのツメ moves=リフレクター,めざめるパワー,ボーンラッシュ,こうそくいどう hidden_power=ドラゴン/47
-オムナイト type=みず/いわ lv=50 sex=m hp=239 atk=95 def=154 spe=151 s_atk=80 s_def=66 moves=リフレクター,どくのこな,サイケこうせん happiness=107 hidden_power=くさ/63
+テッポウオ type=みず lv=50 sex=f hp=144 atk=138 def=106 spe=195 s_atk=149 s_def=73 moves=リフレクター,ホネこんぼう,テレポート,ソニックブーム hidden_power=どく/48
+ノコッチ type=ノーマル lv=50 sex=f hp=206 atk=132 def=143 spe=133 s_atk=169 s_def=89 item=メタルパウダー moves=リフレクター,いかり,クラブハンマー,かぜおこし happiness=246 hidden_power=むし/46
 
 party 2p: 2
-ライチュウ type=でんき lv=50 sex=f hp=180 atk=159 def=102 spe=175 s_atk=163 s_def=96 moves=のしかかり,あくまのキッス,オクタンほう,ミラーコート happiness=232 hidden_power=ドラゴン/44
-キュウコン type=ほのお lv=50 sex=f hp=201 atk=146 def=146 spe=142 s_atk=133 s_def=187 item=やけたきのみ moves=のしかかり,かいりき,１０まんボルト,バブルこうせん happiness=53 hidden_power=ゴースト/34
+ウツドン type=くさ/どく lv=50 sex=f hp=244 atk=198 def=94 spe=65 s_atk=82 s_def=96 item=りゅうのキバ moves=のしかかり,とびひざげり,テクスチャー２,みやぶる happiness=239 hidden_power=どく/36
+ベイリーフ type=くさ lv=50 sex=m hp=141 atk=65 def=67 spe=81 s_atk=200 s_def=107 item=おまもりこばん moves=のしかかり,マグニチュード,スパーク hidden_power=みず/32
 
 turn 1
 choose: 1p=move1 2p=move1
-1p quick_claw: 7/256 => yes
-2p crit: 12/256 => yes
-2p damage: 23/39 => 239
-2p secondary: 102/256 => no
+2p crit: 181/256 => no
+2p damage: 37/39 => 253
+2p secondary: 76/256 => yes
 
 turn 2
 choose: 1p=move1 2p=move1
-1p quick_claw: 26/256 => yes
-2p crit: 16/256 => yes
-2p damage: 2/39 => 218
-2p secondary: 175/256 => no
+2p crit: 6/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 11/256 => yes
+replace: 1p=2
 
 turn 3
 choose: 1p=move1 2p=move1
-1p quick_claw: 96/256 => no
-2p crit: 69/256 => no
-2p damage: 31/39 => 247
-2p secondary: 154/256 => no
+2p crit: 14/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 2/256 => yes
 
 turn 4
-choose: 1p=move1 2p=switch2
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+2p secondary: 26/256 => yes
+1p paralysis: 64/256 => no
 
 turn 5
 choose: 1p=move1 2p=move1
-1p quick_claw: 8/256 => yes
-2p crit: 7/256 => yes
-2p damage: 1/39 => 217
-2p secondary: 93/256 => no
-
-turn 6
-choose: 1p=move1 2p=move1
-1p quick_claw: 34/256 => yes
-2p crit: 13/256 => yes
-2p damage: 6/39 => 222
-2p secondary: 97/256 => no
-replace: 1p=2
-
-turn 7
-choose: 1p=move1 2p=move1
-2p crit: 60/256 => no
-2p damage: 37/39 => 253
-2p secondary: 40/256 => yes
-
-turn 8
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 5/39 => 221
-2p secondary: 25/256 => yes
-1p paralysis: 64/256 => no
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+2p secondary: 168/256 => no

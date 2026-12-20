@@ -3,38 +3,40 @@ format: 1
 rule: normal
 
 party 1p: 2
-ギャラドス type=みず/ひこう lv=50 sex=m hp=141 atk=158 def=93 spe=163 s_atk=105 s_def=157 item=りゅうのキバ moves=ミラーコート,クモのす happiness=212 hidden_power=じめん/54
-フシギソウ type=くさ/どく lv=50 sex=m hp=201 atk=177 def=80 spe=112 s_atk=128 s_def=118 item=きせきのみ moves=ミラーコート,テレポート,とびげり,じわれ happiness=18 hidden_power=ほのお/41
+ミニリュウ type=ドラゴン lv=50 sex=f hp=240 atk=155 def=124 spe=112 s_atk=173 s_def=122 item=にがいきのみ moves=ミラーコート,たつまき,あてみなげ,きゅうけつ happiness=94 hidden_power=いわ/48
+マリルリ type=みず lv=50 sex=m hp=151 atk=118 def=170 spe=66 s_atk=185 s_def=78 item=くろおび moves=ミラーコート,バトンタッチ happiness=235 hidden_power=ゴースト/62
 
-party 2p: 3
-メノクラゲ type=みず/どく lv=50 sex=f hp=158 atk=171 def=67 spe=90 s_atk=77 s_def=144 item=かたいいし moves=なみのり,のしかかり,つつく,へんしん happiness=75 hidden_power=むし/36
-ルージュラ type=こおり/エスパー lv=50 sex=f hp=161 atk=91 def=190 spe=96 s_atk=182 s_def=137 item=ふといホネ moves=なみのり,ひっさつまえば,いかり,のしかかり happiness=177 hidden_power=じめん/39
-アーボ type=どく lv=50 sex=m hp=235 atk=178 def=95 spe=147 s_atk=139 s_def=198 item=おうじゃのしるし moves=なみのり,さいみんじゅつ,そらをとぶ,リフレクター happiness=94 hidden_power=はがね/58
+party 2p: 2
+ヤドン type=みず/エスパー lv=50 sex=m hp=209 atk=193 def=179 spe=125 s_atk=180 s_def=170 item=くろおび moves=なみのり,かみつく,ナイトヘッド hidden_power=どく/54
+フシギダネ type=くさ/どく lv=50 sex=m hp=217 atk=70 def=162 spe=144 s_atk=199 s_def=112 item=ピンクのリボン moves=なみのり,あやしいひかり,ふきとばし,だいばくはつ hidden_power=むし/39
 
 turn 1
-choose: 1p=move1 2p=move4
+choose: 1p=move1 2p=move1
+2p crit: 165/256 => no
+2p damage: 2/39 => 218
 
 turn 2
 choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
 
 turn 3
 choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
+2p crit: 4/256 => yes
+2p damage: 24/39 => 240
+replace: 2p=2
 
 turn 4
 choose: 1p=move1 2p=move1
-both speed_tie: 2/2 => 2p
+2p crit: 195/256 => no
+2p damage: 15/39 => 231
 
 turn 5
-choose: 1p=move2 2p=move1
+choose: 1p=move1 2p=move1
+2p crit: 66/256 => no
+2p damage: 1/39 => 217
 
 turn 6
-choose: 1p=move1 2p=move1
-both speed_tie: 1/2 => 1p
-
-turn 7
-choose: 1p=move1 2p=move2
-
-turn 8
-choose: 1p=move1 2p=move2
+choose: 1p=move1 2p=move4
+2p crit: 4/256 => yes
+2p damage: 38/39 => 254

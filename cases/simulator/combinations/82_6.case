@@ -1,0 +1,69 @@
+format: 1
+# 組み合わせ: おうじゃのしるし・たいあたり・にどげり 対 みがわり
+rule: normal
+
+party 1p: 2
+ニドラン♂ type=どく lv=50 sex=m hp=64 atk=139 def=182 spe=106 s_atk=124 s_def=111 item=おうじゃのしるし moves=たいあたり,にどげり,クモのす hidden_power=くさ/68
+ヒマナッツ type=くさ lv=50 sex=f hp=59 atk=135 def=128 spe=162 s_atk=97 s_def=144 item=おうじゃのしるし moves=たいあたり,にどげり,ひっさつまえば hidden_power=じめん/42
+
+party 2p: 2
+オムナイト type=みず/いわ lv=50 sex=f hp=76 atk=192 def=61 spe=124 s_atk=158 s_def=199 item=せんせいのツメ moves=みがわり,どくどく,ころがる,かえんほうしゃ hidden_power=どく/49
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=89 atk=133 def=184 spe=192 s_atk=129 s_def=120 item=メタルコート moves=みがわり,どくどく,エアロブラスト,みちづれ hidden_power=いわ/52
+
+turn 1
+choose: 1p=move1 2p=move3
+2p quick_claw: 8/256 => yes
+2p crit: 13/256 => yes
+2p accuracy: 230/256 => no
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 238/256 => yes
+1p kings_rock: 210/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 11/256 => yes
+1p crit: 166/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 157/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+2p quick_claw: 31/256 => yes
+2p crit: 17/256 => yes
+2p accuracy: 180/256 => yes
+2p damage: 2/39 => 218
+1p crit: 176/256 => no
+1p damage: 32/39 => 248
+1p crit: 27/256 => no
+1p damage: 7/39 => 223
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 79/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 221/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p damage: 7/39 => 223
+1p accuracy: 124/256 => yes
+1p kings_rock: 255/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 23/256 => yes

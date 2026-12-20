@@ -1,0 +1,60 @@
+format: 1
+# 組み合わせ: がまん 対 たいあたり
+rule: normal
+
+party 1p: 2
+マグマッグ type=ほのお lv=50 sex=m hp=175 atk=96 def=73 spe=135 s_atk=140 s_def=115 item=きあいのハチマキ moves=がまん,あまいかおり,こなゆき,ころがる hidden_power=みず/65
+ヒトカゲ type=ほのお lv=50 sex=m hp=224 atk=147 def=96 spe=181 s_atk=90 s_def=193 item=じしゃく moves=がまん,いわくだき hidden_power=でんき/57
+
+party 2p: 3
+シードラ type=みず lv=50 sex=m hp=211 atk=80 def=152 spe=191 s_atk=177 s_def=139 item=でんきだま moves=たいあたり,あくむ hidden_power=みず/69
+コンパン type=どく/むし lv=50 sex=m hp=147 atk=184 def=190 spe=112 s_atk=78 s_def=131 item=こおったきのみ moves=たいあたり,ドわすれ,まるくなる,どくのこな hidden_power=ゴースト/64
+ライコウ type=でんき lv=50 sex=none hp=180 atk=158 def=174 spe=162 s_atk=82 s_def=69 item=どくけしのみ moves=たいあたり,とげキャノン happiness=22 hidden_power=エスパー/63
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 62/256 => yes
+1p bide_turns: 1/2 => 3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 75/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 218/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 20/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 242/256 => yes
+1p bide_turns: 2/2 => 4
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 248/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 137/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+2p accuracy: 164/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 9/256 => yes
+2p damage: 9/39 => 225
+2p accuracy: 69/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p bide_turns: 1/2 => 3

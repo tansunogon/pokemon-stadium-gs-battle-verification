@@ -1,0 +1,56 @@
+format: 1
+# 組み合わせ: あばれる 対 しんぴのまもり
+rule: normal
+
+party 1p: 3
+ギャラドス type=みず/ひこう lv=50 sex=f hp=224 atk=99 def=175 spe=171 s_atk=128 s_def=192 item=きのみジュース moves=あばれる,マッハパンチ,リフレクター,はっぱカッター hidden_power=でんき/47
+テッポウオ type=みず lv=50 sex=m hp=151 atk=126 def=173 spe=112 s_atk=112 s_def=67 moves=あばれる,ほえる hidden_power=でんき/66
+マンタイン type=みず/ひこう lv=50 sex=f hp=247 atk=134 def=122 spe=165 s_atk=116 s_def=62 item=きあいのハチマキ moves=あばれる,ひっさつまえば,ギガドレイン hidden_power=むし/44
+
+party 2p: 3
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=211 atk=84 def=167 spe=197 s_atk=174 s_def=110 moves=しんぴのまもり,かみつく,つきのひかり,こわいかお happiness=23 hidden_power=いわ/31
+アズマオウ type=みず lv=50 sex=f hp=222 atk=133 def=174 spe=64 s_atk=114 s_def=64 item=せんせいのツメ moves=しんぴのまもり,あまいかおり,はたく,きあいだめ hidden_power=むし/44
+スピアー type=どく/むし lv=50 sex=f hp=144 atk=166 def=143 spe=100 s_atk=170 s_def=198 moves=しんぴのまもり,のろい,たたきつける,きゅうけつ happiness=111 hidden_power=エスパー/45
+
+turn 1
+choose: 1p=move3 2p=move2
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
+2p secondary: 2/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p rampage_turns: 1/2 => 2
+1p crit: 13/256 => yes
+1p damage: 6/39 => 222
+
+turn 3
+choose: 1p=none 2p=move1
+1p rampage_confuse: 2/2 => 3
+1p crit: 150/256 => no
+1p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p rampage_turns: 2/2 => 3
+1p crit: 8/256 => yes
+1p damage: 35/39 => 251
+
+turn 7
+choose: 1p=none 2p=move1
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+
+turn 8
+choose: 1p=none 2p=move1
+1p rampage_confuse: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223

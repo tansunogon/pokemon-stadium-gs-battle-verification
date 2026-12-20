@@ -3,57 +3,57 @@ format: 1
 rule: normal
 
 party 1p: 2
-パラス type=くさ/むし lv=50 sex=m hp=248 atk=91 def=161 spe=92 s_atk=146 s_def=163 item=おまもりこばん moves=てんしのキッス,あばれる,タマゴうみ,せいちょう hidden_power=いわ/60
-ムウマ type=ゴースト lv=50 sex=m hp=140 atk=95 def=172 spe=151 s_atk=134 s_def=77 item=きあいのハチマキ moves=てんしのキッス,ソニックブーム,ハサミギロチン,ねんりき hidden_power=かくとう/59
+ミルタンク type=ノーマル lv=50 sex=f hp=201 atk=123 def=150 spe=164 s_atk=198 s_def=97 item=とけないこおり moves=てんしのキッス,いびき,なきごえ,れいとうパンチ hidden_power=いわ/47
+ポニータ type=ほのお lv=50 sex=f hp=250 atk=138 def=170 spe=129 s_atk=117 s_def=61 item=きせきのみ moves=てんしのキッス,じしん,こころのめ,すなかけ hidden_power=じめん/31
 
 party 2p: 2
-フォレトス type=むし/はがね lv=50 sex=m hp=159 atk=178 def=179 spe=164 s_atk=61 s_def=100 item=みずたまリボン moves=うらみ,なみのり,ハサミギロチン,みだれづき happiness=16 hidden_power=こおり/61
-ピチュー type=でんき lv=50 sex=m hp=151 atk=79 def=76 spe=137 s_atk=114 s_def=93 moves=いびき,いかりのまえば,たまなげ,おんがえし happiness=162 hidden_power=あく/62
+ニューラ type=こおり/あく lv=50 sex=m hp=166 atk=194 def=132 spe=176 s_atk=113 s_def=177 item=たべのこし moves=じたばた,でんじほう,アイアンテール,みちづれ happiness=154 hidden_power=かくとう/61
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=242 atk=132 def=134 spe=98 s_atk=135 s_def=71 item=ピントレンズ moves=じわれ,たまなげ,おいうち,ロックオン hidden_power=でんき/59
 
 turn 1
 choose: 1p=move1 2p=move3
-2p accuracy: 100/256 => no
-1p accuracy: 183/256 => yes
-1p confuse_turns: 4/4 => 5
+2p crit: 27/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 121/256 => yes
+2p secondary: 183/256 => no
+1p accuracy: 143/256 => yes
+1p confuse_turns: 1/4 => 2
 
 turn 2
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move2
 2p confusion: 1/2 => yes
-1p accuracy: 109/256 => yes
+1p accuracy: 192/256 => no
 
 turn 3
-choose: 1p=move1 2p=move3
-2p confusion: 1/2 => yes
-1p accuracy: 167/256 => yes
+choose: 1p=move1 2p=move1
+1p accuracy: 137/256 => yes
+1p confuse_turns: 2/4 => 3
 
 turn 4
-choose: 1p=move1 2p=move3
-2p confusion: 2/2 => no
-2p accuracy: 76/256 => yes
-replace: 1p=2
+choose: 1p=move4 2p=move4
+2p confusion: 1/2 => yes
+1p crit: 110/256 => no
+1p damage: 28/39 => 244
+1p secondary: 7/256 => yes
 
 turn 5
 choose: 1p=move3 2p=move1
 2p confusion: 1/2 => yes
-1p accuracy: 76/256 => yes
-replace: 2p=2
 
 turn 6
-choose: 1p=move2 2p=move3
-1p accuracy: 183/256 => yes
-2p accuracy: 217/256 => no
-2p crit: 9/256 => yes
+choose: 1p=move2 2p=move1
+1p crit: 206/256 => no
+1p damage: 20/39 => 236
+1p secondary: 65/256 => yes
 
 turn 7
-choose: 1p=move4 2p=move3
-1p crit: 239/256 => no
-1p damage: 23/39 => 239
-1p secondary: 180/256 => no
-2p accuracy: 216/256 => yes
-2p crit: 248/256 => no
+choose: 1p=move1 2p=move2
+2p crit: 249/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 80/256 => yes
+2p secondary: 211/256 => yes
+1p paralysis: 46/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-1p accuracy: 150/256 => yes
-1p confuse_turns: 1/4 => 2
-2p confusion: 1/2 => yes
+choose: 1p=move1 2p=move4
+1p paralysis: 60/256 => yes

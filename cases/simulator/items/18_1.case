@@ -2,55 +2,32 @@ format: 1
 # 持ち物: しんぴのしずく
 rule: normal
 
-party 1p: 3
-リングマ type=ノーマル lv=50 sex=f hp=198 atk=145 def=185 spe=139 s_atk=81 s_def=108 item=しんぴのしずく moves=なみのり,ようかいえき happiness=171 hidden_power=かくとう/49
-ゲンガー type=どく/ゴースト lv=50 sex=m hp=141 atk=182 def=100 spe=191 s_atk=112 s_def=188 item=しんぴのしずく moves=なみのり,どくどく,げんしのちから,カウンター hidden_power=ドラゴン/54
-ヒトデマン type=みず lv=50 sex=none hp=166 atk=184 def=123 spe=177 s_atk=114 s_def=79 item=しんぴのしずく moves=なみのり,あやしいひかり,いわくだき,エアロブラスト happiness=169 hidden_power=ほのお/56
+party 1p: 2
+コイル type=でんき/はがね lv=50 sex=none hp=175 atk=104 def=144 spe=98 s_atk=196 s_def=145 item=しんぴのしずく moves=なみのり,ひかりのかべ,ハサミギロチン,かくばる happiness=200 hidden_power=エスパー/64
+エレブー type=でんき lv=50 sex=m hp=197 atk=109 def=180 spe=171 s_atk=196 s_def=110 item=しんぴのしずく moves=なみのり,ヘドロばくだん,サイコキネシス,しんそく hidden_power=どく/67
 
-party 2p: 3
-エアームド type=ひこう/はがね lv=50 sex=f hp=171 atk=180 def=164 spe=122 s_atk=81 s_def=192 item=くろいメガネ moves=はさむ,すなあらし,つきのひかり hidden_power=どく/50
-サイドン type=じめん/いわ lv=50 sex=m hp=199 atk=133 def=101 spe=112 s_atk=184 s_def=195 item=こおったきのみ moves=ドリルくちばし,ヘドロばくだん,うたう,でんこうせっか hidden_power=どく/54
-ゼニガメ type=みず lv=50 sex=m hp=187 atk=75 def=92 spe=149 s_atk=136 s_def=164 moves=ねむる,ねごと,すいとる,ドわすれ happiness=179 hidden_power=でんき/65
+party 2p: 2
+オーダイル type=みず lv=50 sex=f hp=190 atk=78 def=159 spe=81 s_atk=158 s_def=91 item=やわらかいすな moves=あまいかおり,１０まんボルト,ひのこ,だいばくはつ happiness=203 hidden_power=はがね/32
+ロコン type=ほのお lv=50 sex=f hp=190 atk=80 def=149 spe=87 s_atk=192 s_def=157 moves=ゴッドバード hidden_power=でんき/38
 
 turn 1
-choose: 1p=move1 2p=move3
-1p crit: 6/256 => yes
-1p damage: 32/39 => 248
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+2p secondary: 26/256 => no
 
 turn 2
-choose: 1p=move1 2p=move3
-1p crit: 52/256 => no
-1p damage: 34/39 => 250
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
 
 turn 3
-choose: 1p=switch3 2p=move3
+choose: 1p=move2 2p=move4
+2p crit: 1/256 => yes
+2p damage: 10/39 => 226
+replace: 1p=2 2p=2
 
 turn 4
-choose: 1p=move2 2p=move3
-1p confuse_turns: 1/4 => 2
-2p confusion: 1/2 => yes
-
-turn 5
 choose: 1p=move1 2p=move1
-1p crit: 8/256 => yes
-1p damage: 38/39 => 254
-2p crit: 248/256 => no
-2p damage: 21/39 => 237
-
-turn 6
-choose: 1p=move1 2p=move1
-1p crit: 232/256 => no
-1p damage: 14/39 => 230
-2p crit: 191/256 => no
-2p damage: 26/39 => 242
-
-turn 7
-choose: 1p=move1 2p=move1
-1p crit: 4/256 => yes
-1p damage: 29/39 => 245
-replace: 2p=3
-
-turn 8
-choose: 1p=move2 2p=move2
-1p confuse_turns: 2/4 => 3
-2p confusion: 2/2 => no
+1p crit: 10/256 => yes
+1p damage: 16/39 => 232

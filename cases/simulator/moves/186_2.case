@@ -3,55 +3,57 @@ format: 1
 rule: normal
 
 party 1p: 3
-トサキント type=みず lv=50 sex=f hp=143 atk=124 def=92 spe=74 s_atk=82 s_def=101 item=どくバリ moves=てんしのキッス,まもる,ようかいえき,どくどく hidden_power=エスパー/48
-モココ type=でんき lv=50 sex=m hp=218 atk=181 def=154 spe=149 s_atk=193 s_def=116 item=おうじゃのしるし moves=てんしのキッス,えんまく,サイケこうせん,いやなおと happiness=65 hidden_power=ゴースト/54
-クラブ type=みず lv=50 sex=m hp=254 atk=108 def=200 spe=153 s_atk=197 s_def=85 item=おうじゃのしるし moves=てんしのキッス,からみつく,こうそくスピン,へびにらみ hidden_power=ほのお/51
+ベロリンガ type=ノーマル lv=50 sex=f hp=175 atk=79 def=63 spe=149 s_atk=70 s_def=95 moves=てんしのキッス,まるくなる hidden_power=いわ/46
+コクーン type=どく/むし lv=50 sex=m hp=238 atk=84 def=163 spe=152 s_atk=186 s_def=154 item=でんきだま moves=てんしのキッス,ほろびのうた,いわくだき,フラッシュ happiness=176 hidden_power=ほのお/61
+ニャース type=ノーマル lv=50 sex=f hp=218 atk=186 def=169 spe=148 s_atk=74 s_def=118 item=やけたきのみ moves=てんしのキッス,はかいこうせん hidden_power=じめん/36
 
 party 2p: 3
-ナゾノクサ type=くさ/どく lv=50 sex=f hp=141 atk=200 def=71 spe=106 s_atk=87 s_def=195 item=どくバリ moves=テレポート hidden_power=ひこう/33
-キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=257 atk=111 def=146 spe=69 s_atk=157 s_def=182 item=するどいくちばし moves=いかりのまえば,じばく,かげぶんしん,バトンタッチ hidden_power=むし/62
-ヒマナッツ type=くさ lv=50 sex=m hp=140 atk=176 def=200 spe=187 s_atk=63 s_def=198 item=きせきのみ moves=ふきとばし,バリアー,かくばる,かたくなる happiness=25 hidden_power=エスパー/70
+ビリリダマ type=でんき lv=50 sex=none hp=217 atk=154 def=158 spe=178 s_atk=136 s_def=73 item=せんせいのツメ moves=スプーンまげ,こころのめ,ソーラービーム,ミルクのみ hidden_power=かくとう/62
+サワムラー type=かくとう lv=50 sex=m hp=179 atk=99 def=74 spe=143 s_atk=95 s_def=107 item=のろいのおふだ moves=いわなだれ,みがわり,つきのひかり,すなかけ hidden_power=ドラゴン/31
+パルシェン type=みず/こおり lv=50 sex=f hp=236 atk=177 def=164 spe=166 s_atk=130 s_def=192 item=まひなおしのみ moves=ギガドレイン,あまごい,ミルクのみ happiness=82 hidden_power=あく/39
 
 turn 1
-choose: 1p=move1 2p=move1
-1p accuracy: 248/256 => no
+choose: 1p=move1 2p=move3
+2p quick_claw: 60/256 => yes
+1p accuracy: 154/256 => yes
+1p confuse_turns: 2/4 => 3
 
 turn 2
-choose: 1p=move1 2p=move1
-1p accuracy: 183/256 => yes
-1p confuse_turns: 1/4 => 2
+choose: 1p=move1 2p=none
+2p quick_claw: 23/256 => yes
+2p confusion: 1/2 => yes
+1p accuracy: 26/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
+choose: 1p=move1 2p=move2
+2p quick_claw: 6/256 => yes
 2p confusion: 1/2 => yes
-1p crit: 11/256 => yes
-1p damage: 39/39 => 255
-1p secondary: 25/256 => yes
-1p secondary: 208/256 => no
+1p accuracy: 191/256 => yes
 
 turn 4
-choose: 1p=move3 2p=move1
-1p crit: 7/256 => yes
-1p damage: 3/39 => 219
-1p secondary: 139/256 => no
-replace: 2p=3
+choose: 1p=move2 2p=move4
+2p quick_claw: 232/256 => no
 
 turn 5
 choose: 1p=move1 2p=move3
-1p accuracy: 115/256 => yes
-1p confuse_turns: 2/4 => 3
+2p quick_claw: 48/256 => yes
+1p accuracy: 35/256 => yes
+1p confuse_turns: 4/4 => 5
 
 turn 6
-choose: 1p=move1 2p=move4
-1p accuracy: 191/256 => yes
-1p confuse_turns: 3/4 => 4
+choose: 1p=move1 2p=none
+2p quick_claw: 40/256 => yes
+2p confusion: 1/2 => yes
+1p accuracy: 129/256 => yes
 
 turn 7
-choose: 1p=move4 2p=move4
-2p confusion: 1/2 => yes
-1p accuracy: 175/256 => yes
+choose: 1p=move1 2p=move2
+2p quick_claw: 8/256 => yes
+2p confusion: 2/2 => no
+1p accuracy: 187/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move4
+2p quick_claw: 176/256 => no
 2p confusion: 2/2 => no
-1p accuracy: 218/256 => no
+1p accuracy: 31/256 => yes

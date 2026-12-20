@@ -1,0 +1,62 @@
+format: 1
+# 組み合わせ: きあいのハチマキ・みらいよち・はねる 対 ひかりのこな・たいあたり・はねる
+rule: normal
+
+party 1p: 2
+パルシェン type=みず/こおり lv=50 sex=m hp=47 atk=191 def=188 spe=108 s_atk=111 s_def=130 item=きあいのハチマキ moves=みらいよち,はねる,ねむる,ねごと hidden_power=あく/57
+ヒノアラシ type=ほのお lv=50 sex=m hp=51 atk=163 def=194 spe=196 s_atk=74 s_def=139 item=きあいのハチマキ moves=みらいよち,はねる,スケッチ happiness=127 hidden_power=あく/44
+
+party 2p: 3
+フシギダネ type=くさ/どく lv=50 sex=m hp=67 atk=115 def=180 spe=150 s_atk=148 s_def=191 item=ひかりのこな moves=たいあたり,はねる,はっぱカッター hidden_power=ドラゴン/61
+クロバット type=どく/ひこう lv=50 sex=m hp=57 atk=104 def=86 spe=85 s_atk=98 s_def=75 item=ひかりのこな moves=たいあたり,はねる,ひかりのかべ,のしかかり hidden_power=エスパー/64
+マグマラシ type=ほのお lv=50 sex=m hp=71 atk=159 def=115 spe=116 s_atk=74 s_def=138 item=ひかりのこな moves=たいあたり,はねる,どろぼう happiness=26 hidden_power=かくとう/56
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 11/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 22/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+2p crit: 64/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 161/256 => yes
+1p focus_band: 9/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p future_damage: 13/39 => 229
+1p future_accuracy: 16/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 30/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 112/256 => yes
+1p focus_band: 28/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 1/256 => yes
+2p damage: 26/39 => 242
+2p accuracy: 107/256 => yes
+1p focus_band: 31/256 => no
+replace: 1p=2
+1p future_damage: 28/39 => 244
+1p future_accuracy: 165/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move1
+2p crit: 12/256 => yes
+2p damage: 9/39 => 225
+2p accuracy: 50/256 => yes

@@ -3,54 +3,63 @@ format: 1
 rule: normal
 
 party 1p: 2
-ベトベター type=どく lv=50 sex=m hp=193 atk=78 def=95 spe=142 s_atk=184 s_def=79 moves=マグニチュード,やどりぎのタネ,いかりのまえば,あさのひざし hidden_power=ゴースト/52
-ムチュール type=こおり/エスパー lv=50 sex=f hp=197 atk=142 def=139 spe=95 s_atk=134 s_def=141 moves=マグニチュード,だいもんじ,にらみつける,メガドレイン happiness=222 hidden_power=みず/44
+ニドリーノ type=どく lv=50 sex=m hp=254 atk=102 def=178 spe=76 s_atk=96 s_def=122 item=どくバリ moves=マグニチュード,げんしのちから,じたばた,みきり hidden_power=どく/65
+ドンファン type=じめん lv=50 sex=f hp=159 atk=97 def=194 spe=151 s_atk=120 s_def=124 item=おうじゃのしるし moves=マグニチュード,ひっかく,げきりん,あまえる hidden_power=くさ/44
 
-party 2p: 2
-ウリムー type=こおり/じめん lv=50 sex=m hp=190 atk=110 def=126 spe=119 s_atk=172 s_def=141 moves=あなをほる,みきり,げんしのちから,あてみなげ hidden_power=みず/64
-アリアドス type=どく/むし lv=50 sex=m hp=207 atk=77 def=94 spe=129 s_atk=167 s_def=181 item=でんきだま moves=あなをほる,うらみ hidden_power=はがね/53
+party 2p: 3
+カポエラー type=かくとう lv=50 sex=m hp=178 atk=81 def=83 spe=75 s_atk=195 s_def=81 item=どくけしのみ moves=あなをほる,はたく,はがねのつばさ,ボーンラッシュ hidden_power=ほのお/58
+ブラッキー type=あく lv=50 sex=f hp=182 atk=140 def=101 spe=170 s_atk=98 s_def=123 item=やけたきのみ moves=あなをほる,バトンタッチ,メガトンパンチ,やどりぎのタネ hidden_power=ゴースト/38
+ニドリーノ type=どく lv=50 sex=m hp=205 atk=126 def=123 spe=118 s_atk=78 s_def=94 item=おうじゃのしるし moves=あなをほる,スピードスター,あまえる happiness=239 hidden_power=いわ/48
 
 turn 1
 choose: 1p=move1 2p=move1
-1p crit: 36/256 => no
-1p magnitude: 229/256 => 9
-1p damage: 39/39 => 255
+1p crit: 8/256 => yes
+1p magnitude: 236/256 => 9
+1p damage: 7/39 => 223
 
 turn 2
 choose: 1p=move1 2p=none
-1p crit: 119/256 => no
-1p magnitude: 191/256 => 8
-1p damage: 27/39 => 243
-2p crit: 244/256 => no
-2p damage: 5/39 => 221
+1p crit: 2/256 => yes
+1p magnitude: 207/256 => 8
+1p damage: 10/39 => 226
+replace: 2p=3
 
 turn 3
-choose: 1p=move1 2p=move1
-1p crit: 3/256 => yes
-1p magnitude: 205/256 => 8
-1p damage: 14/39 => 230
+choose: 1p=move2 2p=move1
+1p crit: 150/256 => no
+1p damage: 25/39 => 241
+1p secondary: 25/256 => yes
 
 turn 4
 choose: 1p=move1 2p=none
-1p crit: 1/256 => yes
-1p magnitude: 203/256 => 8
-1p damage: 1/39 => 217
-replace: 2p=2
+2p crit: 220/256 => no
+2p damage: 24/39 => 240
+2p kings_rock: 18/256 => yes
 
 turn 5
-choose: 1p=move2 2p=move1
-1p accuracy: 4/256 => yes
+choose: 1p=move1 2p=move1
+1p crit: 72/256 => no
+1p magnitude: 51/256 => 6
+1p damage: 18/39 => 234
 
 turn 6
 choose: 1p=move1 2p=none
-1p crit: 12/256 => yes
-1p magnitude: 175/256 => 8
-1p damage: 10/39 => 226
-2p crit: 75/256 => no
-2p damage: 28/39 => 244
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+2p kings_rock: 31/256 => no
+1p crit: 17/256 => yes
+1p magnitude: 197/256 => 8
+1p damage: 2/39 => 218
 
 turn 7
 choose: 1p=move1 2p=move1
-1p crit: 10/256 => yes
-1p magnitude: 252/256 => 10
-1p damage: 16/39 => 232
+1p crit: 17/256 => yes
+1p magnitude: 66/256 => 6
+1p damage: 8/39 => 224
+replace: 2p=2
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p magnitude: 140/256 => 7
+1p damage: 37/39 => 253

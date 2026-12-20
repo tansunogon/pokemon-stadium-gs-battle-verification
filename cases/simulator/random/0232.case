@@ -2,14 +2,156 @@ format: 1
 # ランダムな対戦
 rule: normal
 
-party 1p: 1
-ガルーラ type=ノーマル lv=50 sex=f hp=110 atk=133 def=136 spe=56 s_atk=39 s_def=32 moves=あさのひざし,こわいかお,じたばた,はがねのつばさ hidden_power=あく/70 ppup=0,1,0,1
+party 1p: 3
+ピチュー type=でんき lv=50 sex=f hp=114 atk=106 def=154 spe=43 s_atk=156 s_def=94 item=するどいくちばし moves=ゴッドバード,あやしいひかり,こわいかお hidden_power=むし/44 ppup=3,0,0
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=208 atk=66 def=82 spe=118 s_atk=104 s_def=81 moves=いやしのすず happiness=164 hidden_power=じめん/61 pp=0 ppup=3
+ヤドラン type=みず/エスパー lv=50 sex=m hp=79 atk=112 def=77 spe=135 s_atk=124 s_def=91 item=はっかのみ moves=うたう,めざめるパワー,クモのす hidden_power=はがね/53
 
 party 2p: 3
-ピクシー type=ノーマル lv=50 sex=f hp=80 atk=142 def=43 spe=57 s_atk=81 s_def=113 item=ピントレンズ moves=ハサミギロチン,ようかいえき,したでなめる,しろいきり hidden_power=あく/68 pp=5,24,1,17 ppup=3,0,3,0
-ニャース type=ノーマル lv=50 sex=f hp=202 atk=80 def=98 spe=32 s_atk=142 s_def=34 item=メタルコート moves=トライアタック,シャドーボール,ひのこ,メガドレイン hidden_power=こおり/36 pp=5,10,25,1 ppup=3,0,0,0
-ゲンガー type=どく/ゴースト lv=50 sex=f hp=184 atk=98 def=139 spe=102 s_atk=38 s_def=36 item=きせきのみ moves=ヨガのポーズ,とげキャノン,けたぐり,かまいたち hidden_power=エスパー/38 ppup=0,1,0,3
+マンタイン type=みず/ひこう lv=50 sex=m hp=130 atk=159 def=143 spe=132 s_atk=80 s_def=55 item=まひなおしのみ moves=しんぴのまもり,てんしのキッス hidden_power=くさ/69 pp=15,6 ppup=0,1
+カイロス type=むし lv=50 sex=f hp=70 atk=85 def=115 spe=46 s_atk=95 s_def=121 item=きせきのタネ moves=くろいまなざし,クラブハンマー,おうふくビンタ,こごえるかぜ hidden_power=はがね/49
+モンジャラ type=くさ lv=50 sex=m hp=135 atk=34 def=63 spe=70 s_atk=71 s_def=130 item=おうじゃのしるし moves=かえんほうしゃ,みねうち hidden_power=むし/66
 
 turn 1
-choose: 1p=move4 2p=move1
-2p accuracy: 76/256 => yes
+choose: 1p=switch3 2p=move2
+2p accuracy: 63/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 2
+choose: 1p=move1 2p=move2
+1p confusion: 2/2 => no
+1p accuracy: 4/256 => yes
+1p sleep: 11/19 => 3
+
+turn 3
+choose: 1p=move3 2p=move2
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+1p confusion: 2/2 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p confusion: 1/2 => yes
+2p accuracy: 95/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 141/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+1p accuracy: 27/256 => yes
+2p accuracy: 175/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 8
+choose: 1p=move3 2p=move1
+1p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 9
+choose: 1p=move1 2p=move2
+2p accuracy: 135/256 => yes
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes
+
+turn 10
+choose: 1p=move3 2p=move2
+2p accuracy: 57/256 => yes
+1p accuracy: 229/256 => yes
+
+turn 11
+choose: 1p=move2 2p=move1
+
+turn 12
+choose: 1p=move2 2p=move1
+
+turn 13
+choose: 1p=move2 2p=move2
+2p accuracy: 27/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 2/2 => no
+
+turn 14
+choose: 1p=move2 2p=move1
+1p confusion: 2/2 => no
+
+turn 15
+choose: 1p=move3 2p=move1
+1p accuracy: 229/256 => yes
+
+turn 16
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+1p accuracy: 148/256 => yes
+
+turn 17
+choose: 1p=move3 2p=move1
+1p accuracy: 17/256 => yes
+
+turn 18
+choose: 1p=move2 2p=move1
+
+turn 19
+choose: 1p=move3 2p=move1
+1p accuracy: 133/256 => yes
+
+turn 20
+choose: 1p=move2 2p=move1
+
+turn 21
+choose: 1p=move1 2p=move1
+
+turn 22
+choose: 1p=none 2p=move1
+1p crit: 60/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 230/256 => no
+1p secondary: 53/256 => no
+
+turn 23
+choose: 1p=move3 2p=move1
+1p accuracy: 111/256 => yes
+
+turn 24
+choose: 1p=move2 2p=move1
+
+turn 25
+choose: 1p=move1 2p=move1
+
+turn 26
+choose: 1p=none 2p=struggle
+1p crit: 236/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 67/256 => yes
+1p secondary: 233/256 => no
+2p crit: 65/256 => no
+2p damage: 21/39 => 237
+
+turn 27
+choose: 1p=move3 2p=struggle
+1p accuracy: 150/256 => yes
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+
+turn 28
+choose: 1p=move1 2p=struggle
+2p crit: 229/256 => no
+2p damage: 10/39 => 226
+
+turn 29
+choose: 1p=none 2p=struggle
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+1p accuracy: 23/256 => yes
+1p secondary: 26/256 => no
+replace: 2p=3
+
+turn 30
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+2p secondary: 25/256 => yes
+replace: 1p=2

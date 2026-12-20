@@ -3,212 +3,112 @@ format: 1
 rule: normal
 
 party 1p: 3
-トゲピー type=ノーマル lv=50 sex=m hp=225 atk=42 def=43 spe=80 s_atk=160 s_def=90 item=ふしぎなきのみ moves=かぜおこし happiness=203 hidden_power=むし/47
-エレブー type=でんき lv=50 sex=f hp=172 atk=82 def=86 spe=103 s_atk=156 s_def=146 item=きあいのハチマキ moves=かたくなる happiness=231 hidden_power=ドラゴン/32 pp=13
-カビゴン type=ノーマル lv=50 sex=m hp=171 atk=83 def=104 spe=75 s_atk=161 s_def=126 item=せんせいのツメ moves=ちょうおんぱ,れんぞくぎり,アイアンテール,スプーンまげ hidden_power=むし/55
+トサキント type=みず lv=50 sex=m hp=126 atk=126 def=146 spe=41 s_atk=145 s_def=140 item=おうじゃのしるし moves=だいもんじ,ドわすれ,じわれ,スピードスター hidden_power=ゴースト/60 ppup=0,1,3,0
+マンキー type=かくとう lv=50 sex=m hp=178 atk=61 def=48 spe=132 s_atk=111 s_def=157 item=ピンクのリボン moves=ドわすれ,オーロラビーム hidden_power=みず/52 ppup=0,3
+サニーゴ type=みず/いわ lv=50 sex=m hp=230 atk=78 def=127 spe=107 s_atk=151 s_def=158 item=ラッキーパンチ moves=そらをとぶ,サイコキネシス,とける hidden_power=あく/57 ppup=3,0,0
 
-party 2p: 2
-タマタマ type=くさ/エスパー lv=50 sex=f hp=216 atk=83 def=133 spe=37 s_atk=40 s_def=99 item=きあいのハチマキ moves=はっぱカッター hidden_power=こおり/41
-オコリザル type=かくとう lv=50 sex=m hp=147 atk=112 def=42 spe=71 s_atk=61 s_def=64 moves=かみくだく hidden_power=くさ/66
+party 2p: 3
+サワムラー type=かくとう lv=50 sex=m hp=135 atk=149 def=104 spe=140 s_atk=156 s_def=76 item=みずたまリボン moves=どろかけ,ドリルくちばし,ねんりき,あくむ happiness=11 hidden_power=ドラゴン/69 ppup=3,0,3,0
+イトマル type=どく/むし lv=50 sex=f hp=200 atk=104 def=38 spe=108 s_atk=91 s_def=156 item=きのみジュース moves=つのでつく hidden_power=どく/36
+ドガース type=どく lv=55 sex=m hp=99 atk=109 def=46 spe=61 s_atk=179 s_def=153 item=おうじゃのしるし moves=リフレクター hidden_power=はがね/69
 
 turn 1
-choose: 1p=move1 2p=move1
-1p crit: 3/256 => yes
-1p damage: 36/39 => 252
-2p crit: 11/256 => yes
-2p damage: 22/39 => 238
-2p accuracy: 40/256 => yes
+choose: 1p=move3 2p=move1
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 49/256 => yes
+1p accuracy: 158/256 => no
 
 turn 2
 choose: 1p=move1 2p=move1
-1p crit: 16/256 => yes
-1p damage: 31/39 => 247
-2p crit: 99/256 => no
-2p damage: 37/39 => 253
-2p accuracy: 229/256 => yes
+2p crit: 37/256 => no
+2p damage: 13/39 => 229
+2p secondary: 53/256 => yes
+1p crit: 145/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 5/256 => yes
+1p secondary: 25/256 => yes
 
 turn 3
 choose: 1p=move1 2p=move1
-1p crit: 11/256 => yes
-1p damage: 24/39 => 240
-2p crit: 65/256 => no
-2p damage: 31/39 => 247
-2p accuracy: 244/256 => no
+2p crit: 18/256 => no
+2p damage: 11/39 => 227
+2p secondary: 194/256 => yes
+1p crit: 9/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 108/256 => yes
+1p secondary: 16/256 => yes
+replace: 2p=2
 
 turn 4
-choose: 1p=move1 2p=move1
-1p crit: 14/256 => yes
-1p damage: 11/39 => 227
-2p crit: 125/256 => no
-2p damage: 24/39 => 240
-2p accuracy: 224/256 => yes
+choose: 1p=move4 2p=move1
+2p crit: 9/256 => yes
+2p damage: 13/39 => 229
+1p crit: 184/256 => no
+1p damage: 19/39 => 235
+1p kings_rock: 162/256 => no
 
 turn 5
 choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
 1p crit: 1/256 => yes
-1p damage: 20/39 => 236
-2p crit: 22/256 => yes
-2p damage: 38/39 => 254
-2p accuracy: 105/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 109/256 => no
+1p secondary: 133/256 => no
 
 turn 6
 choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 29/39 => 245
-2p crit: 64/256 => yes
-2p damage: 9/39 => 225
-2p accuracy: 184/256 => yes
+2p crit: 8/256 => yes
+2p damage: 15/39 => 231
+replace: 1p=3
 
 turn 7
-choose: 1p=move1 2p=switch2
-1p crit: 110/256 => no
-1p damage: 24/39 => 240
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
 
 turn 8
-choose: 1p=switch2 2p=move1
-2p crit: 2/256 => yes
-2p damage: 25/39 => 241
-2p secondary: 40/256 => yes
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
 
 turn 9
-choose: 1p=move1 2p=switch1
+choose: 1p=none 2p=move1
+2p crit: 10/256 => yes
+2p damage: 15/39 => 231
+1p crit: 206/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 46/256 => yes
 
 turn 10
 choose: 1p=move1 2p=move1
-2p crit: 60/256 => yes
-2p damage: 26/39 => 242
-2p accuracy: 242/256 => yes
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
 
 turn 11
-choose: 1p=move1 2p=move1
-2p crit: 52/256 => yes
-2p damage: 12/39 => 228
-2p accuracy: 63/256 => yes
+choose: 1p=none 2p=move1
+2p crit: 16/256 => yes
+2p damage: 24/39 => 240
+1p crit: 6/256 => yes
+1p damage: 22/39 => 238
+1p accuracy: 242/256 => yes
+replace: 2p=3
 
 turn 12
 choose: 1p=move1 2p=move1
-2p crit: 65/256 => no
-2p damage: 6/39 => 222
-2p accuracy: 125/256 => yes
 
 turn 13
-choose: 1p=move1 2p=move1
-2p crit: 41/256 => yes
-2p damage: 37/39 => 253
-2p accuracy: 70/256 => yes
+choose: 1p=none 2p=move1
+1p crit: 8/256 => yes
+1p damage: 22/39 => 238
+1p accuracy: 242/256 => yes
 
 turn 14
 choose: 1p=move1 2p=move1
-2p crit: 65/256 => no
-2p damage: 11/39 => 227
-2p accuracy: 242/256 => yes
 
 turn 15
-choose: 1p=move1 2p=move1
-2p crit: 65/256 => no
-2p damage: 27/39 => 243
-2p accuracy: 14/256 => yes
-
-turn 16
-choose: 1p=move1 2p=move1
-2p crit: 21/256 => yes
-2p damage: 29/39 => 245
-2p accuracy: 185/256 => yes
-1p focus_band: 30/256 => yes
-
-turn 17
-choose: 1p=move1 2p=move1
-2p crit: 51/256 => yes
-2p damage: 8/39 => 224
-2p accuracy: 174/256 => yes
-1p focus_band: 7/256 => yes
-
-turn 18
-choose: 1p=move1 2p=switch2
-
-turn 19
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 1/39 => 217
-2p secondary: 51/256 => yes
-1p focus_band: 24/256 => yes
-
-turn 20
-choose: 1p=move1 2p=move1
-2p crit: 156/256 => no
-2p damage: 10/39 => 226
-2p secondary: 195/256 => no
-1p focus_band: 241/256 => no
-replace: 1p=1
-
-turn 21
-choose: 1p=move1 2p=move1
-1p crit: 182/256 => no
-1p damage: 16/39 => 232
-2p crit: 161/256 => no
-2p damage: 36/39 => 252
-2p secondary: 133/256 => no
-
-turn 22
-choose: 1p=move1 2p=move1
-1p crit: 16/256 => yes
-1p damage: 12/39 => 228
-2p crit: 18/256 => no
-2p damage: 34/39 => 250
-2p secondary: 129/256 => no
-
-turn 23
-choose: 1p=move1 2p=move1
-1p crit: 6/256 => yes
-1p damage: 30/39 => 246
-replace: 2p=1
-
-turn 24
-choose: 1p=move1 2p=move1
-1p crit: 93/256 => no
-1p damage: 6/39 => 222
-2p crit: 254/256 => no
-2p damage: 7/39 => 223
-2p accuracy: 243/256 => no
-
-turn 25
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 36/39 => 252
-2p crit: 65/256 => no
-2p damage: 32/39 => 248
-2p accuracy: 242/256 => yes
-
-turn 26
-choose: 1p=move1 2p=move1
-1p crit: 17/256 => yes
-1p damage: 37/39 => 253
-2p crit: 65/256 => no
-2p damage: 30/39 => 246
-2p accuracy: 242/256 => yes
-
-turn 27
-choose: 1p=move1 2p=move1
-1p crit: 6/256 => yes
-1p damage: 20/39 => 236
-2p crit: 86/256 => no
-2p damage: 26/39 => 242
-2p accuracy: 87/256 => yes
-
-turn 28
-choose: 1p=move1 2p=move1
-1p crit: 18/256 => no
-1p damage: 6/39 => 222
-2p crit: 38/256 => yes
-2p damage: 36/39 => 252
-2p accuracy: 105/256 => yes
-replace: 1p=3
-
-turn 29
-choose: 1p=move3 2p=move1
-1p quick_claw: 23/256 => yes
-1p crit: 17/256 => yes
-1p damage: 2/39 => 218
-1p accuracy: 136/256 => yes
-1p secondary: 92/256 => no
-2p focus_band: 163/256 => no
+choose: 1p=none 2p=move1
+1p crit: 2/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 242/256 => yes

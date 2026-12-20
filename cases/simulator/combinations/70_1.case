@@ -1,0 +1,65 @@
+format: 1
+# 組み合わせ: はかいこうせん・みだれづき 対 きあいのハチマキ・みがわり・はねる
+rule: normal
+
+party 1p: 2
+ウインディ type=ほのお lv=50 sex=f hp=63 atk=109 def=128 spe=61 s_atk=97 s_def=110 item=とけないこおり moves=はかいこうせん,みだれづき,エアロブラスト hidden_power=ドラゴン/42
+コンパン type=どく/むし lv=50 sex=f hp=41 atk=89 def=94 spe=144 s_atk=162 s_def=200 moves=はかいこうせん,みだれづき,ほのおのパンチ,ちょうおんぱ happiness=162 hidden_power=ドラゴン/34
+
+party 2p: 2
+メリープ type=でんき lv=50 sex=f hp=87 atk=83 def=182 spe=158 s_atk=90 s_def=152 item=きあいのハチマキ moves=みがわり,はねる,かたくなる,ほのおのうず hidden_power=むし/39
+ヒトデマン type=みず lv=50 sex=none hp=68 atk=71 def=102 spe=80 s_atk=132 s_def=169 item=きあいのハチマキ moves=みがわり,はねる,かえんぐるま,でんじは happiness=110 hidden_power=みず/67
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 13/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 254/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 180/256 => yes
+1p crit: 141/256 => no
+1p damage: 29/39 => 245
+1p multi_hit: 4/8 => 3
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+1p crit: 221/256 => no
+1p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move2 2p=move2
+1p accuracy: 185/256 => yes
+1p crit: 15/256 => yes
+1p damage: 29/39 => 245
+1p multi_hit: 6/8 => 3
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+1p crit: 55/256 => no
+1p damage: 18/39 => 234
+
+turn 4
+choose: 1p=move2 2p=move2
+1p accuracy: 217/256 => no
+1p crit: 46/256 => no
+1p damage: 7/39 => 223
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 170/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 92/256 => yes
+2p focus_band: 25/256 => yes
+
+turn 6
+choose: 1p=none 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 229/256 => yes
+2p focus_band: 10/256 => yes
+
+turn 8
+choose: 1p=none 2p=move2

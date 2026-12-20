@@ -1,0 +1,66 @@
+format: 1
+# 組み合わせ: おうじゃのしるし・たいあたり・にどげり 対 みがわり
+rule: normal
+
+party 1p: 2
+パルシェン type=みず/こおり lv=50 sex=f hp=55 atk=80 def=154 spe=82 s_atk=142 s_def=70 item=おうじゃのしるし moves=たいあたり,にどげり,しめつける,とびひざげり hidden_power=ほのお/48
+ウツドン type=くさ/どく lv=50 sex=f hp=85 atk=133 def=94 spe=195 s_atk=90 s_def=147 item=おうじゃのしるし moves=たいあたり,にどげり,ころがる,ゴッドバード hidden_power=みず/38
+
+party 2p: 2
+ニドリーノ type=どく lv=50 sex=m hp=77 atk=150 def=156 spe=152 s_atk=102 s_def=191 moves=みがわり,どくどく,みやぶる,せいちょう hidden_power=あく/67
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=71 atk=141 def=61 spe=102 s_atk=197 s_def=92 item=ピンクのリボン moves=みがわり,どくどく,スプーンまげ,おうふくビンタ happiness=198 hidden_power=ゴースト/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 76/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 180/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 10/256 => yes
+1p damage: 28/39 => 244
+1p crit: 11/256 => yes
+1p damage: 19/39 => 235
+1p kings_rock: 30/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 243/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 13/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 145/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 66/256 => no
+1p damage: 35/39 => 251
+1p crit: 5/256 => yes
+1p damage: 19/39 => 235
+1p kings_rock: 133/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 1/256 => yes
+1p damage: 25/39 => 241
+1p crit: 10/256 => yes
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 191/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 129/256 => yes
+1p kings_rock: 145/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 103/256 => no
+1p damage: 29/39 => 245
+1p crit: 55/256 => no
+1p damage: 36/39 => 252

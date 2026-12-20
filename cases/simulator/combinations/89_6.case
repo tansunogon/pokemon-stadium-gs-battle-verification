@@ -1,0 +1,45 @@
+format: 1
+# 組み合わせ: ほえる・ふきとばし 対 アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 2
+オクタン type=みず lv=50 sex=f hp=217 atk=165 def=171 spe=129 s_atk=85 s_def=173 moves=ほえる,ふきとばし,テクスチャー２,オクタンほう hidden_power=でんき/37
+ププリン type=ノーマル lv=50 sex=m hp=178 atk=133 def=151 spe=175 s_atk=142 s_def=62 item=きあいのハチマキ moves=ほえる,ふきとばし,きりさく,ドリルくちばし hidden_power=こおり/52
+
+party 2p: 2
+ニョロボン type=みず/かくとう lv=50 sex=m hp=220 atk=168 def=93 spe=81 s_atk=196 s_def=105 item=まひなおしのみ moves=アンコール,かなしばり,うらみ,じたばた hidden_power=はがね/54
+ゴースト type=どく/ゴースト lv=50 sex=m hp=159 atk=82 def=169 spe=71 s_atk=159 s_def=153 item=きあいのハチマキ moves=アンコール,かなしばり,うらみ,じばく hidden_power=ほのお/66
+
+turn 1
+choose: 1p=move1 2p=move3
+1p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 203/256 => no
+2p damage: 33/39 => 249
+replace: 2p=1
+
+turn 3
+choose: 1p=move1 2p=move2
+2p accuracy: 208/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p encore_turns: 1/4 => 3
+
+turn 5
+choose: 1p=move1 2p=move2
+2p accuracy: 60/256 => yes
+2p disable_turns: 3/7 => 3
+
+turn 6
+choose: 1p=move2 2p=move1
+
+turn 7
+choose: 1p=move2 2p=move1
+2p encore_turns: 2/4 => 4
+
+turn 8
+choose: 1p=move2 2p=move2
+2p accuracy: 105/256 => yes

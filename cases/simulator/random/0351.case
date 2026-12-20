@@ -3,52 +3,29 @@ format: 1
 rule: normal
 
 party 1p: 3
-ダグトリオ type=じめん lv=30 sex=m hp=76 atk=87 def=37 spe=44 s_atk=45 s_def=53 item=ながねぎ moves=ねむる,いびき,かぜおこし,かたくなる hidden_power=じめん/56 pp=4,7,9,4 ppup=3,3,0,0
-プクリン type=ノーマル lv=30 sex=f hp=41 atk=40 def=87 spe=102 s_atk=95 s_def=37 item=こおったきのみ moves=ねんりき,でんじは hidden_power=どく/49 ppup=3,0
-アリゲイツ type=みず lv=30 sex=m hp=140 atk=80 def=22 spe=48 s_atk=59 s_def=85 item=せんせいのツメ moves=いわくだき,バトンタッチ,たつまき happiness=243 hidden_power=ゴースト/34
+エーフィ type=エスパー lv=50 sex=m hp=226 atk=115 def=83 spe=86 s_atk=128 s_def=81 item=りゅうのキバ moves=どくばり,サイケこうせん,ようかいえき,あまごい hidden_power=ゴースト/57 ppup=1,0,0,0
+キャタピー type=むし lv=50 sex=f hp=85 atk=74 def=46 spe=84 s_atk=91 s_def=56 item=きあいのハチマキ moves=せいちょう,かなしばり,かたくなる,かえんぐるま happiness=148 hidden_power=でんき/32 ppup=0,0,1,0
+ワニノコ type=みず lv=50 sex=m hp=135 atk=69 def=115 spe=97 s_atk=66 s_def=31 item=きよめのおふだ moves=ダブルニードル,バトンタッチ,はさむ,すなあらし hidden_power=こおり/49 ppup=1,0,0,0
 
 party 2p: 2
-タッツー type=みず lv=50 sex=m hp=163 atk=55 def=136 spe=36 s_atk=92 s_def=111 item=りゅうのキバ moves=メガトンキック,サイコキネシス,どくばり,こなゆき hidden_power=あく/54 ppup=3,0,0,1
-オニスズメ type=ノーマル/ひこう lv=30 sex=f hp=102 atk=40 def=82 spe=47 s_atk=103 s_def=77 item=きあいのハチマキ moves=こなゆき,きゅうけつ,スプーンまげ,どくばり happiness=93 hidden_power=こおり/39 pp=9,10,6,33 ppup=1,0,0,1
+モココ type=でんき lv=50 sex=f hp=65 atk=133 def=49 spe=141 s_atk=162 s_def=127 item=どくバリ moves=メガトンキック,スピードスター hidden_power=ほのお/32 ppup=0,3
+エンテイ type=ほのお lv=50 sex=none hp=137 atk=91 def=120 spe=44 s_atk=65 s_def=39 item=せんせいのツメ moves=ばくれつパンチ,ダブルニードル,マグニチュード,ヘドロばくだん happiness=1 hidden_power=こおり/34 pp=3,20,16,0
 
 turn 1
-choose: 1p=move4 2p=move2
-2p crit: 15/256 => yes
-2p damage: 16/39 => 232
-2p secondary: 8/256 => yes
-replace: 1p=2
+choose: 1p=move3 2p=move1
+2p crit: 233/256 => no
+2p damage: 38/39 => 254
+2p accuracy: 236/256 => no
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+replace: 2p=2
 
 turn 2
-choose: 1p=move1 2p=move4
-1p crit: 7/256 => yes
-1p damage: 20/39 => 236
-1p secondary: 26/256 => no
-2p crit: 13/256 => yes
-2p damage: 30/39 => 246
-2p secondary: 11/256 => yes
-replace: 1p=3
-
-turn 3
-choose: 1p=move3 2p=move1
-1p quick_claw: 60/256 => yes
-1p crit: 9/256 => yes
-1p damage: 35/39 => 251
-1p secondary: 31/256 => yes
-
-turn 4
-choose: 1p=move3 2p=move4
-1p quick_claw: 22/256 => yes
-1p crit: 15/256 => yes
-1p damage: 24/39 => 240
-1p secondary: 24/256 => yes
-
-turn 5
-choose: 1p=move1 2p=move1
-1p quick_claw: 49/256 => yes
-1p crit: 44/256 => no
-1p damage: 25/39 => 241
-1p secondary: 115/256 => yes
-1p secondary: 127/256 => yes
-2p crit: 17/256 => yes
-2p damage: 24/39 => 240
-2p accuracy: 191/256 => yes
+choose: 1p=move2 2p=move3
+2p quick_claw: 21/256 => yes
+2p crit: 10/256 => yes
+2p magnitude: 232/256 => 9
+2p damage: 34/39 => 250
+1p crit: 8/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 225/256 => no

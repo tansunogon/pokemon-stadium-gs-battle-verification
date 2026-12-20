@@ -1,0 +1,68 @@
+format: 1
+# 組み合わせ: たつまき 対 そらをとぶ
+rule: normal
+
+party 1p: 2
+エビワラー type=かくとう lv=50 sex=m hp=167 atk=82 def=68 spe=86 s_atk=130 s_def=136 item=ピンクのリボン moves=たつまき,にどげり,タマゴうみ,ねむる hidden_power=こおり/39
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=259 atk=108 def=94 spe=71 s_atk=169 s_def=108 item=おうごんのみ moves=たつまき,なきごえ,ずつき,いやなおと hidden_power=じめん/57
+
+party 2p: 3
+ブビィ type=ほのお lv=50 sex=m hp=173 atk=102 def=155 spe=111 s_atk=101 s_def=158 item=ながねぎ moves=そらをとぶ,はなびらのまい,ミサイルばり,だいばくはつ hidden_power=どく/39
+アンノーン type=エスパー lv=50 sex=none hp=169 atk=112 def=101 spe=129 s_atk=171 s_def=138 item=きせきのみ moves=そらをとぶ,からにこもる,つつく,あわ hidden_power=みず/36
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=171 atk=73 def=132 spe=69 s_atk=126 s_def=178 item=ピンクのリボン moves=そらをとぶ,とびげり,テレポート,ギガドレイン hidden_power=ほのお/47
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move1 2p=none
+2p crit: 101/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 90/256 => yes
+1p crit: 8/256 => yes
+1p damage: 22/39 => 238
+1p secondary: 61/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 11/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 111/256 => no
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 14/256 => yes
+2p damage: 34/39 => 250
+2p accuracy: 235/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 17/256 => yes
+2p crit: 254/256 => no
+2p damage: 24/39 => 240
+2p multi_hit: 1/8 => 2
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+1p crit: 167/256 => no
+1p damage: 6/39 => 222
+1p secondary: 85/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 246/256 => no
+1p damage: 31/39 => 247
+1p secondary: 60/256 => no
+
+turn 7
+choose: 1p=move2 2p=none
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 242/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p secondary: 211/256 => no
+replace: 2p=3

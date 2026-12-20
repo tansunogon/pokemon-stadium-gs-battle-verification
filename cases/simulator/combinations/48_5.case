@@ -2,49 +2,50 @@ format: 1
 # 組み合わせ: みらいよち 対 まもる
 rule: normal
 
-party 1p: 3
-ワニノコ type=みず lv=50 sex=m hp=193 atk=63 def=131 spe=70 s_atk=132 s_def=169 item=せんせいのツメ moves=みらいよち,れんぞくぎり,からにこもる,こうそくスピン hidden_power=こおり/33
-クヌギダマ type=むし lv=50 sex=m hp=242 atk=193 def=182 spe=103 s_atk=164 s_def=133 item=するどいくちばし moves=みらいよち,ねむる,いびき,ネコにこばん hidden_power=はがね/54
-マリル type=みず lv=50 sex=m hp=215 atk=66 def=84 spe=84 s_atk=185 s_def=139 item=たべのこし moves=みらいよち,きしかいせい happiness=223 hidden_power=ドラゴン/65
+party 1p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=206 atk=173 def=192 spe=152 s_atk=135 s_def=122 item=おうじゃのしるし moves=みらいよち,ひかりのかべ,ヘドロばくだん,プレゼント hidden_power=はがね/49
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=211 atk=132 def=88 spe=155 s_atk=161 s_def=170 item=はっかのみ moves=みらいよち,ミラーコート,そらをとぶ,とびひざげり hidden_power=ひこう/66
 
-party 2p: 2
-ニドラン♀ type=どく lv=50 sex=f hp=258 atk=185 def=193 spe=88 s_atk=78 s_def=144 item=きあいのハチマキ moves=まもる,カウンター,したでなめる,にほんばれ hidden_power=エスパー/49
-ヤミカラス type=ひこう/あく lv=50 sex=m hp=234 atk=174 def=85 spe=182 s_atk=100 s_def=193 item=ピントレンズ moves=まもる,れいとうパンチ,たまなげ,どくばり hidden_power=じめん/70
+party 2p: 3
+ウツドン type=くさ/どく lv=50 sex=f hp=215 atk=135 def=119 spe=119 s_atk=89 s_def=153 item=はっかのみ moves=まもる,かぜおこし,とびひざげり,マッハパンチ hidden_power=でんき/41
+ダグトリオ type=じめん lv=50 sex=m hp=250 atk=114 def=68 spe=192 s_atk=61 s_def=118 item=おうじゃのしるし moves=まもる,ハイドロポンプ,いかりのまえば,こうそくスピン happiness=119 hidden_power=みず/67
+ソーナンス type=エスパー lv=50 sex=f hp=194 atk=68 def=104 spe=195 s_atk=146 s_def=152 item=ピンクのリボン moves=まもる,こうそくスピン,じたばた happiness=55 hidden_power=むし/47
 
 turn 1
 choose: 1p=move1 2p=move1
-2p protect: 81/255 => yes
+2p protect: 252/255 => yes
 
 turn 2
-choose: 1p=move1 2p=move1
-2p protect: 99/255 => yes
+choose: 1p=move1 2p=move3
+2p crit: 15/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 90/256 => yes
 
 turn 3
-choose: 1p=move4 2p=move1
-2p protect: 181/255 => no
-1p crit: 13/256 => yes
-1p damage: 1/39 => 217
-1p future_damage: 22/39 => 238
-1p future_accuracy: 114/256 => yes
+choose: 1p=move1 2p=move1
+2p protect: 228/255 => yes
+1p future_damage: 29/39 => 245
+1p future_accuracy: 230/256 => no
 
 turn 4
 choose: 1p=move1 2p=move1
-2p protect: 6/255 => yes
+2p protect: 42/255 => yes
 
 turn 5
 choose: 1p=move1 2p=move1
-2p protect: 53/255 => yes
+2p protect: 64/255 => no
 
 turn 6
 choose: 1p=move1 2p=move1
-2p protect: 61/255 => yes
-1p future_damage: 26/39 => 242
+2p protect: 239/255 => yes
+1p future_damage: 2/39 => 218
 1p future_accuracy: 230/256 => no
 
 turn 7
-choose: 1p=move1 2p=move1
-2p protect: 141/255 => no
+choose: 1p=move1 2p=move4
+2p crit: 100/256 => no
+2p damage: 13/39 => 229
 
 turn 8
 choose: 1p=move1 2p=move1
-2p protect: 120/255 => yes
+2p protect: 201/255 => yes

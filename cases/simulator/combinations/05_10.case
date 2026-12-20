@@ -1,0 +1,73 @@
+format: 1
+# 組み合わせ: ラッキー・ラッキーパンチ・のしかかり 対 なし
+rule: normal
+
+party 1p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=155 atk=134 def=189 spe=70 s_atk=138 s_def=122 item=ラッキーパンチ moves=のしかかり,にらみつける,どろかけ hidden_power=ゴースト/57
+クラブ type=みず lv=50 sex=f hp=159 atk=109 def=182 spe=163 s_atk=171 s_def=145 item=ラッキーパンチ moves=のしかかり,くろいまなざし,うたう,はかいこうせん hidden_power=どく/47
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=207 atk=81 def=75 spe=183 s_atk=95 s_def=200 item=おうごんのみ moves=どくガス,はさむ hidden_power=でんき/39
+ゴルダック type=みず lv=50 sex=f hp=161 atk=156 def=165 spe=150 s_atk=103 s_def=71 item=きせきのタネ moves=ヘドロばくだん hidden_power=むし/39
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 5/256 => yes
+2p damage: 28/39 => 244
+1p crit: 63/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 36/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 25/256 => yes
+1p damage: 17/39 => 233
+1p secondary: 35/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 16/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 3/256 => yes
+1p crit: 221/256 => no
+1p damage: 38/39 => 254
+1p secondary: 102/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 4/256 => yes
+2p damage: 6/39 => 222
+2p secondary: 19/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 232/256 => no
+1p damage: 21/39 => 237
+1p secondary: 27/256 => yes
+2p paralysis: 33/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p secondary: 76/256 => yes
+2p paralysis: 34/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 41/256 => yes
+2p paralysis: 75/256 => no
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p secondary: 220/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 226/256 => no
+1p damage: 8/39 => 224
+1p secondary: 77/256 => no
+2p paralysis: 19/256 => yes

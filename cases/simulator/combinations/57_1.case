@@ -1,0 +1,58 @@
+format: 1
+# 組み合わせ: うらみ 対 たいあたり・なみのり
+rule: normal
+
+party 1p: 3
+エーフィ type=エスパー lv=50 sex=f hp=187 atk=124 def=76 spe=146 s_atk=135 s_def=114 item=きせきのみ moves=うらみ,きしかいせい,つきのひかり,どろかけ hidden_power=はがね/44 pp=4,1,2,1
+ヌオー type=みず/じめん lv=50 sex=f hp=180 atk=151 def=144 spe=156 s_atk=98 s_def=103 item=きのみ moves=うらみ,こうそくいどう,マッハパンチ,ヨガのポーズ hidden_power=くさ/48 pp=1,3,4,1
+モルフォン type=どく/むし lv=50 sex=m hp=164 atk=79 def=80 spe=154 s_atk=91 s_def=78 item=きあいのハチマキ moves=うらみ,いわおとし,れんぞくパンチ,だいもんじ hidden_power=みず/51 pp=4,2,2,1
+
+party 2p: 2
+キュウコン type=ほのお lv=50 sex=m hp=156 atk=70 def=155 spe=158 s_atk=85 s_def=170 item=ぎんのこな moves=たいあたり,なみのり,あさのひざし hidden_power=じめん/64 pp=2,3,2
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=221 atk=85 def=68 spe=181 s_atk=152 s_def=137 item=きよめのおふだ moves=たいあたり,なみのり,どくどく,ホネブーメラン hidden_power=むし/36 pp=3,1,1,4
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 34/256 => no
+2p damage: 16/39 => 232
+1p spite: 3/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 193/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 27/256 => yes
+1p spite: 2/4 => 3
+
+turn 3
+choose: 1p=move1 2p=move3
+1p spite: 3/4 => 4
+
+turn 4
+choose: 1p=move1 2p=struggle
+2p crit: 20/256 => no
+2p damage: 23/39 => 239
+
+turn 5
+choose: 1p=move3 2p=struggle
+2p crit: 144/256 => no
+2p damage: 38/39 => 254
+
+turn 6
+choose: 1p=move2 2p=struggle
+2p crit: 8/256 => yes
+2p damage: 27/39 => 243
+
+turn 7
+choose: 1p=move4 2p=struggle
+2p crit: 65/256 => no
+2p damage: 31/39 => 247
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p secondary: 195/256 => yes
+
+turn 8
+choose: 1p=switch3 2p=struggle
+2p crit: 50/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 164/256 => yes

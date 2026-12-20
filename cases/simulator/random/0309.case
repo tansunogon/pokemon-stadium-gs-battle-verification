@@ -3,185 +3,199 @@ format: 1
 rule: normal
 
 party 1p: 3
-ベトベトン type=どく lv=50 sex=f hp=159 atk=152 def=80 spe=75 s_atk=129 s_def=120 moves=まきつく,じばく,なみのり,あくむ hidden_power=みず/33 pp=18,0,8,8
-ニャース type=ノーマル lv=30 sex=m hp=58 atk=43 def=83 spe=58 s_atk=99 s_def=98 item=おうじゃのしるし moves=サイコウェーブ,れんぞくぎり,すてみタックル hidden_power=じめん/53 ppup=0,3,0
-チコリータ type=くさ lv=30 sex=m hp=73 atk=51 def=90 spe=52 s_atk=22 s_def=37 item=はっかのみ moves=ソニックブーム,はらだいこ,ひかりのかべ,メガトンパンチ hidden_power=でんき/64 pp=20,8,8,11 ppup=0,0,1,0
+リザード type=ほのお lv=55 sex=f hp=88 atk=154 def=149 spe=179 s_atk=99 s_def=105 item=おうじゃのしるし moves=テクスチャー２ happiness=15 hidden_power=むし/31 ppup=3
+ニューラ type=こおり/あく lv=55 sex=m hp=147 atk=99 def=126 spe=42 s_atk=106 s_def=45 item=りゅうのウロコ moves=スプーンまげ,まもる,からてチョップ,しびれごな happiness=75 hidden_power=どく/58
+ポニータ type=ほのお lv=5 sex=m hp=41 atk=15 def=15 spe=25 s_atk=8 s_def=10 item=りゅうのキバ moves=いびき happiness=94 hidden_power=あく/67
 
-party 2p: 3
-ガルーラ type=ノーマル lv=30 sex=f hp=138 atk=27 def=77 spe=33 s_atk=50 s_def=41 item=かたいいし moves=みずでっぽう,ふみつけ,いやしのすず,うたう happiness=49 hidden_power=でんき/59 pp=23,13,2,7 ppup=0,3,0,0
-ガルーラ type=ノーマル lv=30 sex=f hp=66 atk=78 def=33 spe=83 s_atk=46 s_def=46 item=まひなおしのみ moves=こなゆき happiness=99 hidden_power=いわ/41
-マリル type=みず lv=30 sex=m hp=126 atk=100 def=20 spe=60 s_atk=34 s_def=26 item=メタルコート moves=まるくなる,はかいこうせん,メタルクロー,りゅうのいかり hidden_power=エスパー/70 ppup=3,1,0,0
+party 2p: 1
+ヒトカゲ type=ほのお lv=55 sex=m hp=235 atk=161 def=71 spe=103 s_atk=114 s_def=140 item=けむりだま moves=タマゴうみ,どくのこな happiness=198 hidden_power=こおり/46 pp=1,29
 
 turn 1
-choose: 1p=move3 2p=move3
-1p crit: 208/256 => no
-1p damage: 29/39 => 245
+choose: 1p=move1 2p=move2
+2p accuracy: 60/256 => yes
 
 turn 2
-choose: 1p=switch3 2p=move3
+choose: 1p=move1 2p=move2
+1p conversion2: はがね
+2p accuracy: 187/256 => yes
 
 turn 3
-choose: 1p=move3 2p=move1
-2p crit: 6/256 => yes
-2p damage: 13/39 => 229
+choose: 1p=move1 2p=move2
+1p conversion2: じめん
+2p accuracy: 133/256 => yes
 
 turn 4
-choose: 1p=move3 2p=move2
-2p crit: 17/256 => yes
-2p damage: 29/39 => 245
-2p secondary: 76/256 => yes
+choose: 1p=move1 2p=move1
+1p conversion2: ゴースト
 
 turn 5
-choose: 1p=switch2 2p=move1
-2p crit: 118/256 => no
-2p damage: 7/39 => 223
+choose: 1p=move1 2p=move2
+1p conversion2: ゴースト
+2p accuracy: 49/256 => yes
 
 turn 6
-choose: 1p=move2 2p=move4
-1p crit: 7/256 => yes
-1p accuracy: 190/256 => yes
-1p damage: 21/39 => 237
-1p kings_rock: 29/256 => yes
+choose: 1p=move1 2p=move2
+1p conversion2: はがね
+2p accuracy: 168/256 => yes
 
 turn 7
 choose: 1p=move1 2p=move2
-1p psywave: 20/45 => 20
-1p accuracy: 238/256 => no
-2p crit: 3/256 => yes
-2p damage: 19/39 => 235
-2p secondary: 88/256 => no
+1p conversion2: どく
+2p accuracy: 145/256 => yes
 
 turn 8
-choose: 1p=move2 2p=move1
-1p crit: 17/256 => yes
-1p accuracy: 229/256 => yes
-1p damage: 19/39 => 235
-1p kings_rock: 4/256 => yes
+choose: 1p=move1 2p=move2
+1p conversion2: どく
+2p accuracy: 23/256 => yes
 
 turn 9
 choose: 1p=move1 2p=move2
-1p psywave: 33/45 => 33
-1p accuracy: 204/256 => yes
-replace: 2p=2
+1p conversion2: いわ
+replace: 1p=2
 
 turn 10
-choose: 1p=move2 2p=move1
-2p crit: 17/256 => yes
-2p damage: 2/39 => 218
-2p secondary: 9/256 => yes
+choose: 1p=move3 2p=move2
+2p accuracy: 82/256 => yes
+1p crit: 64/256 => yes
+1p damage: 36/39 => 252
 
 turn 11
-choose: 1p=move1 2p=move1
-2p crit: 15/256 => yes
-2p damage: 39/39 => 255
-2p secondary: 172/256 => no
-1p thaw: 19/256 => yes
+choose: 1p=move1 2p=move2
+2p accuracy: 141/256 => yes
+1p accuracy: 204/256 => yes
 
 turn 12
-choose: 1p=move2 2p=move1
-2p crit: 16/256 => yes
-2p damage: 32/39 => 248
-2p secondary: 12/256 => yes
+choose: 1p=move4 2p=move2
+2p accuracy: 70/256 => yes
+1p accuracy: 134/256 => yes
 
 turn 13
-choose: 1p=move2 2p=move1
-2p crit: 17/256 => yes
-2p damage: 18/39 => 234
-2p secondary: 195/256 => no
-replace: 1p=3
+choose: 1p=move2 2p=move2
+1p protect: 8/255 => yes
+2p paralysis: 64/256 => no
 
 turn 14
-choose: 1p=move2 2p=move1
-2p crit: 193/256 => no
-2p damage: 25/39 => 241
-2p secondary: 2/256 => yes
+choose: 1p=move2 2p=move2
+1p protect: 97/255 => yes
+2p paralysis: 60/256 => yes
 
 turn 15
-choose: 1p=move3 2p=move1
-2p crit: 12/256 => yes
-2p damage: 31/39 => 247
-2p secondary: 25/256 => yes
-replace: 1p=1
+choose: 1p=move3 2p=move2
+1p crit: 52/256 => yes
+1p damage: 20/39 => 236
+2p paralysis: 36/256 => yes
 
 turn 16
-choose: 1p=move3 2p=move1
-2p crit: 10/256 => yes
-2p damage: 8/39 => 224
-2p secondary: 2/256 => yes
+choose: 1p=move4 2p=move2
+1p accuracy: 42/256 => yes
+2p paralysis: 9/256 => yes
 
 turn 17
-choose: 1p=move3 2p=move1
-2p crit: 252/256 => no
-2p damage: 36/39 => 252
-2p secondary: 25/256 => yes
-1p thaw: 102/256 => no
+choose: 1p=move1 2p=move2
+1p accuracy: 204/256 => yes
+2p paralysis: 97/256 => no
+2p accuracy: 114/256 => yes
 
 turn 18
-choose: 1p=move1 2p=move1
-2p crit: 17/256 => yes
-2p damage: 29/39 => 245
-2p secondary: 22/256 => yes
-1p thaw: 26/256 => no
+choose: 1p=move4 2p=move2
+1p accuracy: 27/256 => yes
+replace: 1p=3
 
 turn 19
-choose: 1p=move3 2p=move1
-2p crit: 17/256 => yes
-2p damage: 2/39 => 218
-2p secondary: 110/256 => no
-1p thaw: 239/256 => no
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 3/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 77/256 => no
+2p paralysis: 22/256 => yes
 
 turn 20
-choose: 1p=move3 2p=move1
-2p crit: 3/256 => yes
-2p damage: 30/39 => 246
-2p secondary: 13/256 => yes
-1p thaw: 15/256 => yes
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 98/256 => no
+1p damage: 30/39 => 246
+1p secondary: 76/256 => yes
+2p paralysis: 6/256 => yes
 
 turn 21
-choose: 1p=move4 2p=move1
-2p crit: 9/256 => yes
-2p damage: 25/39 => 241
-2p secondary: 86/256 => no
+choose: 1p=move1 2p=move2
+both speed_tie: 2/2 => 2p
+2p paralysis: 35/256 => yes
+1p crit: 96/256 => no
+1p damage: 2/39 => 218
+1p secondary: 216/256 => no
 
 turn 22
-choose: 1p=move3 2p=move1
-2p crit: 138/256 => no
-2p damage: 7/39 => 223
-2p secondary: 188/256 => no
-1p crit: 56/256 => no
-1p damage: 11/39 => 227
-replace: 2p=3
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 39/256 => no
+1p damage: 19/39 => 235
+1p secondary: 42/256 => yes
+2p paralysis: 256/256 => no
+2p accuracy: 114/256 => yes
 
 turn 23
 choose: 1p=move1 2p=move2
-1p accuracy: 110/256 => yes
-1p crit: 8/256 => yes
-1p damage: 26/39 => 242
-1p trap_turns: 3/4 => 5
-2p crit: 43/256 => no
-2p damage: 11/39 => 227
-2p accuracy: 167/256 => yes
+both speed_tie: 2/2 => 2p
+2p paralysis: 46/256 => yes
+1p crit: 155/256 => no
+1p damage: 15/39 => 231
+1p secondary: 72/256 => yes
 
 turn 24
-choose: 1p=move4 2p=none
+choose: 1p=move1 2p=move2
+both speed_tie: 2/2 => 2p
+2p paralysis: 19/256 => yes
+1p crit: 3/256 => yes
+1p damage: 4/39 => 220
+1p secondary: 193/256 => no
 
 turn 25
-choose: 1p=move4 2p=move1
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 173/256 => no
+1p damage: 3/39 => 219
+1p secondary: 77/256 => no
+2p paralysis: 53/256 => yes
 
 turn 26
 choose: 1p=move1 2p=move2
-1p accuracy: 217/256 => no
-1p crit: 10/256 => yes
-1p damage: 2/39 => 218
-2p crit: 104/256 => no
-2p damage: 11/39 => 227
-2p accuracy: 117/256 => yes
+both speed_tie: 1/2 => 1p
+1p crit: 152/256 => no
+1p damage: 38/39 => 254
+1p secondary: 154/256 => no
+2p paralysis: 63/256 => yes
 
 turn 27
-choose: 1p=move4 2p=none
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 162/256 => no
+1p damage: 12/39 => 228
+1p secondary: 53/256 => yes
+2p paralysis: 63/256 => yes
 
 turn 28
-choose: 1p=move4 2p=move2
-2p crit: 47/256 => no
-2p damage: 18/39 => 234
-2p accuracy: 229/256 => yes
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 13/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 40/256 => yes
+2p paralysis: 64/256 => no
+2p accuracy: 115/256 => no
+
+turn 29
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 14/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 2/256 => yes
+2p paralysis: 118/256 => no
+2p accuracy: 86/256 => yes
+
+turn 30
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 139/256 => no
+1p damage: 34/39 => 250
+1p secondary: 63/256 => yes
+2p paralysis: 13/256 => yes

@@ -1,0 +1,57 @@
+format: 1
+# 組み合わせ: おうじゃのしるし・やつあたり・おんがえし 対 みがわり・カウンター・いかり
+rule: normal
+
+party 1p: 2
+ニョロボン type=みず/かくとう lv=50 sex=f hp=237 atk=192 def=174 spe=132 s_atk=172 s_def=163 item=おうじゃのしるし moves=やつあたり,おんがえし,１０まんボルト happiness=0 hidden_power=かくとう/33
+セレビィ type=くさ/エスパー lv=50 sex=none hp=256 atk=178 def=140 spe=106 s_atk=119 s_def=158 item=おうじゃのしるし moves=やつあたり,おんがえし,テレポート,げんしのちから happiness=1 hidden_power=エスパー/55
+
+party 2p: 2
+ププリン type=ノーマル lv=50 sex=f hp=216 atk=77 def=197 spe=153 s_atk=182 s_def=149 item=りゅうのキバ moves=みがわり,カウンター,いかり,スケッチ happiness=2 hidden_power=くさ/42
+ニドラン♀ type=どく lv=50 sex=f hp=187 atk=72 def=63 spe=156 s_atk=179 s_def=95 item=きあいのハチマキ moves=みがわり,カウンター,いかり,サイコウェーブ happiness=3 hidden_power=みず/56
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 1/256 => yes
+1p damage: 24/39 => 240
+1p kings_rock: 24/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249
+1p kings_rock: 234/256 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p kings_rock: 48/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 132/256 => no
+1p damage: 12/39 => 228
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+1p crit: 13/256 => yes
+1p kings_rock: 15/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 11/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+2p focus_band: 184/256 => no
+1p kings_rock: 145/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes

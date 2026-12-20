@@ -1,0 +1,72 @@
+format: 1
+# 組み合わせ: ガラガラ・ふといホネ・ホネこんぼう 対 なし
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=161 atk=108 def=106 spe=172 s_atk=99 s_def=157 item=ふといホネ moves=ホネこんぼう,ソニックブーム,ふくろだたき,みやぶる hidden_power=こおり/38
+ゼニガメ type=みず lv=50 sex=m hp=221 atk=70 def=131 spe=112 s_atk=61 s_def=80 item=ふといホネ moves=ホネこんぼう,ちきゅうなげ,メタルクロー,かげぶんしん happiness=179 hidden_power=みず/45
+
+party 2p: 3
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=191 atk=158 def=156 spe=124 s_atk=196 s_def=91 item=はっかのみ moves=みらいよち,うらみ,なみのり,ふみつけ happiness=8 hidden_power=はがね/64
+ハガネール type=じめん/はがね lv=50 sex=f hp=200 atk=108 def=71 spe=134 s_atk=143 s_def=101 item=きせきのタネ moves=すなかけ,メガトンキック,かみなりパンチ,アイアンテール hidden_power=ひこう/36
+ギャラドス type=みず/ひこう lv=50 sex=f hp=172 atk=132 def=122 spe=82 s_atk=172 s_def=63 item=ピントレンズ moves=こころのめ,ねんりき,ミラーコート,ゆめくい hidden_power=いわ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 104/256 => no
+1p accuracy: 73/256 => yes
+1p secondary: 26/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 6/256 => yes
+1p accuracy: 217/256 => no
+1p secondary: 26/256 => no
+2p spite: 4/4 => 5
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p accuracy: 35/256 => yes
+1p secondary: 21/256 => yes
+2p spite: 1/4 => 2
+2p future_damage: 11/39 => 227
+2p future_accuracy: 2/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 18/256 => no
+1p accuracy: 87/256 => yes
+1p secondary: 242/256 => no
+2p crit: 2/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 15/256 => yes
+2p damage: 23/39 => 239
+1p crit: 1/256 => yes
+1p accuracy: 130/256 => yes
+1p secondary: 26/256 => no
+
+turn 6
+choose: 1p=move1 2p=move2
+2p spite: 2/4 => 3
+1p crit: 112/256 => no
+1p accuracy: 99/256 => yes
+1p secondary: 15/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 25/39 => 241
+1p crit: 2/256 => yes
+1p accuracy: 216/256 => yes
+1p secondary: 4/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 54/256 => yes
+1p secondary: 13/256 => yes

@@ -1,66 +1,85 @@
 format: 1
 # ランダムな対戦
-rule: normal
+rule: little_cup
 
-party 1p: 2
-ニドリーノ type=どく lv=50 sex=m hp=226 atk=113 def=131 spe=64 s_atk=42 s_def=96 item=きあいのハチマキ moves=かみくだく,ボーンラッシュ happiness=148 hidden_power=エスパー/52
-ヨーギラス type=じめん/いわ lv=55 sex=m hp=130 atk=80 def=110 spe=53 s_atk=140 s_def=115 item=きよめのおふだ moves=あなをほる,ゆめくい,１０まんボルト hidden_power=ゴースト/68 pp=7,9,2 ppup=0,3,3
+party 1p: 3
+ドードリオ type=ノーマル/ひこう lv=30 sex=m hp=95 atk=94 def=105 spe=52 s_atk=71 s_def=87 item=おうじゃのしるし moves=あくむ,ゴッドバード,きあいだめ,くろいまなざし hidden_power=はがね/65 ppup=0,3,0,0
+ラッキー type=ノーマル lv=30 sex=f hp=138 atk=66 def=33 spe=33 s_atk=100 s_def=76 moves=みずでっぽう,やどりぎのタネ,こなゆき,えんまく happiness=243 hidden_power=むし/39 ppup=3,1,0,3
+ワタッコ type=くさ/ひこう lv=30 sex=m hp=101 atk=61 def=57 spe=69 s_atk=64 s_def=25 moves=こうそくいどう,きあいだめ,いわなだれ,メガトンキック happiness=179 hidden_power=かくとう/66
 
-party 2p: 3
-マグマラシ type=ほのお lv=50 sex=m hp=123 atk=128 def=86 spe=54 s_atk=109 s_def=108 item=けむりだま moves=いわくだき,まるくなる,うたう,はたく hidden_power=ゴースト/68 ppup=0,1,0,0
-プテラ type=ひこう/いわ lv=50 sex=m hp=81 atk=38 def=84 spe=33 s_atk=69 s_def=35 item=せんせいのツメ moves=じたばた,ホネブーメラン,じわれ hidden_power=かくとう/68 ppup=0,0,1
-サンダース type=でんき lv=50 sex=m hp=80 atk=157 def=30 spe=112 s_atk=160 s_def=162 moves=シャドーボール,にほんばれ,ひっさつまえば happiness=224 hidden_power=はがね/57 ppup=0,1,1
+party 2p: 2
+カモネギ type=ノーマル/ひこう lv=30 sex=m hp=141 atk=41 def=93 spe=52 s_atk=47 s_def=60 item=きのみ moves=なみのり,じばく,いばる,かみなり hidden_power=はがね/56 ppup=0,0,0,3
+ニドキング type=どく/じめん lv=30 sex=m hp=50 atk=21 def=73 spe=46 s_atk=60 s_def=20 item=はかいのいでんし moves=あまいかおり,ネコにこばん,すいとる,メガトンキック hidden_power=どく/55 pp=4,11,15,4 ppup=0,1,0,0
 
 turn 1
-choose: 1p=move2 2p=move4
-1p accuracy: 153/256 => yes
-1p crit: 1/256 => yes
-1p damage: 10/39 => 226
-1p multi_hit: 3/8 => 2
-1p crit: 9/256 => yes
-1p damage: 12/39 => 228
-2p crit: 215/256 => no
-2p damage: 20/39 => 236
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+2p crit: 18/256 => no
+2p accuracy: 28/256 => yes
+2p secondary: 124/256 => no
+2p damage: 36/39 => 252
 
 turn 2
-choose: 1p=move2 2p=move2
-1p accuracy: 186/256 => yes
-1p crit: 150/256 => no
-1p damage: 13/39 => 229
-replace: 2p=3
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
 
 turn 3
-choose: 1p=move1 2p=move2
-1p crit: 192/256 => no
-1p damage: 5/39 => 221
-1p secondary: 189/256 => no
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+2p crit: 6/256 => yes
+2p accuracy: 178/256 => yes
+2p secondary: 26/256 => yes
+2p damage: 12/39 => 228
+replace: 1p=2
 
 turn 4
-choose: 1p=move2 2p=move3
-2p crit: 8/256 => yes
-2p damage: 17/39 => 233
-2p accuracy: 230/256 => no
-2p secondary: 20/256 => yes
-1p accuracy: 84/256 => yes
-1p crit: 18/256 => no
-1p damage: 5/39 => 221
-replace: 2p=2
+choose: 1p=move4 2p=move1
+2p crit: 2/256 => yes
+2p damage: 29/39 => 245
 
 turn 5
-choose: 1p=move1 2p=move2
-2p quick_claw: 17/256 => yes
-2p accuracy: 37/256 => yes
-2p crit: 15/256 => yes
-2p damage: 16/39 => 232
-2p crit: 239/256 => no
-2p damage: 13/39 => 229
+choose: 1p=move3 2p=move4
+2p crit: 82/256 => no
+2p accuracy: 30/256 => yes
+2p secondary: 77/256 => no
+2p damage: 18/39 => 234
 1p crit: 18/256 => no
-1p damage: 34/39 => 250
-1p secondary: 204/256 => no
+1p damage: 5/39 => 221
+1p secondary: 73/256 => no
 
 turn 6
-choose: 1p=move1 2p=move1
-2p quick_claw: 73/256 => no
-1p crit: 146/256 => no
-1p damage: 38/39 => 254
-1p secondary: 8/256 => yes
+choose: 1p=move3 2p=move3
+2p accuracy: 254/256 => no
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+1p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 40/256 => no
+1p damage: 26/39 => 242
+1p secondary: 26/256 => no
+2p thaw: 13/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+2p accuracy: 172/256 => no
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 232/256 => no
+1p crit: 7/256 => yes
+1p damage: 26/39 => 242
+1p secondary: 208/256 => no
+replace: 2p=2
+
+turn 10
+choose: 1p=move1 2p=move2
+2p confuse_turns: 2/4 => 3
+2p confusion: 2/2 => no
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+1p crit: 16/256 => yes
+1p damage: 21/39 => 237

@@ -3,45 +3,46 @@ format: 1
 rule: normal
 
 party 1p: 2
-イトマル type=どく/むし lv=50 sex=f hp=258 atk=142 def=105 spe=188 s_atk=85 s_def=73 moves=どくどく,さいみんじゅつ hidden_power=こおり/40
-ゴーリキー type=かくとう lv=50 sex=m hp=157 atk=67 def=69 spe=128 s_atk=181 s_def=90 item=おうじゃのしるし moves=どくどく,きりさく,フラッシュ,うずしお happiness=101 hidden_power=ゴースト/64
+ウツドン type=くさ/どく lv=50 sex=m hp=154 atk=121 def=151 spe=131 s_atk=104 s_def=114 item=メタルコート moves=どくどく,ふきとばし,したでなめる,たいあたり happiness=219 hidden_power=あく/66
+ブルー type=ノーマル lv=50 sex=m hp=242 atk=196 def=195 spe=104 s_atk=176 s_def=94 moves=どくどく,せいちょう,バリアー,ちきゅうなげ hidden_power=くさ/52
 
 party 2p: 2
-パラス type=くさ/むし lv=50 sex=f hp=203 atk=166 def=60 spe=154 s_atk=175 s_def=190 item=きあいのハチマキ moves=ねむる,いびき,ひっかく,がまん hidden_power=でんき/37
-デリバード type=こおり/ひこう lv=50 sex=m hp=197 atk=100 def=184 spe=103 s_atk=197 s_def=131 item=もくたん moves=きあいだめ,うずしお,きしかいせい,かみくだく happiness=186 hidden_power=ドラゴン/54
+バタフリー type=ひこう/むし lv=50 sex=f hp=177 atk=140 def=95 spe=61 s_atk=73 s_def=124 moves=つきのひかり,ものまね hidden_power=ドラゴン/37
+カポエラー type=かくとう lv=50 sex=m hp=164 atk=157 def=139 spe=177 s_atk=130 s_def=185 item=するどいくちばし moves=れんぞくパンチ,はっぱカッター,いとをはく,オウムがえし hidden_power=こおり/52
 
 turn 1
-choose: 1p=move1 2p=move3
-1p accuracy: 72/256 => yes
-2p crit: 173/256 => no
-2p damage: 4/39 => 220
+choose: 1p=move2 2p=move2
+1p force_switch: 2
 
 turn 2
-choose: 1p=move1 2p=move1
-1p accuracy: 179/256 => yes
+choose: 1p=move1 2p=move4
+1p accuracy: 159/256 => yes
 
 turn 3
-choose: 1p=move1 2p=move4
-1p accuracy: 50/256 => yes
+choose: 1p=move1 2p=move3
+2p accuracy: 6/256 => yes
+1p accuracy: 216/256 => yes
 
 turn 4
-choose: 1p=move1 2p=move3
+choose: 1p=move1 2p=move4
+2p accuracy: 173/256 => yes
 1p accuracy: 217/256 => no
 
 turn 5
-choose: 1p=move2 2p=move1
-1p accuracy: 99/256 => yes
+choose: 1p=move1 2p=switch1
+1p accuracy: 56/256 => yes
 
 turn 6
-choose: 1p=move1 2p=move3
-1p accuracy: 211/256 => yes
-2p crit: 5/256 => yes
-2p damage: 27/39 => 243
+choose: 1p=move1 2p=move1
+1p accuracy: 126/256 => yes
 
 turn 7
-choose: 1p=move1 2p=move1
-1p accuracy: 141/256 => yes
+choose: 1p=move1 2p=move2
+1p accuracy: 109/256 => yes
 
 turn 8
-choose: 1p=move1 2p=move1
-1p accuracy: 235/256 => no
+choose: 1p=move4 2p=move2
+1p crit: 46/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 243/256 => no
+2p accuracy: 50/256 => yes

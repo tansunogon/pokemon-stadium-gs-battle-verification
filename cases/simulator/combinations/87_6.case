@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: みらいよち・はねる 対 きあいのハチマキ・たいあたり・はねる
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=50 sex=f hp=37 atk=170 def=67 spe=188 s_atk=79 s_def=70 item=ラッキーパンチ moves=みらいよち,はねる,にほんばれ,ホネこんぼう hidden_power=かくとう/31
+ニドキング type=どく/じめん lv=50 sex=m hp=45 atk=116 def=182 spe=173 s_atk=129 s_def=198 item=でんきだま moves=みらいよち,はねる,しんぴのまもり happiness=193 hidden_power=ゴースト/39
+
+party 2p: 2
+アリゲイツ type=みず lv=50 sex=m hp=84 atk=188 def=161 spe=120 s_atk=102 s_def=125 item=きあいのハチマキ moves=たいあたり,はねる,バトンタッチ,からではさむ hidden_power=みず/68
+デンリュウ type=でんき lv=50 sex=f hp=62 atk=87 def=74 spe=143 s_atk=169 s_def=95 item=きあいのハチマキ moves=たいあたり,はねる,はさむ,オクタンほう hidden_power=じめん/34
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 1/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 242/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 7/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 243/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 243/256 => no
+1p future_damage: 37/39 => 253
+1p future_accuracy: 102/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 129/256 => yes
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p trap_turns: 3/4 => 5

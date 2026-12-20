@@ -1,0 +1,67 @@
+format: 1
+# 組み合わせ: うらみ 対 たいあたり・なみのり
+rule: normal
+
+party 1p: 3
+メガニウム type=くさ lv=50 sex=f hp=244 atk=107 def=158 spe=103 s_atk=117 s_def=81 item=もくたん moves=うらみ,つのドリル happiness=90 hidden_power=じめん/41 pp=1,2
+キャタピー type=むし lv=50 sex=m hp=150 atk=186 def=79 spe=200 s_atk=111 s_def=94 item=しんぴのしずく moves=うらみ,ねむる,いびき,ロックオン hidden_power=ひこう/65 pp=3,4,1,4
+ゴマゾウ type=じめん lv=50 sex=m hp=152 atk=67 def=167 spe=64 s_atk=136 s_def=158 item=きのみ moves=うらみ,ゴッドバード,たいあたり,からにこもる happiness=14 hidden_power=あく/62 pp=3,3,4,3
+
+party 2p: 2
+メガニウム type=くさ lv=50 sex=m hp=209 atk=103 def=158 spe=197 s_atk=122 s_def=144 item=にがいきのみ moves=たいあたり,なみのり,たたきつける,ナイトヘッド hidden_power=エスパー/61 pp=2,4,4,4
+キマワリ type=くさ lv=50 sex=m hp=169 atk=183 def=128 spe=165 s_atk=197 s_def=117 item=りゅうのキバ moves=たいあたり,なみのり,かみなり,まきつく hidden_power=ほのお/52 pp=2,3,2,2
+
+turn 1
+choose: 1p=move1 2p=move4
+1p spite: 4/4 => 5
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 13/256 => yes
+2p damage: 36/39 => 252
+1p accuracy: 109/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+2p crit: 4/256 => yes
+2p damage: 6/39 => 222
+2p accuracy: 137/256 => yes
+1p accuracy: 36/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=struggle 2p=move1
+2p crit: 181/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 96/256 => yes
+1p crit: 246/256 => no
+1p damage: 6/39 => 222
+
+turn 5
+choose: 1p=struggle 2p=move3
+2p crit: 18/256 => no
+2p accuracy: 179/256 => no
+2p secondary: 145/256 => no
+1p crit: 133/256 => no
+1p damage: 3/39 => 219
+
+turn 6
+choose: 1p=struggle 2p=move1
+2p crit: 150/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 204/256 => yes
+1p crit: 8/256 => yes
+1p damage: 29/39 => 245
+
+turn 7
+choose: 1p=struggle 2p=move2
+2p crit: 19/256 => no
+2p damage: 4/39 => 220
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+
+turn 8
+choose: 1p=struggle 2p=move2
+2p crit: 196/256 => no
+2p damage: 37/39 => 253
+replace: 1p=3

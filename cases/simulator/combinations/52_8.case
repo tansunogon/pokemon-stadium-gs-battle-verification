@@ -1,0 +1,67 @@
+format: 1
+# 組み合わせ: でんこうせっか 対 しんそく
+rule: normal
+
+party 1p: 2
+エレキッド type=でんき lv=50 sex=m hp=227 atk=145 def=60 spe=111 s_atk=91 s_def=156 item=どくけしのみ moves=でんこうせっか,ねむる,つばさでうつ,テクスチャー hidden_power=むし/38
+ラフレシア type=くさ/どく lv=50 sex=m hp=249 atk=192 def=93 spe=180 s_atk=192 s_def=111 item=するどいくちばし moves=でんこうせっか,とびひざげり,ものまね hidden_power=くさ/52
+
+party 2p: 3
+エレキッド type=でんき lv=50 sex=m hp=145 atk=113 def=116 spe=199 s_atk=104 s_def=193 item=ぎんのこな moves=しんそく,ふみつけ,みがわり,かいりき hidden_power=みず/51
+ニドラン♂ type=どく lv=50 sex=m hp=158 atk=151 def=109 spe=124 s_atk=129 s_def=198 item=きせきのタネ moves=しんそく,ねむる,いびき,ねんりき happiness=22 hidden_power=ゴースト/46
+ラフレシア type=くさ/どく lv=50 sex=m hp=174 atk=143 def=180 spe=150 s_atk=114 s_def=60 item=するどいくちばし moves=しんそく,どくガス,ほえる hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 21/39 => 237
+1p crit: 121/256 => no
+1p damage: 36/39 => 252
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 9/256 => yes
+2p damage: 35/39 => 251
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 52/256 => no
+2p damage: 18/39 => 234
+1p crit: 149/256 => no
+1p damage: 34/39 => 250
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 178/256 => no
+2p damage: 30/39 => 246
+1p crit: 55/256 => no
+1p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 191/256 => no
+2p damage: 15/39 => 231
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 51/256 => no
+1p damage: 7/39 => 223
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 95/256 => no
+2p damage: 28/39 => 244
+1p crit: 60/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 198/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p damage: 37/39 => 253
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250

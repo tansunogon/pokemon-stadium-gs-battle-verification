@@ -1,0 +1,40 @@
+format: 1
+# 組み合わせ: ほろびのうた 対 交代
+rule: normal
+
+party 1p: 3
+ノコッチ type=ノーマル lv=50 sex=f hp=204 atk=71 def=154 spe=87 s_atk=121 s_def=191 moves=ほろびのうた,ひっさつまえば,いやしのすず,かげぶんしん hidden_power=どく/36
+キャタピー type=むし lv=50 sex=f hp=218 atk=128 def=122 spe=139 s_atk=141 s_def=144 moves=ほろびのうた,じごくぐるま,かみつく,しびれごな hidden_power=かくとう/44
+ガルーラ type=ノーマル lv=50 sex=f hp=207 atk=123 def=137 spe=70 s_atk=174 s_def=191 item=メタルパウダー moves=ほろびのうた,あばれる,ロックオン,はなびらのまい happiness=246 hidden_power=むし/45
+
+party 2p: 2
+イトマル type=どく/むし lv=50 sex=f hp=207 atk=181 def=188 spe=101 s_atk=128 s_def=135 item=はかいのいでんし moves=ころがる,とっしん,どくガス,かぜおこし hidden_power=ひこう/39
+チョンチー type=みず/でんき lv=50 sex=f hp=180 atk=173 def=89 spe=135 s_atk=84 s_def=64 moves=ピヨピヨパンチ,タマゴばくだん happiness=18 hidden_power=ほのお/44
+
+turn 1
+choose: 1p=move1 2p=switch2
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=move1 2p=switch1
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=switch1
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 64/256 => yes
+
+turn 6
+choose: 1p=move1 2p=switch2
+
+turn 7
+choose: 1p=move1 2p=switch1
+
+turn 8
+choose: 1p=move1 2p=switch2
+replace: 1p=2

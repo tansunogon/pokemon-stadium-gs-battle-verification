@@ -1,0 +1,59 @@
+format: 1
+# 組み合わせ: うらみ 対 たいあたり・なみのり
+rule: normal
+
+party 1p: 3
+ラフレシア type=くさ/どく lv=50 sex=f hp=203 atk=101 def=66 spe=76 s_atk=154 s_def=152 item=おうじゃのしるし moves=うらみ,きしかいせい,どくばり,せいなるほのお hidden_power=みず/47 pp=4,1,4,4
+オドシシ type=ノーマル lv=50 sex=f hp=260 atk=71 def=74 spe=156 s_atk=158 s_def=93 item=するどいくちばし moves=うらみ,スパーク,バリアー hidden_power=みず/36 pp=3,2,2
+ブルー type=ノーマル lv=50 sex=f hp=224 atk=121 def=184 spe=69 s_atk=193 s_def=126 item=りゅうのウロコ moves=うらみ,でんじほう,みだれひっかき,たきのぼり happiness=104 hidden_power=みず/36 pp=4,1,3,2
+
+party 2p: 2
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=153 atk=73 def=63 spe=86 s_atk=116 s_def=181 item=おうごんのみ moves=たいあたり,なみのり,しっぽをふる,サイコキネシス hidden_power=どく/36 pp=3,2,1,3
+スターミー type=みず/エスパー lv=50 sex=none hp=154 atk=199 def=102 spe=95 s_atk=170 s_def=112 item=やわらかいすな moves=たいあたり,なみのり,みきり,メガドレイン hidden_power=ひこう/31 pp=1,2,3,4
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 93/256 => no
+2p damage: 29/39 => 245
+1p spite: 3/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 9/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 119/256 => no
+1p spite: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 2/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 243/256 => no
+1p spite: 4/4 => 5
+
+turn 5
+choose: 1p=move3 2p=struggle
+2p crit: 226/256 => no
+2p damage: 13/39 => 229
+1p crit: 161/256 => no
+1p damage: 31/39 => 247
+1p secondary: 49/256 => yes
+
+turn 6
+choose: 1p=move2 2p=struggle
+2p crit: 104/256 => no
+2p damage: 5/39 => 221
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=struggle
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+
+turn 8
+choose: 1p=move1 2p=struggle
+2p crit: 227/256 => no
+2p damage: 14/39 => 230

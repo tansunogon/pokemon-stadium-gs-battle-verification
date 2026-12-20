@@ -1,0 +1,79 @@
+format: 1
+# 組み合わせ: 持ち物なし・どろぼう 対 おうじゃのしるし・どろぼう・たいあたり
+rule: normal
+
+party 1p: 2
+ライチュウ type=でんき lv=50 sex=m hp=190 atk=174 def=70 spe=74 s_atk=164 s_def=137 moves=どろぼう,おんがえし,いたみわけ,じばく hidden_power=かくとう/66
+クヌギダマ type=むし lv=50 sex=f hp=233 atk=121 def=67 spe=133 s_atk=197 s_def=162 moves=どろぼう,つるぎのまい,ほのおのうず,れんぞくぎり hidden_power=どく/37
+
+party 2p: 2
+ラフレシア type=くさ/どく lv=50 sex=f hp=221 atk=194 def=65 spe=191 s_atk=83 s_def=142 item=おうじゃのしるし moves=どろぼう,たいあたり,しんそく,テクスチャー２ hidden_power=ほのお/41
+サンダー type=でんき/ひこう lv=50 sex=none hp=214 atk=176 def=137 spe=95 s_atk=104 s_def=151 item=おうじゃのしるし moves=どろぼう,たいあたり,みちづれ,あわ happiness=241 hidden_power=みず/32
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 5/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 108/256 => yes
+2p kings_rock: 30/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 11/256 => yes
+2p damage: 28/39 => 244
+2p secondary: 141/256 => yes
+2p kings_rock: 228/256 => no
+1p crit: 190/256 => no
+1p damage: 10/39 => 226
+1p secondary: 77/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p accuracy: 239/256 => yes
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 30/256 => yes
+1p kings_rock: 30/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+2p secondary: 160/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 15/256 => yes
+2p damage: 35/39 => 251
+2p secondary: 222/256 => yes
+2p kings_rock: 14/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 10/39 => 226
+2p secondary: 255/256 => yes
+2p kings_rock: 254/256 => no
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p secondary: 256/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p crit: 15/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 182/256 => yes
+2p kings_rock: 30/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 111/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 95/256 => yes
+2p kings_rock: 31/256 => no
+1p crit: 1/256 => yes
+1p damage: 19/39 => 235
+1p secondary: 64/256 => yes

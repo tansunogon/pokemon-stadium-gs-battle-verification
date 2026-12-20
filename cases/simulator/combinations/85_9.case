@@ -1,0 +1,50 @@
+format: 1
+# 組み合わせ: きせきのみ・でんじは・へんしん 対 でんじは・のしかかり
+rule: normal
+
+party 1p: 2
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=238 atk=185 def=172 spe=72 s_atk=165 s_def=122 item=きせきのみ moves=でんじは,へんしん,はらだいこ,あわ happiness=15 hidden_power=むし/67
+ブラッキー type=あく lv=50 sex=m hp=210 atk=183 def=90 spe=88 s_atk=131 s_def=79 item=きせきのみ moves=でんじは,へんしん,どくガス,こなゆき hidden_power=むし/62
+
+party 2p: 2
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=178 atk=139 def=77 spe=84 s_atk=94 s_def=126 item=やけたきのみ moves=でんじは,のしかかり,あやしいひかり,きりさく hidden_power=いわ/50
+ニョロゾ type=みず lv=50 sex=m hp=169 atk=124 def=165 spe=160 s_atk=184 s_def=171 item=せんせいのツメ moves=でんじは,のしかかり,あまごい,メガホーン hidden_power=あく/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move1
+2p paralysis: 62/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p paralysis: 56/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p paralysis: 246/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p paralysis: 50/256 => yes
+1p paralysis: 12/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p paralysis: 64/256 => no
+1p paralysis: 184/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p paralysis: 241/256 => no
+2p paralysis: 138/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+1p paralysis: 59/256 => yes
+2p paralysis: 63/256 => yes

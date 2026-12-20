@@ -1,54 +1,55 @@
 format: 1
 # ランダムな対戦
-rule: normal
+rule: little_cup
 
 party 1p: 1
-ウツボット type=くさ/どく lv=30 sex=f hp=110 atk=104 def=78 spe=99 s_atk=20 s_def=36 item=じしゃく moves=ずつき,スプーンまげ,ねごと,ばくれつパンチ hidden_power=でんき/34 ppup=3,3,0,0
+ゴースト type=どく/ゴースト lv=30 sex=m hp=109 atk=70 def=60 spe=21 s_atk=100 s_def=41 item=たべのこし moves=うたう,くろいまなざし,マッハパンチ,かみくだく happiness=135 hidden_power=くさ/66 ppup=3,1,0,3
 
-party 2p: 2
-フーディン type=エスパー lv=30 sex=m hp=121 atk=65 def=59 spe=87 s_atk=66 s_def=104 item=まがったスプーン moves=みちづれ,いあいぎり,オーロラビーム,わたほうし happiness=208 hidden_power=どく/59 ppup=0,0,0,1
-カブト type=みず/いわ lv=100 sex=m hp=173 atk=127 def=283 spe=190 s_atk=212 s_def=251 item=ながねぎ moves=かげぶんしん,だいもんじ,みだれづき,トリプルキック hidden_power=むし/34 ppup=3,0,0,1
+party 2p: 3
+ミュウツー type=エスパー lv=30 sex=none hp=106 atk=103 def=33 spe=25 s_atk=92 s_def=24 item=きあいのハチマキ moves=いやしのすず hidden_power=みず/49 pp=2
+ゴルバット type=どく/ひこう lv=30 sex=m hp=95 atk=77 def=26 spe=49 s_atk=40 s_def=41 item=おうじゃのしるし moves=バリアー hidden_power=でんき/61
+スピアー type=どく/むし lv=30 sex=f hp=83 atk=78 def=36 spe=53 s_atk=105 s_def=66 item=きせきのみ moves=スパーク,たきのぼり,いわなだれ,キノコのほうし happiness=146 hidden_power=かくとう/40
 
 turn 1
-choose: 1p=move4 2p=move4
-1p crit: 191/256 => no
-1p damage: 28/39 => 244
-1p accuracy: 117/256 => yes
-1p secondary: 191/256 => yes
-1p confuse_turns: 3/4 => 4
-2p confusion: 1/2 => yes
+choose: 1p=move3 2p=move1
+1p crit: 158/256 => no
+1p damage: 11/39 => 227
 
 turn 2
-choose: 1p=move2 2p=move3
-1p accuracy: 78/256 => yes
-2p confusion: 1/2 => yes
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
 
 turn 3
-choose: 1p=move2 2p=move1
-1p accuracy: 217/256 => no
-2p confusion: 1/2 => yes
+choose: 1p=move3 2p=struggle
+1p crit: 162/256 => no
+1p damage: 15/39 => 231
+2p crit: 131/256 => no
+2p damage: 6/39 => 222
 
 turn 4
-choose: 1p=move1 2p=move1
-1p crit: 98/256 => no
-1p damage: 16/39 => 232
-1p secondary: 77/256 => no
+choose: 1p=move2 2p=struggle
+2p crit: 246/256 => no
+2p damage: 15/39 => 231
 
 turn 5
-choose: 1p=move3 2p=move2
-2p crit: 5/256 => yes
-2p damage: 2/39 => 218
-2p accuracy: 23/256 => yes
+choose: 1p=move2 2p=struggle
+2p crit: 209/256 => no
+2p damage: 4/39 => 220
 
 turn 6
-choose: 1p=move4 2p=move1
-1p crit: 18/256 => no
-1p damage: 7/39 => 223
-1p accuracy: 116/256 => yes
-1p secondary: 256/256 => no
+choose: 1p=move2 2p=struggle
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
 
 turn 7
-choose: 1p=move1 2p=move2
-1p crit: 3/256 => yes
-1p damage: 32/39 => 248
-1p secondary: 76/256 => yes
+choose: 1p=move3 2p=struggle
+1p crit: 195/256 => no
+1p damage: 12/39 => 228
+2p crit: 124/256 => no
+2p damage: 28/39 => 244
+
+turn 8
+choose: 1p=move2 2p=struggle
+2p crit: 121/256 => no
+2p damage: 31/39 => 247

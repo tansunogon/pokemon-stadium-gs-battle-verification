@@ -1,0 +1,51 @@
+format: 1
+# 組み合わせ: ねむる・ねごと 対 あくむ・たいあたり
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=50 sex=f hp=237 atk=80 def=90 spe=157 s_atk=93 s_def=92 item=じしゃく moves=ねむる,ねごと,りゅうのいぶき,みちづれ hidden_power=じめん/37
+アリアドス type=どく/むし lv=50 sex=f hp=341 atk=175 def=200 spe=92 s_atk=129 s_def=194 item=ラッキーパンチ moves=ねむる,ねごと,ふみつけ,ねむりごな happiness=119 hidden_power=はがね/41
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=300 atk=133 def=151 spe=108 s_atk=120 s_def=192 item=やけたきのみ moves=ねむる,ねごと,いあいぎり,りゅうのいぶき hidden_power=ドラゴン/37
+
+party 2p: 2
+キュウコン type=ほのお lv=50 sex=f hp=224 atk=92 def=112 spe=80 s_atk=167 s_def=137 item=くろいメガネ moves=あくむ,たいあたり,リフレクター,かみくだく hidden_power=ほのお/66
+ドククラゲ type=みず/どく lv=50 sex=f hp=329 atk=181 def=190 spe=65 s_atk=107 s_def=184 item=おまもりこばん moves=あくむ,たいあたり,タマゴうみ,みきり hidden_power=ひこう/38
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 144/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 242/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 34/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 166/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move4 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 185/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 182/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1

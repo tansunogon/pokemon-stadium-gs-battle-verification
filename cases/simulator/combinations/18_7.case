@@ -1,0 +1,76 @@
+format: 1
+# 組み合わせ: かみなり 対 そらをとぶ
+rule: normal
+
+party 1p: 2
+コンパン type=どく/むし lv=50 sex=m hp=251 atk=164 def=115 spe=65 s_atk=143 s_def=69 item=たべのこし moves=かみなり,あまごい,したでなめる,だましうち hidden_power=でんき/51
+ゴルダック type=みず lv=50 sex=m hp=249 atk=186 def=137 spe=94 s_atk=61 s_def=120 item=けむりだま moves=かみなり,あまごい,めざめるパワー,スモッグ hidden_power=いわ/56
+
+party 2p: 3
+ヒトデマン type=みず lv=50 sex=none hp=237 atk=137 def=176 spe=65 s_atk=97 s_def=103 item=けむりだま moves=そらをとぶ,かたくなる,メガホーン,したでなめる happiness=176 hidden_power=むし/59
+メリープ type=でんき lv=50 sex=f hp=140 atk=137 def=132 spe=164 s_atk=117 s_def=148 item=ふしぎなきのみ moves=そらをとぶ,じこさいせい,おいうち,でんじほう hidden_power=でんき/41
+ダグトリオ type=じめん lv=50 sex=f hp=156 atk=117 def=73 spe=68 s_atk=192 s_def=93 item=くろいメガネ moves=そらをとぶ,はなびらのまい,めざめるパワー happiness=39 hidden_power=じめん/41
+
+turn 1
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 41/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 77/256 => no
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 12/256 => yes
+1p accuracy: 166/256 => yes
+1p secondary: 49/256 => yes
+1p damage: 26/39 => 242
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 242/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 77/256 => no
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 1/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 161/256 => yes
+1p crit: 94/256 => no
+1p accuracy: 57/256 => yes
+1p secondary: 52/256 => yes
+1p damage: 36/39 => 252
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 7/256 => yes
+1p accuracy: 89/256 => yes
+1p secondary: 16/256 => yes
+1p damage: 32/39 => 248
+2p paralysis: 55/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 75/256 => yes
+1p secondary: 242/256 => no
+1p damage: 21/39 => 237
+2p paralysis: 47/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 4/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 10/256 => yes
+replace: 2p=3
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p accuracy: 4/256 => yes
+1p secondary: 93/256 => no

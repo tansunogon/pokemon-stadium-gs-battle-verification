@@ -1,0 +1,54 @@
+format: 1
+# 組み合わせ: みらいよち・はねる 対 きあいのハチマキ・たいあたり・はねる
+rule: normal
+
+party 1p: 2
+ヤドキング type=みず/エスパー lv=50 sex=f hp=65 atk=115 def=88 spe=68 s_atk=134 s_def=163 item=せんせいのツメ moves=みらいよち,はねる,プレゼント,りゅうのいぶき hidden_power=ひこう/48
+ダグトリオ type=じめん lv=50 sex=m hp=45 atk=62 def=111 spe=99 s_atk=69 s_def=160 moves=みらいよち,はねる,きしかいせい,エアロブラスト hidden_power=こおり/54
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=48 atk=88 def=94 spe=142 s_atk=165 s_def=189 item=きあいのハチマキ moves=たいあたり,はねる,かいりき happiness=87 hidden_power=かくとう/64
+ニドラン♀ type=どく lv=50 sex=f hp=77 atk=176 def=179 spe=161 s_atk=131 s_def=179 item=きあいのハチマキ moves=たいあたり,はねる,かいりき,いとをはく hidden_power=ドラゴン/70
+
+turn 1
+choose: 1p=move1 2p=move2
+1p quick_claw: 53/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+1p quick_claw: 45/256 => yes
+2p crit: 14/256 => yes
+2p damage: 15/39 => 231
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=move1
+2p crit: 86/256 => no
+2p damage: 23/39 => 239
+2p accuracy: 130/256 => yes
+1p crit: 246/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 244/256 => no
+1p future_damage: 9/39 => 225
+1p future_accuracy: 229/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+2p crit: 189/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 243/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+2p crit: 10/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 242/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move2
