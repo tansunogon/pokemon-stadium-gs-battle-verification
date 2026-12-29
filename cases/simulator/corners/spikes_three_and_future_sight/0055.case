@@ -1,0 +1,69 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 6
+カイロス type=むし lv=10 sex=f hp=194 atk=127 def=62 spe=74 s_atk=135 s_def=64 moves=ナイトヘッド,じばく,みがわり,たいあたり happiness=46 hidden_power=くさ/34
+エレキッド type=でんき lv=16 sex=m hp=178 atk=40 def=80 spe=69 s_atk=84 s_def=67 moves=ナイトヘッド,ふくろだたき,バトンタッチ,みらいよち happiness=169 hidden_power=どく/41
+スリーパー type=エスパー lv=50 sex=f hp=16 atk=62 def=102 spe=95 s_atk=99 s_def=115 moves=ナイトヘッド,ねむりごな,ふくろだたき,ミラーコート hidden_power=くさ/49
+ヒトカゲ type=ほのお lv=50 sex=m hp=18 atk=102 def=51 spe=83 s_atk=134 s_def=62 moves=ナイトヘッド,まきびし,とっしん,みらいよち hidden_power=どく/59
+チョンチー type=みず/でんき lv=50 sex=f hp=114 atk=61 def=59 spe=63 s_atk=98 s_def=53 item=きせきのみ moves=リフレクター,でんこうせっか,だいばくはつ,でんじは happiness=188 hidden_power=エスパー/37
+スイクン type=みず lv=50 sex=none hp=111 atk=92 def=116 spe=75 s_atk=57 s_def=54 item=おうごんのみ moves=だましうち,こらえる,だいばくはつ,まもる hidden_power=くさ/57
+
+party 2p: 6
+ニョロボン type=みず/かくとう lv=50 sex=m hp=11 atk=87 def=47 spe=121 s_atk=116 s_def=57 item=きあいのハチマキ moves=どくのこな,まきつく,すなあらし,しんぴのまもり hidden_power=こおり/61
+ライコウ type=でんき lv=50 sex=none hp=17 atk=136 def=134 spe=59 s_atk=93 s_def=97 moves=どくどく,はらだいこ,いやしのすず,がまん hidden_power=エスパー/47
+サニーゴ type=みず/いわ lv=14 sex=f hp=57 atk=129 def=83 spe=88 s_atk=131 s_def=90 item=せんせいのツメ moves=ナイトヘッド,くろいまなざし,みねうち,へんしん happiness=2 hidden_power=くさ/32
+ニョロモ type=みず lv=16 sex=f hp=51 atk=89 def=121 spe=139 s_atk=87 s_def=58 moves=ちきゅうなげ,まきびし,たいあたり,はねる happiness=61 hidden_power=むし/42
+サンダー type=でんき/ひこう lv=50 sex=none hp=168 atk=84 def=102 spe=77 s_atk=86 s_def=137 item=たべのこし moves=まきびし,へんしん,こうそくスピン,まきつく happiness=71 hidden_power=かくとう/47
+ハガネール type=じめん/はがね lv=50 sex=m hp=118 atk=69 def=116 spe=50 s_atk=84 s_def=81 item=きせきのみ moves=みちづれ,じたばた,じこさいせい,いやしのすず happiness=30 hidden_power=どく/67
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 1/256 => yes
+replace: 1p=3
+replace: 1p=2
+1p future_damage: 34/39 => 250
+1p future_accuracy: 47/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=6
+
+turn 11
+choose: 1p=move4 2p=move1

@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 3
+ププリン type=ノーマル lv=10 sex=f hp=110 atk=68 def=97 spe=122 s_atk=95 s_def=80 moves=ナイトヘッド,でんこうせっか,はかいこうせん,カウンター happiness=161 hidden_power=ドラゴン/32
+メリープ type=でんき lv=10 sex=f hp=17 atk=44 def=40 spe=105 s_atk=116 s_def=114 moves=ナイトヘッド,いやしのすず,まきつく,ふくろだたき happiness=104 hidden_power=こおり/49
+パラセクト type=くさ/むし lv=50 sex=f hp=80 atk=103 def=126 spe=125 s_atk=190 s_def=64 item=きあいのハチマキ moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち hidden_power=じめん/44
+
+party 2p: 4
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=11 atk=57 def=113 spe=62 s_atk=46 s_def=76 moves=どくどく,なみのり,おいうち,きしかいせい hidden_power=ドラゴン/57
+フシギダネ type=くさ/どく lv=16 sex=m hp=11 atk=62 def=131 spe=90 s_atk=62 s_def=126 item=せんせいのツメ moves=ナイトヘッド,あやしいひかり,でんこうせっか,みがわり hidden_power=こおり/44
+ニョロモ type=みず lv=50 sex=f hp=57 atk=120 def=90 spe=46 s_atk=133 s_def=102 moves=ナイトヘッド,まきびし,はねる hidden_power=かくとう/47
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=125 atk=111 def=98 spe=78 s_atk=83 s_def=135 item=きのみ moves=カウンター,はねる,ねむりごな,でんこうせっか hidden_power=ひこう/54
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 41/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 38/39 => 254
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move2 2p=move2
+
+turn 10
+choose: 1p=move4 2p=move1
+
+turn 11
+choose: 1p=move1 2p=move4
+2p crit: 14/256 => yes
+2p damage: 1/39 => 217

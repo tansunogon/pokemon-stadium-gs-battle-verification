@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+トサキント type=みず lv=10 sex=m hp=84 atk=46 def=84 spe=100 s_atk=134 s_def=98 moves=まきびし,ちきゅうなげ,カウンター,ほろびのうた hidden_power=あく/64
+エレキッド type=でんき lv=50 sex=m hp=163 atk=65 def=46 spe=191 s_atk=99 s_def=50 item=きせきのみ moves=はねる,みねうち,タマゴうみ,みがわり hidden_power=くさ/57
+サンドパン type=じめん lv=50 sex=f hp=99 atk=63 def=101 spe=64 s_atk=68 s_def=48 item=たべのこし moves=がまん,バトンタッチ,はらだいこ,のろい happiness=76 hidden_power=みず/44
+コイル type=でんき/はがね lv=50 sex=none hp=93 atk=88 def=103 spe=44 s_atk=89 s_def=47 moves=ほえる,ゆびをふる,じたばた,なみのり happiness=92 hidden_power=ゴースト/46
+
+party 2p: 4
+アンノーン type=エスパー lv=50 sex=none hp=11 atk=57 def=107 spe=60 s_atk=100 s_def=129 moves=ほろびのうた,バトンタッチ,はねる,こうそくスピン hidden_power=ドラゴン/41
+ガーディ type=ほのお lv=50 sex=m hp=76 atk=80 def=73 spe=120 s_atk=49 s_def=57 moves=はねる,だいばくはつ,ふきとばし,たいあたり hidden_power=みず/59
+クラブ type=みず lv=50 sex=f hp=196 atk=100 def=136 spe=78 s_atk=113 s_def=77 item=たべのこし moves=はねる,くろいまなざし,カウンター,みらいよち happiness=53 hidden_power=どく/34
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=90 atk=91 def=131 spe=104 s_atk=100 s_def=81 item=きせきのみ moves=みねうち,カウンター,やどりぎのタネ,みがわり hidden_power=はがね/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move4 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 37/39 => 253
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 12/256 => yes
+1p damage: 10/39 => 226

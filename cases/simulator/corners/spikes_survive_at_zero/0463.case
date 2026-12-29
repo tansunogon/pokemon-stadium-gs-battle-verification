@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ムチュール type=こおり/エスパー lv=50 sex=f hp=51 atk=77 def=91 spe=38 s_atk=120 s_def=52 moves=ほろびのうた,バトンタッチ,はねる,どくどく hidden_power=じめん/60
+パラセクト type=くさ/むし lv=50 sex=m hp=189 atk=102 def=109 spe=44 s_atk=55 s_def=83 moves=はねる,リフレクター,どろぼう,ゆびをふる happiness=134 hidden_power=あく/53
+キングラー type=みず lv=50 sex=m hp=74 atk=137 def=140 spe=92 s_atk=90 s_def=138 item=きのみ moves=はねる,がまん,でんこうせっか,こうそくスピン hidden_power=はがね/67
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=161 atk=132 def=137 spe=112 s_atk=109 s_def=62 item=たべのこし moves=へんしん,じばく,たいあたり,みねうち hidden_power=かくとう/47
+
+party 2p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=128 atk=131 def=44 spe=89 s_atk=83 s_def=71 moves=まきびし,ちきゅうなげ,おいうち,あやしいひかり happiness=27 hidden_power=どく/31
+ユンゲラー type=エスパー lv=50 sex=f hp=90 atk=45 def=136 spe=90 s_atk=125 s_def=53 item=おうごんのみ moves=はねる,みねうち,ねむる,やどりぎのタネ hidden_power=こおり/42
+デリバード type=こおり/ひこう lv=50 sex=f hp=77 atk=54 def=71 spe=116 s_atk=81 s_def=64 item=きのみジュース moves=がまん,きしかいせい,リフレクター,アンコール hidden_power=こおり/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=switch4 2p=switch3
+both switch_order: 1/2 => 1p

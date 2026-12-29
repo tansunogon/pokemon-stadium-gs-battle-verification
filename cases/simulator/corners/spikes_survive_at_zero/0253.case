@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ジュゴン type=みず/こおり lv=50 sex=m hp=17 atk=98 def=113 spe=34 s_atk=63 s_def=57 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,とっしん happiness=195 hidden_power=どく/57
+リザードン type=ほのお/ひこう lv=50 sex=m hp=83 atk=110 def=124 spe=116 s_atk=127 s_def=140 moves=はねる,たいあたり,ほろびのうた,なみのり hidden_power=ゴースト/61
+タマタマ type=くさ/エスパー lv=50 sex=f hp=108 atk=116 def=69 spe=96 s_atk=100 s_def=51 item=たべのこし moves=はねる,しんぴのまもり,なみのり,すなあらし happiness=75 hidden_power=ドラゴン/34
+エーフィ type=エスパー lv=50 sex=m hp=112 atk=98 def=125 spe=86 s_atk=61 s_def=103 moves=みらいよち,きしかいせい,だましうち,おいうち hidden_power=エスパー/39
+
+party 2p: 3
+プテラ type=ひこう/いわ lv=15 sex=m hp=154 atk=89 def=135 spe=108 s_atk=77 s_def=53 moves=まきびし,ナイトヘッド,やどりぎのタネ,いたみわけ happiness=121 hidden_power=ほのお/66
+コダック type=みず lv=50 sex=f hp=139 atk=77 def=131 spe=158 s_atk=63 s_def=110 item=きのみ moves=はねる,ギガドレイン,バトンタッチ,ゆびをふる happiness=12 hidden_power=ほのお/37
+クヌギダマ type=むし lv=50 sex=m hp=105 atk=120 def=77 spe=81 s_atk=136 s_def=97 item=きせきのみ moves=とっしん,じたばた,どろぼう,やどりぎのタネ happiness=47 hidden_power=かくとう/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 28/39 => 244
+1p focus_band: 27/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1

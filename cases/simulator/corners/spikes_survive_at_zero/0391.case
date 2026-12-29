@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+デンリュウ type=でんき lv=50 sex=m hp=114 atk=41 def=96 spe=12 s_atk=41 s_def=135 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=ドラゴン/51
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=134 atk=116 def=133 spe=72 s_atk=79 s_def=120 moves=はねる,どくどく,とっしん,まきびし hidden_power=じめん/65
+スリーパー type=エスパー lv=50 sex=f hp=74 atk=69 def=127 spe=63 s_atk=53 s_def=102 item=たべのこし moves=はねる,だましうち,みらいよち,へんしん hidden_power=あく/33
+ニョロトノ type=みず lv=50 sex=m hp=166 atk=115 def=121 spe=57 s_atk=129 s_def=71 item=たべのこし moves=だいばくはつ,なみのり,じたばた,バトンタッチ hidden_power=ひこう/64
+
+party 2p: 3
+ポリゴン２ type=ノーマル lv=100 sex=none hp=162 atk=71 def=42 spe=61 s_atk=124 s_def=85 moves=まきびし,ナイトヘッド,ねむりごな,どくどく happiness=88 hidden_power=どく/47
+アリゲイツ type=みず lv=50 sex=m hp=11 atk=124 def=120 spe=61 s_atk=105 s_def=106 item=たべのこし moves=はねる,とっしん,ねむる,ふくろだたき hidden_power=はがね/43
+ヒノアラシ type=ほのお lv=50 sex=m hp=143 atk=94 def=137 spe=111 s_atk=127 s_def=53 item=おうごんのみ moves=まきびし,でんこうせっか,しんぴのまもり,たいあたり hidden_power=むし/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 1/256 => yes
+1p focus_band: 15/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move1

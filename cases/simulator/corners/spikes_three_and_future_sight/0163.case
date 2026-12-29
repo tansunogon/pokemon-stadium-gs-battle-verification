@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ゴローン type=じめん/いわ lv=29 sex=f hp=142 atk=77 def=42 spe=49 s_atk=109 s_def=130 moves=ちきゅうなげ,ふくろだたき,どろぼう,ゆびをふる hidden_power=みず/49
+モンジャラ type=くさ lv=10 sex=f hp=117 atk=110 def=102 spe=120 s_atk=114 s_def=110 moves=ナイトヘッド,みらいよち,だいばくはつ,まきびし hidden_power=むし/41
+ヤドラン type=みず/エスパー lv=100 sex=f hp=23 atk=91 def=68 spe=137 s_atk=85 s_def=122 item=せんせいのツメ moves=ちきゅうなげ,あやしいひかり,ふくろだたき,でんこうせっか hidden_power=じめん/34
+フシギソウ type=くさ/どく lv=100 sex=f hp=114 atk=52 def=46 spe=65 s_atk=131 s_def=67 moves=ナイトヘッド,まきびし,だいばくはつ,みらいよち hidden_power=どく/50
+ランターン type=みず/でんき lv=50 sex=f hp=125 atk=91 def=40 spe=60 s_atk=101 s_def=105 item=たべのこし moves=まきつく,みちづれ,すなあらし,なみのり happiness=224 hidden_power=ゴースト/41
+
+party 2p: 6
+トサキント type=みず lv=50 sex=f hp=33 atk=55 def=73 spe=49 s_atk=98 s_def=50 moves=どくどく,でんじは,みねうち,はかいこうせん hidden_power=エスパー/44
+ゴルダック type=みず lv=50 sex=f hp=11 atk=48 def=43 spe=53 s_atk=101 s_def=44 item=きあいのハチマキ moves=どくどく,みねうち,へんしん,いたみわけ hidden_power=こおり/32
+ヘルガー type=ほのお/あく lv=16 sex=f hp=109 atk=130 def=54 spe=78 s_atk=114 s_def=105 item=せんせいのツメ moves=ナイトヘッド,みねうち,くろいまなざし,あさのひざし hidden_power=エスパー/42
+ホウオウ type=ほのお/ひこう lv=100 sex=none hp=114 atk=103 def=71 spe=87 s_atk=85 s_def=124 item=きあいのハチマキ moves=ナイトヘッド,まきびし,だいばくはつ,はねる hidden_power=あく/38
+サンド type=じめん lv=50 sex=m hp=147 atk=47 def=103 spe=103 s_atk=139 s_def=137 item=たべのこし moves=じこさいせい,のろい,ふくろだたき,やどりぎのタネ hidden_power=むし/64
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=79 atk=95 def=105 spe=104 s_atk=132 s_def=99 item=せんせいのツメ moves=ねむる,みらいよち,ギガドレイン,ちきゅうなげ hidden_power=でんき/49
+
+turn 1
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 173/256 => no
+2p quick_claw: 10/256 => yes
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+replace: 1p=3 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=6
+
+turn 11
+choose: 1p=move4 2p=move3
+1p crit: 11/256 => yes
+1p damage: 22/39 => 238
+2p crit: 37/256 => no
+2p damage: 31/39 => 247
+replace: 1p=2

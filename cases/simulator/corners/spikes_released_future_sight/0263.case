@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+サニーゴ type=みず/いわ lv=10 sex=f hp=117 atk=87 def=45 spe=134 s_atk=52 s_def=115 moves=ナイトヘッド,いたみわけ,なみのり,ふきとばし hidden_power=かくとう/34
+エビワラー type=かくとう lv=55 sex=m hp=101 atk=53 def=73 spe=79 s_atk=67 s_def=111 item=きあいのハチマキ moves=ちきゅうなげ,のろい,アンコール,でんこうせっか hidden_power=むし/57
+パウワウ type=みず lv=78 sex=m hp=116 atk=100 def=113 spe=50 s_atk=120 s_def=52 moves=ちきゅうなげ,まきびし,ねごと,みらいよち happiness=72 hidden_power=くさ/70
+パウワウ type=みず lv=50 sex=m hp=74 atk=81 def=132 spe=129 s_atk=43 s_def=122 item=きせきのみ moves=こらえる,のろい,とっしん,あさのひざし hidden_power=でんき/62
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=148 atk=80 def=49 spe=135 s_atk=51 s_def=66 item=きのみジュース moves=ギガドレイン,じこさいせい,ちきゅうなげ,とっしん happiness=130 hidden_power=かくとう/67
+
+party 2p: 5
+ヘルガー type=ほのお/あく lv=50 sex=m hp=11 atk=90 def=133 spe=75 s_atk=82 s_def=139 moves=どくどく,ねむる,まきつく,のろい happiness=8 hidden_power=ゴースト/66
+リザード type=ほのお lv=100 sex=m hp=58 atk=115 def=98 spe=104 s_atk=139 s_def=115 item=たべのこし moves=ちきゅうなげ,いやしのすず,ほえる,こらえる happiness=243 hidden_power=ドラゴン/57
+ドードリオ type=ノーマル/ひこう lv=100 sex=m hp=89 atk=107 def=73 spe=48 s_atk=116 s_def=119 moves=ナイトヘッド,まきびし,はねる happiness=242 hidden_power=むし/55
+イノムー type=こおり/じめん lv=50 sex=f hp=108 atk=51 def=119 spe=175 s_atk=73 s_def=132 item=きのみジュース moves=ミラーコート,はねる,ねむりごな,はかいこうせん hidden_power=むし/47
+ピクシー type=ノーマル lv=50 sex=m hp=166 atk=66 def=56 spe=110 s_atk=43 s_def=100 item=きせきのみ moves=たいあたり,みちづれ,こらえる,へんしん hidden_power=ほのお/53
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 16/19 => 3
+1p sleep_talk: みらいよち
+1p future_damage: 27/39 => 243
+1p future_accuracy: 230/256 => no
+
+turn 10
+choose: 1p=move4 2p=move3
+2p accuracy: 191/256 => yes

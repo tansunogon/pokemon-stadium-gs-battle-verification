@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ヌオー type=みず/じめん lv=50 sex=m hp=69 atk=50 def=102 spe=20 s_atk=120 s_def=95 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,すなあらし hidden_power=みず/60
+サイドン type=じめん/いわ lv=50 sex=m hp=98 atk=119 def=78 spe=62 s_atk=134 s_def=56 moves=はねる,あやしいひかり,ふきとばし,すなあらし happiness=237 hidden_power=くさ/69
+メノクラゲ type=みず/どく lv=50 sex=m hp=70 atk=55 def=48 spe=125 s_atk=86 s_def=140 item=きせきのみ moves=はねる,すなあらし,なみのり,しんぴのまもり hidden_power=どく/64
+フシギバナ type=くさ/どく lv=50 sex=m hp=179 atk=73 def=75 spe=88 s_atk=102 s_def=69 item=きせきのみ moves=すなあらし,はらだいこ,ふくろだたき,まきつく hidden_power=むし/70
+
+party 2p: 2
+エレキッド type=でんき lv=61 sex=f hp=152 atk=79 def=92 spe=111 s_atk=75 s_def=78 moves=まきびし,ナイトヘッド,ミラーコート,ギガドレイン happiness=224 hidden_power=あく/42
+レアコイル type=でんき/はがね lv=50 sex=none hp=56 atk=93 def=66 spe=143 s_atk=52 s_def=88 item=きのみジュース moves=はねる,とっしん,じこさいせい,ちきゅうなげ hidden_power=ドラゴン/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 1/256 => yes
+1p focus_band: 12/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move1

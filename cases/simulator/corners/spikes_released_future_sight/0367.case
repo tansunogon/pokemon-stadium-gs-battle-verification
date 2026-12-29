@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ウインディ type=ほのお lv=50 sex=m hp=15 atk=93 def=49 spe=119 s_atk=114 s_def=110 moves=どくどく,ちきゅうなげ,ギガドレイン,みがわり happiness=106 hidden_power=かくとう/47
+ウツボット type=くさ/どく lv=15 sex=f hp=16 atk=117 def=75 spe=93 s_atk=121 s_def=90 item=せんせいのツメ moves=ちきゅうなげ,だましうち,きしかいせい,みねうち happiness=16 hidden_power=どく/37
+エーフィ type=エスパー lv=50 sex=m hp=17 atk=76 def=117 spe=96 s_atk=72 s_def=67 moves=ちきゅうなげ,まきびし,はねる hidden_power=ゴースト/69
+サイホーン type=じめん/いわ lv=50 sex=f hp=136 atk=108 def=69 spe=168 s_atk=54 s_def=62 item=きのみジュース moves=がまん,はねる,ねむりごな,ゆびをふる happiness=39 hidden_power=ゴースト/41
+
+party 2p: 5
+イーブイ type=ノーマル lv=14 sex=m hp=135 atk=120 def=50 spe=109 s_atk=106 s_def=73 moves=ナイトヘッド,でんじは,やどりぎのタネ,いやしのすず happiness=190 hidden_power=エスパー/42
+パルシェン type=みず/こおり lv=15 sex=m hp=17 atk=118 def=106 spe=138 s_atk=94 s_def=76 item=せんせいのツメ moves=ちきゅうなげ,すなあらし,いやしのすず,ふくろだたき happiness=205 hidden_power=エスパー/55
+デリバード type=こおり/ひこう lv=15 sex=m hp=59 atk=63 def=43 spe=21 s_atk=221 s_def=40 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=19 hidden_power=エスパー/59
+ウツドン type=くさ/どく lv=50 sex=m hp=132 atk=59 def=74 spe=46 s_atk=78 s_def=48 item=せんせいのツメ moves=すなあらし,はかいこうせん,じばく,どろぼう hidden_power=ゴースト/69
+コイル type=でんき/はがね lv=50 sex=none hp=68 atk=74 def=83 spe=130 s_atk=77 s_def=115 item=きあいのハチマキ moves=がまん,きしかいせい,まもる,なみのり hidden_power=くさ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 41/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+1p bide_turns: 1/2 => 3
+2p future_damage: 27/39 => 243
+2p future_accuracy: 244/256 => no
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move3 2p=switch4

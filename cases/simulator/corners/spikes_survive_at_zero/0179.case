@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ドガース type=どく lv=50 sex=f hp=51 atk=117 def=95 spe=13 s_atk=128 s_def=56 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=あく/34
+ウパー type=みず/じめん lv=50 sex=f hp=102 atk=79 def=89 spe=52 s_atk=67 s_def=85 moves=はねる,ゆびをふる,はかいこうせん,ふくろだたき hidden_power=かくとう/34
+コンパン type=どく/むし lv=50 sex=f hp=163 atk=116 def=57 spe=60 s_atk=42 s_def=114 item=きせきのみ moves=はねる,はかいこうせん,のろい,でんじは hidden_power=でんき/45
+トゲピー type=ノーマル lv=50 sex=m hp=132 atk=67 def=60 spe=133 s_atk=51 s_def=130 item=たべのこし moves=なみのり,やどりぎのタネ,とっしん,ちきゅうなげ hidden_power=くさ/68
+
+party 2p: 4
+ハッサム type=むし/はがね lv=50 sex=m hp=192 atk=99 def=42 spe=87 s_atk=103 s_def=105 moves=まきびし,ちきゅうなげ,こらえる,はらだいこ hidden_power=くさ/62
+ライチュウ type=でんき lv=50 sex=m hp=55 atk=138 def=50 spe=104 s_atk=124 s_def=130 item=せんせいのツメ moves=はねる,とっしん,こうそくスピン,じたばた happiness=137 hidden_power=はがね/65
+ヤドン type=みず/エスパー lv=50 sex=m hp=67 atk=87 def=94 spe=134 s_atk=112 s_def=49 moves=ギガドレイン,リフレクター,ほえる,でんじは happiness=13 hidden_power=ゴースト/65
+ニドキング type=どく/じめん lv=50 sex=m hp=94 atk=121 def=140 spe=124 s_atk=42 s_def=122 moves=でんこうせっか,ちきゅうなげ,ほろびのうた,ギガドレイン happiness=105 hidden_power=エスパー/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 10/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 32/39 => 248
+2p accuracy: 1/256 => yes
+1p focus_band: 6/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+2p quick_claw: 146/256 => no
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 120/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 197/256 => yes
+1p focus_band: 6/256 => yes

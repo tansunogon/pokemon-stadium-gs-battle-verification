@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ポニータ type=ほのお lv=50 sex=f hp=56 atk=66 def=86 spe=64 s_atk=74 s_def=93 item=きあいのハチマキ moves=どくのこな,みねうち,とっしん,しんぴのまもり hidden_power=こおり/41
+トサキント type=みず lv=100 sex=m hp=16 atk=72 def=55 spe=94 s_atk=45 s_def=88 moves=ナイトヘッド,いたみわけ,だいばくはつ,カウンター hidden_power=どく/66
+スイクン type=みず lv=55 sex=none hp=16 atk=112 def=113 spe=83 s_atk=67 s_def=57 moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/42
+ゴルダック type=みず lv=50 sex=f hp=108 atk=82 def=99 spe=107 s_atk=73 s_def=95 item=きあいのハチマキ moves=カウンター,はねる,ねむりごな,がまん hidden_power=みず/31
+
+party 2p: 3
+ニドラン♀ type=どく lv=55 sex=f hp=162 atk=68 def=75 spe=104 s_atk=56 s_def=96 moves=ちきゅうなげ,みらいよち,ねむりごな,まきつく hidden_power=エスパー/35
+カブト type=みず/いわ lv=15 sex=m hp=107 atk=53 def=55 spe=92 s_atk=57 s_def=46 item=せんせいのツメ moves=ちきゅうなげ,がまん,あさのひざし,ほえる happiness=244 hidden_power=いわ/61
+シードラ type=みず lv=14 sex=m hp=63 atk=80 def=127 spe=131 s_atk=246 s_def=135 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=76 hidden_power=はがね/52
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 24/39 => 240
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 17/39 => 233
+2p future_accuracy: 21/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move4 2p=move2
+1p bide_turns: 1/2 => 3

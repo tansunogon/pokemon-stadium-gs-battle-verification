@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+リザード type=ほのお lv=50 sex=m hp=156 atk=134 def=90 spe=125 s_atk=79 s_def=94 moves=ナイトヘッド,ミラーコート,なみのり,みちづれ happiness=44 hidden_power=かくとう/53
+ヤドキング type=みず/エスパー lv=16 sex=m hp=65 atk=48 def=72 spe=102 s_atk=55 s_def=74 moves=ちきゅうなげ,まきつく,まもる,ねむる hidden_power=あく/64
+ビリリダマ type=でんき lv=10 sex=none hp=58 atk=128 def=79 spe=35 s_atk=172 s_def=60 moves=ちきゅうなげ,まきびし,ねごと,みらいよち happiness=26 hidden_power=みず/41
+ゴルダック type=みず lv=50 sex=f hp=114 atk=53 def=115 spe=107 s_atk=64 s_def=73 item=きあいのハチマキ moves=ふくろだたき,リフレクター,のろい,ふきとばし hidden_power=こおり/45
+コンパン type=どく/むし lv=50 sex=m hp=190 atk=93 def=66 spe=88 s_atk=70 s_def=77 item=きせきのみ moves=みがわり,じばく,どろぼう,だいばくはつ hidden_power=じめん/64
+
+party 2p: 4
+ニョロボン type=みず/かくとう lv=50 sex=f hp=52 atk=128 def=132 spe=137 s_atk=90 s_def=61 moves=どくどく,いたみわけ,のろい,くろいまなざし hidden_power=どく/43
+キレイハナ type=くさ lv=50 sex=f hp=17 atk=69 def=49 spe=68 s_atk=46 s_def=111 item=せんせいのツメ moves=ちきゅうなげ,じばく,カウンター,なみのり hidden_power=みず/36
+アリアドス type=どく/むし lv=50 sex=m hp=11 atk=102 def=136 spe=46 s_atk=105 s_def=135 moves=ナイトヘッド,まきびし,はねる happiness=210 hidden_power=こおり/51
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=206 atk=124 def=70 spe=108 s_atk=120 s_def=133 item=きあいのハチマキ moves=がまん,はねる,ねむりごな,まきつく hidden_power=くさ/53
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 17/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 11/19 => 3
+1p sleep_talk: みらいよち
+1p future_damage: 20/39 => 236
+1p future_accuracy: 139/256 => yes
+
+turn 10
+choose: 1p=switch4 2p=move1
+2p bide_turns: 2/2 => 4

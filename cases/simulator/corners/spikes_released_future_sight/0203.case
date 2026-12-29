@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ケーシィ type=エスパー lv=50 sex=m hp=161 atk=140 def=91 spe=60 s_atk=130 s_def=73 moves=ちきゅうなげ,こうそくスピン,たいあたり,あやしいひかり hidden_power=むし/66
+マタドガス type=どく lv=16 sex=m hp=15 atk=62 def=47 spe=61 s_atk=62 s_def=97 item=せんせいのツメ moves=ちきゅうなげ,すなあらし,とっしん,ほえる hidden_power=どく/57
+ゼニガメ type=みず lv=10 sex=f hp=63 atk=88 def=132 spe=59 s_atk=115 s_def=133 item=きあいのハチマキ moves=ナイトヘッド,まきびし,だましうち,みらいよち happiness=128 hidden_power=むし/32
+ゴースト type=どく/ゴースト lv=50 sex=f hp=130 atk=125 def=60 spe=99 s_atk=63 s_def=91 item=きせきのみ moves=なみのり,あさのひざし,しんぴのまもり,リフレクター happiness=199 hidden_power=いわ/34
+
+party 2p: 5
+コイル type=でんき/はがね lv=50 sex=none hp=56 atk=70 def=65 spe=119 s_atk=58 s_def=140 moves=はねる,たいあたり,ほろびのうた,ちきゅうなげ happiness=185 hidden_power=かくとう/63
+パウワウ type=みず lv=14 sex=f hp=18 atk=72 def=93 spe=138 s_atk=86 s_def=113 item=きあいのハチマキ moves=ちきゅうなげ,はかいこうせん,じこさいせい,ミラーコート hidden_power=ゴースト/37
+ミニリュウ type=ドラゴン lv=55 sex=f hp=11 atk=64 def=83 spe=83 s_atk=46 s_def=140 moves=ちきゅうなげ,まきびし,はねる hidden_power=ゴースト/32
+コンパン type=どく/むし lv=50 sex=m hp=162 atk=114 def=44 spe=46 s_atk=78 s_def=132 item=せんせいのツメ moves=カウンター,はねる,ねむりごな,ふくろだたき hidden_power=くさ/59
+ダグトリオ type=じめん lv=50 sex=f hp=143 atk=122 def=98 spe=53 s_atk=138 s_def=124 item=きのみ moves=やどりぎのタネ,みがわり,はかいこうせん,じばく hidden_power=かくとう/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 221/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 15/39 => 231
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move2 2p=move2
+2p quick_claw: 211/256 => no
+
+turn 10
+choose: 1p=move4 2p=move1
+
+turn 11
+choose: 1p=move3 2p=move3
+2p quick_claw: 238/256 => no
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+2p accuracy: 7/256 => yes
+2p sleep: 9/19 => 2

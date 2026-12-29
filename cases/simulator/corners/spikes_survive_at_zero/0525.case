@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+イノムー type=こおり/じめん lv=50 sex=m hp=17 atk=136 def=54 spe=40 s_atk=95 s_def=62 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=エスパー/51
+アリアドス type=どく/むし lv=50 sex=f hp=68 atk=41 def=103 spe=90 s_atk=50 s_def=127 moves=はねる,たいあたり,あやしいひかり,ちきゅうなげ hidden_power=どく/39
+サニーゴ type=みず/いわ lv=50 sex=m hp=199 atk=113 def=42 spe=64 s_atk=132 s_def=87 item=たべのこし moves=はねる,いたみわけ,はかいこうせん,おいうち hidden_power=じめん/64
+モンジャラ type=くさ lv=50 sex=m hp=176 atk=52 def=76 spe=51 s_atk=131 s_def=49 item=きのみジュース moves=じこさいせい,なみのり,ふきとばし,いたみわけ hidden_power=でんき/68
+
+party 2p: 2
+ブーバー type=ほのお lv=15 sex=m hp=170 atk=43 def=131 spe=174 s_atk=42 s_def=67 moves=まきびし,ナイトヘッド,ミラーコート,みねうち hidden_power=はがね/63
+ヤドン type=みず/エスパー lv=50 sex=m hp=74 atk=130 def=127 spe=118 s_atk=79 s_def=98 item=たべのこし moves=はねる,たいあたり,やどりぎのタネ,のろい hidden_power=でんき/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 1/256 => yes
+1p focus_band: 24/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 1/256 => yes
+replace: 1p=4
+
+turn 7
+choose: 1p=move3 2p=move3
+2p accuracy: 86/256 => yes
+1p force_switch: 1

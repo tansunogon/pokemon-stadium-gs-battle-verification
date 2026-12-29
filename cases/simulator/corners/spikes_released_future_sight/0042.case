@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+マリル type=みず lv=50 sex=m hp=18 atk=85 def=132 spe=81 s_atk=96 s_def=70 item=きあいのハチマキ moves=どくのこな,みねうち,みがわり,はかいこうせん happiness=66 hidden_power=かくとう/67
+ラプラス type=みず/こおり lv=50 sex=f hp=18 atk=69 def=91 spe=55 s_atk=128 s_def=111 item=きあいのハチマキ moves=ナイトヘッド,ギガドレイン,だましうち,ゆびをふる hidden_power=エスパー/38
+ゼニガメ type=みず lv=10 sex=m hp=17 atk=66 def=78 spe=135 s_atk=75 s_def=102 moves=ナイトヘッド,まきびし,はねる happiness=46 hidden_power=どく/45
+トゲピー type=ノーマル lv=50 sex=m hp=214 atk=110 def=89 spe=111 s_atk=50 s_def=90 item=きあいのハチマキ moves=カウンター,はねる,ねむりごな,ちきゅうなげ hidden_power=かくとう/64
+
+party 2p: 4
+ゴローニャ type=じめん/いわ lv=16 sex=m hp=176 atk=100 def=101 spe=135 s_atk=92 s_def=109 moves=ちきゅうなげ,まきびし,じたばた,どくどく happiness=100 hidden_power=エスパー/55
+フーディン type=エスパー lv=16 sex=m hp=51 atk=88 def=79 spe=124 s_atk=58 s_def=41 item=せんせいのツメ moves=ナイトヘッド,ミラーコート,だいばくはつ,くろいまなざし hidden_power=でんき/59
+モルフォン type=どく/むし lv=16 sex=m hp=26 atk=73 def=63 spe=71 s_atk=144 s_def=48 moves=ナイトヘッド,まきびし,だましうち,みらいよち happiness=61 hidden_power=ドラゴン/57
+ハッサム type=むし/はがね lv=50 sex=m hp=194 atk=55 def=136 spe=44 s_atk=87 s_def=72 moves=きしかいせい,ギガドレイン,じばく,じこさいせい hidden_power=こおり/51
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 197/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 18/39 => 234
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 38/39 => 254
+2p future_accuracy: 229/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move2 2p=move2

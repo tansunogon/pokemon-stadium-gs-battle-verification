@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+カブト type=みず/いわ lv=55 sex=m hp=134 atk=107 def=72 spe=62 s_atk=43 s_def=58 moves=ナイトヘッド,ねむる,すなあらし,きしかいせい hidden_power=こおり/36
+ハピナス type=ノーマル lv=14 sex=f hp=103 atk=83 def=76 spe=139 s_atk=75 s_def=67 moves=ナイトヘッド,みらいよち,ほえる,じばく hidden_power=じめん/47
+ガルーラ type=ノーマル lv=100 sex=f hp=16 atk=126 def=82 spe=97 s_atk=120 s_def=140 item=せんせいのツメ moves=ちきゅうなげ,くろいまなざし,どろぼう,あやしいひかり happiness=100 hidden_power=エスパー/50
+キレイハナ type=くさ lv=16 sex=m hp=11 atk=112 def=85 spe=70 s_atk=203 s_def=114 moves=ちきゅうなげ,まきびし,だいばくはつ,みらいよち happiness=178 hidden_power=どく/59
+マタドガス type=どく lv=50 sex=f hp=196 atk=125 def=65 spe=117 s_atk=75 s_def=48 moves=じたばた,じこさいせい,ねむる,みがわり happiness=50 hidden_power=くさ/50
+
+party 2p: 6
+チョンチー type=みず/でんき lv=50 sex=f hp=62 atk=52 def=85 spe=54 s_atk=95 s_def=119 item=きあいのハチマキ moves=どくのこな,どくどく,いたみわけ,ちきゅうなげ hidden_power=あく/32
+ベイリーフ type=くさ lv=50 sex=m hp=15 atk=46 def=123 spe=139 s_atk=97 s_def=120 moves=どくのこな,みちづれ,はかいこうせん,でんこうせっか hidden_power=あく/35
+バリヤード type=エスパー lv=14 sex=m hp=114 atk=97 def=102 spe=106 s_atk=112 s_def=102 item=きあいのハチマキ moves=ちきゅうなげ,どろぼう,ギガドレイン,はかいこうせん hidden_power=こおり/53
+エンテイ type=ほのお lv=10 sex=none hp=17 atk=73 def=111 spe=135 s_atk=109 s_def=63 moves=ナイトヘッド,まきびし,たいあたり,はねる hidden_power=こおり/66
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=62 atk=104 def=88 spe=93 s_atk=124 s_def=102 item=きのみジュース moves=ねむりごな,へんしん,みねうち,だましうち hidden_power=みず/37
+バンギラス type=いわ/あく lv=50 sex=f hp=130 atk=121 def=49 spe=134 s_atk=138 s_def=128 item=きのみ moves=なみのり,ねむりごな,じこさいせい,じばく hidden_power=かくとう/38
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 123/256 => no
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 1/256 => yes
+replace: 1p=3
+replace: 1p=2
+1p future_damage: 36/39 => 252
+1p future_accuracy: 229/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move2 2p=move4
+2p crit: 4/256 => yes
+2p damage: 20/39 => 236
+replace: 1p=5

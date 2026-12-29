@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+メガニウム type=くさ lv=50 sex=f hp=11 atk=90 def=43 spe=38 s_atk=50 s_def=82 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,ちきゅうなげ happiness=193 hidden_power=ひこう/31
+パラス type=くさ/むし lv=50 sex=m hp=123 atk=132 def=118 spe=92 s_atk=57 s_def=81 moves=はねる,しんぴのまもり,どくどく,ほえる happiness=113 hidden_power=エスパー/52
+オクタン type=みず lv=50 sex=f hp=172 atk=81 def=65 spe=74 s_atk=56 s_def=61 item=きあいのハチマキ moves=はねる,ねむる,みちづれ,くろいまなざし hidden_power=ひこう/43
+サワムラー type=かくとう lv=50 sex=m hp=81 atk=65 def=43 spe=128 s_atk=129 s_def=58 item=きせきのみ moves=でんこうせっか,いやしのすず,だましうち,がまん happiness=101 hidden_power=はがね/54
+
+party 2p: 2
+ホウオウ type=ほのお/ひこう lv=10 sex=none hp=180 atk=119 def=138 spe=187 s_atk=102 s_def=41 moves=まきびし,ちきゅうなげ,はらだいこ,ねむる hidden_power=ひこう/70
+オドシシ type=ノーマル lv=50 sex=m hp=168 atk=67 def=43 spe=135 s_atk=55 s_def=57 item=きあいのハチマキ moves=はねる,たいあたり,メガドレイン,おいうち happiness=80 hidden_power=いわ/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 1/256 => yes
+1p focus_band: 12/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 13/39 => 229
+1p focus_band: 1/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 12/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 82/256 => yes
+1p focus_band: 24/256 => yes
+replace: 1p=4

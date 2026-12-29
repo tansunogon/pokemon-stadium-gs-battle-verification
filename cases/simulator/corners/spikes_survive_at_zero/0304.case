@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+シードラ type=みず lv=27 sex=f hp=97 atk=95 def=103 spe=197 s_atk=138 s_def=57 moves=まきびし,ちきゅうなげ,まきつく,アンコール hidden_power=みず/36
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=221 atk=54 def=69 spe=64 s_atk=68 s_def=112 item=きのみジュース moves=はねる,とっしん,つきのひかり,みがわり hidden_power=エスパー/41
+キマワリ type=くさ lv=50 sex=m hp=139 atk=50 def=67 spe=57 s_atk=83 s_def=86 item=おうごんのみ moves=くろいまなざし,ふきとばし,ちきゅうなげ,こうそくスピン hidden_power=じめん/57
+キマワリ type=くさ lv=50 sex=m hp=76 atk=125 def=139 spe=67 s_atk=50 s_def=97 moves=だいばくはつ,みらいよち,みちづれ,すなあらし hidden_power=くさ/57
+
+party 2p: 4
+ヤドラン type=みず/エスパー lv=50 sex=m hp=30 atk=101 def=116 spe=35 s_atk=85 s_def=82 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,ほえる happiness=199 hidden_power=ドラゴン/69
+ドガース type=どく lv=50 sex=m hp=167 atk=67 def=67 spe=47 s_atk=73 s_def=91 moves=はねる,がまん,いやしのすず,こらえる happiness=167 hidden_power=どく/66
+リザードン type=ほのお/ひこう lv=50 sex=m hp=99 atk=119 def=93 spe=65 s_atk=90 s_def=118 item=せんせいのツメ moves=はねる,いたみわけ,みねうち,あやしいひかり happiness=77 hidden_power=ほのお/43
+ノコッチ type=ノーマル lv=50 sex=m hp=156 atk=139 def=101 spe=68 s_atk=104 s_def=62 item=きのみ moves=たいあたり,ねむる,すなあらし,ちきゅうなげ hidden_power=くさ/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move4 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 1/256 => yes
+2p focus_band: 14/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move2
+replace: 2p=3

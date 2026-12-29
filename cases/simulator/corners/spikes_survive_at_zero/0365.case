@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ヒトカゲ type=ほのお lv=50 sex=m hp=54 atk=90 def=137 spe=37 s_atk=74 s_def=56 moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=あく/31
+フシギバナ type=くさ/どく lv=50 sex=m hp=169 atk=91 def=55 spe=91 s_atk=107 s_def=72 moves=はねる,みらいよち,でんこうせっか,ちきゅうなげ happiness=194 hidden_power=かくとう/63
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=132 atk=104 def=119 spe=131 s_atk=132 s_def=85 item=きのみ moves=はねる,ちきゅうなげ,だいばくはつ,はらだいこ happiness=102 hidden_power=みず/32
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=97 atk=68 def=86 spe=55 s_atk=140 s_def=123 item=きのみ moves=ねむりごな,ふくろだたき,たいあたり,こらえる happiness=9 hidden_power=むし/67
+
+party 2p: 4
+イシツブテ type=じめん/いわ lv=50 sex=f hp=186 atk=136 def=116 spe=130 s_atk=52 s_def=118 moves=まきびし,ちきゅうなげ,こらえる,いたみわけ happiness=59 hidden_power=ひこう/50
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=79 atk=128 def=122 spe=151 s_atk=109 s_def=58 item=おうごんのみ moves=はねる,みねうち,じこさいせい,だましうち happiness=7 hidden_power=ゴースト/32
+ギャロップ type=ほのお lv=50 sex=f hp=139 atk=96 def=64 spe=138 s_atk=115 s_def=119 item=きあいのハチマキ moves=ほろびのうた,いたみわけ,ねむりごな,あやしいひかり happiness=29 hidden_power=いわ/32
+ガラガラ type=じめん lv=50 sex=f hp=105 atk=86 def=128 spe=57 s_atk=82 s_def=129 item=たべのこし moves=やどりぎのタネ,ほえる,すなあらし,カウンター hidden_power=ゴースト/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 5/39 => 221
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p

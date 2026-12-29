@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+コイキング type=みず lv=50 sex=m hp=16 atk=89 def=88 spe=44 s_atk=100 s_def=128 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=ドラゴン/64
+イーブイ type=ノーマル lv=50 sex=m hp=135 atk=91 def=76 spe=93 s_atk=110 s_def=78 moves=はねる,みねうち,だいばくはつ,でんこうせっか hidden_power=ゴースト/62
+テッポウオ type=みず lv=50 sex=f hp=193 atk=140 def=101 spe=105 s_atk=71 s_def=115 item=きのみ moves=はねる,まきびし,みらいよち,カウンター hidden_power=でんき/31
+
+party 2p: 4
+ニョロトノ type=みず lv=14 sex=f hp=138 atk=131 def=118 spe=177 s_atk=46 s_def=44 moves=まきびし,ナイトヘッド,ミラーコート,こらえる happiness=18 hidden_power=じめん/35
+フシギソウ type=くさ/どく lv=50 sex=m hp=42 atk=61 def=99 spe=98 s_atk=61 s_def=140 item=きのみ moves=はねる,とっしん,やどりぎのタネ,みねうち happiness=225 hidden_power=ゴースト/60
+ビードル type=どく/むし lv=50 sex=m hp=102 atk=126 def=120 spe=88 s_atk=49 s_def=111 moves=みらいよち,だましうち,あさのひざし,じばく hidden_power=かくとう/68
+ピィ type=ノーマル lv=50 sex=f hp=173 atk=54 def=44 spe=140 s_atk=50 s_def=133 item=きのみ moves=みねうち,だましうち,ほえる,しんぴのまもり happiness=143 hidden_power=エスパー/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 1/256 => yes
+1p focus_band: 4/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 1/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 9/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 217/256 => no

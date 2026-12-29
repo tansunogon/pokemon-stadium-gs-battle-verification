@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 3
+フリーザー type=こおり/ひこう lv=89 sex=none hp=121 atk=89 def=45 spe=46 s_atk=70 s_def=76 moves=ちきゅうなげ,みらいよち,ミラーコート,みねうち hidden_power=ほのお/33
+ゴーリキー type=かくとう lv=50 sex=f hp=18 atk=81 def=103 spe=75 s_atk=79 s_def=101 item=たべのこし moves=ちきゅうなげ,のろい,ほろびのうた,へんしん hidden_power=どく/43
+ゴルバット type=どく/ひこう lv=15 sex=m hp=19 atk=51 def=118 spe=15 s_atk=138 s_def=99 moves=ナイトヘッド,まきびし,ねごと,みらいよち hidden_power=ほのお/56
+
+party 2p: 5
+メノクラゲ type=みず/どく lv=50 sex=f hp=101 atk=124 def=41 spe=112 s_atk=138 s_def=111 item=きあいのハチマキ moves=どくどく,ほえる,でんじは,ふきとばし happiness=176 hidden_power=いわ/47
+ソーナンス type=エスパー lv=16 sex=f hp=53 atk=112 def=92 spe=83 s_atk=72 s_def=77 item=せんせいのツメ moves=ナイトヘッド,まきびし,だましうち,じこさいせい happiness=132 hidden_power=でんき/49
+トサキント type=みず lv=14 sex=f hp=16 atk=113 def=128 spe=120 s_atk=78 s_def=123 moves=ナイトヘッド,まきびし,はねる hidden_power=くさ/31
+キャタピー type=むし lv=50 sex=m hp=194 atk=44 def=137 spe=109 s_atk=104 s_def=81 item=おうごんのみ moves=ミラーコート,はねる,ねむりごな,しんぴのまもり hidden_power=くさ/66
+ニドキング type=どく/じめん lv=50 sex=m hp=82 atk=139 def=92 spe=80 s_atk=97 s_def=46 item=せんせいのツメ moves=リフレクター,くろいまなざし,あさのひざし,アンコール hidden_power=じめん/51
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 59/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 11/19 => 3
+1p sleep_talk: みらいよち
+1p future_damage: 7/39 => 223
+1p future_accuracy: 220/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4

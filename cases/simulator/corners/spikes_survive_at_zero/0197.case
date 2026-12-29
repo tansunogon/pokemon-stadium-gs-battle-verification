@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=38 atk=112 def=102 spe=44 s_atk=127 s_def=65 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=ほのお/64
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=160 atk=139 def=135 spe=129 s_atk=106 s_def=79 moves=はねる,なみのり,ギガドレイン,どろぼう hidden_power=ひこう/39
+カイロス type=むし lv=50 sex=f hp=121 atk=79 def=110 spe=103 s_atk=45 s_def=101 moves=はねる,あやしいひかり,みがわり,いたみわけ happiness=182 hidden_power=じめん/44
+ウツボット type=くさ/どく lv=50 sex=f hp=65 atk=81 def=75 spe=96 s_atk=128 s_def=131 item=おうごんのみ moves=まきつく,ほえる,リフレクター,ふくろだたき hidden_power=みず/43
+
+party 2p: 2
+マルマイン type=でんき lv=34 sex=none hp=100 atk=40 def=63 spe=153 s_atk=73 s_def=52 moves=まきびし,ちきゅうなげ,へんしん,でんじは hidden_power=くさ/31
+ワンリキー type=かくとう lv=50 sex=m hp=92 atk=136 def=132 spe=78 s_atk=81 s_def=44 moves=はねる,とっしん,あさのひざし,がまん hidden_power=こおり/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 1/256 => yes
+1p focus_band: 22/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move1
+replace: 1p=3

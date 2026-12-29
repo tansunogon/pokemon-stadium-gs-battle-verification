@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+バリヤード type=エスパー lv=50 sex=f hp=11 atk=134 def=64 spe=24 s_atk=42 s_def=110 moves=ほろびのうた,バトンタッチ,はねる,こうそくスピン happiness=128 hidden_power=ドラゴン/47
+パラセクト type=くさ/むし lv=50 sex=f hp=121 atk=132 def=129 spe=131 s_atk=64 s_def=135 moves=はねる,あやしいひかり,こうそくスピン,ねむりごな hidden_power=ドラゴン/34
+ニドラン♀ type=どく lv=50 sex=f hp=101 atk=122 def=137 spe=82 s_atk=56 s_def=83 item=きのみジュース moves=はねる,いやしのすず,あさのひざし,なみのり hidden_power=かくとう/55
+
+party 2p: 3
+ギャラドス type=みず/ひこう lv=10 sex=m hp=114 atk=125 def=99 spe=105 s_atk=40 s_def=93 moves=まきびし,ナイトヘッド,だましうち,あさのひざし hidden_power=こおり/66
+カメール type=みず lv=50 sex=f hp=177 atk=63 def=92 spe=125 s_atk=121 s_def=42 moves=はねる,みねうち,ねむる,すなあらし hidden_power=どく/38
+オムスター type=みず/いわ lv=50 sex=m hp=174 atk=54 def=115 spe=79 s_atk=44 s_def=72 item=おうごんのみ moves=だいばくはつ,がまん,あさのひざし,でんじは hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move3
+replace: 1p=3

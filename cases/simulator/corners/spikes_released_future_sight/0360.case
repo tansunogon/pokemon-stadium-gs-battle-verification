@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ニョロトノ type=みず lv=16 sex=f hp=186 atk=119 def=126 spe=94 s_atk=44 s_def=68 moves=ちきゅうなげ,アンコール,ギガドレイン,どくどく hidden_power=どく/39
+アーボック type=どく lv=10 sex=m hp=56 atk=89 def=81 spe=123 s_atk=99 s_def=76 item=たべのこし moves=ちきゅうなげ,みがわり,たいあたり,へんしん happiness=199 hidden_power=エスパー/61
+ピィ type=ノーマル lv=15 sex=f hp=58 atk=65 def=82 spe=29 s_atk=101 s_def=110 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=いわ/58
+クヌギダマ type=むし lv=50 sex=f hp=173 atk=96 def=78 spe=62 s_atk=44 s_def=41 item=たべのこし moves=きしかいせい,リフレクター,ねむる,なみのり hidden_power=はがね/32
+
+party 2p: 5
+バルキー type=かくとう lv=50 sex=m hp=18 atk=109 def=134 spe=105 s_atk=98 s_def=70 moves=どくどく,みがわり,はかいこうせん,でんじは hidden_power=むし/68
+オタチ type=ノーマル lv=55 sex=m hp=11 atk=126 def=139 spe=94 s_atk=44 s_def=55 item=せんせいのツメ moves=ナイトヘッド,じたばた,みらいよち,でんこうせっか hidden_power=こおり/56
+メガニウム type=くさ lv=50 sex=m hp=17 atk=40 def=65 spe=93 s_atk=79 s_def=127 moves=ちきゅうなげ,まきびし,はねる hidden_power=みず/53
+サニーゴ type=みず/いわ lv=50 sex=f hp=116 atk=137 def=122 spe=133 s_atk=86 s_def=110 item=たべのこし moves=がまん,はねる,ねむりごな,バトンタッチ hidden_power=ほのお/43
+モルフォン type=どく/むし lv=50 sex=m hp=166 atk=78 def=77 spe=95 s_atk=122 s_def=115 moves=きしかいせい,リフレクター,のろい,だましうち hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 51/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+2p bide_turns: 1/2 => 3
+1p future_damage: 35/39 => 251
+1p future_accuracy: 232/256 => no
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move1 2p=move1

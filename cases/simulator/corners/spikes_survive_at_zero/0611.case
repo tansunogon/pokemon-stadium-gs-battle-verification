@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ジュゴン type=みず/こおり lv=50 sex=m hp=53 atk=117 def=135 spe=19 s_atk=128 s_def=86 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,のろい hidden_power=いわ/56
+アズマオウ type=みず lv=50 sex=f hp=135 atk=131 def=123 spe=119 s_atk=136 s_def=41 moves=はねる,たいあたり,おいうち,ねむる hidden_power=エスパー/33
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=94 atk=51 def=62 spe=126 s_atk=91 s_def=109 moves=はねる,とっしん,やどりぎのタネ,ほろびのうた hidden_power=ゴースト/46
+エーフィ type=エスパー lv=50 sex=m hp=105 atk=123 def=84 spe=93 s_atk=109 s_def=107 item=せんせいのツメ moves=リフレクター,みちづれ,じたばた,とっしん hidden_power=エスパー/52
+
+party 2p: 3
+ウパー type=みず/じめん lv=50 sex=m hp=82 atk=79 def=120 spe=166 s_atk=53 s_def=71 moves=まきびし,ちきゅうなげ,しんぴのまもり,あやしいひかり hidden_power=ひこう/63
+トゲピー type=ノーマル lv=50 sex=m hp=40 atk=105 def=75 spe=119 s_atk=68 s_def=93 item=たべのこし moves=はねる,ギガドレイン,こうごうせい,みがわり happiness=249 hidden_power=みず/64
+ギャロップ type=ほのお lv=50 sex=m hp=60 atk=138 def=114 spe=136 s_atk=82 s_def=87 moves=こうそくスピン,あやしいひかり,だましうち,じたばた hidden_power=むし/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move4
+both speed_tie: 2/2 => 2p
+1p crit: 256/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 12/39 => 228
+1p focus_band: 23/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 15/256 => yes
+2p damage: 21/39 => 237
+1p focus_band: 19/256 => yes

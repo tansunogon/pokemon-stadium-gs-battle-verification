@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ドーブル type=ノーマル lv=50 sex=f hp=62 atk=105 def=107 spe=24 s_atk=95 s_def=100 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ミラーコート,はねる happiness=86 hidden_power=くさ/45
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=149 atk=114 def=100 spe=61 s_atk=135 s_def=87 moves=はねる,たいあたり,だいばくはつ,ギガドレイン happiness=62 hidden_power=ほのお/31
+パラセクト type=くさ/むし lv=50 sex=f hp=175 atk=80 def=107 spe=107 s_atk=62 s_def=129 item=たべのこし moves=はねる,ほろびのうた,カウンター,でんじは happiness=12 hidden_power=こおり/44
+サンドパン type=じめん lv=50 sex=f hp=136 atk=41 def=54 spe=53 s_atk=125 s_def=68 item=たべのこし moves=ふきとばし,はかいこうせん,いたみわけ,ギガドレイン hidden_power=かくとう/40
+
+party 2p: 2
+ドーブル type=ノーマル lv=55 sex=f hp=179 atk=100 def=61 spe=76 s_atk=125 s_def=81 moves=まきびし,ちきゅうなげ,じたばた,がまん happiness=216 hidden_power=くさ/42
+エレキッド type=でんき lv=50 sex=f hp=56 atk=77 def=86 spe=80 s_atk=90 s_def=83 item=きのみジュース moves=はねる,ギガドレイン,じたばた,まもる hidden_power=むし/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 6/39 => 222
+1p focus_band: 20/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+1p focus_band: 4/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1

@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 2
+パウワウ type=みず lv=50 sex=f hp=157 atk=52 def=100 spe=139 s_atk=76 s_def=56 moves=まきびし,ちきゅうなげ,ふくろだたき,でんこうせっか happiness=70 hidden_power=かくとう/36
+ハリーセン type=みず/どく lv=50 sex=f hp=216 atk=104 def=65 spe=81 s_atk=115 s_def=102 moves=はねる,たいあたり,やどりぎのタネ,すなあらし hidden_power=じめん/41
+
+party 2p: 4
+グランブル type=ノーマル lv=50 sex=f hp=57 atk=70 def=61 spe=35 s_atk=136 s_def=60 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,みちづれ hidden_power=ゴースト/69
+ツボツボ type=むし/いわ lv=50 sex=f hp=168 atk=96 def=69 spe=50 s_atk=68 s_def=50 moves=はねる,たいあたり,しんぴのまもり,はらだいこ hidden_power=ほのお/34
+クサイハナ type=くさ/どく lv=50 sex=f hp=149 atk=51 def=111 spe=74 s_atk=127 s_def=67 moves=はねる,はかいこうせん,すなあらし,ちきゅうなげ hidden_power=ひこう/37
+スイクン type=みず lv=50 sex=none hp=63 atk=45 def=79 spe=123 s_atk=116 s_def=103 item=きのみ moves=でんこうせっか,のろい,すなあらし,ちきゅうなげ happiness=132 hidden_power=ゴースト/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 1/256 => yes
+2p focus_band: 25/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+replace: 2p=3
+
+turn 7
+choose: 1p=move1 2p=move3

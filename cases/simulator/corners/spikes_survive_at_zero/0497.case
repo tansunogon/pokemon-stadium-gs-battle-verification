@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ニドクイン type=どく/じめん lv=50 sex=f hp=56 atk=122 def=128 spe=13 s_atk=138 s_def=131 moves=ほろびのうた,バトンタッチ,カウンター,はねる happiness=15 hidden_power=くさ/70
+ハッサム type=むし/はがね lv=50 sex=m hp=72 atk=119 def=57 spe=83 s_atk=43 s_def=82 moves=はねる,まきびし,みらいよち,でんじは happiness=148 hidden_power=じめん/53
+ゴース type=どく/ゴースト lv=50 sex=m hp=192 atk=120 def=106 spe=106 s_atk=94 s_def=86 moves=はねる,バトンタッチ,みがわり,のろい happiness=237 hidden_power=どく/62
+メリープ type=でんき lv=50 sex=f hp=153 atk=95 def=100 spe=47 s_atk=92 s_def=47 item=きのみ moves=ねむる,みがわり,でんこうせっか,リフレクター hidden_power=みず/32
+
+party 2p: 2
+ジュゴン type=みず/こおり lv=55 sex=f hp=190 atk=132 def=89 spe=106 s_atk=76 s_def=64 moves=まきびし,ナイトヘッド,ふくろだたき,みちづれ happiness=85 hidden_power=みず/49
+エレブー type=でんき lv=50 sex=m hp=62 atk=54 def=76 spe=148 s_atk=61 s_def=104 item=たべのこし moves=はねる,みねうち,あさのひざし,みがわり hidden_power=ほのお/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move4
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 37/39 => 253

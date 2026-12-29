@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+メリープ type=でんき lv=50 sex=f hp=11 atk=140 def=132 spe=65 s_atk=55 s_def=86 moves=はねる,ほろびのうた,まきびし,たいあたり happiness=250 hidden_power=こおり/43
+チョンチー type=みず/でんき lv=16 sex=m hp=51 atk=92 def=84 spe=135 s_atk=120 s_def=48 item=きあいのハチマキ moves=ナイトヘッド,じこさいせい,まきびし,あやしいひかり happiness=229 hidden_power=じめん/59
+カイロス type=むし lv=10 sex=m hp=57 atk=79 def=81 spe=139 s_atk=105 s_def=83 moves=ちきゅうなげ,まきびし,はねる happiness=9 hidden_power=ひこう/61
+ヌオー type=みず/じめん lv=50 sex=f hp=126 atk=119 def=123 spe=168 s_atk=52 s_def=40 item=たべのこし moves=がまん,はねる,ねむりごな,リフレクター hidden_power=みず/46
+ドガース type=どく lv=50 sex=m hp=190 atk=135 def=106 spe=50 s_atk=106 s_def=96 item=きのみジュース moves=でんじは,こらえる,ゆびをふる,どくどく hidden_power=かくとう/69
+
+party 2p: 4
+ホーホー type=ノーマル/ひこう lv=10 sex=m hp=158 atk=85 def=136 spe=103 s_atk=49 s_def=71 moves=ちきゅうなげ,あさのひざし,ほえる,ねむる happiness=251 hidden_power=でんき/65
+ウツドン type=くさ/どく lv=50 sex=m hp=18 atk=87 def=50 spe=88 s_atk=109 s_def=103 item=せんせいのツメ moves=ちきゅうなげ,ミラーコート,まきつく,ねむりごな happiness=82 hidden_power=むし/52
+ププリン type=ノーマル lv=50 sex=f hp=13 atk=100 def=74 spe=37 s_atk=141 s_def=43 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=45 hidden_power=あく/63
+ラプラス type=みず/こおり lv=50 sex=m hp=155 atk=89 def=93 spe=88 s_atk=93 s_def=54 item=きのみジュース moves=ねむりごな,しんぴのまもり,ミラーコート,まきびし happiness=98 hidden_power=どく/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 99/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+1p bide_turns: 1/2 => 3
+2p future_damage: 26/39 => 242
+2p future_accuracy: 34/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move4 2p=move4
+replace: 2p=2
+replace: 2p=1

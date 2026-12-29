@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+カポエラー type=かくとう lv=16 sex=m hp=115 atk=125 def=122 spe=159 s_atk=90 s_def=133 moves=まきびし,ちきゅうなげ,みねうち,がまん happiness=66 hidden_power=むし/37
+エアームド type=ひこう/はがね lv=50 sex=m hp=69 atk=54 def=82 spe=101 s_atk=71 s_def=77 item=きのみジュース moves=はねる,たいあたり,ねむる,みがわり hidden_power=かくとう/54
+チコリータ type=くさ lv=50 sex=f hp=100 atk=94 def=123 spe=58 s_atk=63 s_def=77 item=せんせいのツメ moves=みがわり,あさのひざし,ねむりごな,たいあたり hidden_power=いわ/37
+
+party 2p: 4
+ガーディ type=ほのお lv=50 sex=m hp=17 atk=94 def=46 spe=39 s_atk=57 s_def=59 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる happiness=250 hidden_power=ほのお/67
+キングラー type=みず lv=50 sex=m hp=140 atk=44 def=75 spe=59 s_atk=51 s_def=53 moves=はねる,バトンタッチ,だいばくはつ,どろぼう hidden_power=どく/64
+タッツー type=みず lv=50 sex=f hp=161 atk=116 def=49 spe=82 s_atk=56 s_def=53 item=きのみジュース moves=はねる,ギガドレイン,のろい,みねうち hidden_power=エスパー/32
+イシツブテ type=じめん/いわ lv=50 sex=m hp=193 atk=90 def=42 spe=101 s_atk=46 s_def=100 item=たべのこし moves=すなあらし,はかいこうせん,ねむりごな,ミラーコート hidden_power=ドラゴン/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move4 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 1/256 => yes
+2p focus_band: 30/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move1

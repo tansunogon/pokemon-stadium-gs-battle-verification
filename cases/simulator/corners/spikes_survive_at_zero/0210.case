@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+ゴマゾウ type=じめん lv=50 sex=m hp=116 atk=83 def=45 spe=187 s_atk=95 s_def=49 moves=まきびし,ちきゅうなげ,みがわり,まもる happiness=140 hidden_power=ドラゴン/53
+コダック type=みず lv=50 sex=m hp=55 atk=78 def=42 spe=98 s_atk=75 s_def=71 item=おうごんのみ moves=はねる,たいあたり,あさのひざし,みがわり hidden_power=かくとう/67
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=127 atk=40 def=81 spe=106 s_atk=56 s_def=91 item=きのみジュース moves=ちきゅうなげ,みらいよち,ねむりごな,リフレクター hidden_power=みず/54
+
+party 2p: 4
+ヤドン type=みず/エスパー lv=50 sex=m hp=54 atk=94 def=108 spe=12 s_atk=109 s_def=119 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,こらえる hidden_power=むし/57
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=77 atk=47 def=94 spe=77 s_atk=66 s_def=42 moves=はねる,なみのり,ギガドレイン,ねむる hidden_power=こおり/48
+ドククラゲ type=みず/どく lv=50 sex=f hp=103 atk=138 def=63 spe=87 s_atk=90 s_def=82 item=せんせいのツメ moves=はねる,はかいこうせん,ねむる,のろい happiness=62 hidden_power=いわ/44
+スイクン type=みず lv=50 sex=none hp=160 atk=47 def=73 spe=118 s_atk=57 s_def=109 moves=のろい,だいばくはつ,どくどく,こらえる hidden_power=じめん/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move4 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 1/256 => yes
+2p focus_band: 8/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move4 2p=move1

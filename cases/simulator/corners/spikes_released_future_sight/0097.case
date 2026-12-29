@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=14 sex=m hp=128 atk=106 def=112 spe=87 s_atk=92 s_def=56 moves=ナイトヘッド,きしかいせい,ねむりごな,じたばた hidden_power=ほのお/54
+ロコン type=ほのお lv=10 sex=f hp=40 atk=95 def=96 spe=119 s_atk=58 s_def=55 item=たべのこし moves=ちきゅうなげ,ふきとばし,すなあらし,たいあたり happiness=154 hidden_power=いわ/44
+ノコッチ type=ノーマル lv=50 sex=m hp=18 atk=113 def=106 spe=45 s_atk=180 s_def=44 item=きあいのハチマキ moves=ナイトヘッド,まきびし,ねごと,みらいよち hidden_power=ドラゴン/59
+
+party 2p: 4
+フシギソウ type=くさ/どく lv=50 sex=m hp=16 atk=136 def=101 spe=118 s_atk=129 s_def=42 moves=どくのこな,ふくろだたき,ゆびをふる,はらだいこ hidden_power=くさ/66
+ミュウツー type=エスパー lv=37 sex=none hp=11 atk=75 def=67 spe=119 s_atk=82 s_def=67 item=きあいのハチマキ moves=ちきゅうなげ,だいばくはつ,ふくろだたき,みがわり happiness=20 hidden_power=でんき/69
+ニドリーナ type=どく lv=14 sex=f hp=55 atk=139 def=61 spe=128 s_atk=81 s_def=131 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=かくとう/39
+スリーパー type=エスパー lv=50 sex=f hp=172 atk=76 def=51 spe=175 s_atk=133 s_def=78 item=きあいのハチマキ moves=カウンター,はねる,ねむりごな,だましうち hidden_power=でんき/34
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+2p focus_band: 31/256 => no
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 5/19 => 2
+1p sleep_talk: みらいよち
+1p future_damage: 38/39 => 254
+1p future_accuracy: 230/256 => no
+
+turn 10
+choose: 1p=move1 2p=move3
+2p accuracy: 192/256 => no

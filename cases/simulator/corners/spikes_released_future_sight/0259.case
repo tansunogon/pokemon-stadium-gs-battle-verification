@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ビードル type=どく/むし lv=50 sex=m hp=166 atk=45 def=63 spe=98 s_atk=75 s_def=48 moves=ナイトヘッド,ゆびをふる,だいばくはつ,アンコール hidden_power=あく/68
+タッツー type=みず lv=15 sex=m hp=16 atk=135 def=58 spe=57 s_atk=82 s_def=55 item=きあいのハチマキ moves=ちきゅうなげ,のろい,いたみわけ,おいうち hidden_power=かくとう/64
+トゲチック type=ノーマル/ひこう lv=15 sex=m hp=70 atk=140 def=42 spe=30 s_atk=231 s_def=77 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=ゴースト/41
+ウツボット type=くさ/どく lv=50 sex=m hp=196 atk=128 def=67 spe=111 s_atk=58 s_def=112 item=きのみ moves=どろぼう,でんこうせっか,なみのり,おいうち happiness=2 hidden_power=ゴースト/67
+
+party 2p: 5
+トサキント type=みず lv=50 sex=m hp=51 atk=73 def=71 spe=131 s_atk=65 s_def=95 moves=どくどく,あさのひざし,ほえる,ねむる happiness=46 hidden_power=ひこう/67
+ピクシー type=ノーマル lv=15 sex=f hp=16 atk=98 def=77 spe=120 s_atk=91 s_def=58 item=せんせいのツメ moves=ちきゅうなげ,のろい,ミラーコート,いやしのすず hidden_power=みず/59
+ベトベトン type=どく lv=55 sex=m hp=17 atk=55 def=130 spe=46 s_atk=104 s_def=88 moves=ちきゅうなげ,まきびし,はねる hidden_power=あく/54
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=229 atk=82 def=100 spe=114 s_atk=44 s_def=105 item=せんせいのツメ moves=がまん,はねる,ねむりごな,しんぴのまもり hidden_power=ほのお/66
+ピカチュウ type=でんき lv=50 sex=f hp=149 atk=57 def=47 spe=56 s_atk=41 s_def=106 item=きせきのみ moves=やどりぎのタネ,まきつく,きしかいせい,ギガドレイン hidden_power=かくとう/49
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 21/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+2p quick_claw: 61/256 => no
+2p bide_turns: 2/2 => 4
+1p future_damage: 4/39 => 220
+1p future_accuracy: 189/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+2p quick_claw: 204/256 => no
+
+turn 11
+choose: 1p=move1 2p=move2
+2p quick_claw: 52/256 => yes

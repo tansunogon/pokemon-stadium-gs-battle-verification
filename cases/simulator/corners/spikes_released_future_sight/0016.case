@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+バンギラス type=いわ/あく lv=50 sex=m hp=114 atk=131 def=94 spe=67 s_atk=73 s_def=58 moves=はねる,じばく,リフレクター,あさのひざし hidden_power=ほのお/58
+カブト type=みず/いわ lv=55 sex=m hp=57 atk=73 def=58 spe=41 s_atk=108 s_def=94 item=せんせいのツメ moves=ちきゅうなげ,まきつく,きしかいせい,じばく hidden_power=どく/40
+キレイハナ type=くさ lv=50 sex=f hp=15 atk=43 def=76 spe=58 s_atk=90 s_def=123 moves=ナイトヘッド,まきびし,はねる happiness=131 hidden_power=かくとう/47
+イノムー type=こおり/じめん lv=50 sex=m hp=101 atk=48 def=134 spe=130 s_atk=128 s_def=108 item=たべのこし moves=カウンター,はねる,ねむりごな,どくどく happiness=217 hidden_power=むし/57
+ハリーセン type=みず/どく lv=50 sex=m hp=170 atk=94 def=67 spe=70 s_atk=78 s_def=131 item=おうごんのみ moves=みちづれ,ねむりごな,みねうち,どくどく hidden_power=いわ/68
+
+party 2p: 4
+カビゴン type=ノーマル lv=100 sex=m hp=168 atk=81 def=94 spe=66 s_atk=135 s_def=137 moves=ナイトヘッド,ふきとばし,だましうち,やどりぎのタネ hidden_power=じめん/42
+カメール type=みず lv=50 sex=m hp=58 atk=109 def=68 spe=71 s_atk=72 s_def=120 item=せんせいのツメ moves=ちきゅうなげ,ゆびをふる,どろぼう,まきびし hidden_power=あく/32
+レディアン type=ひこう/むし lv=14 sex=f hp=82 atk=134 def=98 spe=112 s_atk=216 s_def=72 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=ひこう/34
+ウソッキー type=いわ lv=50 sex=m hp=104 atk=78 def=80 spe=94 s_atk=44 s_def=84 item=たべのこし moves=ゆびをふる,おいうち,ねむる,まもる hidden_power=こおり/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 83/256 => no
+2p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move2
+
+turn 10
+choose: 1p=move1 2p=move4
+
+turn 11
+choose: 1p=move2 2p=move3
+2p crit: 9/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 14/256 => yes

@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+ナッシー type=くさ/エスパー lv=50 sex=f hp=54 atk=69 def=82 spe=43 s_atk=63 s_def=50 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,あやしいひかり hidden_power=かくとう/49
+リザード type=ほのお lv=50 sex=m hp=96 atk=120 def=56 spe=91 s_atk=82 s_def=82 moves=はねる,ほえる,おいうち,じたばた happiness=94 hidden_power=エスパー/44
+マグマッグ type=ほのお lv=50 sex=f hp=155 atk=119 def=61 spe=123 s_atk=93 s_def=128 item=せんせいのツメ moves=はねる,たいあたり,あやしいひかり,みちづれ hidden_power=いわ/36
+
+party 2p: 2
+マリルリ type=みず lv=50 sex=f hp=91 atk=77 def=139 spe=78 s_atk=128 s_def=98 moves=まきびし,ナイトヘッド,ほろびのうた,こらえる hidden_power=ひこう/36
+サイドン type=じめん/いわ lv=50 sex=m hp=92 atk=63 def=47 spe=161 s_atk=83 s_def=85 item=きのみ moves=はねる,すてみタックル,じたばた,ほえる hidden_power=どく/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 37/39 => 253
+1p focus_band: 13/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+1p focus_band: 2/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move4
+replace: 1p=3
+2p force_switch: 1
+replace: 1p=3

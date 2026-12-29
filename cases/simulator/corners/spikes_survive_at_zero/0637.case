@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+モルフォン type=どく/むし lv=50 sex=f hp=18 atk=90 def=78 spe=52 s_atk=77 s_def=128 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ミラーコート,はねる hidden_power=くさ/47
+キャタピー type=むし lv=50 sex=f hp=177 atk=111 def=54 spe=70 s_atk=105 s_def=100 moves=はねる,たいあたり,アンコール,リフレクター happiness=80 hidden_power=ドラゴン/37
+ニドラン♀ type=どく lv=50 sex=f hp=64 atk=136 def=58 spe=74 s_atk=88 s_def=82 item=きのみジュース moves=はねる,おいうち,あさのひざし,じたばた hidden_power=エスパー/60
+
+party 2p: 3
+ガルーラ type=ノーマル lv=16 sex=f hp=72 atk=116 def=86 spe=104 s_atk=76 s_def=136 moves=まきびし,ちきゅうなげ,じこさいせい,がまん happiness=236 hidden_power=あく/58
+ハピナス type=ノーマル lv=50 sex=f hp=23 atk=77 def=95 spe=135 s_atk=61 s_def=132 item=たべのこし moves=はねる,すいとる,ねむる,どくどく hidden_power=エスパー/38
+ライチュウ type=でんき lv=50 sex=f hp=157 atk=60 def=44 spe=96 s_atk=113 s_def=87 moves=みらいよち,やどりぎのタネ,はかいこうせん,ねむりごな happiness=236 hidden_power=いわ/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+1p focus_band: 29/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=switch3 2p=move2
+2p crit: 188/256 => no
+2p damage: 9/39 => 225

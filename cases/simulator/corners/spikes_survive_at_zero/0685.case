@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+バリヤード type=エスパー lv=50 sex=f hp=57 atk=109 def=124 spe=58 s_atk=122 s_def=59 moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=じめん/46
+ヒノアラシ type=ほのお lv=50 sex=m hp=95 atk=85 def=55 spe=124 s_atk=136 s_def=129 moves=はねる,とっしん,バトンタッチ,ギガドレイン happiness=12 hidden_power=くさ/62
+パラセクト type=くさ/むし lv=50 sex=m hp=173 atk=120 def=40 spe=113 s_atk=90 s_def=73 item=おうごんのみ moves=はねる,ゆびをふる,ふくろだたき,みちづれ hidden_power=じめん/60
+エンテイ type=ほのお lv=50 sex=none hp=63 atk=116 def=117 spe=58 s_atk=113 s_def=90 item=きのみ moves=やどりぎのタネ,へんしん,みらいよち,しんぴのまもり hidden_power=かくとう/46
+
+party 2p: 4
+ピチュー type=でんき lv=50 sex=f hp=150 atk=122 def=138 spe=105 s_atk=115 s_def=53 moves=まきびし,ナイトヘッド,ミラーコート,みらいよち hidden_power=あく/37
+ナッシー type=くさ/エスパー lv=50 sex=m hp=11 atk=124 def=93 spe=79 s_atk=68 s_def=137 item=たべのこし moves=はねる,みねうち,メガドレイン,だいばくはつ hidden_power=あく/69
+ポリゴン２ type=ノーマル lv=50 sex=none hp=128 atk=102 def=42 spe=70 s_atk=43 s_def=73 item=きのみジュース moves=バトンタッチ,くろいまなざし,あやしいひかり,まきつく hidden_power=むし/57
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=157 atk=48 def=124 spe=138 s_atk=81 s_def=82 item=きせきのみ moves=カウンター,いやしのすず,しんぴのまもり,ほえる hidden_power=でんき/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 1/39 => 217
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 256/256 => no
+2p damage: 39/39 => 255
+replace: 1p=3
+
+turn 7
+choose: 1p=switch4 2p=move3
+2p crit: 18/256 => no
+2p damage: 39/39 => 255

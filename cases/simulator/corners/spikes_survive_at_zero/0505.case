@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+イトマル type=どく/むし lv=50 sex=f hp=16 atk=117 def=132 spe=48 s_atk=52 s_def=71 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,でんじは hidden_power=かくとう/33
+ポリゴン２ type=ノーマル lv=50 sex=none hp=145 atk=128 def=68 spe=125 s_atk=91 s_def=81 moves=はねる,たいあたり,じこさいせい,のろい hidden_power=みず/46
+イトマル type=どく/むし lv=50 sex=f hp=192 atk=72 def=108 spe=93 s_atk=52 s_def=69 moves=はねる,ギガドレイン,まきびし,じたばた hidden_power=あく/47
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=14 sex=f hp=142 atk=135 def=72 spe=170 s_atk=88 s_def=126 moves=まきびし,ちきゅうなげ,あやしいひかり,いやしのすず hidden_power=でんき/41
+ポリゴン type=ノーマル lv=50 sex=none hp=245 atk=79 def=78 spe=197 s_atk=41 s_def=119 moves=はねる,すいとる,やどりぎのタネ,あさのひざし happiness=113 hidden_power=みず/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+1p focus_band: 12/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=move3
+2p accuracy: 147/256 => yes

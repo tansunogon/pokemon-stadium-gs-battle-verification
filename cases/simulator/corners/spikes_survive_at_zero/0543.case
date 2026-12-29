@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+コイル type=でんき/はがね lv=50 sex=none hp=17 atk=110 def=63 spe=18 s_atk=109 s_def=112 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,のろい happiness=189 hidden_power=エスパー/64
+サンダー type=でんき/ひこう lv=50 sex=none hp=188 atk=58 def=51 spe=83 s_atk=75 s_def=92 moves=はねる,たいあたり,じこさいせい,こらえる happiness=22 hidden_power=むし/64
+モンジャラ type=くさ lv=50 sex=m hp=123 atk=60 def=99 spe=79 s_atk=41 s_def=133 moves=はねる,どろぼう,じたばた,ほろびのうた happiness=124 hidden_power=ひこう/55
+パルシェン type=みず/こおり lv=50 sex=m hp=82 atk=113 def=102 spe=88 s_atk=72 s_def=74 item=きせきのみ moves=リフレクター,みらいよち,ほえる,きしかいせい happiness=109 hidden_power=エスパー/67
+
+party 2p: 3
+スリーパー type=エスパー lv=16 sex=f hp=97 atk=82 def=69 spe=92 s_atk=68 s_def=138 moves=まきびし,ナイトヘッド,まきつく,やどりぎのタネ hidden_power=いわ/32
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=54 atk=45 def=94 spe=143 s_atk=56 s_def=74 item=きのみジュース moves=はねる,メガドレイン,やどりぎのタネ,みがわり hidden_power=でんき/54
+リザード type=ほのお lv=50 sex=m hp=190 atk=78 def=101 spe=71 s_atk=72 s_def=119 item=たべのこし moves=ミラーコート,ほろびのうた,だいばくはつ,バトンタッチ hidden_power=くさ/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move4
+1p crit: 256/256 => no
+1p damage: 4/39 => 220
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+1p focus_band: 3/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+replace: 1p=3
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 18/256 => no
+2p damage: 2/39 => 218

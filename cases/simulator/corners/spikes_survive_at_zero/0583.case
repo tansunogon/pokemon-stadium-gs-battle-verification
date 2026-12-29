@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+メタモン type=ノーマル lv=50 sex=none hp=17 atk=72 def=64 spe=32 s_atk=123 s_def=109 moves=ほろびのうた,バトンタッチ,はねる,のろい hidden_power=エスパー/48
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=130 atk=129 def=73 spe=43 s_atk=92 s_def=97 moves=はねる,こうそくスピン,すなあらし,あさのひざし happiness=1 hidden_power=こおり/42
+オオタチ type=ノーマル lv=50 sex=f hp=119 atk=42 def=132 spe=131 s_atk=49 s_def=41 item=たべのこし moves=はねる,いたみわけ,どくどく,まきつく hidden_power=どく/46
+
+party 2p: 4
+コイル type=でんき/はがね lv=15 sex=none hp=71 atk=93 def=125 spe=164 s_atk=67 s_def=116 moves=まきびし,ちきゅうなげ,なみのり,きしかいせい hidden_power=ひこう/36
+ドククラゲ type=みず/どく lv=50 sex=f hp=63 atk=85 def=94 spe=179 s_atk=113 s_def=119 moves=はねる,みねうち,あさのひざし,みがわり happiness=197 hidden_power=でんき/49
+ヒマナッツ type=くさ lv=50 sex=f hp=130 atk=52 def=104 spe=53 s_atk=86 s_def=73 item=きせきのみ moves=はかいこうせん,ミラーコート,でんじは,とっしん happiness=165 hidden_power=どく/36
+テッポウオ type=みず lv=50 sex=f hp=135 atk=49 def=82 spe=95 s_atk=62 s_def=85 item=きのみジュース moves=やどりぎのタネ,でんじは,あやしいひかり,じばく hidden_power=どく/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move4
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 156/256 => no
+2p damage: 3/39 => 219

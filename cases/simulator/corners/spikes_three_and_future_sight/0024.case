@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 6
+サワムラー type=かくとう lv=15 sex=m hp=120 atk=46 def=70 spe=53 s_atk=115 s_def=72 moves=ナイトヘッド,ギガドレイン,アンコール,ほえる hidden_power=くさ/44
+サナギラス type=じめん/いわ lv=10 sex=f hp=196 atk=113 def=114 spe=86 s_atk=105 s_def=140 moves=ちきゅうなげ,バトンタッチ,みらいよち,へんしん hidden_power=はがね/41
+ヒメグマ type=ノーマル lv=16 sex=f hp=115 atk=98 def=66 spe=76 s_atk=41 s_def=107 item=きあいのハチマキ moves=ナイトヘッド,バトンタッチ,なみのり,じばく hidden_power=ほのお/31
+テッポウオ type=みず lv=55 sex=f hp=62 atk=124 def=53 spe=99 s_atk=202 s_def=116 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,とっしん,みらいよち hidden_power=エスパー/45
+スリーパー type=エスパー lv=50 sex=f hp=120 atk=119 def=79 spe=89 s_atk=90 s_def=45 item=きのみジュース moves=じこさいせい,どくどく,のろい,へんしん happiness=45 hidden_power=でんき/42
+マダツボミ type=くさ/どく lv=50 sex=f hp=72 atk=72 def=52 spe=51 s_atk=71 s_def=58 item=きのみジュース moves=バトンタッチ,あさのひざし,とっしん,がまん hidden_power=いわ/42
+
+party 2p: 5
+ミュウツー type=エスパー lv=50 sex=none hp=16 atk=72 def=64 spe=64 s_atk=70 s_def=83 item=きあいのハチマキ moves=はねる,とっしん,しんぴのまもり,だいばくはつ happiness=242 hidden_power=ほのお/33
+カメール type=みず lv=50 sex=m hp=11 atk=126 def=49 spe=77 s_atk=73 s_def=83 item=きあいのハチマキ moves=どくのこな,まきつく,へんしん,しんぴのまもり happiness=16 hidden_power=かくとう/66
+バンギラス type=いわ/あく lv=100 sex=f hp=17 atk=134 def=117 spe=74 s_atk=73 s_def=48 item=きあいのハチマキ moves=ちきゅうなげ,あさのひざし,まきつく,ほえる hidden_power=ひこう/47
+バタフリー type=ひこう/むし lv=55 sex=m hp=62 atk=76 def=129 spe=74 s_atk=66 s_def=92 moves=ちきゅうなげ,まきびし,とっしん,はねる happiness=150 hidden_power=ゴースト/62
+レディアン type=ひこう/むし lv=50 sex=f hp=94 atk=127 def=62 spe=76 s_atk=134 s_def=91 item=おうごんのみ moves=あやしいひかり,じばく,ゆびをふる,たいあたり hidden_power=でんき/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 1/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move1 2p=move3
+2p metronome: ようかいえき
+2p crit: 158/256 => no
+2p damage: 6/39 => 222
+1p focus_band: 26/256 => yes
+2p secondary: 74/256 => no

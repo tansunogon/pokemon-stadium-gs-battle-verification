@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+フーディン type=エスパー lv=55 sex=m hp=159 atk=102 def=96 spe=121 s_atk=129 s_def=118 moves=ナイトヘッド,やどりぎのタネ,ミラーコート,すなあらし hidden_power=ゴースト/67
+ミルタンク type=ノーマル lv=33 sex=f hp=17 atk=51 def=136 spe=102 s_atk=64 s_def=100 item=たべのこし moves=ちきゅうなげ,だましうち,あやしいひかり,ふくろだたき hidden_power=はがね/60
+ガルーラ type=ノーマル lv=100 sex=f hp=17 atk=113 def=67 spe=117 s_atk=101 s_def=126 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=171 hidden_power=くさ/36
+ガラガラ type=じめん lv=50 sex=m hp=158 atk=59 def=84 spe=136 s_atk=96 s_def=48 item=きのみ moves=いたみわけ,ふくろだたき,まきつく,バトンタッチ hidden_power=あく/57
+ワンリキー type=かくとう lv=50 sex=m hp=136 atk=123 def=94 spe=73 s_atk=115 s_def=126 item=たべのこし moves=とっしん,みらいよち,たいあたり,みちづれ happiness=18 hidden_power=あく/38
+
+party 2p: 4
+ムチュール type=こおり/エスパー lv=50 sex=f hp=57 atk=52 def=43 spe=61 s_atk=45 s_def=45 moves=どくのこな,みねうち,ほろびのうた,なみのり hidden_power=くさ/52
+ベトベター type=どく lv=15 sex=m hp=37 atk=130 def=124 spe=64 s_atk=124 s_def=53 item=せんせいのツメ moves=ちきゅうなげ,でんじは,だいばくはつ,みらいよち happiness=246 hidden_power=どく/64
+ピッピ type=ノーマル lv=14 sex=f hp=114 atk=47 def=85 spe=54 s_atk=137 s_def=96 moves=ちきゅうなげ,まきびし,はねる hidden_power=はがね/44
+プクリン type=ノーマル lv=50 sex=m hp=165 atk=41 def=52 spe=107 s_atk=117 s_def=83 moves=カウンター,はねる,ねむりごな,まきびし happiness=198 hidden_power=くさ/53
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 40/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 38/39 => 254
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 12/39 => 228
+1p future_accuracy: 229/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move2 2p=move3
+2p accuracy: 95/256 => yes
+2p sleep: 1/19 => 1

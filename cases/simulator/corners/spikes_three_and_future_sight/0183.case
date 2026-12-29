@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ヤドラン type=みず/エスパー lv=14 sex=m hp=164 atk=97 def=79 spe=54 s_atk=96 s_def=50 moves=ちきゅうなげ,バトンタッチ,やどりぎのタネ,のろい happiness=178 hidden_power=ほのお/60
+レディアン type=ひこう/むし lv=69 sex=m hp=191 atk=137 def=44 spe=107 s_atk=126 s_def=72 moves=ちきゅうなげ,ふくろだたき,ギガドレイン,こらえる hidden_power=ドラゴン/54
+アンノーン type=エスパー lv=100 sex=none hp=51 atk=42 def=110 spe=129 s_atk=85 s_def=79 item=きあいのハチマキ moves=ちきゅうなげ,ふくろだたき,いやしのすず,みちづれ hidden_power=じめん/51
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=55 atk=109 def=136 spe=114 s_atk=207 s_def=105 moves=ナイトヘッド,まきびし,だいばくはつ,みらいよち happiness=181 hidden_power=あく/65
+ウリムー type=こおり/じめん lv=50 sex=m hp=103 atk=63 def=105 spe=69 s_atk=94 s_def=57 item=たべのこし moves=しんぴのまもり,ミラーコート,こうそくスピン,みらいよち hidden_power=かくとう/60
+
+party 2p: 5
+メガニウム type=くさ lv=50 sex=m hp=16 atk=98 def=98 spe=84 s_atk=137 s_def=134 moves=どくのこな,とっしん,みらいよち,ねむりごな happiness=211 hidden_power=いわ/64
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=78 atk=66 def=51 spe=101 s_atk=125 s_def=56 moves=どくのこな,しんぴのまもり,ほろびのうた,ねむる hidden_power=ドラゴン/32
+ニューラ type=こおり/あく lv=50 sex=m hp=101 atk=68 def=124 spe=84 s_atk=53 s_def=69 moves=ナイトヘッド,でんじは,じこさいせい,くろいまなざし happiness=90 hidden_power=エスパー/69
+ヘルガー type=ほのお/あく lv=50 sex=f hp=51 atk=63 def=91 spe=139 s_atk=92 s_def=61 moves=ナイトヘッド,まきびし,たいあたり,はねる happiness=141 hidden_power=いわ/36
+マダツボミ type=くさ/どく lv=50 sex=f hp=101 atk=41 def=131 spe=80 s_atk=75 s_def=136 item=たべのこし moves=じばく,のろい,たいあたり,みがわり hidden_power=むし/43
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 1/256 => yes
+replace: 1p=3
+replace: 1p=5
+1p future_damage: 30/39 => 246
+1p future_accuracy: 193/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move1 2p=move2

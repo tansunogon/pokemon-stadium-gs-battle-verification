@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+レディアン type=ひこう/むし lv=10 sex=m hp=126 atk=82 def=136 spe=193 s_atk=55 s_def=72 moves=まきびし,ナイトヘッド,くろいまなざし,へんしん hidden_power=みず/59
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=29 atk=130 def=82 spe=175 s_atk=130 s_def=118 item=きせきのみ moves=はねる,みねうち,タマゴうみ,すなあらし hidden_power=くさ/66
+スイクン type=みず lv=50 sex=none hp=71 atk=44 def=57 spe=129 s_atk=61 s_def=117 item=たべのこし moves=まきびし,どろぼう,どくどく,へんしん hidden_power=みず/34
+
+party 2p: 4
+マリルリ type=みず lv=50 sex=m hp=11 atk=95 def=99 spe=60 s_atk=59 s_def=44 moves=ほろびのうた,バトンタッチ,カウンター,はねる happiness=35 hidden_power=みず/52
+コイル type=でんき/はがね lv=50 sex=none hp=92 atk=86 def=84 spe=82 s_atk=133 s_def=50 moves=はねる,ちきゅうなげ,バトンタッチ,まきびし hidden_power=ほのお/34
+ランターン type=みず/でんき lv=50 sex=f hp=93 atk=104 def=136 spe=126 s_atk=77 s_def=126 item=せんせいのツメ moves=はねる,のろい,たいあたり,くろいまなざし hidden_power=はがね/34
+ハピナス type=ノーマル lv=50 sex=f hp=164 atk=120 def=118 spe=46 s_atk=108 s_def=64 item=たべのこし moves=すなあらし,まもる,のろい,こらえる hidden_power=かくとう/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 14/39 => 230
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+replace: 2p=3

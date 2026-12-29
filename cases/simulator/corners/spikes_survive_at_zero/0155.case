@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+マタドガス type=どく lv=50 sex=f hp=16 atk=75 def=75 spe=21 s_atk=97 s_def=131 moves=ほろびのうた,バトンタッチ,はねる,とっしん hidden_power=こおり/33
+メノクラゲ type=みず/どく lv=50 sex=m hp=87 atk=122 def=102 spe=120 s_atk=102 s_def=96 moves=はねる,とっしん,ミラーコート,みちづれ hidden_power=いわ/64
+ベトベトン type=どく lv=50 sex=f hp=192 atk=70 def=59 spe=63 s_atk=67 s_def=74 item=せんせいのツメ moves=はねる,こらえる,ほえる,おいうち hidden_power=かくとう/36
+デンリュウ type=でんき lv=50 sex=f hp=73 atk=135 def=74 spe=92 s_atk=140 s_def=77 item=おうごんのみ moves=じたばた,じこさいせい,がまん,やどりぎのタネ happiness=171 hidden_power=エスパー/45
+
+party 2p: 3
+シードラ type=みず lv=14 sex=m hp=120 atk=55 def=58 spe=153 s_atk=81 s_def=81 moves=まきびし,ナイトヘッド,たいあたり,まもる happiness=76 hidden_power=むし/69
+チコリータ type=くさ lv=50 sex=m hp=16 atk=108 def=66 spe=138 s_atk=81 s_def=120 item=きあいのハチマキ moves=はねる,みねうち,じこさいせい,こうそくスピン hidden_power=エスパー/66
+ゴローン type=じめん/いわ lv=50 sex=f hp=177 atk=124 def=128 spe=45 s_atk=71 s_def=121 moves=おいうち,じたばた,だいばくはつ,へんしん hidden_power=こおり/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 36/39 => 252
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move3

@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=50 sex=f hp=57 atk=130 def=116 spe=33 s_atk=51 s_def=103 moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=エスパー/31
+キマワリ type=くさ lv=50 sex=f hp=70 atk=85 def=43 spe=123 s_atk=64 s_def=131 moves=はねる,ふくろだたき,あやしいひかり,すなあらし hidden_power=ドラゴン/34
+サンダー type=でんき/ひこう lv=50 sex=none hp=164 atk=83 def=58 spe=46 s_atk=106 s_def=66 item=きのみジュース moves=はねる,いたみわけ,とっしん,ふきとばし hidden_power=かくとう/35
+
+party 2p: 3
+ソーナンス type=エスパー lv=50 sex=f hp=186 atk=120 def=70 spe=171 s_atk=62 s_def=67 moves=まきびし,ちきゅうなげ,ふきとばし,どろぼう hidden_power=エスパー/47
+スターミー type=みず/エスパー lv=50 sex=none hp=33 atk=112 def=50 spe=61 s_atk=64 s_def=124 item=せんせいのツメ moves=はねる,みねうち,ねむる,どろぼう happiness=218 hidden_power=でんき/42
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=62 atk=88 def=54 spe=133 s_atk=85 s_def=90 item=きせきのみ moves=すなあらし,やどりぎのタネ,まきびし,へんしん happiness=223 hidden_power=でんき/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 186/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 29/39 => 245
+
+turn 6
+choose: 1p=move4 2p=move3
+2p quick_claw: 61/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 55/256 => yes

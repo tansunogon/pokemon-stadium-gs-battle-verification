@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ドンファン type=じめん lv=14 sex=m hp=139 atk=100 def=56 spe=47 s_atk=117 s_def=62 moves=ちきゅうなげ,じこさいせい,やどりぎのタネ,だましうち happiness=27 hidden_power=ゴースト/56
+サンド type=じめん lv=50 sex=f hp=134 atk=54 def=110 spe=106 s_atk=59 s_def=57 moves=ちきゅうなげ,みちづれ,バトンタッチ,みねうち happiness=96 hidden_power=はがね/35
+オドシシ type=ノーマル lv=14 sex=m hp=11 atk=58 def=82 spe=125 s_atk=105 s_def=113 moves=ちきゅうなげ,はかいこうせん,ゆびをふる,みねうち hidden_power=でんき/63
+ピクシー type=ノーマル lv=16 sex=f hp=16 atk=68 def=52 spe=88 s_atk=130 s_def=98 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,じばく,みらいよち happiness=245 hidden_power=ほのお/55
+デリバード type=こおり/ひこう lv=50 sex=m hp=77 atk=72 def=42 spe=64 s_atk=108 s_def=116 item=きのみ moves=のろい,でんじは,まきびし,ミラーコート hidden_power=ほのお/55
+
+party 2p: 5
+アリゲイツ type=みず lv=50 sex=m hp=15 atk=56 def=40 spe=113 s_atk=41 s_def=119 item=きあいのハチマキ moves=はねる,くろいまなざし,ミラーコート,みがわり hidden_power=かくとう/33
+フォレトス type=むし/はがね lv=50 sex=f hp=57 atk=93 def=50 spe=134 s_atk=85 s_def=110 moves=どくのこな,リフレクター,ふくろだたき,ちきゅうなげ hidden_power=ドラゴン/42
+ドンファン type=じめん lv=10 sex=f hp=16 atk=60 def=71 spe=134 s_atk=117 s_def=98 item=きあいのハチマキ moves=ちきゅうなげ,みねうち,のろい,まきびし happiness=206 hidden_power=みず/48
+ライチュウ type=でんき lv=14 sex=f hp=18 atk=44 def=126 spe=100 s_atk=76 s_def=41 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,じばく,はねる hidden_power=あく/47
+チョンチー type=みず/でんき lv=50 sex=m hp=194 atk=128 def=140 spe=54 s_atk=126 s_def=125 moves=ねむる,こらえる,みらいよち,たいあたり happiness=234 hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 20/39 => 236
+1p focus_band: 22/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move4 2p=move1
+1p future_damage: 34/39 => 250
+1p future_accuracy: 229/256 => yes

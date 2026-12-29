@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+サニーゴ type=みず/いわ lv=50 sex=f hp=56 atk=130 def=119 spe=16 s_atk=117 s_def=49 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,リフレクター hidden_power=じめん/36
+オムナイト type=みず/いわ lv=50 sex=m hp=178 atk=115 def=107 spe=131 s_atk=86 s_def=88 moves=はねる,たいあたり,きしかいせい,バトンタッチ happiness=109 hidden_power=みず/69
+バルキー type=かくとう lv=50 sex=m hp=60 atk=69 def=115 spe=54 s_atk=79 s_def=58 moves=はねる,こうそくスピン,なみのり,ほえる happiness=188 hidden_power=はがね/56
+ニョロトノ type=みず lv=50 sex=m hp=133 atk=43 def=113 spe=97 s_atk=44 s_def=133 item=きのみジュース moves=カウンター,おいうち,きしかいせい,じこさいせい happiness=217 hidden_power=あく/66
+
+party 2p: 3
+カポエラー type=かくとう lv=55 sex=m hp=173 atk=101 def=124 spe=183 s_atk=138 s_def=53 moves=まきびし,ちきゅうなげ,ギガドレイン,アンコール hidden_power=かくとう/52
+ラプラス type=みず/こおり lv=50 sex=m hp=87 atk=54 def=70 spe=168 s_atk=73 s_def=100 item=きのみジュース moves=はねる,ギガドレイン,メガドレイン,やどりぎのタネ hidden_power=あく/62
+イーブイ type=ノーマル lv=50 sex=m hp=169 atk=46 def=63 spe=75 s_atk=40 s_def=41 item=たべのこし moves=ふきとばし,でんじは,たいあたり,ミラーコート happiness=209 hidden_power=ほのお/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 36/39 => 252
+1p focus_band: 17/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 24/39 => 240
+1p focus_band: 6/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+2p accuracy: 129/256 => yes
+replace: 1p=4

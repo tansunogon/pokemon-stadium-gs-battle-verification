@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 6
+マタドガス type=どく lv=100 sex=f hp=180 atk=131 def=97 spe=137 s_atk=117 s_def=84 moves=ちきゅうなげ,こらえる,ねむる,みちづれ happiness=185 hidden_power=むし/36
+モルフォン type=どく/むし lv=55 sex=m hp=102 atk=120 def=121 spe=46 s_atk=99 s_def=72 moves=ちきゅうなげ,ふきとばし,とっしん,まきびし hidden_power=ひこう/56
+コイキング type=みず lv=50 sex=f hp=17 atk=40 def=119 spe=93 s_atk=70 s_def=48 moves=ちきゅうなげ,ギガドレイン,でんこうせっか,どくどく hidden_power=こおり/39
+フシギバナ type=くさ/どく lv=16 sex=m hp=54 atk=77 def=137 spe=76 s_atk=181 s_def=87 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=じめん/64
+ポリゴン type=ノーマル lv=50 sex=none hp=77 atk=64 def=112 spe=94 s_atk=67 s_def=57 item=たべのこし moves=ほえる,リフレクター,ねむる,カウンター hidden_power=こおり/69
+ケーシィ type=エスパー lv=50 sex=m hp=152 atk=85 def=102 spe=68 s_atk=56 s_def=85 moves=みがわり,はらだいこ,ねむる,ふくろだたき happiness=65 hidden_power=はがね/59
+
+party 2p: 5
+トゲピー type=ノーマル lv=50 sex=m hp=101 atk=40 def=78 spe=52 s_atk=137 s_def=80 moves=どくどく,とっしん,のろい,なみのり hidden_power=エスパー/57
+カビゴン type=ノーマル lv=50 sex=m hp=62 atk=64 def=40 spe=86 s_atk=131 s_def=41 item=きあいのハチマキ moves=どくのこな,おいうち,みねうち,リフレクター hidden_power=みず/44
+イノムー type=こおり/じめん lv=14 sex=f hp=57 atk=110 def=82 spe=42 s_atk=100 s_def=64 item=せんせいのツメ moves=ちきゅうなげ,だましうち,たいあたり,みちづれ hidden_power=ドラゴン/38
+コンパン type=どく/むし lv=50 sex=m hp=17 atk=117 def=56 spe=60 s_atk=76 s_def=138 moves=ナイトヘッド,まきびし,みちづれ,はねる hidden_power=あく/54
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=79 atk=108 def=93 spe=92 s_atk=100 s_def=96 item=きのみ moves=どろぼう,いたみわけ,ゆびをふる,リフレクター hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 12/39 => 228
+1p accuracy: 1/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move2 2p=move2

@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+デンリュウ type=でんき lv=50 sex=f hp=17 atk=104 def=93 spe=88 s_atk=54 s_def=110 item=きあいのハチマキ moves=はねる,へんしん,ギガドレイン,ふきとばし hidden_power=ひこう/33
+タマタマ type=くさ/エスパー lv=15 sex=m hp=54 atk=69 def=42 spe=128 s_atk=111 s_def=98 item=せんせいのツメ moves=ちきゅうなげ,しんぴのまもり,おいうち,ふきとばし happiness=74 hidden_power=くさ/63
+コクーン type=どく/むし lv=14 sex=f hp=51 atk=65 def=44 spe=135 s_atk=74 s_def=72 moves=ちきゅうなげ,まきびし,はねる hidden_power=こおり/32
+マタドガス type=どく lv=50 sex=m hp=205 atk=95 def=126 spe=62 s_atk=126 s_def=96 moves=カウンター,はねる,ねむりごな,しんぴのまもり happiness=1 hidden_power=かくとう/52
+トゲピー type=ノーマル lv=50 sex=m hp=125 atk=90 def=107 spe=94 s_atk=45 s_def=92 item=たべのこし moves=いたみわけ,くろいまなざし,たいあたり,みらいよち hidden_power=どく/66
+
+party 2p: 4
+ヤドキング type=みず/エスパー lv=16 sex=f hp=103 atk=108 def=117 spe=105 s_atk=46 s_def=48 moves=ナイトヘッド,がまん,カウンター,まきつく hidden_power=どく/39
+チコリータ type=くさ lv=50 sex=m hp=17 atk=97 def=59 spe=78 s_atk=66 s_def=79 item=たべのこし moves=ナイトヘッド,バトンタッチ,じこさいせい,どくどく hidden_power=ひこう/53
+エイパム type=ノーマル lv=50 sex=f hp=17 atk=41 def=114 spe=131 s_atk=210 s_def=86 moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち happiness=56 hidden_power=じめん/45
+カブト type=みず/いわ lv=50 sex=m hp=123 atk=113 def=56 spe=56 s_atk=43 s_def=104 moves=はらだいこ,だましうち,ミラーコート,いたみわけ hidden_power=あく/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 163/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 1/39 => 217
+2p future_accuracy: 140/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move3 2p=move1
+1p accuracy: 100/256 => yes
+1p sleep: 12/19 => 3

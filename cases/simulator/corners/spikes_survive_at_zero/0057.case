@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+チコリータ type=くさ lv=50 sex=m hp=101 atk=78 def=90 spe=20 s_atk=64 s_def=123 moves=ほろびのうた,バトンタッチ,カウンター,はねる happiness=247 hidden_power=エスパー/32
+チコリータ type=くさ lv=50 sex=m hp=78 atk=52 def=93 spe=105 s_atk=75 s_def=132 moves=はねる,あやしいひかり,とっしん,アンコール happiness=25 hidden_power=ひこう/52
+コクーン type=どく/むし lv=50 sex=f hp=102 atk=119 def=114 spe=56 s_atk=77 s_def=92 item=きのみジュース moves=はねる,ふきとばし,みらいよち,ちきゅうなげ happiness=157 hidden_power=みず/32
+
+party 2p: 3
+ゴマゾウ type=じめん lv=100 sex=f hp=92 atk=89 def=87 spe=192 s_atk=129 s_def=113 moves=まきびし,ナイトヘッド,ふきとばし,リフレクター hidden_power=あく/37
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=93 atk=96 def=133 spe=111 s_atk=99 s_def=138 item=おうごんのみ moves=はねる,みねうち,タマゴうみ,でんじは happiness=55 hidden_power=あく/42
+スリーパー type=エスパー lv=50 sex=f hp=89 atk=121 def=124 spe=64 s_atk=123 s_def=136 item=おうごんのみ moves=いやしのすず,すなあらし,いたみわけ,とっしん happiness=201 hidden_power=でんき/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 33/39 => 249
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move3 2p=switch3

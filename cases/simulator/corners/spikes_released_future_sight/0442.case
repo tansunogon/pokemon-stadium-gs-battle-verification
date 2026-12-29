@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+サンド type=じめん lv=50 sex=m hp=11 atk=135 def=135 spe=84 s_atk=98 s_def=117 item=きあいのハチマキ moves=どくのこな,やどりぎのタネ,みねうち,リフレクター hidden_power=ゴースト/68
+アーボ type=どく lv=16 sex=m hp=18 atk=87 def=96 spe=87 s_atk=55 s_def=74 item=きあいのハチマキ moves=ちきゅうなげ,こうそくスピン,ねむる,すなあらし hidden_power=でんき/52
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=51 atk=98 def=40 spe=52 s_atk=80 s_def=130 moves=ナイトヘッド,まきびし,はねる hidden_power=ドラゴン/69
+カビゴン type=ノーマル lv=50 sex=m hp=219 atk=132 def=105 spe=109 s_atk=52 s_def=65 moves=ミラーコート,はねる,ねむりごな,でんこうせっか hidden_power=ほのお/66
+バルキー type=かくとう lv=50 sex=m hp=148 atk=73 def=94 spe=66 s_atk=99 s_def=63 item=きのみジュース moves=リフレクター,まもる,みちづれ,いたみわけ happiness=95 hidden_power=ひこう/44
+
+party 2p: 5
+ライチュウ type=でんき lv=10 sex=m hp=149 atk=63 def=63 spe=120 s_atk=103 s_def=48 moves=ちきゅうなげ,どろぼう,みちづれ,やどりぎのタネ hidden_power=はがね/59
+デンリュウ type=でんき lv=16 sex=m hp=18 atk=89 def=110 spe=47 s_atk=92 s_def=58 item=せんせいのツメ moves=ナイトヘッド,みねうち,みらいよち,ふくろだたき hidden_power=でんき/59
+コクーン type=どく/むし lv=50 sex=f hp=75 atk=92 def=62 spe=50 s_atk=142 s_def=91 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち hidden_power=ドラゴン/42
+サンダー type=でんき/ひこう lv=50 sex=none hp=192 atk=103 def=100 spe=136 s_atk=75 s_def=54 item=きのみ moves=カウンター,ほえる,おいうち,みがわり happiness=248 hidden_power=あく/65
+フーディン type=エスパー lv=50 sex=m hp=197 atk=126 def=115 spe=55 s_atk=46 s_def=62 item=きのみジュース moves=どろぼう,おいうち,まきつく,リフレクター hidden_power=あく/41
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 19/39 => 235
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 36/39 => 252
+2p future_accuracy: 219/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move1 2p=move2

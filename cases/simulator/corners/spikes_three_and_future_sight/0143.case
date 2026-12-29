@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 6
+エンテイ type=ほのお lv=100 sex=none hp=132 atk=120 def=114 spe=42 s_atk=76 s_def=73 moves=ナイトヘッド,ミラーコート,やどりぎのタネ,まきびし hidden_power=じめん/52
+プリン type=ノーマル lv=10 sex=f hp=142 atk=54 def=59 spe=132 s_atk=87 s_def=43 moves=ちきゅうなげ,じこさいせい,みがわり,こうそくスピン hidden_power=ゴースト/52
+プクリン type=ノーマル lv=14 sex=f hp=57 atk=71 def=44 spe=74 s_atk=113 s_def=76 moves=ナイトヘッド,じばく,だいばくはつ,みちづれ hidden_power=どく/50
+エレブー type=でんき lv=100 sex=m hp=61 atk=55 def=98 spe=62 s_atk=107 s_def=67 moves=ちきゅうなげ,まきびし,だいばくはつ,みらいよち hidden_power=みず/61
+タマタマ type=くさ/エスパー lv=50 sex=f hp=187 atk=56 def=78 spe=61 s_atk=136 s_def=47 item=たべのこし moves=ギガドレイン,おいうち,みねうち,カウンター happiness=163 hidden_power=むし/47
+ニドキング type=どく/じめん lv=50 sex=m hp=68 atk=139 def=63 spe=120 s_atk=83 s_def=57 item=きあいのハチマキ moves=みらいよち,アンコール,でんこうせっか,ミラーコート hidden_power=むし/46
+
+party 2p: 6
+ピカチュウ type=でんき lv=50 sex=f hp=101 atk=117 def=95 spe=70 s_atk=101 s_def=81 moves=どくのこな,みらいよち,どろぼう,ふくろだたき hidden_power=エスパー/31
+スピアー type=どく/むし lv=50 sex=m hp=11 atk=40 def=67 spe=107 s_atk=52 s_def=53 item=きあいのハチマキ moves=どくのこな,とっしん,こらえる,じばく hidden_power=むし/68
+ゴース type=どく/ゴースト lv=50 sex=m hp=15 atk=98 def=113 spe=133 s_atk=60 s_def=47 item=せんせいのツメ moves=ちきゅうなげ,たいあたり,なみのり,しんぴのまもり happiness=232 hidden_power=ひこう/64
+ピジョット type=ノーマル/ひこう lv=55 sex=m hp=114 atk=138 def=47 spe=110 s_atk=129 s_def=121 moves=ナイトヘッド,まきびし,たいあたり,はねる hidden_power=くさ/58
+モンジャラ type=くさ lv=50 sex=m hp=91 atk=52 def=88 spe=55 s_atk=111 s_def=54 item=せんせいのツメ moves=あさのひざし,でんじは,ふきとばし,ほえる hidden_power=ひこう/70
+ベトベトン type=どく lv=50 sex=f hp=125 atk=107 def=95 spe=126 s_atk=63 s_def=44 item=きあいのハチマキ moves=ねむる,こうそくスピン,みらいよち,でんこうせっか hidden_power=どく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 19/256 => yes
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 1/256 => yes
+replace: 1p=3
+replace: 1p=1
+1p future_damage: 34/39 => 250
+1p future_accuracy: 216/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=switch5 2p=move3
+2p force_switch: 2

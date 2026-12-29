@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+エビワラー type=かくとう lv=50 sex=m hp=62 atk=132 def=93 spe=25 s_atk=115 s_def=130 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=じめん/40
+デンリュウ type=でんき lv=50 sex=f hp=136 atk=90 def=85 spe=98 s_atk=90 s_def=99 moves=はねる,バトンタッチ,どくどく,まもる hidden_power=あく/42
+ハガネール type=じめん/はがね lv=50 sex=m hp=98 atk=99 def=65 spe=52 s_atk=136 s_def=102 item=たべのこし moves=はねる,みちづれ,なみのり,きしかいせい hidden_power=でんき/70
+
+party 2p: 4
+ニドキング type=どく/じめん lv=55 sex=m hp=78 atk=42 def=135 spe=196 s_atk=119 s_def=129 moves=まきびし,ちきゅうなげ,みがわり,いやしのすず hidden_power=どく/56
+オコリザル type=かくとう lv=50 sex=f hp=221 atk=128 def=117 spe=141 s_atk=125 s_def=115 item=たべのこし moves=はねる,すてみタックル,じこさいせい,みがわり hidden_power=いわ/34
+ヤドン type=みず/エスパー lv=50 sex=m hp=124 atk=53 def=76 spe=58 s_atk=48 s_def=60 item=せんせいのツメ moves=きしかいせい,いたみわけ,おいうち,じたばた hidden_power=じめん/58
+イノムー type=こおり/じめん lv=50 sex=m hp=142 atk=51 def=79 spe=124 s_atk=73 s_def=68 moves=バトンタッチ,やどりぎのタネ,アンコール,まきつく hidden_power=かくとう/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move4
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 19/39 => 235
+1p focus_band: 10/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 82/256 => no
+2p damage: 24/39 => 240
+1p focus_band: 2/256 => yes

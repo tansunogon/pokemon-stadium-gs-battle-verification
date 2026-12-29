@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+エーフィ type=エスパー lv=14 sex=m hp=148 atk=107 def=135 spe=129 s_atk=101 s_def=104 moves=ナイトヘッド,のろい,すなあらし,しんぴのまもり happiness=146 hidden_power=どく/41
+モココ type=でんき lv=15 sex=m hp=155 atk=54 def=118 spe=67 s_atk=140 s_def=116 moves=ちきゅうなげ,ほえる,たいあたり,アンコール happiness=72 hidden_power=でんき/67
+ブラッキー type=あく lv=50 sex=m hp=34 atk=98 def=103 spe=46 s_atk=41 s_def=97 moves=ちきゅうなげ,こらえる,やどりぎのタネ,みがわり hidden_power=くさ/41
+フシギダネ type=くさ/どく lv=100 sex=m hp=17 atk=96 def=57 spe=52 s_atk=109 s_def=114 moves=ちきゅうなげ,まきびし,じばく,みらいよち hidden_power=でんき/36
+フーディン type=エスパー lv=50 sex=m hp=127 atk=112 def=114 spe=93 s_atk=116 s_def=72 item=たべのこし moves=ふくろだたき,はかいこうせん,あさのひざし,いやしのすず hidden_power=むし/55
+
+party 2p: 5
+メガニウム type=くさ lv=50 sex=m hp=16 atk=92 def=137 spe=114 s_atk=105 s_def=50 moves=どくどく,ギガドレイン,たいあたり,まもる happiness=127 hidden_power=どく/48
+ディグダ type=じめん lv=50 sex=f hp=16 atk=139 def=48 spe=78 s_atk=116 s_def=126 moves=どくどく,ほろびのうた,いやしのすず,いたみわけ hidden_power=ドラゴン/49
+ゼニガメ type=みず lv=30 sex=m hp=57 atk=85 def=134 spe=72 s_atk=89 s_def=121 moves=ナイトヘッド,こらえる,ねむる,きしかいせい happiness=147 hidden_power=エスパー/36
+ベロリンガ type=ノーマル lv=15 sex=m hp=114 atk=99 def=57 spe=47 s_atk=71 s_def=78 item=きあいのハチマキ moves=ナイトヘッド,まきびし,じばく,はねる hidden_power=エスパー/57
+オムスター type=みず/いわ lv=50 sex=m hp=159 atk=108 def=85 spe=96 s_atk=74 s_def=105 moves=ねむりごな,みねうち,のろい,あさのひざし hidden_power=どく/68
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 17/39 => 233
+2p focus_band: 129/256 => no
+replace: 1p=3 2p=3
+replace: 1p=1 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=switch5 2p=move3

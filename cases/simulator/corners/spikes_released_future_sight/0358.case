@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+ワタッコ type=くさ/ひこう lv=55 sex=f hp=186 atk=91 def=61 spe=67 s_atk=105 s_def=106 moves=ナイトヘッド,まもる,じこさいせい,ねむる hidden_power=いわ/31
+ププリン type=ノーマル lv=55 sex=f hp=109 atk=86 def=119 spe=104 s_atk=67 s_def=49 item=せんせいのツメ moves=ナイトヘッド,ねむる,ふくろだたき,カウンター hidden_power=かくとう/47
+ベロリンガ type=ノーマル lv=14 sex=f hp=19 atk=137 def=73 spe=80 s_atk=203 s_def=51 moves=ナイトヘッド,まきびし,だましうち,みらいよち hidden_power=あく/42
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=80 atk=69 def=116 spe=137 s_atk=98 s_def=71 item=たべのこし moves=ギガドレイン,やどりぎのタネ,のろい,あやしいひかり hidden_power=こおり/39
+
+party 2p: 5
+コンパン type=どく/むし lv=50 sex=f hp=56 atk=46 def=42 spe=65 s_atk=52 s_def=65 moves=はねる,でんじは,リフレクター,あさのひざし hidden_power=でんき/40
+キュウコン type=ほのお lv=100 sex=f hp=62 atk=42 def=92 spe=125 s_atk=71 s_def=52 item=せんせいのツメ moves=ちきゅうなげ,はらだいこ,いやしのすず,こうそくスピン happiness=252 hidden_power=みず/56
+ピチュー type=でんき lv=16 sex=m hp=16 atk=117 def=92 spe=88 s_atk=44 s_def=96 moves=ちきゅうなげ,まきびし,はねる hidden_power=じめん/60
+ドガース type=どく lv=50 sex=f hp=149 atk=123 def=101 spe=48 s_atk=96 s_def=119 item=きのみ moves=ミラーコート,はねる,ねむりごな,しんぴのまもり hidden_power=みず/36
+サンダース type=でんき lv=50 sex=m hp=117 atk=120 def=48 spe=88 s_atk=101 s_def=97 moves=みねうち,みらいよち,くろいまなざし,じばく hidden_power=はがね/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 126/256 => no
+1p quick_claw: 246/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 31/39 => 247
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 9/39 => 225
+1p future_accuracy: 52/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=switch1 2p=move4

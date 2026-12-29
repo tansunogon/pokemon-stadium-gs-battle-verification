@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+カメール type=みず lv=50 sex=m hp=80 atk=135 def=95 spe=41 s_atk=103 s_def=60 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ミラーコート,はねる happiness=175 hidden_power=こおり/46
+プテラ type=ひこう/いわ lv=50 sex=m hp=150 atk=72 def=115 spe=61 s_atk=139 s_def=87 moves=はねる,たいあたり,へんしん,だましうち hidden_power=あく/54
+ガラガラ type=じめん lv=50 sex=f hp=115 atk=107 def=132 spe=96 s_atk=94 s_def=78 item=せんせいのツメ moves=はねる,ふくろだたき,のろい,はらだいこ happiness=99 hidden_power=どく/49
+ヤドン type=みず/エスパー lv=50 sex=m hp=191 atk=135 def=137 spe=81 s_atk=57 s_def=125 item=たべのこし moves=こらえる,はらだいこ,じたばた,こうそくスピン hidden_power=みず/54
+
+party 2p: 2
+メノクラゲ type=みず/どく lv=70 sex=m hp=93 atk=53 def=122 spe=174 s_atk=102 s_def=60 moves=まきびし,ナイトヘッド,たいあたり,こうそくスピン happiness=49 hidden_power=ドラゴン/51
+ヤドラン type=みず/エスパー lv=50 sex=f hp=47 atk=74 def=136 spe=154 s_atk=117 s_def=116 item=たべのこし moves=はねる,ギガドレイン,じこさいせい,だいばくはつ happiness=100 hidden_power=ひこう/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 3/39 => 219
+1p focus_band: 20/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 142/256 => no
+2p damage: 15/39 => 231
+1p focus_band: 22/256 => yes
+replace: 1p=3

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+カメール type=みず lv=50 sex=m hp=17 atk=108 def=140 spe=29 s_atk=130 s_def=135 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ミラーコート,はねる hidden_power=じめん/31
+コンパン type=どく/むし lv=50 sex=m hp=103 atk=76 def=112 spe=121 s_atk=116 s_def=92 moves=はねる,たいあたり,のろい,じこさいせい hidden_power=じめん/68
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=64 atk=45 def=88 spe=105 s_atk=74 s_def=111 item=きのみジュース moves=はねる,のろい,ほろびのうた,じこさいせい hidden_power=みず/67
+エレブー type=でんき lv=50 sex=m hp=71 atk=138 def=115 spe=140 s_atk=113 s_def=71 moves=のろい,しんぴのまもり,だましうち,あやしいひかり hidden_power=こおり/41
+
+party 2p: 3
+マンキー type=かくとう lv=15 sex=f hp=177 atk=48 def=79 spe=78 s_atk=58 s_def=51 moves=まきびし,ちきゅうなげ,みがわり,まもる hidden_power=でんき/49
+ドガース type=どく lv=50 sex=f hp=87 atk=118 def=55 spe=174 s_atk=136 s_def=102 item=きのみ moves=はねる,メガドレイン,じたばた,がまん hidden_power=ドラゴン/38
+ケーシィ type=エスパー lv=50 sex=f hp=140 atk=52 def=91 spe=57 s_atk=87 s_def=99 item=たべのこし moves=ねむりごな,あやしいひかり,じこさいせい,いやしのすず hidden_power=ほのお/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 25/39 => 241
+1p focus_band: 20/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+1p focus_band: 1/256 => yes
+
+turn 7
+choose: 1p=switch3 2p=move1

@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+イトマル type=どく/むし lv=15 sex=m hp=186 atk=121 def=112 spe=104 s_atk=73 s_def=65 moves=ちきゅうなげ,おいうち,みらいよち,ギガドレイン hidden_power=くさ/61
+スリーパー type=エスパー lv=100 sex=m hp=57 atk=67 def=123 spe=138 s_atk=113 s_def=138 item=せんせいのツメ moves=ちきゅうなげ,カウンター,はらだいこ,こらえる hidden_power=かくとう/69
+ドーブル type=ノーマル lv=100 sex=f hp=18 atk=87 def=85 spe=26 s_atk=133 s_def=40 moves=ちきゅうなげ,まきびし,ねごと,みらいよち hidden_power=はがね/41
+ゴース type=どく/ゴースト lv=50 sex=m hp=188 atk=72 def=132 spe=50 s_atk=87 s_def=72 item=せんせいのツメ moves=じこさいせい,はらだいこ,いやしのすず,やどりぎのタネ hidden_power=ゴースト/53
+
+party 2p: 5
+ツボツボ type=むし/いわ lv=50 sex=m hp=17 atk=63 def=120 spe=64 s_atk=110 s_def=69 item=きあいのハチマキ moves=どくどく,みちづれ,きしかいせい,ねむりごな hidden_power=かくとう/69
+カメックス type=みず lv=50 sex=m hp=101 atk=125 def=63 spe=70 s_atk=61 s_def=54 moves=ちきゅうなげ,どろぼう,あさのひざし,ふくろだたき happiness=14 hidden_power=はがね/69
+コラッタ type=ノーマル lv=15 sex=f hp=101 atk=68 def=118 spe=64 s_atk=103 s_def=50 moves=ちきゅうなげ,まきびし,はねる hidden_power=ゴースト/36
+ペルシアン type=ノーマル lv=50 sex=m hp=165 atk=53 def=84 spe=193 s_atk=88 s_def=44 item=たべのこし moves=カウンター,はねる,ねむりごな,のろい hidden_power=じめん/52
+キングラー type=みず lv=50 sex=m hp=179 atk=135 def=40 spe=140 s_atk=45 s_def=94 item=おうごんのみ moves=すなあらし,なみのり,ミラーコート,おいうち happiness=230 hidden_power=エスパー/61
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 24/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 1/19 => 1
+1p sleep_talk: みらいよち
+1p future_damage: 5/39 => 221
+1p future_accuracy: 166/256 => yes
+replace: 2p=5
+
+turn 10
+choose: 1p=move3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 12/39 => 228
+replace: 1p=2
+replace: 1p=4

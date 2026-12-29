@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 3
+フシギダネ type=くさ/どく lv=100 sex=m hp=163 atk=95 def=100 spe=84 s_atk=49 s_def=119 moves=ちきゅうなげ,ふきとばし,ふくろだたき,こらえる hidden_power=はがね/59
+アンノーン type=エスパー lv=100 sex=none hp=58 atk=122 def=83 spe=56 s_atk=140 s_def=75 item=たべのこし moves=ちきゅうなげ,ふくろだたき,ギガドレイン,ふきとばし hidden_power=くさ/46
+メガニウム type=くさ lv=16 sex=f hp=63 atk=51 def=94 spe=95 s_atk=189 s_def=57 moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち happiness=33 hidden_power=いわ/32
+
+party 2p: 5
+ププリン type=ノーマル lv=50 sex=f hp=101 atk=61 def=83 spe=122 s_atk=128 s_def=92 moves=はねる,だましうち,ちきゅうなげ,じこさいせい happiness=0 hidden_power=はがね/64
+トランセル type=むし lv=50 sex=f hp=101 atk=83 def=57 spe=129 s_atk=118 s_def=68 item=せんせいのツメ moves=ちきゅうなげ,まきつく,なみのり,いたみわけ hidden_power=ドラゴン/46
+クヌギダマ type=むし lv=55 sex=f hp=18 atk=53 def=73 spe=110 s_atk=53 s_def=96 moves=ナイトヘッド,まきびし,はねる happiness=90 hidden_power=はがね/46
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=159 atk=82 def=136 spe=58 s_atk=65 s_def=86 moves=ミラーコート,はねる,ねむりごな,なみのり happiness=61 hidden_power=ひこう/68
+スターミー type=みず/エスパー lv=50 sex=none hp=191 atk=57 def=85 spe=126 s_atk=88 s_def=84 item=きせきのみ moves=ちきゅうなげ,みがわり,ふくろだたき,きしかいせい hidden_power=むし/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 54/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 37/39 => 253
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 2/39 => 218
+1p future_accuracy: 228/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+replace: 1p=2

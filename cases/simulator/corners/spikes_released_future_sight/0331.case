@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+ニドラン♀ type=どく lv=15 sex=f hp=180 atk=63 def=105 spe=103 s_atk=88 s_def=94 moves=ナイトヘッド,まもる,ほえる,はかいこうせん hidden_power=みず/57
+ピクシー type=ノーマル lv=10 sex=m hp=11 atk=134 def=49 spe=95 s_atk=55 s_def=50 moves=ナイトヘッド,じばく,なみのり,まきびし hidden_power=ドラゴン/56
+ケーシィ type=エスパー lv=10 sex=m hp=58 atk=132 def=41 spe=50 s_atk=232 s_def=88 moves=ちきゅうなげ,まきびし,だましうち,みらいよち hidden_power=エスパー/60
+メリープ type=でんき lv=50 sex=m hp=68 atk=126 def=103 spe=72 s_atk=63 s_def=42 item=おうごんのみ moves=くろいまなざし,ねむる,へんしん,ちきゅうなげ hidden_power=でんき/56
+エビワラー type=かくとう lv=50 sex=m hp=97 atk=122 def=129 spe=101 s_atk=112 s_def=68 item=せんせいのツメ moves=とっしん,やどりぎのタネ,ほろびのうた,すなあらし hidden_power=エスパー/70
+
+party 2p: 5
+ラプラス type=みず/こおり lv=50 sex=f hp=17 atk=51 def=114 spe=97 s_atk=115 s_def=103 moves=どくのこな,まきつく,たいあたり,カウンター hidden_power=くさ/37
+ダグトリオ type=じめん lv=10 sex=m hp=11 atk=139 def=89 spe=105 s_atk=111 s_def=139 item=たべのこし moves=ちきゅうなげ,じたばた,だましうち,あさのひざし happiness=101 hidden_power=むし/61
+ソーナンス type=エスパー lv=50 sex=f hp=11 atk=95 def=107 spe=92 s_atk=52 s_def=114 moves=ちきゅうなげ,まきびし,はねる hidden_power=じめん/41
+チコリータ type=くさ lv=50 sex=m hp=202 atk=116 def=118 spe=91 s_atk=116 s_def=77 item=きのみジュース moves=ミラーコート,はねる,ねむりごな,しんぴのまもり hidden_power=むし/54
+チョンチー type=みず/でんき lv=50 sex=m hp=159 atk=100 def=133 spe=139 s_atk=41 s_def=58 moves=まもる,いたみわけ,はらだいこ,こらえる happiness=211 hidden_power=むし/54
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 13/39 => 229
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 21/39 => 237
+1p future_accuracy: 158/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move4 2p=move4

@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ジュゴン type=みず/こおり lv=50 sex=f hp=195 atk=85 def=127 spe=61 s_atk=54 s_def=59 moves=ちきゅうなげ,きしかいせい,くろいまなざし,ゆびをふる hidden_power=くさ/31
+ケーシィ type=エスパー lv=55 sex=m hp=195 atk=124 def=65 spe=84 s_atk=111 s_def=121 moves=ナイトヘッド,ゆびをふる,ふきとばし,あやしいひかり hidden_power=ひこう/40
+ドククラゲ type=みず/どく lv=12 sex=f hp=101 atk=47 def=71 spe=48 s_atk=123 s_def=102 moves=ナイトヘッド,ねむりごな,たいあたり,でんじは happiness=157 hidden_power=くさ/31
+ワタッコ type=くさ/ひこう lv=10 sex=m hp=57 atk=72 def=68 spe=90 s_atk=171 s_def=88 moves=ナイトヘッド,まきびし,だいばくはつ,みらいよち hidden_power=どく/60
+オクタン type=みず lv=50 sex=f hp=156 atk=120 def=45 spe=125 s_atk=112 s_def=112 item=おうごんのみ moves=ゆびをふる,ギガドレイン,はらだいこ,みちづれ hidden_power=じめん/42
+
+party 2p: 5
+キャタピー type=むし lv=50 sex=f hp=57 atk=124 def=121 spe=114 s_atk=81 s_def=121 moves=はねる,ねむる,くろいまなざし,へんしん happiness=244 hidden_power=むし/47
+バクフーン type=ほのお lv=50 sex=m hp=58 atk=85 def=57 spe=94 s_atk=64 s_def=103 moves=どくのこな,じたばた,ほろびのうた,みねうち hidden_power=でんき/42
+ニョロトノ type=みず lv=100 sex=m hp=13 atk=58 def=89 spe=40 s_atk=122 s_def=94 item=せんせいのツメ moves=ナイトヘッド,ねむりごな,どくどく,みがわり happiness=188 hidden_power=ひこう/61
+アンノーン type=エスパー lv=50 sex=none hp=11 atk=114 def=55 spe=89 s_atk=107 s_def=62 moves=ちきゅうなげ,まきびし,だいばくはつ,はねる hidden_power=ドラゴン/48
+バリヤード type=エスパー lv=50 sex=m hp=154 atk=96 def=117 spe=101 s_atk=92 s_def=106 item=きせきのみ moves=きしかいせい,じこさいせい,たいあたり,こうそくスピン happiness=215 hidden_power=かくとう/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 23/256 => yes
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 21/39 => 237
+replace: 1p=3 2p=3
+replace: 1p=5 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move1 2p=move4
+1p metronome: じごくぐるま
+1p crit: 18/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 218/256 => no
+2p crit: 15/256 => yes
+2p damage: 8/39 => 224

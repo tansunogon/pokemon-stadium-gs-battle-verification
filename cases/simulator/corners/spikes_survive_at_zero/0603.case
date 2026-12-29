@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ブラッキー type=あく lv=50 sex=m hp=113 atk=62 def=101 spe=11 s_atk=94 s_def=48 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる happiness=163 hidden_power=こおり/55
+ニドクイン type=どく/じめん lv=50 sex=f hp=77 atk=47 def=60 spe=51 s_atk=113 s_def=95 moves=はねる,のろい,ほえる,こらえる hidden_power=くさ/64
+ミニリュウ type=ドラゴン lv=50 sex=f hp=171 atk=49 def=75 spe=83 s_atk=73 s_def=134 item=せんせいのツメ moves=はねる,じばく,だましうち,たいあたり hidden_power=ほのお/34
+マグマラシ type=ほのお lv=50 sex=m hp=110 atk=50 def=40 spe=128 s_atk=43 s_def=83 item=せんせいのツメ moves=いやしのすず,アンコール,はかいこうせん,きしかいせい hidden_power=ドラゴン/47
+
+party 2p: 2
+ゴーリキー type=かくとう lv=100 sex=m hp=116 atk=42 def=57 spe=108 s_atk=58 s_def=57 moves=まきびし,ナイトヘッド,ちきゅうなげ,あやしいひかり hidden_power=はがね/43
+モンジャラ type=くさ lv=50 sex=f hp=51 atk=66 def=100 spe=167 s_atk=58 s_def=97 item=せんせいのツメ moves=はねる,すてみタックル,つきのひかり,へんしん hidden_power=ほのお/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 22/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 27/39 => 243
+1p focus_band: 19/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+2p quick_claw: 57/256 => yes
+
+turn 7
+choose: 1p=move1 2p=switch1

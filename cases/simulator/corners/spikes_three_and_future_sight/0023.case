@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 6
+ピィ type=ノーマル lv=50 sex=m hp=152 atk=66 def=117 spe=119 s_atk=100 s_def=57 moves=ナイトヘッド,しんぴのまもり,いやしのすず,まきつく hidden_power=くさ/70
+フリーザー type=こおり/ひこう lv=16 sex=none hp=196 atk=87 def=134 spe=59 s_atk=113 s_def=55 moves=ちきゅうなげ,カウンター,どくどく,じたばた happiness=42 hidden_power=あく/66
+サニーゴ type=みず/いわ lv=64 sex=f hp=56 atk=124 def=115 spe=134 s_atk=84 s_def=103 item=たべのこし moves=ちきゅうなげ,こうそくスピン,みねうち,まきびし hidden_power=エスパー/61
+ニョロトノ type=みず lv=16 sex=f hp=18 atk=79 def=69 spe=49 s_atk=133 s_def=86 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,みちづれ,みらいよち happiness=182 hidden_power=こおり/47
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=157 atk=91 def=119 spe=91 s_atk=95 s_def=89 item=きあいのハチマキ moves=ほろびのうた,あさのひざし,まもる,じこさいせい hidden_power=どく/51
+ベロリンガ type=ノーマル lv=50 sex=m hp=152 atk=113 def=71 spe=136 s_atk=74 s_def=53 item=きのみ moves=でんじは,ほえる,でんこうせっか,みがわり hidden_power=くさ/59
+
+party 2p: 5
+スピアー type=どく/むし lv=50 sex=m hp=51 atk=46 def=80 spe=132 s_atk=55 s_def=49 moves=どくのこな,まきつく,ほろびのうた,ふきとばし happiness=154 hidden_power=ほのお/57
+ププリン type=ノーマル lv=50 sex=f hp=18 atk=104 def=48 spe=83 s_atk=72 s_def=72 moves=はねる,あさのひざし,リフレクター,カウンター happiness=146 hidden_power=じめん/45
+ベイリーフ type=くさ lv=55 sex=m hp=65 atk=89 def=80 spe=106 s_atk=55 s_def=94 item=たべのこし moves=ちきゅうなげ,とっしん,たいあたり,はかいこうせん happiness=185 hidden_power=いわ/36
+パラス type=くさ/むし lv=16 sex=f hp=18 atk=92 def=138 spe=61 s_atk=78 s_def=89 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,はねる hidden_power=はがね/31
+パラス type=くさ/むし lv=50 sex=m hp=160 atk=45 def=111 spe=135 s_atk=108 s_def=76 item=きあいのハチマキ moves=おいうち,ギガドレイン,いたみわけ,まきびし happiness=1 hidden_power=くさ/67
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 1/256 => yes
+1p focus_band: 15/256 => yes
+1p future_damage: 38/39 => 254
+1p future_accuracy: 114/256 => yes
+2p focus_band: 185/256 => no
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move3 2p=move3

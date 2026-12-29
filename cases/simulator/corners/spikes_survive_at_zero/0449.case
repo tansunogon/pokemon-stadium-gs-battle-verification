@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=f hp=62 atk=54 def=100 spe=45 s_atk=60 s_def=44 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,ミラーコート happiness=205 hidden_power=こおり/44
+オコリザル type=かくとう lv=50 sex=f hp=70 atk=105 def=41 spe=109 s_atk=99 s_def=126 moves=はねる,たいあたり,みらいよち,バトンタッチ hidden_power=ひこう/49
+フシギバナ type=くさ/どく lv=50 sex=f hp=110 atk=120 def=122 spe=132 s_atk=93 s_def=114 item=きせきのみ moves=はねる,まもる,ギガドレイン,だましうち happiness=242 hidden_power=ひこう/32
+
+party 2p: 3
+マリルリ type=みず lv=55 sex=m hp=184 atk=101 def=67 spe=179 s_atk=126 s_def=90 moves=まきびし,ちきゅうなげ,あやしいひかり,いやしのすず hidden_power=こおり/70
+ムウマ type=ゴースト lv=50 sex=f hp=130 atk=86 def=113 spe=68 s_atk=97 s_def=118 moves=はねる,メガドレイン,タマゴうみ,だいばくはつ hidden_power=じめん/42
+コダック type=みず lv=50 sex=f hp=122 atk=80 def=69 spe=138 s_atk=87 s_def=115 item=たべのこし moves=バトンタッチ,へんしん,でんこうせっか,なみのり hidden_power=あく/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 256/256 => no
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 29/39 => 245
+1p focus_band: 3/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move3
+replace: 1p=3

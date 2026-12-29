@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 3
+アーボック type=どく lv=50 sex=f hp=18 atk=83 def=138 spe=17 s_atk=84 s_def=114 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,はねる hidden_power=じめん/36
+フシギダネ type=くさ/どく lv=50 sex=m hp=132 atk=74 def=110 spe=111 s_atk=89 s_def=69 moves=はねる,くろいまなざし,がまん,でんじは hidden_power=むし/68
+ブースター type=ほのお lv=50 sex=m hp=169 atk=50 def=99 spe=140 s_atk=133 s_def=47 item=おうごんのみ moves=はねる,ねむりごな,でんじは,たいあたり happiness=80 hidden_power=どく/66
+
+party 2p: 3
+オドシシ type=ノーマル lv=16 sex=m hp=116 atk=94 def=87 spe=158 s_atk=82 s_def=110 moves=まきびし,ちきゅうなげ,だましうち,ねむる happiness=130 hidden_power=みず/66
+パラス type=くさ/むし lv=50 sex=f hp=217 atk=85 def=121 spe=189 s_atk=59 s_def=127 item=おうごんのみ moves=はねる,とっしん,タマゴうみ,アンコール happiness=186 hidden_power=ドラゴン/49
+エーフィ type=エスパー lv=50 sex=m hp=137 atk=127 def=106 spe=67 s_atk=104 s_def=106 item=きせきのみ moves=こうそくスピン,でんこうせっか,がまん,アンコール hidden_power=いわ/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 1/256 => yes
+1p focus_band: 10/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move1
+replace: 1p=3

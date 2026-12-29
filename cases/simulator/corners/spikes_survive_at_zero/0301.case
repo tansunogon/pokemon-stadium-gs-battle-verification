@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+ラプラス type=みず/こおり lv=50 sex=f hp=114 atk=67 def=85 spe=33 s_atk=90 s_def=67 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,ゆびをふる hidden_power=ほのお/46
+ライコウ type=でんき lv=50 sex=none hp=180 atk=119 def=69 spe=135 s_atk=73 s_def=56 moves=はねる,まきつく,みちづれ,なみのり hidden_power=じめん/65
+フシギソウ type=くさ/どく lv=50 sex=f hp=146 atk=74 def=105 spe=40 s_atk=57 s_def=130 item=きのみジュース moves=はねる,リフレクター,みねうち,おいうち happiness=44 hidden_power=いわ/37
+ニドクイン type=どく/じめん lv=50 sex=f hp=165 atk=81 def=97 spe=91 s_atk=52 s_def=85 moves=まきつく,きしかいせい,まもる,ねむりごな happiness=89 hidden_power=こおり/42
+
+party 2p: 3
+ムチュール type=こおり/エスパー lv=100 sex=f hp=71 atk=94 def=82 spe=130 s_atk=96 s_def=89 moves=まきびし,ナイトヘッド,へんしん,ミラーコート happiness=116 hidden_power=どく/56
+タッツー type=みず lv=50 sex=f hp=20 atk=112 def=75 spe=174 s_atk=120 s_def=139 item=きのみ moves=はねる,たいあたり,ねむる,みがわり happiness=69 hidden_power=くさ/36
+バクフーン type=ほのお lv=50 sex=m hp=184 atk=126 def=100 spe=59 s_atk=83 s_def=74 moves=だましうち,バトンタッチ,あやしいひかり,アンコール hidden_power=エスパー/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move4
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 26/39 => 242
+2p accuracy: 1/256 => yes
+1p focus_band: 6/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move3 2p=switch1

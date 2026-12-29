@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: 2P 側の代わりのポケモンが、3 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ニドリーナ type=どく lv=15 sex=f hp=128 atk=42 def=72 spe=139 s_atk=106 s_def=48 moves=ちきゅうなげ,ほえる,でんじは,おいうち hidden_power=ゴースト/47
+ポリゴン２ type=ノーマル lv=50 sex=none hp=144 atk=54 def=95 spe=111 s_atk=47 s_def=71 moves=ちきゅうなげ,リフレクター,みちづれ,おいうち hidden_power=エスパー/50
+デンリュウ type=でんき lv=15 sex=f hp=16 atk=49 def=96 spe=76 s_atk=116 s_def=63 moves=ナイトヘッド,ギガドレイン,でんこうせっか,ふくろだたき happiness=37 hidden_power=むし/34
+ピジョット type=ノーマル/ひこう lv=100 sex=f hp=52 atk=112 def=62 spe=110 s_atk=245 s_def=91 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=くさ/47
+ストライク type=ひこう/むし lv=50 sex=m hp=139 atk=122 def=45 spe=41 s_atk=60 s_def=50 moves=まきつく,じこさいせい,じばく,くろいまなざし hidden_power=こおり/56
+
+party 2p: 5
+ガルーラ type=ノーマル lv=50 sex=f hp=17 atk=89 def=118 spe=121 s_atk=103 s_def=134 item=きあいのハチマキ moves=どくのこな,だましうち,のろい,すなあらし hidden_power=じめん/57
+ランターン type=みず/でんき lv=50 sex=m hp=51 atk=133 def=53 spe=100 s_atk=126 s_def=48 item=きあいのハチマキ moves=どくのこな,まもる,あやしいひかり,みがわり hidden_power=こおり/59
+ユンゲラー type=エスパー lv=14 sex=m hp=17 atk=92 def=101 spe=60 s_atk=97 s_def=65 item=せんせいのツメ moves=ちきゅうなげ,のろい,まもる,ふきとばし happiness=209 hidden_power=みず/46
+ピチュー type=でんき lv=50 sex=f hp=114 atk=69 def=110 spe=45 s_atk=54 s_def=121 moves=ちきゅうなげ,まきびし,とっしん,はねる hidden_power=みず/36
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=197 atk=40 def=121 spe=46 s_atk=44 s_def=99 moves=まきびし,やどりぎのタネ,ちきゅうなげ,じこさいせい hidden_power=ほのお/53
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 192/256 => no
+
+turn 6
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move4
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 1/256 => yes
+replace: 2p=3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 11
+choose: 1p=move4 2p=move2
+1p future_damage: 9/39 => 225
+1p future_accuracy: 1/256 => yes
+2p accuracy: 29/256 => yes

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが攻撃を耐え、HP が 1 になる
+rule: normal
+
+party 1p: 4
+アリアドス type=どく/むし lv=50 sex=m hp=17 atk=82 def=130 spe=46 s_atk=73 s_def=49 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,へんしん hidden_power=ひこう/51
+ビードル type=どく/むし lv=50 sex=m hp=87 atk=51 def=93 spe=108 s_atk=71 s_def=43 moves=はねる,たいあたり,ギガドレイン,みらいよち happiness=120 hidden_power=くさ/56
+カメックス type=みず lv=50 sex=m hp=136 atk=80 def=89 spe=132 s_atk=100 s_def=47 item=きのみジュース moves=はねる,がまん,しんぴのまもり,くろいまなざし hidden_power=かくとう/37
+ヌオー type=みず/じめん lv=50 sex=f hp=181 atk=77 def=105 spe=50 s_atk=86 s_def=69 moves=きしかいせい,みねうち,おいうち,でんじは hidden_power=ほのお/41
+
+party 2p: 4
+ドンファン type=じめん lv=16 sex=m hp=196 atk=113 def=120 spe=135 s_atk=114 s_def=49 moves=まきびし,ナイトヘッド,じこさいせい,こらえる hidden_power=みず/52
+ゴルダック type=みず lv=50 sex=f hp=67 atk=135 def=76 spe=100 s_atk=119 s_def=48 item=せんせいのツメ moves=はねる,メガドレイン,ねむる,まきびし happiness=123 hidden_power=エスパー/35
+キュウコン type=ほのお lv=50 sex=f hp=85 atk=107 def=41 spe=127 s_atk=99 s_def=75 item=おうごんのみ moves=だいばくはつ,まきつく,すなあらし,ちきゅうなげ happiness=184 hidden_power=でんき/42
+ワニノコ type=みず lv=50 sex=m hp=151 atk=46 def=70 spe=121 s_atk=121 s_def=123 item=きのみ moves=くろいまなざし,じたばた,じばく,すなあらし hidden_power=あく/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+2p quick_claw: 49/256 => yes
+1p crit: 256/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 1/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p quick_claw: 204/256 => no
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+1p focus_band: 7/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p quick_claw: 60/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+2p quick_claw: 84/256 => no

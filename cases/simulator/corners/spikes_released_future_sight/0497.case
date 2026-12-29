@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 4
+マンキー type=かくとう lv=50 sex=m hp=71 atk=71 def=46 spe=46 s_atk=84 s_def=111 moves=はねる,へんしん,でんじは,やどりぎのタネ happiness=242 hidden_power=かくとう/51
+ププリン type=ノーマル lv=50 sex=f hp=29 atk=79 def=84 spe=86 s_atk=98 s_def=100 item=せんせいのツメ moves=ちきゅうなげ,みがわり,なみのり,ふくろだたき hidden_power=はがね/48
+オニドリル type=ノーマル/ひこう lv=14 sex=m hp=57 atk=111 def=52 spe=56 s_atk=114 s_def=57 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる hidden_power=ひこう/57
+オドシシ type=ノーマル lv=50 sex=m hp=127 atk=100 def=100 spe=93 s_atk=78 s_def=61 item=きのみ moves=ミラーコート,はねる,ねむりごな,ちきゅうなげ hidden_power=はがね/54
+
+party 2p: 4
+スイクン type=みず lv=70 sex=none hp=139 atk=136 def=138 spe=104 s_atk=49 s_def=43 moves=ちきゅうなげ,がまん,みちづれ,なみのり hidden_power=ひこう/33
+ウソッキー type=いわ lv=28 sex=m hp=57 atk=96 def=113 spe=56 s_atk=53 s_def=94 moves=ちきゅうなげ,カウンター,がまん,だましうち hidden_power=ひこう/54
+ユンゲラー type=エスパー lv=50 sex=f hp=17 atk=115 def=55 spe=74 s_atk=155 s_def=56 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=121 hidden_power=エスパー/32
+アンノーン type=エスパー lv=50 sex=none hp=134 atk=50 def=60 spe=54 s_atk=100 s_def=129 item=きせきのみ moves=まきびし,ほろびのうた,バトンタッチ,くろいまなざし happiness=9 hidden_power=みず/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 56/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 29/39 => 245
+1p focus_band: 182/256 => no
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 35/39 => 251
+2p future_accuracy: 183/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move2 2p=switch4

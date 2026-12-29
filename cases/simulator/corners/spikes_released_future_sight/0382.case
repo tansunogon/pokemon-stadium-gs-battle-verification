@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: HP 0 のポケモンに当たらなかった みらいよち が、次に使ったときにその場で出る
+rule: normal
+
+party 1p: 5
+イシツブテ type=じめん/いわ lv=50 sex=f hp=57 atk=108 def=61 spe=71 s_atk=82 s_def=64 item=きあいのハチマキ moves=どくのこな,ねむりごな,あやしいひかり,おいうち hidden_power=じめん/44
+メガニウム type=くさ lv=14 sex=m hp=62 atk=70 def=138 spe=112 s_atk=128 s_def=123 item=せんせいのツメ moves=ナイトヘッド,カウンター,みがわり,だいばくはつ happiness=86 hidden_power=いわ/65
+グランブル type=ノーマル lv=50 sex=f hp=51 atk=117 def=136 spe=139 s_atk=81 s_def=51 moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/49
+ニドラン♀ type=どく lv=50 sex=f hp=163 atk=111 def=56 spe=198 s_atk=92 s_def=85 item=せんせいのツメ moves=ミラーコート,はねる,ねむりごな,みちづれ hidden_power=エスパー/46
+ハッサム type=むし/はがね lv=50 sex=f hp=161 atk=100 def=130 spe=52 s_atk=60 s_def=135 item=きせきのみ moves=ふきとばし,ちきゅうなげ,はかいこうせん,まきつく happiness=101 hidden_power=かくとう/31
+
+party 2p: 3
+ピチュー type=でんき lv=50 sex=m hp=185 atk=129 def=46 spe=125 s_atk=99 s_def=90 moves=ちきゅうなげ,いたみわけ,ふきとばし,こらえる hidden_power=エスパー/62
+ドンファン type=じめん lv=55 sex=f hp=15 atk=128 def=115 spe=121 s_atk=85 s_def=66 moves=ナイトヘッド,たいあたり,じたばた,どくどく happiness=6 hidden_power=むし/39
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=59 atk=112 def=85 spe=16 s_atk=212 s_def=87 moves=ちきゅうなげ,まきびし,ねごと,みらいよち happiness=102 hidden_power=あく/46
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 97/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+1p quick_claw: 18/256 => yes
+1p accuracy: 1/256 => yes
+1p sleep: 2/19 => 2
+2p sleep_talk: みらいよち
+2p future_damage: 23/39 => 239
+2p future_accuracy: 133/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move3
+1p quick_claw: 31/256 => yes
+2p sleep_talk: みらいよち
