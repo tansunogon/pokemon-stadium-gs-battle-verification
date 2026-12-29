@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ラッキー type=ノーマル lv=16 sex=f hp=88 atk=125 def=84 spe=174 s_atk=57 s_def=122 moves=まきびし,ナイトヘッド,みねうち,きしかいせい happiness=229 hidden_power=エスパー/41
+キレイハナ type=くさ lv=50 sex=m hp=120 atk=134 def=53 spe=64 s_atk=123 s_def=42 moves=はねる,おいうち,あさのひざし,ふきとばし hidden_power=でんき/67
+アリアドス type=どく/むし lv=50 sex=f hp=116 atk=128 def=121 spe=100 s_atk=85 s_def=69 item=きのみジュース moves=カウンター,のろい,しんぴのまもり,くろいまなざし hidden_power=かくとう/47
+
+party 2p: 4
+エンテイ type=ほのお lv=50 sex=none hp=18 atk=80 def=86 spe=91 s_atk=134 s_def=128 moves=ほろびのうた,バトンタッチ,まもる,アンコール happiness=10 hidden_power=みず/64
+ヒマナッツ type=くさ lv=50 sex=f hp=165 atk=50 def=106 spe=91 s_atk=105 s_def=139 moves=はねる,あやしいひかり,でんこうせっか,カウンター happiness=84 hidden_power=ゴースト/34
+ゴースト type=どく/ゴースト lv=50 sex=f hp=102 atk=119 def=103 spe=103 s_atk=139 s_def=90 item=たべのこし moves=はねる,でんこうせっか,くろいまなざし,あやしいひかり hidden_power=ゴースト/36
+ルギア type=ひこう/エスパー lv=50 sex=none hp=214 atk=82 def=121 spe=77 s_atk=111 s_def=133 moves=はねる,じこさいせい,ほえる,バトンタッチ hidden_power=かくとう/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p confusion: 2/2 => no
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 68/256 => no
+1p damage: 7/39 => 223
+replace: 2p=4
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 5/256 => yes
+1p damage: 39/39 => 255
+
+turn 7
+choose: 1p=move1 2p=move4

@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ツボツボ type=むし/いわ lv=50 sex=m hp=54 atk=119 def=49 spe=68 s_atk=127 s_def=95 moves=どくのこな,だいばくはつ,だましうち,ふくろだたき hidden_power=ほのお/66
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=114 atk=42 def=107 spe=46 s_atk=45 s_def=84 item=せんせいのツメ moves=ちきゅうなげ,みねうち,でんじは,こうそくスピン happiness=27 hidden_power=いわ/65
+ヒマナッツ type=くさ lv=15 sex=m hp=101 atk=75 def=107 spe=132 s_atk=64 s_def=54 moves=ナイトヘッド,まきびし,だいばくはつ,はねる hidden_power=かくとう/51
+ヤドキング type=みず/エスパー lv=50 sex=m hp=171 atk=74 def=63 spe=96 s_atk=81 s_def=40 item=きのみジュース moves=まきびし,カウンター,くろいまなざし,とっしん happiness=90 hidden_power=どく/52
+カブト type=みず/いわ lv=50 sex=m hp=117 atk=97 def=83 spe=76 s_atk=66 s_def=46 moves=カウンター,ふきとばし,みらいよち,いたみわけ hidden_power=くさ/34
+
+party 2p: 5
+トランセル type=むし lv=50 sex=m hp=179 atk=120 def=46 spe=135 s_atk=138 s_def=85 moves=ナイトヘッド,はらだいこ,のろい,ゆびをふる hidden_power=かくとう/64
+オーダイル type=みず lv=100 sex=m hp=57 atk=65 def=84 spe=52 s_atk=41 s_def=117 item=きあいのハチマキ moves=ちきゅうなげ,あやしいひかり,でんじは,こらえる hidden_power=みず/34
+マグマラシ type=ほのお lv=100 sex=m hp=17 atk=54 def=64 spe=100 s_atk=122 s_def=111 item=きあいのハチマキ moves=ナイトヘッド,まきびし,だいばくはつ,はねる hidden_power=じめん/62
+マンタイン type=みず/ひこう lv=50 sex=f hp=74 atk=140 def=124 spe=117 s_atk=116 s_def=87 item=おうごんのみ moves=あやしいひかり,みらいよち,やどりぎのタネ,カウンター hidden_power=ほのお/49
+ニドリーノ type=どく lv=50 sex=m hp=160 atk=136 def=122 spe=120 s_atk=130 s_def=76 item=せんせいのツメ moves=ふきとばし,のろい,リフレクター,しんぴのまもり happiness=35 hidden_power=どく/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 23/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 9/39 => 225
+2p focus_band: 28/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move2
+
+turn 9
+choose: 1p=move1 2p=move2

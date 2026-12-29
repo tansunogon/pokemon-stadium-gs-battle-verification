@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+アーボック type=どく lv=50 sex=m hp=74 atk=94 def=56 spe=51 s_atk=74 s_def=132 moves=どくどく,カウンター,すなあらし,なみのり hidden_power=どく/61
+ガラガラ type=じめん lv=16 sex=m hp=106 atk=47 def=95 spe=91 s_atk=93 s_def=92 item=せんせいのツメ moves=ちきゅうなげ,アンコール,じばく,ミラーコート hidden_power=はがね/64
+マグマッグ type=ほのお lv=10 sex=f hp=11 atk=89 def=136 spe=134 s_atk=79 s_def=131 item=きあいのハチマキ moves=ナイトヘッド,まきびし,すなあらし,はねる happiness=209 hidden_power=みず/49
+ゴルダック type=みず lv=50 sex=f hp=191 atk=110 def=106 spe=134 s_atk=97 s_def=67 item=きのみ moves=どろぼう,ほえる,のろい,みがわり hidden_power=みず/49
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=62 atk=53 def=94 spe=92 s_atk=101 s_def=58 item=きあいのハチマキ moves=ふきとばし,カウンター,だましうち,みちづれ hidden_power=ドラゴン/41
+
+party 2p: 4
+ポリゴン type=ノーマル lv=65 sex=none hp=197 atk=53 def=134 spe=60 s_atk=99 s_def=72 moves=ちきゅうなげ,みちづれ,じばく,ミラーコート happiness=123 hidden_power=かくとう/39
+ピィ type=ノーマル lv=100 sex=m hp=18 atk=43 def=131 spe=51 s_atk=90 s_def=74 item=たべのこし moves=ちきゅうなげ,とっしん,しんぴのまもり,カウンター hidden_power=ほのお/69
+ロコン type=ほのお lv=10 sex=m hp=12 atk=102 def=100 spe=85 s_atk=132 s_def=133 moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/63
+ヒマナッツ type=くさ lv=50 sex=m hp=112 atk=111 def=116 spe=84 s_atk=135 s_def=66 item=たべのこし moves=みらいよち,ギガドレイン,でんじは,バトンタッチ happiness=10 hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 3/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=switch5 2p=move3
+replace: 2p=2
+
+turn 9
+choose: 1p=move3 2p=move4
+1p crit: 116/256 => no
+1p damage: 11/39 => 227
+replace: 2p=4

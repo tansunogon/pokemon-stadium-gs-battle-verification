@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 3
+ニョロトノ type=みず lv=15 sex=m hp=16 atk=113 def=102 spe=133 s_atk=203 s_def=82 moves=まきびし,ちきゅうなげ,おいうち,みらいよち happiness=182 hidden_power=こおり/61
+ラフレシア type=くさ/どく lv=50 sex=f hp=161 atk=63 def=70 spe=46 s_atk=101 s_def=91 item=きのみジュース moves=こらえる,だましうち,まきつく,がまん hidden_power=どく/42
+ゼニガメ type=みず lv=50 sex=f hp=92 atk=48 def=59 spe=104 s_atk=58 s_def=126 item=きのみ moves=みねうち,いたみわけ,まきびし,はらだいこ hidden_power=ゴースト/35
+
+party 2p: 4
+モココ type=でんき lv=50 sex=m hp=17 atk=125 def=40 spe=21 s_atk=79 s_def=59 item=ひかりのこな moves=はねる,バトンタッチ,ふきとばし,ほえる happiness=6 hidden_power=エスパー/65
+マグマッグ type=ほのお lv=50 sex=m hp=241 atk=80 def=85 spe=57 s_atk=203 s_def=79 item=きあいのハチマキ moves=はねる,みらいよち,でんじは,こらえる hidden_power=どく/60
+シャワーズ type=みず lv=50 sex=m hp=17 atk=125 def=88 spe=128 s_atk=92 s_def=81 item=きあいのハチマキ moves=はねる,まもる,アンコール,いたみわけ happiness=124 hidden_power=はがね/67
+キャタピー type=むし lv=50 sex=m hp=193 atk=113 def=71 spe=78 s_atk=125 s_def=55 item=おうごんのみ moves=はかいこうせん,だいばくはつ,みねうち,ゆびをふる hidden_power=いわ/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 1/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p paralysis: 63/256 => yes
+replace: 2p=3
+2p future_damage: 11/39 => 227
+2p future_accuracy: 116/256 => yes
+2p focus_band: 20/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p encore_turns: 2/4 => 4
+1p paralysis: 24/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p paralysis: 64/256 => no
+2p focus_band: 159/256 => no
+replace: 2p=4

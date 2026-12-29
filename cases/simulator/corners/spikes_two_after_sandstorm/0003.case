@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=16 atk=48 def=87 spe=51 s_atk=137 s_def=117 item=きあいのハチマキ moves=どくのこな,なみのり,どくどく,こらえる happiness=212 hidden_power=でんき/53
+エンテイ type=ほのお lv=89 sex=none hp=16 atk=129 def=89 spe=70 s_atk=90 s_def=91 moves=ちきゅうなげ,みがわり,ほろびのうた,いやしのすず hidden_power=ひこう/62
+フーディン type=エスパー lv=10 sex=m hp=56 atk=54 def=60 spe=104 s_atk=45 s_def=84 item=きあいのハチマキ moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=でんき/61
+チョンチー type=みず/でんき lv=50 sex=f hp=172 atk=56 def=51 spe=101 s_atk=74 s_def=67 item=たべのこし moves=しんぴのまもり,いやしのすず,カウンター,じばく hidden_power=どく/46
+
+party 2p: 4
+ニョロゾ type=みず lv=14 sex=f hp=180 atk=57 def=51 spe=105 s_atk=65 s_def=46 moves=ちきゅうなげ,カウンター,じばく,やどりぎのタネ hidden_power=はがね/48
+キングドラ type=みず/ドラゴン lv=15 sex=f hp=90 atk=65 def=40 spe=66 s_atk=137 s_def=116 item=せんせいのツメ moves=ちきゅうなげ,まきつく,じこさいせい,たいあたり happiness=3 hidden_power=かくとう/49
+ヤドラン type=みず/エスパー lv=55 sex=f hp=39 atk=76 def=42 spe=54 s_atk=133 s_def=106 moves=ナイトヘッド,まきびし,はねる happiness=137 hidden_power=くさ/36
+キャタピー type=むし lv=50 sex=m hp=119 atk=72 def=50 spe=112 s_atk=48 s_def=114 moves=がまん,だいばくはつ,どくどく,へんしん hidden_power=どく/54
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 2p=2
+replace: 2p=4
+
+turn 9
+choose: 1p=move1 2p=move2
+2p crit: 172/256 => no
+2p damage: 37/39 => 253

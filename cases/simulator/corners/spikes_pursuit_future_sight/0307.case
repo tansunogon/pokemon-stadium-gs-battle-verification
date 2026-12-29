@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 3
+ハピナス type=ノーマル lv=50 sex=f hp=17 atk=112 def=77 spe=11 s_atk=132 s_def=55 item=きあいのハチマキ moves=はねる,バトンタッチ,ミラーコート,あやしいひかり hidden_power=ゴースト/34
+キュウコン type=ほのお lv=50 sex=f hp=171 atk=56 def=85 spe=63 s_atk=165 s_def=89 item=きあいのハチマキ moves=はねる,みらいよち,ふくろだたき,でんじは hidden_power=いわ/61
+ガルーラ type=ノーマル lv=50 sex=f hp=56 atk=128 def=140 spe=53 s_atk=136 s_def=56 item=きあいのハチマキ moves=はねる,みらいよち,ふきとばし,ふくろだたき hidden_power=むし/42
+
+party 2p: 3
+エンテイ type=ほのお lv=15 sex=none hp=31 atk=96 def=77 spe=125 s_atk=165 s_def=44 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=どく/54
+マリル type=みず lv=50 sex=f hp=149 atk=102 def=95 spe=113 s_atk=84 s_def=114 moves=あやしいひかり,カウンター,じこさいせい,みらいよち hidden_power=エスパー/39
+マルマイン type=でんき lv=50 sex=none hp=97 atk=104 def=50 spe=109 s_atk=56 s_def=89 item=きのみジュース moves=じこさいせい,みがわり,いたみわけ,たいあたり hidden_power=エスパー/35
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+replace: 1p=3
+2p future_damage: 35/39 => 251
+2p future_accuracy: 83/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch2
+1p force_switch: 3
+
+turn 7
+choose: 1p=move2 2p=move3

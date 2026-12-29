@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 4
+オオタチ type=ノーマル lv=50 sex=m hp=15 atk=137 def=73 spe=122 s_atk=102 s_def=82 moves=ほろびのうた,バトンタッチ,リフレクター,やどりぎのタネ hidden_power=どく/67
+ヒトカゲ type=ほのお lv=50 sex=m hp=112 atk=87 def=89 spe=139 s_atk=138 s_def=62 moves=はねる,くろいまなざし,こらえる,みらいよち happiness=189 hidden_power=どく/59
+ユンゲラー type=エスパー lv=50 sex=m hp=246 atk=96 def=119 spe=62 s_atk=126 s_def=109 item=たべのこし moves=はねる,すなあらし,しんぴのまもり,ふくろだたき hidden_power=かくとう/40
+フシギダネ type=くさ/どく lv=50 sex=f hp=222 atk=86 def=127 spe=138 s_atk=61 s_def=128 item=きのみ moves=はねる,じこさいせい,しんぴのまもり,ふくろだたき happiness=198 hidden_power=どく/41
+
+party 2p: 3
+マグマッグ type=ほのお lv=14 sex=m hp=173 atk=125 def=82 spe=152 s_atk=120 s_def=60 moves=まきびし,ちきゅうなげ,アンコール,たいあたり hidden_power=こおり/51
+エアームド type=ひこう/はがね lv=50 sex=f hp=246 atk=122 def=44 spe=51 s_atk=139 s_def=120 item=きあいのハチマキ moves=はねる,いたみわけ,みねうち,だいばくはつ hidden_power=ひこう/32
+スターミー type=みず/エスパー lv=50 sex=none hp=197 atk=82 def=94 spe=66 s_atk=114 s_def=87 moves=でんじは,みねうち,ねむる,ギガドレイン hidden_power=こおり/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move4 2p=move3
+1p crit: 256/256 => no
+1p damage: 9/39 => 225
+1p crit: 6/256 => yes
+1p damage: 17/39 => 233
+1p crit: 18/256 => no
+2p crit: 18/256 => no
+2p damage: 16/39 => 232

@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カイリキー type=かくとう lv=50 sex=f hp=57 atk=125 def=74 spe=61 s_atk=76 s_def=64 moves=どくのこな,がまん,どくどく,きしかいせい happiness=249 hidden_power=ゴースト/43
+シェルダー type=みず lv=55 sex=m hp=91 atk=135 def=46 spe=120 s_atk=137 s_def=70 moves=ナイトヘッド,きしかいせい,みちづれ,どろぼう hidden_power=どく/56
+バクフーン type=ほのお lv=55 sex=m hp=16 atk=124 def=126 spe=102 s_atk=105 s_def=102 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=どく/35
+
+party 2p: 3
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=170 atk=140 def=61 spe=94 s_atk=49 s_def=63 moves=ナイトヘッド,じばく,ほろびのうた,こらえる hidden_power=どく/61
+ムウマ type=ゴースト lv=80 sex=f hp=60 atk=74 def=120 spe=69 s_atk=106 s_def=49 item=せんせいのツメ moves=ナイトヘッド,きしかいせい,ほえる,リフレクター happiness=170 hidden_power=でんき/44
+フシギバナ type=くさ/どく lv=15 sex=m hp=56 atk=115 def=58 spe=77 s_atk=57 s_def=56 moves=ナイトヘッド,まきびし,はねる hidden_power=いわ/62
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 43/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1

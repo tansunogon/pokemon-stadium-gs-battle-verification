@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+オオタチ type=ノーマル lv=50 sex=m hp=11 atk=68 def=98 spe=22 s_atk=108 s_def=80 item=きあいのハチマキ moves=はねる,バトンタッチ,でんじは,みねうち hidden_power=いわ/59
+キレイハナ type=くさ lv=50 sex=f hp=253 atk=51 def=50 spe=63 s_atk=133 s_def=139 moves=はねる,みらいよち,だいばくはつ,じたばた hidden_power=ドラゴン/34
+バリヤード type=エスパー lv=50 sex=m hp=26 atk=123 def=72 spe=131 s_atk=132 s_def=46 item=ひかりのこな moves=はねる,アンコール,はらだいこ,リフレクター hidden_power=どく/60
+カビゴン type=ノーマル lv=50 sex=m hp=134 atk=137 def=135 spe=133 s_atk=87 s_def=86 item=たべのこし moves=まきつく,のろい,いやしのすず,ふくろだたき hidden_power=いわ/56
+
+party 2p: 3
+イワーク type=じめん/いわ lv=10 sex=f hp=41 atk=99 def=126 spe=167 s_atk=133 s_def=56 moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=ゴースト/42
+カラカラ type=じめん lv=50 sex=m hp=174 atk=138 def=70 spe=78 s_atk=115 s_def=86 item=たべのこし moves=リフレクター,ミラーコート,みねうち,バトンタッチ happiness=32 hidden_power=こおり/55
+ヤドキング type=みず/エスパー lv=50 sex=m hp=126 atk=130 def=101 spe=93 s_atk=102 s_def=102 item=きのみジュース moves=いやしのすず,こらえる,きしかいせい,へんしん happiness=154 hidden_power=くさ/54
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 2/256 => yes
+2p damage: 14/39 => 230
+replace: 1p=3
+1p future_damage: 20/39 => 236
+1p future_accuracy: 229/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=move1 2p=switch2

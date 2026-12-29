@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウツボット type=くさ/どく lv=25 sex=m hp=118 atk=108 def=46 spe=61 s_atk=92 s_def=46 moves=ちきゅうなげ,おいうち,まきびし,バトンタッチ hidden_power=むし/66
+サンド type=じめん lv=10 sex=m hp=62 atk=140 def=124 spe=107 s_atk=120 s_def=108 moves=ちきゅうなげ,ミラーコート,たいあたり,ふくろだたき hidden_power=みず/66
+ドガース type=どく lv=50 sex=f hp=15 atk=132 def=92 spe=85 s_atk=100 s_def=82 moves=ちきゅうなげ,まきびし,だましうち,はねる happiness=47 hidden_power=かくとう/36
+レディバ type=ひこう/むし lv=50 sex=m hp=175 atk=69 def=109 spe=77 s_atk=58 s_def=136 item=たべのこし moves=ねむる,まもる,たいあたり,じばく hidden_power=むし/58
+
+party 2p: 4
+オオタチ type=ノーマル lv=50 sex=m hp=26 atk=41 def=48 spe=63 s_atk=122 s_def=77 item=きあいのハチマキ moves=はねる,くろいまなざし,リフレクター,ゆびをふる hidden_power=くさ/57
+ガルーラ type=ノーマル lv=55 sex=f hp=11 atk=88 def=58 spe=109 s_atk=62 s_def=81 moves=ナイトヘッド,がまん,へんしん,あさのひざし happiness=204 hidden_power=みず/47
+オオタチ type=ノーマル lv=14 sex=f hp=57 atk=42 def=121 spe=55 s_atk=105 s_def=64 moves=ちきゅうなげ,まきびし,だましうち,はねる happiness=42 hidden_power=むし/49
+ハリーセン type=みず/どく lv=50 sex=f hp=65 atk=65 def=64 spe=60 s_atk=115 s_def=91 item=きあいのハチマキ moves=はらだいこ,みがわり,まもる,でんじは hidden_power=じめん/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 26/39 => 242
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move1 2p=move3
+2p protect: 176/255 => yes
+
+turn 9
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226

@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+サイドン type=じめん/いわ lv=50 sex=f hp=75 atk=62 def=44 spe=95 s_atk=48 s_def=82 moves=ほろびのうた,バトンタッチ,カウンター,だましうち hidden_power=はがね/35
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=140 atk=121 def=106 spe=129 s_atk=117 s_def=41 moves=はねる,あやしいひかり,じばく,バトンタッチ hidden_power=ゴースト/70
+ミュウツー type=エスパー lv=50 sex=none hp=229 atk=82 def=137 spe=97 s_atk=93 s_def=50 moves=はねる,バトンタッチ,ミラーコート,ギガドレイン happiness=153 hidden_power=ゴースト/34
+ストライク type=ひこう/むし lv=50 sex=f hp=211 atk=126 def=75 spe=101 s_atk=109 s_def=53 item=せんせいのツメ moves=はねる,はかいこうせん,だましうち,しんぴのまもり happiness=39 hidden_power=じめん/31
+
+party 2p: 3
+キリンリキ type=ノーマル/エスパー lv=72 sex=f hp=80 atk=45 def=80 spe=146 s_atk=73 s_def=93 moves=まきびし,ナイトヘッド,バトンタッチ,なみのり hidden_power=はがね/39
+ハリーセン type=みず/どく lv=50 sex=f hp=164 atk=116 def=132 spe=54 s_atk=58 s_def=84 item=おうごんのみ moves=はねる,とっしん,なみのり,すなあらし hidden_power=ゴースト/42
+ニドリーナ type=どく lv=50 sex=f hp=96 atk=98 def=82 spe=95 s_atk=55 s_def=75 item=たべのこし moves=まもる,ねむる,バトンタッチ,だいばくはつ happiness=25 hidden_power=あく/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+1p quick_claw: 32/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 225/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+1p quick_claw: 140/256 => no
+replace: 2p=3
+
+turn 9
+choose: 1p=move1 2p=move4
+1p quick_claw: 205/256 => no
+2p crit: 97/256 => no
+2p damage: 35/39 => 251
+replace: 1p=3 2p=1
+
+turn 10
+choose: 1p=move3 2p=move2

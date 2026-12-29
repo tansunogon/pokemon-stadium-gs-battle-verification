@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 2
+ピカチュウ type=でんき lv=14 sex=m hp=164 atk=87 def=43 spe=160 s_atk=84 s_def=53 moves=まきびし,ナイトヘッド,いやしのすず,ねむりごな hidden_power=ひこう/52
+メノクラゲ type=みず/どく lv=50 sex=m hp=202 atk=61 def=82 spe=38 s_atk=57 s_def=115 item=きせきのみ moves=はねる,おいうち,どくどく,がまん happiness=176 hidden_power=ひこう/59
+
+party 2p: 3
+ピチュー type=でんき lv=50 sex=m hp=15 atk=52 def=98 spe=124 s_atk=43 s_def=49 moves=ほろびのうた,バトンタッチ,しんぴのまもり,はかいこうせん happiness=176 hidden_power=ゴースト/56
+マグマラシ type=ほのお lv=50 sex=m hp=110 atk=54 def=52 spe=56 s_atk=122 s_def=64 moves=はねる,ねむりごな,あさのひざし,がまん hidden_power=エスパー/61
+フーディン type=エスパー lv=50 sex=f hp=242 atk=90 def=107 spe=41 s_atk=132 s_def=68 item=きのみ moves=はねる,でんこうせっか,しんぴのまもり,みがわり happiness=56 hidden_power=はがね/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p accuracy: 1/256 => yes
+2p sleep: 5/19 => 2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 6/256 => yes
+1p damage: 9/39 => 225
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 126/256 => no
+1p damage: 2/39 => 218
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 9/256 => yes
+2p damage: 21/39 => 237
+1p bide_turns: 1/2 => 3

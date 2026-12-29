@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ドククラゲ type=みず/どく lv=50 sex=m hp=15 atk=139 def=84 spe=113 s_atk=53 s_def=74 moves=ほろびのうた,バトンタッチ,みらいよち,まきびし hidden_power=どく/65
+イワーク type=じめん/いわ lv=50 sex=f hp=66 atk=99 def=136 spe=105 s_atk=140 s_def=97 moves=はねる,ねむりごな,きしかいせい,まもる hidden_power=あく/46
+メタモン type=ノーマル lv=50 sex=none hp=182 atk=97 def=55 spe=113 s_atk=101 s_def=107 moves=はねる,みらいよち,いたみわけ,バトンタッチ hidden_power=ドラゴン/52
+
+party 2p: 3
+サワムラー type=かくとう lv=14 sex=m hp=154 atk=47 def=93 spe=170 s_atk=90 s_def=125 moves=まきびし,ちきゅうなげ,がまん,じばく hidden_power=こおり/66
+ラッタ type=ノーマル lv=50 sex=f hp=223 atk=117 def=101 spe=31 s_atk=46 s_def=102 item=きせきのみ moves=はねる,はかいこうせん,へんしん,なみのり hidden_power=いわ/50
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=111 atk=43 def=131 spe=81 s_atk=52 s_def=55 item=おうごんのみ moves=たいあたり,ちきゅうなげ,みがわり,ふきとばし hidden_power=じめん/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move2
+2p crit: 51/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 81/256 => yes

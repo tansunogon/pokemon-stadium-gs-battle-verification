@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+キングラー type=みず lv=50 sex=f hp=12 atk=68 def=56 spe=73 s_atk=116 s_def=138 item=きあいのハチマキ moves=どくどく,こらえる,とっしん,きしかいせい hidden_power=はがね/36
+スターミー type=みず/エスパー lv=16 sex=none hp=57 atk=134 def=130 spe=73 s_atk=117 s_def=45 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,でんこうせっか hidden_power=ほのお/44
+エアームド type=ひこう/はがね lv=50 sex=f hp=84 atk=60 def=59 spe=113 s_atk=119 s_def=53 moves=はねる,ねむる,だましうち,みねうち hidden_power=むし/31
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=66 atk=88 def=66 spe=130 s_atk=134 s_def=40 item=たべのこし moves=みちづれ,みねうち,まきびし,みがわり hidden_power=ゴースト/54
+オドシシ type=ノーマル lv=50 sex=f hp=163 atk=52 def=58 spe=52 s_atk=43 s_def=98 item=きのみ moves=どろぼう,でんじは,すなあらし,ふくろだたき happiness=114 hidden_power=ひこう/31
+
+party 2p: 3
+リザードン type=ほのお/ひこう lv=11 sex=m hp=186 atk=131 def=72 spe=140 s_atk=116 s_def=105 moves=ナイトヘッド,でんじは,なみのり,まきつく hidden_power=ドラゴン/38
+ラプラス type=みず/こおり lv=50 sex=f hp=18 atk=81 def=119 spe=47 s_atk=76 s_def=95 item=おうごんのみ moves=ほろびのうた,バトンタッチ,どろぼう,のろい happiness=47 hidden_power=どく/42
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=67 atk=54 def=101 spe=129 s_atk=86 s_def=108 moves=ちきゅうなげ,まきびし,ミラーコート,バトンタッチ happiness=19 hidden_power=あく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 150/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 240/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move4 2p=move2
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move1

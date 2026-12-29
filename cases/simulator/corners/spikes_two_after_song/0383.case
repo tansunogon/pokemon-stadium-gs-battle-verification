@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ワニノコ type=みず lv=14 sex=m hp=107 atk=83 def=105 spe=109 s_atk=41 s_def=82 moves=ちきゅうなげ,でんこうせっか,ギガドレイン,たいあたり hidden_power=いわ/51
+カラカラ type=じめん lv=50 sex=m hp=17 atk=44 def=69 spe=44 s_atk=54 s_def=82 moves=ほろびのうた,バトンタッチ,リフレクター,まきつく happiness=145 hidden_power=あく/64
+タッツー type=みず lv=16 sex=f hp=76 atk=51 def=47 spe=116 s_atk=62 s_def=74 moves=ちきゅうなげ,まきびし,とっしん,バトンタッチ hidden_power=ドラゴン/42
+
+party 2p: 4
+ライチュウ type=でんき lv=50 sex=f hp=15 atk=128 def=115 spe=109 s_atk=42 s_def=140 item=きあいのハチマキ moves=どくのこな,あやしいひかり,ねむりごな,こらえる hidden_power=ゴースト/36
+ベロリンガ type=ノーマル lv=15 sex=f hp=18 atk=63 def=89 spe=78 s_atk=124 s_def=82 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,ゆびをふる hidden_power=ドラゴン/43
+アンノーン type=エスパー lv=50 sex=none hp=101 atk=95 def=112 spe=84 s_atk=90 s_def=50 moves=はねる,じたばた,がまん,ふくろだたき hidden_power=みず/58
+デリバード type=こおり/ひこう lv=50 sex=m hp=148 atk=115 def=91 spe=102 s_atk=44 s_def=102 item=たべのこし moves=はかいこうせん,どろぼう,ふくろだたき,あやしいひかり hidden_power=くさ/64
+
+turn 1
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move2 2p=switch4
+1p crit: 121/256 => no
+1p damage: 21/39 => 237
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 9/256 => yes
+1p damage: 29/39 => 245
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p crit: 8/256 => yes

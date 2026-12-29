@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 4
+トランセル type=むし lv=50 sex=m hp=16 atk=70 def=138 spe=128 s_atk=70 s_def=86 moves=ほろびのうた,バトンタッチ,ミラーコート,じたばた happiness=165 hidden_power=でんき/52
+ギャロップ type=ほのお lv=50 sex=m hp=104 atk=69 def=62 spe=107 s_atk=68 s_def=128 moves=はねる,あやしいひかり,すなあらし,まもる happiness=47 hidden_power=みず/58
+ガルーラ type=ノーマル lv=50 sex=f hp=139 atk=140 def=64 spe=57 s_atk=45 s_def=49 item=たべのこし moves=はねる,ほろびのうた,ねむりごな,あさのひざし happiness=23 hidden_power=むし/59
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=190 atk=85 def=40 spe=44 s_atk=71 s_def=137 item=たべのこし moves=はねる,ねむる,へんしん,こらえる hidden_power=くさ/49
+
+party 2p: 2
+ゲンガー type=どく/ゴースト lv=14 sex=m hp=200 atk=65 def=69 spe=143 s_atk=114 s_def=58 moves=まきびし,ちきゅうなげ,バトンタッチ,いたみわけ hidden_power=いわ/56
+オクタン type=みず lv=50 sex=m hp=168 atk=123 def=50 spe=27 s_atk=105 s_def=102 item=たべのこし moves=はねる,おいうち,どくどく,ミラーコート happiness=199 hidden_power=いわ/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p confuse_turns: 4/4 => 5
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+1p accuracy: 55/256 => yes
+1p sleep: 16/19 => 3
+
+turn 7
+choose: 1p=move4 2p=move4

@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=50 sex=f hp=62 atk=65 def=105 spe=84 s_atk=76 s_def=124 moves=ほろびのうた,バトンタッチ,なみのり,たいあたり happiness=174 hidden_power=どく/34
+メノクラゲ type=みず/どく lv=50 sex=f hp=189 atk=87 def=126 spe=51 s_atk=98 s_def=133 moves=はねる,まきつく,ふきとばし,みねうち hidden_power=ドラゴン/47
+ハクリュー type=ドラゴン lv=50 sex=f hp=168 atk=65 def=129 spe=86 s_atk=121 s_def=113 moves=はねる,リフレクター,がまん,バトンタッチ happiness=180 hidden_power=ドラゴン/34
+
+party 2p: 2
+ヒトデマン type=みず lv=55 sex=none hp=135 atk=92 def=126 spe=146 s_atk=126 s_def=80 moves=まきびし,ナイトヘッド,いたみわけ,どろぼう hidden_power=どく/46
+デンリュウ type=でんき lv=50 sex=f hp=111 atk=40 def=124 spe=54 s_atk=116 s_def=99 moves=はねる,でんじは,なみのり,ちきゅうなげ hidden_power=あく/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move1 2p=move3
+2p crit: 165/256 => no
+2p damage: 26/39 => 242
+
+turn 10
+choose: 1p=move1 2p=move3
+2p crit: 22/256 => no
+2p damage: 34/39 => 250

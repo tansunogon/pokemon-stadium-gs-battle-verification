@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ワニノコ type=みず lv=50 sex=m hp=57 atk=124 def=57 spe=114 s_atk=106 s_def=118 moves=ほろびのうた,バトンタッチ,ねむる,いたみわけ happiness=89 hidden_power=あく/53
+オーダイル type=みず lv=50 sex=m hp=184 atk=130 def=113 spe=52 s_atk=117 s_def=96 moves=はねる,じたばた,いたみわけ,ミラーコート hidden_power=はがね/53
+クラブ type=みず lv=50 sex=f hp=201 atk=132 def=127 spe=105 s_atk=51 s_def=73 item=せんせいのツメ moves=はねる,ねむりごな,ほえる,じたばた happiness=153 hidden_power=くさ/37
+
+party 2p: 2
+ケーシィ type=エスパー lv=50 sex=m hp=164 atk=58 def=56 spe=167 s_atk=43 s_def=50 moves=まきびし,ちきゅうなげ,がまん,じばく hidden_power=こおり/59
+コンパン type=どく/むし lv=50 sex=f hp=225 atk=50 def=99 spe=49 s_atk=61 s_def=66 item=たべのこし moves=はねる,いやしのすず,でんこうせっか,リフレクター happiness=50 hidden_power=でんき/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+1p quick_claw: 60/256 => yes
+1p accuracy: 184/256 => yes
+1p sleep: 8/19 => 2
+
+turn 7
+choose: 1p=move1 2p=move2
+1p quick_claw: 32/256 => yes

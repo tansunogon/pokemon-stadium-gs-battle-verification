@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=55 sex=f hp=67 atk=93 def=55 spe=183 s_atk=89 s_def=49 moves=まきびし,ナイトヘッド,しんぴのまもり,ねむる happiness=214 hidden_power=ドラゴン/47
+ニドリーノ type=どく lv=50 sex=m hp=220 atk=47 def=98 spe=62 s_atk=60 s_def=81 item=たべのこし moves=はねる,じたばた,はかいこうせん,のろい hidden_power=いわ/41
+イトマル type=どく/むし lv=50 sex=m hp=157 atk=54 def=50 spe=105 s_atk=105 s_def=46 moves=ゆびをふる,はらだいこ,こうそくスピン,のろい hidden_power=はがね/62
+
+party 2p: 3
+ジュゴン type=みず/こおり lv=50 sex=f hp=62 atk=83 def=102 spe=105 s_atk=108 s_def=78 moves=ほろびのうた,バトンタッチ,へんしん,ねむる happiness=240 hidden_power=みず/42
+アリゲイツ type=みず lv=50 sex=m hp=112 atk=58 def=103 spe=97 s_atk=121 s_def=112 moves=はねる,じたばた,いやしのすず,ほえる happiness=75 hidden_power=いわ/53
+ドククラゲ type=みず/どく lv=50 sex=f hp=245 atk=79 def=119 spe=115 s_atk=87 s_def=118 item=たべのこし moves=はねる,ミラーコート,だいばくはつ,なみのり hidden_power=ドラゴン/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+1p accuracy: 229/256 => yes
+
+turn 7
+choose: 1p=none 2p=move1

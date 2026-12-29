@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ベトベター type=どく lv=50 sex=f hp=51 atk=101 def=119 spe=14 s_atk=95 s_def=107 moves=はねる,バトンタッチ,いやしのすず,じこさいせい hidden_power=いわ/39
+ルギア type=ひこう/エスパー lv=50 sex=none hp=191 atk=80 def=124 spe=124 s_atk=216 s_def=89 item=きあいのハチマキ moves=はねる,みらいよち,ねむりごな,へんしん hidden_power=ドラゴン/41
+ハクリュー type=ドラゴン lv=50 sex=f hp=26 atk=65 def=77 spe=55 s_atk=103 s_def=133 moves=はねる,しんぴのまもり,へんしん,でんこうせっか hidden_power=くさ/37
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=126 atk=103 def=75 spe=122 s_atk=73 s_def=118 item=きのみジュース moves=はらだいこ,どくどく,バトンタッチ,がまん hidden_power=どく/40
+
+party 2p: 3
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=55 atk=105 def=103 spe=72 s_atk=216 s_def=84 item=ひかりのこな moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=エスパー/44
+ガルーラ type=ノーマル lv=50 sex=f hp=116 atk=96 def=118 spe=93 s_atk=125 s_def=81 item=せんせいのツメ moves=ふきとばし,なみのり,しんぴのまもり,だましうち hidden_power=ドラゴン/31
+グランブル type=ノーマル lv=50 sex=f hp=193 atk=117 def=51 spe=55 s_atk=121 s_def=125 item=たべのこし moves=たいあたり,ほろびのうた,でんじは,ちきゅうなげ hidden_power=みず/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 1/256 => yes
+1p sleep: 15/19 => 3
+
+turn 5
+choose: 1p=switch1 2p=move3
+replace: 1p=3
+1p future_damage: 20/39 => 236
+1p future_accuracy: 212/256 => yes
+1p focus_band: 30/256 => yes
+2p future_damage: 6/39 => 222
+2p future_accuracy: 80/256 => yes
+1p focus_band: 215/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=switch3
+1p accuracy: 130/256 => yes

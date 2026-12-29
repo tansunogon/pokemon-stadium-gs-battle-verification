@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ハリーセン type=みず/どく lv=50 sex=f hp=17 atk=106 def=40 spe=122 s_atk=114 s_def=128 item=きあいのハチマキ moves=どくどく,じこさいせい,ちきゅうなげ,みがわり hidden_power=むし/38
+ニョロトノ type=みず lv=50 sex=f hp=62 atk=87 def=94 spe=139 s_atk=111 s_def=72 moves=ちきゅうなげ,ねむりごな,みねうち,リフレクター hidden_power=エスパー/44
+マグマラシ type=ほのお lv=50 sex=m hp=86 atk=77 def=67 spe=61 s_atk=131 s_def=130 moves=ナイトヘッド,まきびし,はねる hidden_power=ひこう/31
+サイドン type=じめん/いわ lv=50 sex=m hp=116 atk=70 def=64 spe=109 s_atk=73 s_def=53 item=たべのこし moves=しんぴのまもり,ふきとばし,のろい,じこさいせい hidden_power=くさ/58
+
+party 2p: 5
+オムナイト type=みず/いわ lv=15 sex=m hp=185 atk=63 def=117 spe=139 s_atk=111 s_def=68 moves=ナイトヘッド,じこさいせい,まきびし,カウンター happiness=199 hidden_power=ドラゴン/51
+ヒメグマ type=ノーマル lv=55 sex=m hp=53 atk=119 def=107 spe=108 s_atk=140 s_def=108 item=せんせいのツメ moves=ナイトヘッド,こらえる,ふくろだたき,ちきゅうなげ hidden_power=かくとう/54
+サワムラー type=かくとう lv=76 sex=m hp=58 atk=89 def=58 spe=118 s_atk=128 s_def=93 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=ドラゴン/48
+アーボ type=どく lv=50 sex=f hp=161 atk=66 def=40 spe=77 s_atk=63 s_def=52 item=きあいのハチマキ moves=みがわり,なみのり,でんじは,みらいよち hidden_power=ほのお/33
+スリープ type=エスパー lv=50 sex=f hp=124 atk=57 def=42 spe=124 s_atk=78 s_def=41 item=きのみ moves=なみのり,こうそくスピン,じこさいせい,はかいこうせん hidden_power=こおり/34
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 2p=2
+replace: 2p=5
+
+turn 9
+choose: 1p=move1 2p=move3

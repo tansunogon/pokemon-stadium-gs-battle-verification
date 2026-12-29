@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 2
+ケーシィ type=エスパー lv=15 sex=m hp=11 atk=68 def=87 spe=135 s_atk=114 s_def=99 moves=まきびし,ちきゅうなげ,おいうち,みらいよち happiness=220 hidden_power=どく/52
+サワムラー type=かくとう lv=50 sex=m hp=77 atk=41 def=52 spe=140 s_atk=124 s_def=54 item=きのみジュース moves=ギガドレイン,だましうち,すなあらし,ふくろだたき hidden_power=ひこう/58
+
+party 2p: 4
+ラッキー type=ノーマル lv=50 sex=f hp=16 atk=54 def=88 spe=29 s_atk=111 s_def=94 item=きあいのハチマキ moves=はねる,バトンタッチ,ほえる,ねむる hidden_power=ひこう/34
+ハッサム type=むし/はがね lv=50 sex=m hp=290 atk=98 def=101 spe=106 s_atk=114 s_def=59 item=きあいのハチマキ moves=はねる,みらいよち,でんじは,くろいまなざし hidden_power=みず/61
+ムチュール type=こおり/エスパー lv=50 sex=f hp=12 atk=78 def=41 spe=72 s_atk=108 s_def=49 moves=はねる,すなあらし,ちきゅうなげ,ほろびのうた hidden_power=こおり/41
+ハクリュー type=ドラゴン lv=50 sex=f hp=184 atk=107 def=61 spe=116 s_atk=56 s_def=138 moves=ギガドレイン,のろい,たいあたり,ほろびのうた hidden_power=エスパー/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p paralysis: 63/256 => yes
+replace: 2p=3
+2p future_damage: 37/39 => 253
+2p future_accuracy: 230/256 => no
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=move1 2p=move4
+1p crit: 194/256 => no
+1p damage: 27/39 => 243
+replace: 2p=2

@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+ゴーリキー type=かくとう lv=14 sex=m hp=186 atk=83 def=76 spe=200 s_atk=55 s_def=132 moves=まきびし,ナイトヘッド,まもる,ミラーコート hidden_power=ほのお/57
+マンキー type=かくとう lv=50 sex=m hp=248 atk=124 def=135 spe=47 s_atk=92 s_def=61 item=せんせいのツメ moves=はねる,じたばた,ねむりごな,だいばくはつ hidden_power=いわ/67
+ゴルダック type=みず lv=50 sex=f hp=149 atk=96 def=100 spe=55 s_atk=114 s_def=78 item=おうごんのみ moves=だましうち,きしかいせい,ふきとばし,じこさいせい hidden_power=ひこう/34
+ズバット type=どく/ひこう lv=50 sex=m hp=137 atk=42 def=54 spe=78 s_atk=78 s_def=136 item=たべのこし moves=ねむる,のろい,おいうち,ゆびをふる happiness=151 hidden_power=こおり/51
+
+party 2p: 3
+ゴーリキー type=かくとう lv=50 sex=m hp=16 atk=40 def=129 spe=95 s_atk=132 s_def=134 moves=ほろびのうた,バトンタッチ,こらえる,みちづれ happiness=241 hidden_power=どく/42
+ロコン type=ほのお lv=50 sex=f hp=113 atk=43 def=45 spe=136 s_atk=139 s_def=97 moves=はねる,リフレクター,じたばた,みがわり happiness=147 hidden_power=あく/41
+リザードン type=ほのお/ひこう lv=50 sex=f hp=104 atk=61 def=92 spe=67 s_atk=124 s_def=79 item=たべのこし moves=はねる,ギガドレイン,こうそくスピン,いやしのすず hidden_power=じめん/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 107/256 => no
+replace: 2p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+1p quick_claw: 38/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 34/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p quick_claw: 33/256 => yes
+
+turn 9
+choose: 1p=move1 2p=move4
+1p quick_claw: 39/256 => yes
+
+turn 10
+choose: 1p=switch3 2p=move2
+2p crit: 5/256 => yes
+2p damage: 34/39 => 250
+replace: 1p=1

@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ガルーラ type=ノーマル lv=10 sex=f hp=192 atk=73 def=114 spe=79 s_atk=117 s_def=110 moves=ちきゅうなげ,じたばた,あやしいひかり,こらえる hidden_power=みず/37
+ラッタ type=ノーマル lv=14 sex=m hp=101 atk=117 def=133 spe=72 s_atk=117 s_def=63 item=せんせいのツメ moves=ちきゅうなげ,みねうち,やどりぎのタネ,アンコール hidden_power=みず/64
+カビゴン type=ノーマル lv=86 sex=m hp=18 atk=85 def=66 spe=131 s_atk=90 s_def=91 moves=ちきゅうなげ,まきびし,はねる happiness=85 hidden_power=みず/37
+マンタイン type=みず/ひこう lv=50 sex=m hp=125 atk=134 def=42 spe=121 s_atk=105 s_def=61 moves=リフレクター,じばく,あやしいひかり,すなあらし hidden_power=ひこう/62
+
+party 2p: 4
+ピチュー type=でんき lv=50 sex=m hp=11 atk=103 def=138 spe=119 s_atk=54 s_def=78 moves=はねる,ねむる,たいあたり,ミラーコート happiness=69 hidden_power=じめん/52
+シャワーズ type=みず lv=100 sex=m hp=15 atk=42 def=125 spe=115 s_atk=62 s_def=50 moves=ちきゅうなげ,じこさいせい,はかいこうせん,まきびし hidden_power=ゴースト/51
+トサキント type=みず lv=15 sex=m hp=99 atk=82 def=97 spe=126 s_atk=129 s_def=46 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる happiness=171 hidden_power=はがね/60
+ハガネール type=じめん/はがね lv=50 sex=m hp=152 atk=82 def=62 spe=137 s_atk=58 s_def=120 moves=だいばくはつ,ほえる,あさのひざし,ゆびをふる hidden_power=じめん/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=move3 2p=move1
+1p confuse_turns: 4/4 => 5
+
+turn 9
+choose: 1p=switch2 2p=switch4
+both switch_order: 2/2 => 2p
+replace: 1p=1

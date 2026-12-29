@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+ゴルバット type=どく/ひこう lv=100 sex=f hp=130 atk=41 def=59 spe=184 s_atk=98 s_def=111 moves=まきびし,ナイトヘッド,だいばくはつ,やどりぎのタネ hidden_power=はがね/47
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=155 atk=126 def=72 spe=30 s_atk=86 s_def=64 item=たべのこし moves=はねる,こらえる,ゆびをふる,じこさいせい happiness=153 hidden_power=ひこう/42
+ハクリュー type=ドラゴン lv=50 sex=f hp=106 atk=139 def=86 spe=104 s_atk=127 s_def=140 item=きのみ moves=いたみわけ,のろい,ほろびのうた,いやしのすず hidden_power=みず/41
+バリヤード type=エスパー lv=50 sex=f hp=138 atk=71 def=74 spe=82 s_atk=134 s_def=99 item=たべのこし moves=まきびし,まもる,みらいよち,すなあらし hidden_power=はがね/47
+
+party 2p: 4
+デンリュウ type=でんき lv=50 sex=m hp=101 atk=112 def=57 spe=129 s_atk=133 s_def=52 moves=ほろびのうた,バトンタッチ,おいうち,じたばた happiness=5 hidden_power=ほのお/53
+カラカラ type=じめん lv=50 sex=m hp=68 atk=126 def=52 spe=73 s_atk=80 s_def=80 moves=はねる,ふきとばし,まきびし,のろい hidden_power=はがね/70
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=160 atk=105 def=129 spe=66 s_atk=123 s_def=118 item=きせきのみ moves=はねる,まもる,ねむる,きしかいせい hidden_power=ドラゴン/62
+バリヤード type=エスパー lv=50 sex=m hp=216 atk=133 def=55 spe=75 s_atk=42 s_def=124 moves=はねる,ふきとばし,まもる,じこさいせい hidden_power=あく/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 2p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move4
+1p protect: 99/255 => yes
+
+turn 10
+choose: 1p=move1 2p=move1

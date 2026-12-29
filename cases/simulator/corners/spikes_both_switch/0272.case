@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ミュウ type=エスパー lv=15 sex=none hp=102 atk=134 def=75 spe=50 s_atk=134 s_def=116 moves=ちきゅうなげ,くろいまなざし,だいばくはつ,じたばた hidden_power=こおり/57
+ニドクイン type=どく/じめん lv=16 sex=f hp=20 atk=129 def=97 spe=104 s_atk=67 s_def=106 item=きあいのハチマキ moves=ナイトヘッド,じこさいせい,すなあらし,おいうち hidden_power=ひこう/53
+メリープ type=でんき lv=30 sex=f hp=19 atk=131 def=107 spe=107 s_atk=117 s_def=68 moves=ナイトヘッド,まきびし,はねる happiness=167 hidden_power=ほのお/37
+カポエラー type=かくとう lv=50 sex=m hp=159 atk=59 def=71 spe=94 s_atk=98 s_def=70 item=せんせいのツメ moves=どろぼう,リフレクター,みちづれ,いたみわけ happiness=249 hidden_power=くさ/51
+
+party 2p: 4
+ヌオー type=みず/じめん lv=50 sex=m hp=17 atk=68 def=106 spe=94 s_atk=43 s_def=83 moves=どくのこな,なみのり,だましうち,ねむる happiness=78 hidden_power=はがね/66
+キングドラ type=みず/ドラゴン lv=18 sex=f hp=18 atk=133 def=114 spe=126 s_atk=94 s_def=95 item=せんせいのツメ moves=ちきゅうなげ,じこさいせい,はかいこうせん,いたみわけ hidden_power=ゴースト/50
+アズマオウ type=みず lv=16 sex=m hp=35 atk=78 def=110 spe=126 s_atk=51 s_def=77 moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/65
+サンドパン type=じめん lv=50 sex=m hp=116 atk=86 def=104 spe=90 s_atk=138 s_def=84 item=おうごんのみ moves=じこさいせい,ほえる,しんぴのまもり,すなあらし happiness=20 hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 26/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 2/2 => 2p
+replace: 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=move4 2p=move3
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252

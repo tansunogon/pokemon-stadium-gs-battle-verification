@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+スターミー type=みず/エスパー lv=50 sex=none hp=62 atk=110 def=77 spe=121 s_atk=47 s_def=57 item=きあいのハチマキ moves=はねる,こらえる,バトンタッチ,ミラーコート hidden_power=ゴースト/59
+アリアドス type=どく/むし lv=50 sex=f hp=11 atk=134 def=62 spe=24 s_atk=121 s_def=89 moves=ほろびのうた,バトンタッチ,すなあらし,のろい hidden_power=じめん/36
+ヤドラン type=みず/エスパー lv=14 sex=f hp=60 atk=109 def=87 spe=70 s_atk=97 s_def=49 moves=ちきゅうなげ,まきびし,とっしん,すなあらし hidden_power=ドラゴン/36
+
+party 2p: 5
+ニョロゾ type=みず lv=55 sex=f hp=179 atk=61 def=114 spe=139 s_atk=88 s_def=70 moves=ちきゅうなげ,みちづれ,たいあたり,しんぴのまもり happiness=82 hidden_power=みず/42
+シードラ type=みず lv=10 sex=f hp=15 atk=73 def=126 spe=26 s_atk=74 s_def=62 item=きのみジュース moves=まきびし,ナイトヘッド,バトンタッチ,いたみわけ hidden_power=はがね/43
+グランブル type=ノーマル lv=50 sex=f hp=83 atk=56 def=139 spe=41 s_atk=50 s_def=125 moves=はねる,ねむりごな,どくどく,でんじは happiness=231 hidden_power=かくとう/52
+サンドパン type=じめん lv=50 sex=f hp=117 atk=59 def=116 spe=76 s_atk=112 s_def=54 item=たべのこし moves=へんしん,こらえる,ふくろだたき,おいうち hidden_power=はがね/42
+ゴマゾウ type=じめん lv=50 sex=f hp=69 atk=84 def=61 spe=131 s_atk=60 s_def=105 moves=はらだいこ,くろいまなざし,まきびし,はかいこうせん hidden_power=ドラゴン/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 243/256 => no

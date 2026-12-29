@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=f hp=56 atk=108 def=93 spe=124 s_atk=95 s_def=86 moves=ほろびのうた,バトンタッチ,おいうち,ちきゅうなげ hidden_power=ひこう/34
+パラセクト type=くさ/むし lv=50 sex=f hp=77 atk=125 def=83 spe=114 s_atk=129 s_def=71 moves=はねる,すなあらし,あやしいひかり,ふくろだたき hidden_power=ドラゴン/33
+カポエラー type=かくとう lv=50 sex=m hp=100 atk=84 def=69 spe=137 s_atk=133 s_def=128 item=きのみ moves=はねる,ゆびをふる,じこさいせい,まもる happiness=213 hidden_power=あく/59
+
+party 2p: 4
+シードラ type=みず lv=55 sex=f hp=138 atk=137 def=80 spe=188 s_atk=110 s_def=69 moves=まきびし,ナイトヘッド,たいあたり,バトンタッチ hidden_power=みず/41
+フシギバナ type=くさ/どく lv=50 sex=m hp=157 atk=133 def=136 spe=16 s_atk=96 s_def=40 moves=はねる,あさのひざし,まきびし,じたばた hidden_power=ドラゴン/54
+ゴース type=どく/ゴースト lv=50 sex=m hp=75 atk=54 def=67 spe=105 s_atk=127 s_def=107 item=きあいのハチマキ moves=バトンタッチ,ミラーコート,ふくろだたき,みらいよち hidden_power=でんき/57
+ソーナンス type=エスパー lv=50 sex=f hp=156 atk=136 def=48 spe=126 s_atk=89 s_def=96 item=おうごんのみ moves=ゆびをふる,ふくろだたき,のろい,まきつく hidden_power=エスパー/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move2
+
+turn 7
+choose: 1p=move4 2p=move3
+1p protect: 161/255 => yes

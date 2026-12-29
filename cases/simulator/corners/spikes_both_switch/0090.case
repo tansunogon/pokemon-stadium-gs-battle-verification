@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ブースター type=ほのお lv=10 sex=m hp=154 atk=76 def=78 spe=91 s_atk=86 s_def=75 moves=ちきゅうなげ,まきびし,まきつく,ねむる happiness=221 hidden_power=くさ/34
+イシツブテ type=じめん/いわ lv=10 sex=m hp=51 atk=124 def=101 spe=67 s_atk=114 s_def=59 item=せんせいのツメ moves=ちきゅうなげ,しんぴのまもり,へんしん,みねうち happiness=137 hidden_power=エスパー/69
+ヘラクロス type=かくとう/むし lv=84 sex=f hp=19 atk=84 def=121 spe=52 s_atk=87 s_def=120 moves=ちきゅうなげ,まきびし,はねる hidden_power=みず/44
+コンパン type=どく/むし lv=50 sex=m hp=195 atk=117 def=68 spe=127 s_atk=78 s_def=134 item=たべのこし moves=みちづれ,ちきゅうなげ,アンコール,どくどく happiness=178 hidden_power=はがね/55
+レディバ type=ひこう/むし lv=50 sex=m hp=130 atk=135 def=121 spe=117 s_atk=122 s_def=76 item=たべのこし moves=くろいまなざし,へんしん,じこさいせい,おいうち happiness=6 hidden_power=でんき/67
+
+party 2p: 3
+ゴマゾウ type=じめん lv=50 sex=f hp=11 atk=115 def=69 spe=63 s_atk=116 s_def=120 item=きあいのハチマキ moves=どくどく,こらえる,とっしん,バトンタッチ hidden_power=はがね/49
+サナギラス type=じめん/いわ lv=50 sex=f hp=11 atk=81 def=139 spe=64 s_atk=112 s_def=67 moves=ナイトヘッド,あやしいひかり,でんじは,まきつく happiness=168 hidden_power=エスパー/50
+ハネッコ type=くさ/ひこう lv=15 sex=m hp=113 atk=90 def=119 spe=100 s_atk=101 s_def=56 moves=ナイトヘッド,まきびし,はねる happiness=10 hidden_power=こおり/59
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=switch4 2p=move1
+
+turn 9
+choose: 1p=move1 2p=move1

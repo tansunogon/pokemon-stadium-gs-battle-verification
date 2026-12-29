@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+バルキー type=かくとう lv=50 sex=m hp=57 atk=92 def=131 spe=27 s_atk=134 s_def=120 moves=はねる,バトンタッチ,でんこうせっか,ちきゅうなげ hidden_power=エスパー/38
+デンリュウ type=でんき lv=50 sex=m hp=285 atk=72 def=79 spe=83 s_atk=134 s_def=77 moves=はねる,みらいよち,すなあらし,でんこうせっか hidden_power=ゴースト/61
+プリン type=ノーマル lv=50 sex=f hp=42 atk=129 def=69 spe=64 s_atk=104 s_def=89 moves=はねる,だましうち,いたみわけ,ほえる happiness=75 hidden_power=ひこう/62
+グライガー type=じめん/ひこう lv=50 sex=f hp=70 atk=45 def=61 spe=78 s_atk=76 s_def=114 item=せんせいのツメ moves=カウンター,あやしいひかり,みらいよち,じこさいせい happiness=181 hidden_power=あく/46
+
+party 2p: 3
+トサキント type=みず lv=50 sex=f hp=36 atk=93 def=110 spe=164 s_atk=134 s_def=81 item=ひかりのこな moves=まきびし,ナイトヘッド,おいうち,みらいよち hidden_power=むし/36
+マタドガス type=どく lv=50 sex=m hp=71 atk=124 def=91 spe=81 s_atk=105 s_def=99 item=たべのこし moves=なみのり,だましうち,はらだいこ,いやしのすず hidden_power=くさ/52
+オーダイル type=みず lv=50 sex=m hp=131 atk=109 def=56 spe=52 s_atk=73 s_def=79 item=きあいのハチマキ moves=こうそくスピン,ほろびのうた,きしかいせい,みらいよち hidden_power=ほのお/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 82/256 => no
+2p damage: 20/39 => 236
+replace: 1p=3
+1p future_damage: 3/39 => 219
+1p future_accuracy: 209/256 => yes
+2p future_damage: 30/39 => 246
+2p future_accuracy: 66/256 => yes
+replace: 1p=2 2p=3
+
+turn 6
+choose: 1p=move2 2p=switch2
+
+turn 7
+choose: 1p=move3 2p=move4

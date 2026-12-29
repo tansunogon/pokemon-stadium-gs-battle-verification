@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ギャロップ type=ほのお lv=50 sex=f hp=34 atk=113 def=135 spe=25 s_atk=102 s_def=62 moves=はねる,バトンタッチ,あさのひざし,はらだいこ hidden_power=エスパー/45
+アーボック type=どく lv=50 sex=f hp=195 atk=98 def=110 spe=106 s_atk=116 s_def=95 moves=はねる,みらいよち,ねむりごな,のろい happiness=134 hidden_power=ほのお/31
+ポリゴン type=ノーマル lv=50 sex=none hp=22 atk=101 def=62 spe=91 s_atk=104 s_def=54 item=きあいのハチマキ moves=はねる,やどりぎのタネ,アンコール,とっしん happiness=154 hidden_power=ひこう/62
+ハッサム type=むし/はがね lv=50 sex=f hp=187 atk=67 def=63 spe=83 s_atk=109 s_def=68 item=きのみ moves=のろい,こうそくスピン,だましうち,まきびし hidden_power=むし/32
+
+party 2p: 3
+マルマイン type=でんき lv=33 sex=none hp=50 atk=55 def=66 spe=101 s_atk=116 s_def=62 item=ひかりのこな moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=いわ/70
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=169 atk=127 def=76 spe=61 s_atk=64 s_def=117 item=おうごんのみ moves=ふくろだたき,リフレクター,まきつく,ギガドレイン hidden_power=ドラゴン/46
+ププリン type=ノーマル lv=50 sex=f hp=121 atk=62 def=127 spe=107 s_atk=75 s_def=132 item=せんせいのツメ moves=だいばくはつ,みねうち,カウンター,みちづれ hidden_power=ゴースト/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 1/256 => yes
+1p sleep: 17/19 => 3
+
+turn 5
+choose: 1p=switch1 2p=move3
+replace: 1p=3
+1p future_damage: 12/39 => 228
+1p future_accuracy: 2/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+2p crit: 117/256 => no
+2p damage: 25/39 => 241
+1p accuracy: 194/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+2p quick_claw: 39/256 => yes
+2p crit: 6/256 => yes
+2p damage: 33/39 => 249
+1p encore_turns: 1/4 => 3

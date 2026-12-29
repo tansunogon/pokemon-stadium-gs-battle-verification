@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ラフレシア type=くさ/どく lv=50 sex=f hp=114 atk=89 def=103 spe=40 s_atk=92 s_def=103 moves=どくどく,ゆびをふる,いやしのすず,ねむる hidden_power=あく/40
+ニョロゾ type=みず lv=15 sex=f hp=57 atk=132 def=138 spe=132 s_atk=58 s_def=99 item=せんせいのツメ moves=ちきゅうなげ,リフレクター,アンコール,まきつく happiness=111 hidden_power=こおり/49
+ギャラドス type=みず/ひこう lv=50 sex=m hp=19 atk=130 def=134 spe=138 s_atk=45 s_def=50 moves=ナイトヘッド,まきびし,はねる happiness=106 hidden_power=ほのお/55
+チコリータ type=くさ lv=50 sex=m hp=108 atk=94 def=125 spe=82 s_atk=44 s_def=120 item=きのみジュース moves=ねむる,へんしん,きしかいせい,じたばた hidden_power=あく/61
+
+party 2p: 3
+アンノーン type=エスパー lv=100 sex=none hp=176 atk=45 def=96 spe=44 s_atk=62 s_def=79 moves=ちきゅうなげ,ほろびのうた,でんこうせっか,まきびし happiness=6 hidden_power=じめん/33
+ドククラゲ type=みず/どく lv=50 sex=m hp=16 atk=57 def=93 spe=61 s_atk=111 s_def=56 moves=ちきゅうなげ,どろぼう,ゆびをふる,バトンタッチ hidden_power=でんき/52
+キャタピー type=むし lv=15 sex=f hp=58 atk=55 def=88 spe=74 s_atk=135 s_def=81 moves=ナイトヘッド,まきびし,はねる hidden_power=ゴースト/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+replace: 1p=1
+replace: 1p=3
+
+turn 8
+choose: 1p=move2 2p=move1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move1

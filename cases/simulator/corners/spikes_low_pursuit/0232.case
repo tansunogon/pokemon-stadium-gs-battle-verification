@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 2
+スターミー type=みず/エスパー lv=14 sex=none hp=98 atk=122 def=93 spe=172 s_atk=138 s_def=48 moves=まきびし,ちきゅうなげ,とっしん,こうそくスピン hidden_power=みず/39
+アーボック type=どく lv=50 sex=f hp=191 atk=67 def=132 spe=15 s_atk=128 s_def=65 item=おうごんのみ moves=はねる,おいうち,まきつく,だましうち happiness=157 hidden_power=じめん/34
+
+party 2p: 4
+グランブル type=ノーマル lv=50 sex=f hp=15 atk=112 def=81 spe=114 s_atk=137 s_def=137 moves=ほろびのうた,バトンタッチ,でんこうせっか,がまん happiness=241 hidden_power=エスパー/67
+ミュウ type=エスパー lv=50 sex=none hp=149 atk=99 def=41 spe=94 s_atk=121 s_def=42 moves=はねる,じたばた,まきびし,きしかいせい happiness=27 hidden_power=どく/56
+ニョロゾ type=みず lv=50 sex=f hp=105 atk=128 def=90 spe=43 s_atk=80 s_def=99 item=きのみ moves=はねる,ほえる,どろぼう,ねむりごな hidden_power=みず/44
+ベイリーフ type=くさ lv=50 sex=m hp=166 atk=92 def=96 spe=59 s_atk=75 s_def=124 item=きせきのみ moves=はねる,くろいまなざし,がまん,へんしん hidden_power=むし/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 15/256 => yes
+1p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 1/256 => yes
+1p damage: 26/39 => 242
+replace: 2p=4
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 96/256 => no
+1p damage: 37/39 => 253

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=16 sex=m hp=111 atk=119 def=53 spe=179 s_atk=82 s_def=40 moves=まきびし,ちきゅうなげ,ミラーコート,くろいまなざし hidden_power=ゴースト/60
+アズマオウ type=みず lv=50 sex=m hp=243 atk=86 def=49 spe=14 s_atk=105 s_def=83 item=たべのこし moves=はねる,あやしいひかり,みちづれ,しんぴのまもり hidden_power=くさ/64
+ニドクイン type=どく/じめん lv=50 sex=f hp=154 atk=57 def=74 spe=117 s_atk=105 s_def=58 item=きのみジュース moves=みちづれ,まもる,へんしん,おいうち happiness=180 hidden_power=みず/58
+
+party 2p: 3
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=17 atk=80 def=140 spe=129 s_atk=74 s_def=81 moves=ほろびのうた,バトンタッチ,だいばくはつ,じたばた hidden_power=はがね/34
+ズバット type=どく/ひこう lv=50 sex=f hp=77 atk=82 def=98 spe=128 s_atk=122 s_def=63 moves=はねる,どろぼう,ミラーコート,ふきとばし happiness=96 hidden_power=むし/43
+フシギソウ type=くさ/どく lv=50 sex=m hp=103 atk=102 def=60 spe=66 s_atk=138 s_def=47 item=たべのこし moves=はねる,ねむる,ほろびのうた,まもる happiness=235 hidden_power=むし/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move1 2p=move4
+2p protect: 120/255 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+2p protect: 22/255 => yes

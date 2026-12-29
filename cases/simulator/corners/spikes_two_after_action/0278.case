@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ニドラン♀ type=どく lv=50 sex=f hp=18 atk=83 def=137 spe=56 s_atk=93 s_def=104 item=きあいのハチマキ moves=どくのこな,いたみわけ,ほろびのうた,カウンター hidden_power=かくとう/46
+カイロス type=むし lv=92 sex=m hp=17 atk=122 def=135 spe=79 s_atk=69 s_def=55 item=きあいのハチマキ moves=ナイトヘッド,ふくろだたき,ゆびをふる,だましうち hidden_power=じめん/62
+ピチュー type=でんき lv=55 sex=m hp=62 atk=103 def=62 spe=70 s_atk=100 s_def=87 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,はねる happiness=162 hidden_power=はがね/69
+ハリーセン type=みず/どく lv=50 sex=f hp=77 atk=53 def=102 spe=110 s_atk=100 s_def=65 moves=ほろびのうた,おいうち,はらだいこ,だましうち happiness=244 hidden_power=くさ/34
+ニャース type=ノーマル lv=50 sex=f hp=158 atk=89 def=62 spe=108 s_atk=94 s_def=70 item=きのみ moves=あさのひざし,とっしん,どくどく,だましうち hidden_power=あく/48
+
+party 2p: 5
+エレブー type=でんき lv=16 sex=m hp=129 atk=68 def=53 spe=67 s_atk=78 s_def=122 moves=ちきゅうなげ,だいばくはつ,ゆびをふる,みがわり happiness=180 hidden_power=エスパー/68
+ムウマ type=ゴースト lv=15 sex=f hp=105 atk=61 def=119 spe=74 s_atk=74 s_def=82 item=せんせいのツメ moves=ちきゅうなげ,みがわり,ふきとばし,でんじは hidden_power=ほのお/32
+レディバ type=ひこう/むし lv=55 sex=f hp=62 atk=109 def=53 spe=117 s_atk=62 s_def=120 moves=ナイトヘッド,まきびし,みちづれ,はねる hidden_power=ほのお/44
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=156 atk=74 def=94 spe=60 s_atk=125 s_def=87 item=たべのこし moves=ふきとばし,リフレクター,ほろびのうた,じばく hidden_power=どく/47
+ギャロップ type=ほのお lv=50 sex=m hp=81 atk=137 def=100 spe=90 s_atk=65 s_def=87 moves=でんこうせっか,たいあたり,あさのひざし,ふくろだたき happiness=64 hidden_power=でんき/57
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 126/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 1/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1 2p=5
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 32/39 => 248
+
+turn 9
+choose: 1p=move2 2p=move3
+1p crit: 25/256 => no
+1p damage: 17/39 => 233

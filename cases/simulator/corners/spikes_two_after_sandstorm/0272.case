@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+メリープ type=でんき lv=50 sex=f hp=101 atk=108 def=82 spe=66 s_atk=73 s_def=40 moves=ちきゅうなげ,ほろびのうた,はかいこうせん,カウンター hidden_power=かくとう/39
+ケーシィ type=エスパー lv=16 sex=m hp=11 atk=122 def=58 spe=73 s_atk=64 s_def=122 moves=ちきゅうなげ,やどりぎのタネ,まきびし,たいあたり hidden_power=くさ/54
+ファイヤー type=ほのお/ひこう lv=15 sex=none hp=18 atk=106 def=122 spe=48 s_atk=59 s_def=42 moves=ちきゅうなげ,まきびし,はねる happiness=50 hidden_power=どく/65
+チョンチー type=みず/でんき lv=50 sex=f hp=150 atk=85 def=108 spe=41 s_atk=124 s_def=131 item=きのみ moves=はかいこうせん,ねむる,まきびし,すなあらし hidden_power=どく/49
+
+party 2p: 3
+フシギソウ type=くさ/どく lv=50 sex=f hp=51 atk=94 def=48 spe=107 s_atk=96 s_def=74 moves=どくどく,くろいまなざし,まもる,カウンター hidden_power=ゴースト/31
+カイロス type=むし lv=10 sex=m hp=18 atk=77 def=133 spe=51 s_atk=44 s_def=110 item=きあいのハチマキ moves=ナイトヘッド,こうそくスピン,やどりぎのタネ,すなあらし hidden_power=かくとう/56
+ビリリダマ type=でんき lv=16 sex=none hp=17 atk=74 def=132 spe=50 s_atk=121 s_def=66 item=きあいのハチマキ moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=どく/57
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=4 2p=1

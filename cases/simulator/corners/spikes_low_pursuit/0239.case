@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+カメール type=みず lv=50 sex=m hp=56 atk=124 def=87 spe=112 s_atk=95 s_def=129 moves=ほろびのうた,バトンタッチ,くろいまなざし,アンコール hidden_power=みず/69
+エイパム type=ノーマル lv=50 sex=f hp=153 atk=140 def=102 spe=100 s_atk=67 s_def=99 moves=はねる,すなあらし,じばく,なみのり hidden_power=こおり/35
+マリル type=みず lv=50 sex=f hp=225 atk=59 def=118 spe=51 s_atk=40 s_def=111 item=きせきのみ moves=はねる,バトンタッチ,みちづれ,ほえる happiness=237 hidden_power=じめん/37
+
+party 2p: 4
+ポニータ type=ほのお lv=55 sex=m hp=182 atk=76 def=79 spe=143 s_atk=42 s_def=112 moves=まきびし,ちきゅうなげ,いやしのすず,みらいよち happiness=7 hidden_power=はがね/62
+ニョロボン type=みず/かくとう lv=50 sex=f hp=117 atk=67 def=82 spe=32 s_atk=110 s_def=112 item=おうごんのみ moves=はねる,おいうち,じこさいせい,リフレクター happiness=71 hidden_power=いわ/39
+ラプラス type=みず/こおり lv=50 sex=f hp=188 atk=117 def=73 spe=114 s_atk=126 s_def=139 item=たべのこし moves=がまん,なみのり,くろいまなざし,あさのひざし hidden_power=エスパー/41
+ハガネール type=じめん/はがね lv=50 sex=f hp=100 atk=48 def=56 spe=118 s_atk=70 s_def=85 item=きのみジュース moves=やどりぎのタネ,きしかいせい,でんこうせっか,いたみわけ hidden_power=ほのお/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 212/256 => no
+2p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move2 2p=switch1
+
+turn 7
+choose: 1p=move1 2p=move1

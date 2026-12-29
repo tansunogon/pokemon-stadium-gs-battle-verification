@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ピッピ type=ノーマル lv=10 sex=f hp=168 atk=64 def=56 spe=116 s_atk=57 s_def=120 moves=ちきゅうなげ,たいあたり,あやしいひかり,はかいこうせん happiness=245 hidden_power=じめん/37
+ウソッキー type=いわ lv=39 sex=f hp=53 atk=49 def=135 spe=60 s_atk=127 s_def=123 moves=ちきゅうなげ,やどりぎのタネ,こうそくスピン,あさのひざし hidden_power=いわ/39
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=11 atk=72 def=130 spe=58 s_atk=65 s_def=113 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,じばく,はねる happiness=45 hidden_power=ゴースト/33
+
+party 2p: 4
+ワンリキー type=かくとう lv=50 sex=f hp=11 atk=61 def=105 spe=140 s_atk=120 s_def=107 moves=はねる,みねうち,なみのり,はかいこうせん hidden_power=くさ/36
+マルマイン type=でんき lv=50 sex=none hp=44 atk=128 def=56 spe=54 s_atk=90 s_def=66 moves=ちきゅうなげ,みがわり,あさのひざし,しんぴのまもり hidden_power=あく/34
+リングマ type=ノーマル lv=10 sex=f hp=52 atk=114 def=57 spe=114 s_atk=42 s_def=66 moves=ナイトヘッド,まきびし,じばく,はねる hidden_power=じめん/48
+バンギラス type=いわ/あく lv=50 sex=f hp=95 atk=95 def=139 spe=45 s_atk=76 s_def=119 item=せんせいのツメ moves=リフレクター,どくどく,おいうち,カウンター happiness=52 hidden_power=ゴースト/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 28/39 => 244
+1p focus_band: 31/256 => no
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move3 2p=move1
+2p quick_claw: 156/256 => no
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 9
+choose: 1p=move2 2p=move3
+2p quick_claw: 47/256 => yes
+2p confusion: 1/2 => yes
+1p crit: 178/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 242/256 => yes

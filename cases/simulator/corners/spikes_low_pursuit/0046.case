@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 4
+サンダー type=でんき/ひこう lv=55 sex=none hp=73 atk=95 def=138 spe=188 s_atk=122 s_def=47 moves=まきびし,ちきゅうなげ,だいばくはつ,でんこうせっか hidden_power=ドラゴン/66
+ハピナス type=ノーマル lv=50 sex=f hp=134 atk=93 def=96 spe=63 s_atk=96 s_def=80 item=きあいのハチマキ moves=はねる,おいうち,アンコール,じばく hidden_power=あく/44
+ピカチュウ type=でんき lv=50 sex=f hp=95 atk=83 def=119 spe=74 s_atk=73 s_def=89 item=きのみ moves=おいうち,ちきゅうなげ,でんこうせっか,どろぼう happiness=14 hidden_power=はがね/49
+ソーナンス type=エスパー lv=50 sex=f hp=65 atk=66 def=135 spe=77 s_atk=56 s_def=92 item=たべのこし moves=ゆびをふる,なみのり,じこさいせい,リフレクター happiness=59 hidden_power=でんき/47
+
+party 2p: 4
+ロコン type=ほのお lv=50 sex=f hp=62 atk=123 def=128 spe=98 s_atk=84 s_def=119 moves=ほろびのうた,バトンタッチ,ねむりごな,だましうち hidden_power=どく/37
+プクリン type=ノーマル lv=50 sex=f hp=69 atk=43 def=48 spe=120 s_atk=90 s_def=100 moves=はねる,きしかいせい,どろぼう,ふきとばし hidden_power=どく/66
+バンギラス type=いわ/あく lv=50 sex=f hp=201 atk=63 def=83 spe=124 s_atk=49 s_def=140 item=せんせいのツメ moves=はねる,まきつく,どろぼう,はらだいこ happiness=110 hidden_power=くさ/31
+ゴースト type=どく/ゴースト lv=50 sex=f hp=183 atk=71 def=95 spe=90 s_atk=54 s_def=125 item=たべのこし moves=はねる,いやしのすず,のろい,はらだいこ hidden_power=でんき/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+
+turn 6
+choose: 1p=switch4 2p=move1
+
+turn 7
+choose: 1p=move4 2p=move4
+2p quick_claw: 50/256 => yes

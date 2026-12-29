@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 2
+ジュゴン type=みず/こおり lv=15 sex=f hp=52 atk=91 def=86 spe=125 s_atk=203 s_def=68 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,おいうち,みらいよち happiness=192 hidden_power=みず/33
+アンノーン type=エスパー lv=50 sex=none hp=91 atk=90 def=131 spe=110 s_atk=62 s_def=79 item=せんせいのツメ moves=じたばた,ミラーコート,おいうち,じこさいせい happiness=253 hidden_power=ひこう/69
+
+party 2p: 4
+マンキー type=かくとう lv=50 sex=m hp=17 atk=132 def=126 spe=55 s_atk=73 s_def=54 item=きあいのハチマキ moves=はねる,バトンタッチ,みねうち,ふきとばし hidden_power=あく/61
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=285 atk=91 def=55 spe=63 s_atk=203 s_def=96 item=きあいのハチマキ moves=はねる,みらいよち,あやしいひかり,すなあらし happiness=252 hidden_power=どく/56
+サンダー type=でんき/ひこう lv=50 sex=none hp=53 atk=63 def=118 spe=64 s_atk=66 s_def=50 moves=はねる,あさのひざし,カウンター,しんぴのまもり hidden_power=みず/59
+ダグトリオ type=じめん lv=50 sex=f hp=78 atk=106 def=100 spe=77 s_atk=58 s_def=41 moves=ほろびのうた,ゆびをふる,アンコール,とっしん happiness=127 hidden_power=じめん/50
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p confusion: 2/2 => no
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+replace: 2p=3
+2p future_damage: 9/39 => 225
+2p future_accuracy: 199/256 => yes
+1p focus_band: 26/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+1p confusion: 1/2 => yes
+replace: 1p=2
+
+turn 7
+choose: 1p=move3 2p=move4
+1p quick_claw: 154/256 => no
+1p crit: 245/256 => no
+1p damage: 4/39 => 220

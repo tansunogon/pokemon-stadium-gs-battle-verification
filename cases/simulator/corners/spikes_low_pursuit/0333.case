@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+エレキッド type=でんき lv=50 sex=m hp=57 atk=58 def=107 spe=114 s_atk=69 s_def=44 moves=ほろびのうた,バトンタッチ,みねうち,こうそくスピン hidden_power=はがね/69
+ニョロゾ type=みず lv=50 sex=m hp=127 atk=97 def=61 spe=68 s_atk=48 s_def=85 moves=はねる,はらだいこ,でんこうせっか,みがわり hidden_power=あく/56
+モココ type=でんき lv=50 sex=m hp=102 atk=55 def=79 spe=81 s_atk=65 s_def=126 item=きせきのみ moves=はねる,しんぴのまもり,いやしのすず,だいばくはつ hidden_power=でんき/69
+
+party 2p: 3
+バクフーン type=ほのお lv=50 sex=m hp=142 atk=139 def=61 spe=161 s_atk=98 s_def=130 moves=まきびし,ナイトヘッド,どくどく,はかいこうせん hidden_power=エスパー/62
+アズマオウ type=みず lv=50 sex=f hp=124 atk=66 def=138 spe=12 s_atk=117 s_def=117 moves=はねる,おいうち,のろい,はかいこうせん hidden_power=かくとう/39
+チョンチー type=みず/でんき lv=50 sex=f hp=89 atk=114 def=125 spe=102 s_atk=91 s_def=113 item=たべのこし moves=みがわり,はらだいこ,ギガドレイン,バトンタッチ happiness=67 hidden_power=こおり/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 62/256 => no
+2p damage: 38/39 => 254
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move4 2p=move3
+1p crit: 7/256 => yes
+1p damage: 10/39 => 226

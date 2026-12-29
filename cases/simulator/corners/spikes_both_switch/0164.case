@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ゴース type=どく/ゴースト lv=100 sex=m hp=197 atk=119 def=49 spe=71 s_atk=81 s_def=126 moves=ナイトヘッド,でんじは,じこさいせい,なみのり hidden_power=はがね/66
+キレイハナ type=くさ lv=55 sex=m hp=16 atk=55 def=40 spe=68 s_atk=40 s_def=75 item=せんせいのツメ moves=ナイトヘッド,だましうち,はかいこうせん,あやしいひかり happiness=169 hidden_power=ドラゴン/51
+ジュゴン type=みず/こおり lv=50 sex=m hp=12 atk=87 def=56 spe=56 s_atk=105 s_def=138 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=ドラゴン/68
+ゴルダック type=みず lv=50 sex=m hp=64 atk=51 def=139 spe=75 s_atk=51 s_def=40 item=きせきのみ moves=のろい,おいうち,いやしのすず,じばく hidden_power=みず/56
+
+party 2p: 3
+ミュウ type=エスパー lv=50 sex=none hp=114 atk=129 def=125 spe=80 s_atk=112 s_def=80 moves=どくどく,あさのひざし,のろい,どろぼう happiness=70 hidden_power=ひこう/52
+シードラ type=みず lv=14 sex=m hp=62 atk=132 def=61 spe=132 s_atk=87 s_def=94 item=きあいのハチマキ moves=ちきゅうなげ,ふくろだたき,ほえる,やどりぎのタネ hidden_power=あく/70
+カポエラー type=かくとう lv=10 sex=m hp=59 atk=128 def=101 spe=58 s_atk=75 s_def=51 moves=ナイトヘッド,まきびし,はねる hidden_power=いわ/59
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 195/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=switch2 2p=move2
+replace: 1p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252

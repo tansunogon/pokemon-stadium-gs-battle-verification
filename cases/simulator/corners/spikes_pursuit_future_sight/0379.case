@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+クラブ type=みず lv=50 sex=f hp=15 atk=74 def=40 spe=49 s_atk=85 s_def=69 item=ひかりのこな moves=はねる,バトンタッチ,みちづれ,たいあたり happiness=92 hidden_power=ゴースト/39
+サンダース type=でんき lv=50 sex=m hp=258 atk=83 def=40 spe=54 s_atk=188 s_def=126 moves=はねる,みらいよち,でんじは,ゆびをふる hidden_power=くさ/61
+ノコッチ type=ノーマル lv=50 sex=m hp=17 atk=107 def=101 spe=66 s_atk=106 s_def=71 item=ひかりのこな moves=はねる,ほえる,ほろびのうた,こうそくスピン hidden_power=じめん/56
+ジュゴン type=みず/こおり lv=50 sex=f hp=178 atk=130 def=93 spe=85 s_atk=74 s_def=112 item=きのみジュース moves=すなあらし,やどりぎのタネ,バトンタッチ,ほろびのうた happiness=181 hidden_power=ドラゴン/43
+
+party 2p: 2
+ストライク type=ひこう/むし lv=14 sex=f hp=45 atk=89 def=43 spe=116 s_atk=188 s_def=124 item=ひかりのこな moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=じめん/36
+ツボツボ type=むし/いわ lv=50 sex=m hp=83 atk=113 def=84 spe=55 s_atk=54 s_def=57 item=せんせいのツメ moves=いたみわけ,じたばた,へんしん,くろいまなざし happiness=64 hidden_power=ドラゴン/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+2p accuracy: 1/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 1/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p paralysis: 129/256 => no
+2p crit: 65/256 => no
+2p damage: 9/39 => 225
+replace: 1p=3
+2p future_damage: 22/39 => 238
+2p future_accuracy: 87/256 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=switch2 2p=move4
+2p paralysis: 28/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+2p paralysis: 63/256 => yes

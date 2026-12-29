@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+フシギソウ type=くさ/どく lv=50 sex=m hp=119 atk=78 def=83 spe=84 s_atk=111 s_def=131 moves=ちきゅうなげ,ふくろだたき,みがわり,とっしん happiness=65 hidden_power=かくとう/53
+リングマ type=ノーマル lv=16 sex=f hp=34 atk=120 def=46 spe=99 s_atk=42 s_def=82 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,こうそくスピン hidden_power=じめん/41
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=165 atk=84 def=118 spe=55 s_atk=94 s_def=128 moves=はねる,まきびし,ねむりごな,だましうち hidden_power=こおり/32
+
+party 2p: 3
+タマタマ type=くさ/エスパー lv=50 sex=m hp=51 atk=113 def=63 spe=52 s_atk=119 s_def=59 item=きあいのハチマキ moves=どくのこな,おいうち,じこさいせい,ほろびのうた happiness=181 hidden_power=いわ/52
+キュウコン type=ほのお lv=50 sex=f hp=18 atk=71 def=133 spe=60 s_atk=52 s_def=102 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,あやしいひかり,のろい hidden_power=はがね/65
+デルビル type=ほのお/あく lv=19 sex=f hp=82 atk=98 def=100 spe=186 s_atk=67 s_def=72 moves=ちきゅうなげ,まきびし,じたばた,どくどく hidden_power=ほのお/43
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 30/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+both claw_order: 2/2 => 2p
+2p quick_claw: 61/256 => no
+1p quick_claw: 100/256 => no
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 127/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 2p=1
+
+turn 7
+choose: 1p=move2 2p=move3
+1p quick_claw: 6/256 => yes
+2p focus_band: 133/256 => no

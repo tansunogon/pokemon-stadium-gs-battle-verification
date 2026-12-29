@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ナッシー type=くさ/エスパー lv=50 sex=f hp=51 atk=110 def=89 spe=80 s_atk=68 s_def=56 item=きあいのハチマキ moves=どくどく,じこさいせい,バトンタッチ,ふくろだたき hidden_power=こおり/35
+ヨーギラス type=じめん/いわ lv=10 sex=f hp=114 atk=43 def=127 spe=73 s_atk=58 s_def=55 item=せんせいのツメ moves=ナイトヘッド,どくどく,まきびし,くろいまなざし hidden_power=ひこう/36
+シャワーズ type=みず lv=16 sex=m hp=51 atk=122 def=89 spe=40 s_atk=50 s_def=74 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=はがね/61
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=126 atk=41 def=111 spe=50 s_atk=97 s_def=80 item=おうごんのみ moves=ふくろだたき,まもる,きしかいせい,じたばた hidden_power=いわ/41
+
+party 2p: 5
+クサイハナ type=くさ/どく lv=50 sex=m hp=156 atk=87 def=56 spe=68 s_atk=46 s_def=54 moves=ちきゅうなげ,こうそくスピン,だいばくはつ,とっしん hidden_power=でんき/62
+ゴース type=どく/ゴースト lv=100 sex=f hp=11 atk=137 def=78 spe=131 s_atk=139 s_def=58 item=せんせいのツメ moves=ちきゅうなげ,ほろびのうた,まきびし,なみのり hidden_power=ドラゴン/50
+シードラ type=みず lv=50 sex=f hp=20 atk=129 def=77 spe=75 s_atk=130 s_def=91 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=でんき/32
+マルマイン type=でんき lv=50 sex=none hp=178 atk=127 def=94 spe=40 s_atk=122 s_def=92 item=きあいのハチマキ moves=なみのり,カウンター,じばく,のろい hidden_power=ほのお/56
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=133 atk=40 def=73 spe=110 s_atk=98 s_def=67 item=たべのこし moves=どくどく,ふきとばし,ゆびをふる,だいばくはつ happiness=0 hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 61/256 => no
+1p quick_claw: 25/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move3 2p=move2
+2p focus_band: 30/256 => yes
+replace: 2p=2
+replace: 2p=1
+
+turn 9
+choose: 1p=move2 2p=move2
+1p protect: 130/255 => yes
+2p crit: 2/256 => yes
+2p damage: 28/39 => 244

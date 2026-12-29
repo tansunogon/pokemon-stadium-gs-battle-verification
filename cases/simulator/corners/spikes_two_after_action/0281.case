@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+コイキング type=みず lv=50 sex=f hp=147 atk=137 def=70 spe=66 s_atk=82 s_def=63 moves=ちきゅうなげ,どくどく,ミラーコート,すなあらし hidden_power=ドラゴン/48
+マルマイン type=でんき lv=10 sex=none hp=17 atk=103 def=100 spe=99 s_atk=45 s_def=50 moves=ナイトヘッド,いやしのすず,まきつく,バトンタッチ hidden_power=むし/49
+スターミー type=みず/エスパー lv=10 sex=none hp=101 atk=126 def=113 spe=58 s_atk=90 s_def=107 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,はねる hidden_power=いわ/46
+ウソッキー type=いわ lv=50 sex=m hp=73 atk=123 def=88 spe=118 s_atk=65 s_def=102 item=おうごんのみ moves=だましうち,ねむりごな,きしかいせい,じたばた hidden_power=ドラゴン/64
+
+party 2p: 5
+ミュウツー type=エスパー lv=50 sex=none hp=57 atk=103 def=82 spe=91 s_atk=85 s_def=67 moves=どくのこな,ふくろだたき,すなあらし,はらだいこ hidden_power=はがね/64
+ハクリュー type=ドラゴン lv=15 sex=f hp=11 atk=116 def=110 spe=72 s_atk=65 s_def=94 item=きあいのハチマキ moves=ちきゅうなげ,ゆびをふる,まもる,たいあたり hidden_power=あく/39
+ポリゴン２ type=ノーマル lv=100 sex=none hp=11 atk=72 def=134 spe=115 s_atk=70 s_def=95 moves=ちきゅうなげ,まきびし,でんこうせっか,はねる happiness=12 hidden_power=ドラゴン/34
+シードラ type=みず lv=50 sex=f hp=77 atk=92 def=76 spe=56 s_atk=121 s_def=119 item=きのみジュース moves=こらえる,まきつく,みがわり,くろいまなざし hidden_power=じめん/42
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=199 atk=46 def=73 spe=117 s_atk=126 s_def=53 item=たべのこし moves=おいうち,だましうち,カウンター,みらいよち happiness=32 hidden_power=ゴースト/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 3/39 => 219
+1p focus_band: 6/256 => yes
+1p crit: 256/256 => no
+1p damage: 38/39 => 254
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move4
+
+turn 9
+choose: 1p=move4 2p=move2
+2p accuracy: 216/256 => yes
+2p crit: 7/256 => yes
+2p damage: 12/39 => 228
+1p focus_band: 31/256 => no
+replace: 1p=2
+replace: 1p=1

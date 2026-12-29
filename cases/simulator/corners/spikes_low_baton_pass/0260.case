@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+スリープ type=エスパー lv=65 sex=f hp=79 atk=83 def=47 spe=191 s_atk=119 s_def=102 moves=まきびし,ちきゅうなげ,あさのひざし,ほえる hidden_power=かくとう/33
+デリバード type=こおり/ひこう lv=50 sex=f hp=133 atk=114 def=119 spe=61 s_atk=79 s_def=84 item=きあいのハチマキ moves=はねる,まきつく,ふきとばし,のろい happiness=189 hidden_power=むし/41
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=94 atk=81 def=101 spe=89 s_atk=85 s_def=86 item=たべのこし moves=でんこうせっか,いやしのすず,しんぴのまもり,おいうち hidden_power=ドラゴン/49
+
+party 2p: 4
+エレキッド type=でんき lv=50 sex=m hp=66 atk=133 def=113 spe=111 s_atk=82 s_def=73 moves=ほろびのうた,バトンタッチ,みちづれ,まきびし happiness=95 hidden_power=ほのお/37
+クラブ type=みず lv=50 sex=m hp=148 atk=128 def=81 spe=118 s_atk=69 s_def=131 moves=はねる,のろい,どくどく,なみのり happiness=242 hidden_power=ドラゴン/68
+ケーシィ type=エスパー lv=50 sex=m hp=106 atk=52 def=54 spe=81 s_atk=105 s_def=51 moves=はねる,きしかいせい,なみのり,ちきゅうなげ hidden_power=じめん/67
+キマワリ type=くさ lv=50 sex=f hp=153 atk=97 def=62 spe=122 s_atk=114 s_def=85 item=きのみジュース moves=はねる,ミラーコート,だましうち,バトンタッチ hidden_power=エスパー/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 2p=3
+1p accuracy: 135/256 => yes
+1p crit: 4/256 => yes
+1p damage: 35/39 => 251
+1p trap_turns: 3/4 => 5
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 206/256 => no
+2p damage: 22/39 => 238
+1p accuracy: 216/256 => yes
+1p crit: 7/256 => yes
+1p damage: 5/39 => 221

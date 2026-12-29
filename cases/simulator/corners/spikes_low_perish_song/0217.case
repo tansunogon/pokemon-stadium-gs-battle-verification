@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+カラカラ type=じめん lv=50 sex=m hp=57 atk=48 def=131 spe=123 s_atk=55 s_def=46 moves=ほろびのうた,バトンタッチ,こうそくスピン,あさのひざし happiness=222 hidden_power=かくとう/62
+カメックス type=みず lv=50 sex=m hp=171 atk=53 def=77 spe=121 s_atk=116 s_def=129 moves=はねる,みがわり,ふくろだたき,しんぴのまもり hidden_power=ひこう/57
+サンド type=じめん lv=50 sex=m hp=142 atk=115 def=98 spe=129 s_atk=71 s_def=113 item=たべのこし moves=はねる,たいあたり,まきつく,ほえる happiness=131 hidden_power=でんき/68
+バリヤード type=エスパー lv=50 sex=m hp=213 atk=124 def=64 spe=112 s_atk=92 s_def=111 item=きのみジュース moves=はねる,どろぼう,ちきゅうなげ,こらえる hidden_power=ひこう/55
+
+party 2p: 3
+ハリーセン type=みず/どく lv=50 sex=f hp=182 atk=130 def=109 spe=140 s_atk=128 s_def=46 moves=まきびし,ちきゅうなげ,だいばくはつ,いやしのすず hidden_power=どく/42
+テッポウオ type=みず lv=50 sex=m hp=223 atk=123 def=84 spe=67 s_atk=63 s_def=104 item=たべのこし moves=はねる,がまん,ふくろだたき,まきつく happiness=23 hidden_power=かくとう/56
+ハガネール type=じめん/はがね lv=50 sex=m hp=156 atk=78 def=81 spe=131 s_atk=50 s_def=46 item=たべのこし moves=いやしのすず,きしかいせい,やどりぎのタネ,カウンター hidden_power=でんき/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 9
+choose: 1p=move4 2p=move4
+1p protect: 178/255 => yes
+
+turn 10
+choose: 1p=move4 2p=move3
+1p protect: 177/255 => no
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+replace: 1p=3 2p=3

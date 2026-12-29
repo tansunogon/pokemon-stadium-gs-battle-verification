@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+マタドガス type=どく lv=50 sex=f hp=114 atk=111 def=113 spe=87 s_atk=103 s_def=41 moves=ほろびのうた,バトンタッチ,きしかいせい,どろぼう happiness=11 hidden_power=ゴースト/49
+ニドラン♂ type=どく lv=50 sex=m hp=165 atk=94 def=75 spe=76 s_atk=138 s_def=114 moves=はねる,バトンタッチ,しんぴのまもり,ほえる happiness=105 hidden_power=ほのお/34
+チコリータ type=くさ lv=50 sex=m hp=238 atk=107 def=106 spe=47 s_atk=74 s_def=61 item=きせきのみ moves=はねる,ねむりごな,すなあらし,でんこうせっか hidden_power=かくとう/52
+
+party 2p: 3
+チコリータ type=くさ lv=100 sex=f hp=105 atk=65 def=72 spe=162 s_atk=98 s_def=77 moves=まきびし,ナイトヘッド,じこさいせい,はらだいこ hidden_power=ひこう/31
+マンタイン type=みず/ひこう lv=50 sex=f hp=194 atk=104 def=45 spe=19 s_atk=138 s_def=114 item=きのみジュース moves=はねる,どろぼう,アンコール,いたみわけ hidden_power=エスパー/46
+ウリムー type=こおり/じめん lv=50 sex=m hp=65 atk=48 def=64 spe=93 s_atk=46 s_def=132 item=きあいのハチマキ moves=がまん,なみのり,ギガドレイン,みらいよち happiness=134 hidden_power=はがね/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move3 2p=switch3
+
+turn 10
+choose: 1p=move3 2p=move3
+2p crit: 13/256 => yes
+2p damage: 35/39 => 251

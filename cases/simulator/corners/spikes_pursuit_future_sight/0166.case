@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=15 atk=77 def=79 spe=118 s_atk=153 s_def=75 item=きあいのハチマキ moves=まきびし,ナイトヘッド,おいうち,みらいよち happiness=50 hidden_power=いわ/69
+スピアー type=どく/むし lv=50 sex=m hp=157 atk=90 def=92 spe=62 s_atk=122 s_def=140 item=おうごんのみ moves=みらいよち,はらだいこ,とっしん,でんじは happiness=225 hidden_power=かくとう/67
+ハクリュー type=ドラゴン lv=50 sex=f hp=134 atk=112 def=120 spe=119 s_atk=105 s_def=116 item=きのみジュース moves=みねうち,ねむりごな,なみのり,どくどく hidden_power=こおり/45
+
+party 2p: 4
+ヒトデマン type=みず lv=50 sex=none hp=52 atk=119 def=86 spe=44 s_atk=121 s_def=74 item=きあいのハチマキ moves=はねる,バトンタッチ,リフレクター,はかいこうせん hidden_power=ほのお/64
+レディバ type=ひこう/むし lv=50 sex=m hp=179 atk=46 def=55 spe=94 s_atk=153 s_def=77 moves=はねる,みらいよち,あやしいひかり,ほろびのうた hidden_power=みず/60
+アーボ type=どく lv=50 sex=f hp=17 atk=90 def=139 spe=91 s_atk=69 s_def=82 item=きあいのハチマキ moves=はねる,だましうち,どろぼう,はらだいこ hidden_power=どく/47
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=93 atk=42 def=125 spe=110 s_atk=134 s_def=68 moves=ミラーコート,きしかいせい,みらいよち,とっしん hidden_power=じめん/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p confuse_turns: 4/4 => 5
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p confusion: 1/2 => yes
+replace: 1p=3 2p=3
+2p future_damage: 38/39 => 254
+2p future_accuracy: 14/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+2p crit: 8/256 => yes
+2p damage: 17/39 => 233
+
+turn 7
+choose: 1p=move2 2p=move3
+1p accuracy: 174/256 => yes
+1p sleep: 2/19 => 2

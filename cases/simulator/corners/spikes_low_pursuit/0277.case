@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ピクシー type=ノーマル lv=50 sex=m hp=12 atk=108 def=86 spe=89 s_atk=92 s_def=89 moves=ほろびのうた,バトンタッチ,こうそくスピン,くろいまなざし hidden_power=みず/52
+オドシシ type=ノーマル lv=50 sex=f hp=126 atk=68 def=104 spe=107 s_atk=72 s_def=88 moves=はねる,あやしいひかり,すなあらし,あさのひざし happiness=11 hidden_power=ほのお/34
+ニドラン♀ type=どく lv=50 sex=f hp=181 atk=99 def=125 spe=125 s_atk=134 s_def=84 item=きせきのみ moves=はねる,おいうち,ふきとばし,まきびし hidden_power=ほのお/67
+
+party 2p: 4
+ピッピ type=ノーマル lv=11 sex=f hp=169 atk=113 def=122 spe=179 s_atk=136 s_def=46 moves=まきびし,ちきゅうなげ,ねむる,アンコール happiness=197 hidden_power=あく/43
+ゴーリキー type=かくとう lv=50 sex=m hp=173 atk=49 def=94 spe=17 s_atk=124 s_def=91 item=たべのこし moves=はねる,おいうち,アンコール,ふきとばし hidden_power=ゴースト/42
+ディグダ type=じめん lv=50 sex=m hp=180 atk=65 def=107 spe=42 s_atk=111 s_def=71 item=おうごんのみ moves=たいあたり,ねむる,みがわり,だいばくはつ happiness=132 hidden_power=じめん/59
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=188 atk=101 def=93 spe=91 s_atk=129 s_def=45 moves=ふくろだたき,のろい,じばく,やどりぎのタネ hidden_power=みず/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 112/256 => no
+2p damage: 31/39 => 247
+
+turn 6
+choose: 1p=move4 2p=move3
+2p encore_turns: 4/4 => 6
+
+turn 7
+choose: 1p=move4 2p=move1

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+カブトプス type=みず/いわ lv=50 sex=f hp=51 atk=111 def=114 spe=36 s_atk=83 s_def=52 item=きあいのハチマキ moves=はねる,バトンタッチ,でんこうせっか,どろぼう hidden_power=はがね/47
+フーディン type=エスパー lv=50 sex=m hp=263 atk=48 def=79 spe=128 s_atk=115 s_def=95 item=きあいのハチマキ moves=はねる,みらいよち,でんじは,みねうち hidden_power=ゴースト/33
+キレイハナ type=くさ lv=50 sex=f hp=15 atk=51 def=137 spe=101 s_atk=74 s_def=130 moves=はねる,みちづれ,まきびし,いやしのすず hidden_power=ほのお/49
+ツボツボ type=むし/いわ lv=50 sex=f hp=116 atk=111 def=122 spe=125 s_atk=97 s_def=71 item=きあいのハチマキ moves=じこさいせい,じたばた,ねむりごな,どくどく hidden_power=でんき/47
+
+party 2p: 2
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=49 atk=134 def=120 spe=183 s_atk=115 s_def=120 moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=こおり/66
+サイホーン type=じめん/いわ lv=50 sex=m hp=194 atk=113 def=80 spe=104 s_atk=56 s_def=88 item=せんせいのツメ moves=はらだいこ,はかいこうせん,とっしん,こうそくスピン happiness=87 hidden_power=でんき/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move3 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p paralysis: 63/256 => yes
+replace: 1p=3
+1p future_damage: 27/39 => 243
+1p future_accuracy: 102/256 => yes
+2p future_damage: 19/39 => 235
+2p future_accuracy: 64/256 => yes
+1p focus_band: 15/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+2p paralysis: 64/256 => no

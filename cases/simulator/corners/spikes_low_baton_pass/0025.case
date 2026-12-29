@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 4
+チョンチー type=みず/でんき lv=50 sex=f hp=106 atk=130 def=107 spe=120 s_atk=99 s_def=139 moves=ほろびのうた,バトンタッチ,まきつく,どろぼう hidden_power=じめん/34
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=138 atk=129 def=53 spe=85 s_atk=64 s_def=41 moves=はねる,とっしん,あさのひざし,きしかいせい hidden_power=いわ/53
+サンダー type=でんき/ひこう lv=50 sex=none hp=218 atk=132 def=105 spe=75 s_atk=125 s_def=64 item=きのみジュース moves=はねる,ほろびのうた,みらいよち,みちづれ happiness=7 hidden_power=ゴースト/56
+フシギバナ type=くさ/どく lv=50 sex=m hp=156 atk=138 def=117 spe=88 s_atk=56 s_def=114 item=きのみ moves=はねる,ほろびのうた,ギガドレイン,のろい happiness=39 hidden_power=こおり/33
+
+party 2p: 3
+コイキング type=みず lv=100 sex=f hp=108 atk=49 def=67 spe=172 s_atk=93 s_def=127 moves=まきびし,ちきゅうなげ,すなあらし,みちづれ hidden_power=あく/36
+ベイリーフ type=くさ lv=50 sex=m hp=116 atk=128 def=70 spe=43 s_atk=98 s_def=54 item=せんせいのツメ moves=はねる,ほえる,まきつく,とっしん hidden_power=くさ/33
+クロバット type=どく/ひこう lv=50 sex=m hp=70 atk=101 def=82 spe=104 s_atk=120 s_def=71 moves=でんじは,ミラーコート,でんこうせっか,きしかいせい hidden_power=ゴースト/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 127/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+2p quick_claw: 138/256 => no
+replace: 1p=4
+2p accuracy: 217/256 => no
+2p crit: 16/256 => yes
+2p damage: 18/39 => 234
+
+turn 6
+choose: 1p=move2 2p=move1
+2p quick_claw: 254/256 => no
+
+turn 7
+choose: 1p=move2 2p=move4
+2p quick_claw: 21/256 => yes
+2p crit: 18/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 136/256 => yes

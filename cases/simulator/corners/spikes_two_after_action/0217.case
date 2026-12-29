@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+メタモン type=ノーマル lv=50 sex=none hp=16 atk=126 def=104 spe=48 s_atk=99 s_def=71 item=きあいのハチマキ moves=どくどく,へんしん,みがわり,ねむる hidden_power=でんき/52
+ワニノコ type=みず lv=94 sex=m hp=96 atk=52 def=81 spe=140 s_atk=66 s_def=102 moves=ちきゅうなげ,いやしのすず,なみのり,くろいまなざし hidden_power=いわ/40
+ドーブル type=ノーマル lv=50 sex=m hp=18 atk=109 def=40 spe=103 s_atk=136 s_def=107 moves=ちきゅうなげ,まきびし,じばく,はねる hidden_power=はがね/69
+コラッタ type=ノーマル lv=50 sex=m hp=154 atk=90 def=69 spe=107 s_atk=55 s_def=60 moves=ほろびのうた,なみのり,ゆびをふる,こらえる hidden_power=あく/64
+
+party 2p: 4
+ナッシー type=くさ/エスパー lv=14 sex=f hp=149 atk=40 def=72 spe=110 s_atk=56 s_def=49 moves=ちきゅうなげ,まもる,ギガドレイン,いたみわけ happiness=78 hidden_power=いわ/50
+イトマル type=どく/むし lv=84 sex=f hp=108 atk=60 def=58 spe=90 s_atk=77 s_def=92 item=せんせいのツメ moves=ナイトヘッド,みがわり,リフレクター,ねむる happiness=13 hidden_power=でんき/31
+ドードリオ type=ノーマル/ひこう lv=16 sex=f hp=57 atk=76 def=82 spe=117 s_atk=93 s_def=67 moves=ちきゅうなげ,まきびし,じばく,はねる hidden_power=あく/39
+ドガース type=どく lv=50 sex=m hp=184 atk=83 def=41 spe=140 s_atk=69 s_def=101 item=きのみジュース moves=まもる,だいばくはつ,じこさいせい,みねうち hidden_power=あく/54
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 42/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 13/39 => 229
+replace: 1p=2 2p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move4
+2p quick_claw: 21/256 => yes
+1p crit: 26/256 => no
+1p damage: 37/39 => 253
+
+turn 9
+choose: 1p=move2 2p=move4
+2p quick_claw: 41/256 => yes
+1p crit: 1/256 => yes
+1p damage: 32/39 => 248

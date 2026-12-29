@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+バクフーン type=ほのお lv=50 sex=f hp=17 atk=66 def=41 spe=87 s_atk=67 s_def=116 moves=ほろびのうた,バトンタッチ,はかいこうせん,ねむりごな hidden_power=はがね/43
+フーディン type=エスパー lv=50 sex=m hp=138 atk=69 def=130 spe=134 s_atk=116 s_def=122 moves=はねる,たいあたり,くろいまなざし,ふきとばし hidden_power=でんき/55
+シェルダー type=みず lv=50 sex=m hp=245 atk=126 def=126 spe=108 s_atk=64 s_def=135 moves=はねる,たいあたり,はらだいこ,ねむりごな happiness=191 hidden_power=じめん/56
+
+party 2p: 3
+ラフレシア type=くさ/どく lv=15 sex=f hp=165 atk=99 def=125 spe=200 s_atk=77 s_def=63 moves=まきびし,ちきゅうなげ,じこさいせい,どくどく hidden_power=でんき/41
+ニドラン♀ type=どく lv=50 sex=f hp=232 atk=98 def=93 spe=33 s_atk=130 s_def=97 item=おうごんのみ moves=はねる,まきびし,はらだいこ,きしかいせい hidden_power=こおり/51
+モココ type=でんき lv=50 sex=f hp=110 atk=57 def=112 spe=42 s_atk=91 s_def=115 item=きあいのハチマキ moves=ゆびをふる,ほえる,どくどく,じばく happiness=38 hidden_power=くさ/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move1 2p=move2
+
+turn 10
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 150/256 => yes

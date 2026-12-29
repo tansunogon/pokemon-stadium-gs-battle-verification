@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ニドリーノ type=どく lv=50 sex=m hp=101 atk=45 def=51 spe=124 s_atk=80 s_def=95 moves=ほろびのうた,バトンタッチ,あさのひざし,アンコール hidden_power=ほのお/60
+エレキッド type=でんき lv=50 sex=m hp=116 atk=49 def=44 spe=40 s_atk=46 s_def=105 moves=はねる,アンコール,きしかいせい,リフレクター hidden_power=こおり/57
+モンジャラ type=くさ lv=50 sex=f hp=199 atk=71 def=126 spe=107 s_atk=104 s_def=46 moves=はねる,あやしいひかり,まきつく,ふきとばし happiness=191 hidden_power=はがね/35
+
+party 2p: 2
+メタモン type=ノーマル lv=100 sex=none hp=108 atk=118 def=57 spe=154 s_atk=52 s_def=61 moves=まきびし,ちきゅうなげ,でんこうせっか,ギガドレイン hidden_power=こおり/59
+ポニータ type=ほのお lv=50 sex=m hp=190 atk=113 def=82 spe=55 s_atk=104 s_def=76 moves=はねる,アンコール,どくどく,やどりぎのタネ happiness=2 hidden_power=かくとう/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move3
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+2p confusion: 1/2 => yes
+1p force_switch: 1

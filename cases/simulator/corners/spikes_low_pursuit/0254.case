@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 4
+エアームド type=ひこう/はがね lv=50 sex=f hp=188 atk=131 def=133 spe=146 s_atk=77 s_def=68 moves=まきびし,ナイトヘッド,はらだいこ,ミラーコート hidden_power=むし/39
+ディグダ type=じめん lv=50 sex=f hp=105 atk=104 def=63 spe=31 s_atk=69 s_def=113 moves=はねる,おいうち,あやしいひかり,みねうち happiness=6 hidden_power=こおり/35
+ミュウツー type=エスパー lv=50 sex=none hp=188 atk=54 def=127 spe=123 s_atk=49 s_def=60 moves=しんぴのまもり,ギガドレイン,たいあたり,どろぼう hidden_power=いわ/64
+ガラガラ type=じめん lv=50 sex=f hp=130 atk=51 def=65 spe=69 s_atk=123 s_def=46 item=きせきのみ moves=ゆびをふる,がまん,とっしん,じばく hidden_power=ほのお/34
+
+party 2p: 4
+マルマイン type=でんき lv=50 sex=none hp=57 atk=41 def=45 spe=118 s_atk=91 s_def=105 moves=ほろびのうた,バトンタッチ,ミラーコート,じこさいせい hidden_power=ほのお/57
+エンテイ type=ほのお lv=50 sex=none hp=151 atk=56 def=43 spe=100 s_atk=86 s_def=117 moves=はねる,ほえる,いやしのすず,あやしいひかり hidden_power=こおり/65
+ニドリーナ type=どく lv=50 sex=f hp=215 atk=125 def=51 spe=88 s_atk=57 s_def=99 item=せんせいのツメ moves=はねる,いやしのすず,とっしん,みちづれ hidden_power=ゴースト/43
+サニーゴ type=みず/いわ lv=50 sex=f hp=244 atk=94 def=45 spe=79 s_atk=46 s_def=118 moves=はねる,こらえる,ゆびをふる,だいばくはつ hidden_power=ひこう/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 47/256 => no
+1p damage: 9/39 => 225
+
+turn 6
+choose: 1p=move3 2p=move2
+2p quick_claw: 66/256 => no
+1p confuse_turns: 2/4 => 3
+
+turn 7
+choose: 1p=move1 2p=move2
+2p quick_claw: 43/256 => yes
+2p confusion: 1/2 => yes

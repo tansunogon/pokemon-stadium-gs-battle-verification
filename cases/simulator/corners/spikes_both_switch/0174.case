@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ゴースト type=どく/ゴースト lv=50 sex=m hp=62 atk=92 def=137 spe=84 s_atk=77 s_def=49 moves=どくのこな,リフレクター,じたばた,ふくろだたき happiness=128 hidden_power=むし/56
+シャワーズ type=みず lv=50 sex=m hp=15 atk=71 def=127 spe=94 s_atk=73 s_def=57 item=せんせいのツメ moves=ちきゅうなげ,みらいよち,アンコール,じたばた hidden_power=はがね/52
+フシギダネ type=くさ/どく lv=14 sex=f hp=59 atk=109 def=116 spe=75 s_atk=76 s_def=104 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=かくとう/36
+ヒトカゲ type=ほのお lv=50 sex=m hp=122 atk=121 def=58 spe=74 s_atk=67 s_def=103 moves=すなあらし,みねうち,ねむる,ゆびをふる hidden_power=どく/46
+
+party 2p: 3
+ヤドキング type=みず/エスパー lv=55 sex=m hp=129 atk=104 def=111 spe=105 s_atk=40 s_def=130 moves=ナイトヘッド,まもる,みがわり,まきつく happiness=252 hidden_power=こおり/54
+ピッピ type=ノーマル lv=14 sex=f hp=57 atk=110 def=58 spe=55 s_atk=113 s_def=97 moves=ナイトヘッド,だいばくはつ,でんこうせっか,こうそくスピン hidden_power=くさ/39
+ポリゴン type=ノーマル lv=50 sex=none hp=33 atk=69 def=118 spe=57 s_atk=48 s_def=132 moves=ナイトヘッド,まきびし,はねる hidden_power=みず/60
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 6/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 40/256 => no
+1p damage: 5/39 => 221
+
+turn 9
+choose: 1p=move4 2p=move2
+1p metronome: オーロラビーム
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224

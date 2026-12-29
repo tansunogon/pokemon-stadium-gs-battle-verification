@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+シャワーズ type=みず lv=50 sex=m hp=187 atk=65 def=47 spe=66 s_atk=138 s_def=115 moves=ちきゅうなげ,カウンター,みちづれ,まもる hidden_power=あく/34
+ブルー type=ノーマル lv=100 sex=f hp=11 atk=81 def=114 spe=46 s_atk=79 s_def=131 moves=ナイトヘッド,だいばくはつ,みがわり,こらえる happiness=59 hidden_power=どく/45
+ソーナンス type=エスパー lv=50 sex=m hp=88 atk=135 def=67 spe=85 s_atk=83 s_def=80 moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=みず/68
+
+party 2p: 5
+ピィ type=ノーマル lv=50 sex=f hp=57 atk=102 def=102 spe=103 s_atk=62 s_def=116 item=きあいのハチマキ moves=どくのこな,まもる,なみのり,ねむる hidden_power=ほのお/54
+ラフレシア type=くさ/どく lv=10 sex=m hp=114 atk=138 def=86 spe=45 s_atk=98 s_def=69 item=せんせいのツメ moves=ちきゅうなげ,だましうち,とっしん,いやしのすず happiness=115 hidden_power=どく/56
+タマタマ type=くさ/エスパー lv=55 sex=f hp=57 atk=51 def=121 spe=90 s_atk=45 s_def=102 moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/33
+コイキング type=みず lv=50 sex=f hp=104 atk=50 def=105 spe=91 s_atk=50 s_def=80 moves=しんぴのまもり,ギガドレイン,やどりぎのタネ,こらえる happiness=39 hidden_power=エスパー/35
+トランセル type=むし lv=50 sex=m hp=194 atk=74 def=80 spe=53 s_atk=46 s_def=71 item=きのみジュース moves=きしかいせい,じこさいせい,くろいまなざし,なみのり happiness=119 hidden_power=じめん/62
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 1/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move1
+
+turn 9
+choose: 1p=switch2 2p=move4
+replace: 1p=1

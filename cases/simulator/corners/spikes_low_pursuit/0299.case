@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=57 atk=110 def=47 spe=89 s_atk=116 s_def=129 moves=ほろびのうた,バトンタッチ,あさのひざし,のろい hidden_power=みず/37
+ミニリュウ type=ドラゴン lv=50 sex=f hp=84 atk=96 def=84 spe=60 s_atk=120 s_def=49 moves=はねる,やどりぎのタネ,ほろびのうた,ふくろだたき happiness=56 hidden_power=むし/36
+アーボック type=どく lv=50 sex=f hp=240 atk=94 def=92 spe=108 s_atk=74 s_def=96 item=せんせいのツメ moves=はねる,たいあたり,みちづれ,カウンター hidden_power=かくとう/36
+
+party 2p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=157 atk=109 def=97 spe=175 s_atk=56 s_def=76 moves=まきびし,ちきゅうなげ,どくどく,くろいまなざし happiness=222 hidden_power=じめん/57
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=247 atk=130 def=84 spe=54 s_atk=51 s_def=118 item=きせきのみ moves=はねる,おいうち,ゆびをふる,はらだいこ happiness=167 hidden_power=いわ/31
+クヌギダマ type=むし lv=50 sex=f hp=147 atk=42 def=62 spe=46 s_atk=51 s_def=92 item=たべのこし moves=おいうち,まきつく,アンコール,すなあらし hidden_power=みず/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 216/256 => no
+2p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move4 2p=switch3
+
+turn 7
+choose: 1p=move3 2p=move2
+1p quick_claw: 57/256 => yes
+2p accuracy: 179/256 => yes
+2p crit: 58/256 => no
+2p damage: 10/39 => 226
+2p trap_turns: 3/4 => 5

@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ヤドラン type=みず/エスパー lv=50 sex=f hp=60 atk=98 def=98 spe=46 s_atk=49 s_def=74 item=きあいのハチマキ moves=はねる,バトンタッチ,こうそくスピン,あやしいひかり happiness=139 hidden_power=かくとう/37
+パウワウ type=みず lv=50 sex=m hp=282 atk=44 def=57 spe=77 s_atk=205 s_def=69 item=きあいのハチマキ moves=はねる,みらいよち,とっしん,じばく hidden_power=どく/64
+ガラガラ type=じめん lv=50 sex=f hp=45 atk=95 def=124 spe=102 s_atk=93 s_def=123 item=きあいのハチマキ moves=はねる,でんじは,みがわり,ミラーコート hidden_power=こおり/43
+ポニータ type=ほのお lv=50 sex=f hp=147 atk=128 def=98 spe=131 s_atk=87 s_def=47 item=たべのこし moves=たいあたり,だましうち,へんしん,なみのり hidden_power=エスパー/33
+
+party 2p: 1
+イーブイ type=ノーマル lv=55 sex=m hp=26 atk=66 def=140 spe=67 s_atk=205 s_def=68 item=きあいのハチマキ moves=まきびし,ナイトヘッド,おいうち,みらいよち hidden_power=はがね/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 5/256 => yes
+2p damage: 34/39 => 250
+1p focus_band: 18/256 => yes
+replace: 1p=3
+1p future_damage: 4/39 => 220
+1p future_accuracy: 230/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move4

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+デンリュウ type=でんき lv=50 sex=m hp=17 atk=48 def=127 spe=115 s_atk=139 s_def=75 moves=ほろびのうた,バトンタッチ,しんぴのまもり,くろいまなざし happiness=233 hidden_power=ゴースト/66
+デリバード type=こおり/ひこう lv=50 sex=f hp=129 atk=124 def=124 spe=93 s_atk=109 s_def=95 moves=はねる,あやしいひかり,がまん,じこさいせい happiness=86 hidden_power=かくとう/43
+コイル type=でんき/はがね lv=50 sex=none hp=121 atk=76 def=76 spe=70 s_atk=129 s_def=51 item=きあいのハチマキ moves=はねる,とっしん,まきびし,あさのひざし hidden_power=いわ/57
+
+party 2p: 3
+ナゾノクサ type=くさ/どく lv=15 sex=m hp=156 atk=66 def=123 spe=154 s_atk=64 s_def=43 moves=まきびし,ちきゅうなげ,はかいこうせん,あさのひざし hidden_power=いわ/69
+オムスター type=みず/いわ lv=50 sex=m hp=188 atk=137 def=79 spe=21 s_atk=49 s_def=51 item=きのみジュース moves=はねる,おいうち,とっしん,たいあたり happiness=189 hidden_power=いわ/68
+チョンチー type=みず/でんき lv=50 sex=m hp=143 atk=64 def=114 spe=57 s_atk=116 s_def=119 item=きせきのみ moves=へんしん,アンコール,あやしいひかり,どろぼう hidden_power=むし/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 14/256 => yes
+2p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 9/256 => yes
+1p damage: 22/39 => 238
+1p accuracy: 216/256 => yes
+2p crit: 81/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 207/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1

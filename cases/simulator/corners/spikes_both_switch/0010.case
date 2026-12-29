@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+リザード type=ほのお lv=50 sex=m hp=54 atk=68 def=125 spe=118 s_atk=96 s_def=110 moves=どくのこな,たいあたり,ほえる,あやしいひかり happiness=227 hidden_power=みず/48
+ダグトリオ type=じめん lv=15 sex=m hp=101 atk=95 def=61 spe=61 s_atk=104 s_def=40 item=せんせいのツメ moves=ナイトヘッド,どくどく,いやしのすず,ミラーコート hidden_power=ゴースト/59
+ワニノコ type=みず lv=31 sex=m hp=18 atk=40 def=103 spe=99 s_atk=118 s_def=40 moves=ナイトヘッド,まきびし,はねる hidden_power=どく/62
+
+party 2p: 4
+ツボツボ type=むし/いわ lv=50 sex=f hp=129 atk=66 def=40 spe=134 s_atk=87 s_def=92 moves=ナイトヘッド,ゆびをふる,こうそくスピン,バトンタッチ hidden_power=はがね/49
+カメール type=みず lv=100 sex=m hp=16 atk=47 def=103 spe=122 s_atk=40 s_def=116 item=たべのこし moves=ナイトヘッド,どくどく,まきつく,じたばた happiness=106 hidden_power=エスパー/64
+ハネッコ type=くさ/ひこう lv=15 sex=f hp=36 atk=101 def=50 spe=60 s_atk=63 s_def=108 moves=ちきゅうなげ,まきびし,はねる hidden_power=ほのお/50
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=117 atk=111 def=64 spe=140 s_atk=126 s_def=52 item=おうごんのみ moves=みらいよち,だましうち,みがわり,ねむる happiness=222 hidden_power=じめん/70
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=1 2p=3
+replace: 1p=3
+
+turn 8
+choose: 1p=move3 2p=move1

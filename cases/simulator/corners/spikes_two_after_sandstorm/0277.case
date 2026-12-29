@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ケーシィ type=エスパー lv=50 sex=m hp=114 atk=58 def=71 spe=107 s_atk=84 s_def=82 moves=どくのこな,ギガドレイン,ほえる,はらだいこ hidden_power=どく/49
+エビワラー type=かくとう lv=50 sex=m hp=57 atk=110 def=55 spe=74 s_atk=79 s_def=62 item=せんせいのツメ moves=ちきゅうなげ,だましうち,どくどく,ほろびのうた hidden_power=ゴースト/38
+エレブー type=でんき lv=50 sex=m hp=102 atk=113 def=122 spe=69 s_atk=53 s_def=56 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=はがね/36
+エーフィ type=エスパー lv=50 sex=m hp=120 atk=41 def=110 spe=139 s_atk=75 s_def=133 item=たべのこし moves=まきつく,まもる,まきびし,カウンター hidden_power=くさ/44
+
+party 2p: 4
+ウインディ type=ほのお lv=100 sex=m hp=127 atk=92 def=85 spe=81 s_atk=53 s_def=126 moves=ちきゅうなげ,リフレクター,おいうち,でんじは happiness=16 hidden_power=みず/67
+トゲピー type=ノーマル lv=50 sex=m hp=57 atk=114 def=62 spe=61 s_atk=69 s_def=57 item=せんせいのツメ moves=ナイトヘッド,きしかいせい,ねむる,だいばくはつ hidden_power=いわ/52
+オドシシ type=ノーマル lv=100 sex=f hp=57 atk=46 def=70 spe=110 s_atk=140 s_def=45 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる hidden_power=いわ/33
+ニドキング type=どく/じめん lv=50 sex=m hp=139 atk=55 def=64 spe=100 s_atk=116 s_def=125 item=きのみ moves=ゆびをふる,ふくろだたき,しんぴのまもり,バトンタッチ hidden_power=くさ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 232/256 => no
+2p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move1
+1p protect: 205/255 => yes
+2p metronome: わたほうし
+
+turn 9
+choose: 1p=move2 2p=move3
+1p protect: 67/255 => yes

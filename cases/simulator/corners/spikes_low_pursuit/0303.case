@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 4
+メリープ type=でんき lv=50 sex=f hp=76 atk=101 def=131 spe=122 s_atk=44 s_def=40 moves=ほろびのうた,バトンタッチ,リフレクター,いたみわけ hidden_power=ほのお/31
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=72 atk=51 def=64 spe=40 s_atk=91 s_def=68 moves=はねる,アンコール,カウンター,あさのひざし hidden_power=みず/42
+ミュウツー type=エスパー lv=50 sex=none hp=176 atk=68 def=89 spe=89 s_atk=137 s_def=71 item=たべのこし moves=はねる,じばく,どろぼう,ねむりごな hidden_power=あく/68
+ムウマ type=ゴースト lv=50 sex=m hp=212 atk=52 def=85 spe=128 s_atk=69 s_def=134 item=おうごんのみ moves=はねる,だましうち,でんじは,バトンタッチ hidden_power=でんき/57
+
+party 2p: 4
+トゲピー type=ノーマル lv=75 sex=m hp=146 atk=43 def=51 spe=168 s_atk=84 s_def=111 moves=まきびし,ナイトヘッド,バトンタッチ,でんこうせっか happiness=0 hidden_power=ドラゴン/45
+ペルシアン type=ノーマル lv=50 sex=m hp=150 atk=54 def=97 spe=28 s_atk=109 s_def=40 item=きのみ moves=はねる,おいうち,じたばた,カウンター hidden_power=かくとう/62
+モンジャラ type=くさ lv=50 sex=m hp=195 atk=85 def=45 spe=62 s_atk=44 s_def=65 item=きのみ moves=みねうち,ゆびをふる,でんじは,じこさいせい hidden_power=どく/60
+タッツー type=みず lv=50 sex=m hp=190 atk=71 def=73 spe=104 s_atk=83 s_def=88 item=きあいのハチマキ moves=いやしのすず,ゆびをふる,みちづれ,まきつく hidden_power=ほのお/65
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 26/39 => 242
+replace: 1p=4
+
+turn 6
+choose: 1p=move4 2p=move2
+2p crit: 8/256 => yes
+2p damage: 29/39 => 245
+
+turn 7
+choose: 1p=move1 2p=move1

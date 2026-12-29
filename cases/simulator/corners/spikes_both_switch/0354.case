@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+チコリータ type=くさ lv=14 sex=m hp=148 atk=104 def=68 spe=96 s_atk=104 s_def=138 moves=ナイトヘッド,ふきとばし,とっしん,はかいこうせん hidden_power=エスパー/35
+ヨーギラス type=じめん/いわ lv=55 sex=f hp=17 atk=127 def=96 spe=61 s_atk=115 s_def=61 item=せんせいのツメ moves=ナイトヘッド,だいばくはつ,なみのり,カウンター hidden_power=エスパー/35
+ブーバー type=ほのお lv=14 sex=m hp=40 atk=75 def=113 spe=135 s_atk=84 s_def=100 moves=ナイトヘッド,まきびし,はねる hidden_power=あく/53
+オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=75 atk=111 def=40 spe=137 s_atk=120 s_def=114 item=きあいのハチマキ moves=ゆびをふる,いたみわけ,ねむる,ふきとばし hidden_power=エスパー/68
+ニャース type=ノーマル lv=50 sex=m hp=195 atk=76 def=60 spe=120 s_atk=63 s_def=101 item=せんせいのツメ moves=はかいこうせん,のろい,ふきとばし,ねむる happiness=150 hidden_power=ドラゴン/63
+
+party 2p: 5
+スピアー type=どく/むし lv=50 sex=f hp=16 atk=101 def=137 spe=98 s_atk=81 s_def=71 moves=どくどく,なみのり,たいあたり,ねむる hidden_power=ドラゴン/35
+ビードル type=どく/むし lv=15 sex=f hp=59 atk=65 def=122 spe=41 s_atk=111 s_def=108 moves=ちきゅうなげ,くろいまなざし,だましうち,いやしのすず happiness=49 hidden_power=エスパー/38
+キングドラ type=みず/ドラゴン lv=10 sex=m hp=17 atk=93 def=55 spe=95 s_atk=122 s_def=59 moves=ちきゅうなげ,まきびし,はねる happiness=27 hidden_power=こおり/61
+ベトベトン type=どく lv=50 sex=f hp=142 atk=64 def=93 spe=112 s_atk=125 s_def=57 moves=だいばくはつ,ほえる,ギガドレイン,じばく happiness=188 hidden_power=ほのお/47
+ニャース type=ノーマル lv=50 sex=f hp=123 atk=134 def=118 spe=56 s_atk=42 s_def=51 item=きあいのハチマキ moves=ふくろだたき,へんしん,こうそくスピン,でんこうせっか hidden_power=どく/40
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=switch2 2p=move1
+replace: 1p=1
+
+turn 9
+choose: 1p=move2 2p=move1
+1p force_switch: 5

@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ロコン type=ほのお lv=55 sex=f hp=182 atk=71 def=74 spe=75 s_atk=69 s_def=100 moves=ナイトヘッド,とっしん,まきびし,すなあらし happiness=115 hidden_power=どく/46
+ウインディ type=ほのお lv=55 sex=m hp=62 atk=62 def=47 spe=89 s_atk=109 s_def=106 item=せんせいのツメ moves=ちきゅうなげ,じたばた,あさのひざし,みちづれ happiness=195 hidden_power=どく/67
+ベイリーフ type=くさ lv=50 sex=m hp=23 atk=67 def=127 spe=41 s_atk=132 s_def=91 moves=ちきゅうなげ,まきびし,はねる hidden_power=ほのお/56
+ニドリーナ type=どく lv=50 sex=f hp=120 atk=103 def=136 spe=94 s_atk=41 s_def=117 item=たべのこし moves=アンコール,なみのり,じたばた,ミラーコート hidden_power=どく/50
+
+party 2p: 4
+ライチュウ type=でんき lv=50 sex=m hp=56 atk=96 def=65 spe=110 s_atk=120 s_def=92 item=きあいのハチマキ moves=どくどく,すなあらし,ちきゅうなげ,あさのひざし hidden_power=あく/64
+ヒメグマ type=ノーマル lv=55 sex=f hp=58 atk=123 def=66 spe=119 s_atk=64 s_def=120 item=たべのこし moves=ちきゅうなげ,はらだいこ,いやしのすず,ほろびのうた hidden_power=むし/33
+リングマ type=ノーマル lv=16 sex=f hp=59 atk=89 def=62 spe=92 s_atk=94 s_def=86 moves=ナイトヘッド,まきびし,はねる hidden_power=こおり/32
+サンドパン type=じめん lv=50 sex=m hp=140 atk=76 def=85 spe=81 s_atk=92 s_def=53 item=きあいのハチマキ moves=やどりぎのタネ,あさのひざし,ゆびをふる,ほえる hidden_power=ドラゴン/67
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 48/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 229/256 => yes
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 191/256 => yes
+
+turn 9
+choose: 1p=move2 2p=move2
+1p crit: 191/256 => no
+1p damage: 26/39 => 242
+1p accuracy: 216/256 => yes

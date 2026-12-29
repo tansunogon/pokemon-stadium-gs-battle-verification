@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+タッツー type=みず lv=50 sex=f hp=114 atk=96 def=48 spe=47 s_atk=89 s_def=77 moves=はねる,バトンタッチ,ふくろだたき,とっしん happiness=78 hidden_power=ほのお/36
+オコリザル type=かくとう lv=50 sex=f hp=292 atk=53 def=65 spe=69 s_atk=183 s_def=114 item=ひかりのこな moves=はねる,みらいよち,ほえる,あさのひざし hidden_power=むし/36
+バルキー type=かくとう lv=50 sex=m hp=20 atk=135 def=100 spe=65 s_atk=54 s_def=91 item=きあいのハチマキ moves=はねる,アンコール,はらだいこ,ふくろだたき hidden_power=ドラゴン/40
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=80 atk=77 def=81 spe=76 s_atk=52 s_def=75 item=たべのこし moves=まもる,みがわり,こうそくスピン,でんじは hidden_power=ひこう/36
+
+party 2p: 2
+ニドクイン type=どく/じめん lv=100 sex=f hp=29 atk=94 def=140 spe=181 s_atk=183 s_def=107 moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=ゴースト/59
+フシギバナ type=くさ/どく lv=50 sex=m hp=63 atk=102 def=60 spe=135 s_atk=54 s_def=52 item=おうごんのみ moves=ほろびのうた,いたみわけ,じばく,ギガドレイン happiness=191 hidden_power=みず/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 1/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 236/256 => no
+replace: 1p=3
+1p future_damage: 9/39 => 225
+1p future_accuracy: 130/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+1p crit: 4/256 => yes
+1p damage: 11/39 => 227
+1p crit: 193/256 => no
+1p damage: 29/39 => 245
+
+turn 7
+choose: 1p=move2 2p=move2
+1p encore_turns: 1/4 => 3

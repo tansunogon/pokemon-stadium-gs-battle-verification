@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ゴローン type=じめん/いわ lv=50 sex=f hp=52 atk=79 def=136 spe=127 s_atk=90 s_def=51 moves=ほろびのうた,バトンタッチ,ねむる,リフレクター hidden_power=あく/38
+ミュウ type=エスパー lv=50 sex=none hp=79 atk=109 def=100 spe=76 s_atk=92 s_def=56 moves=はねる,くろいまなざし,はらだいこ,まきびし hidden_power=いわ/67
+ハピナス type=ノーマル lv=50 sex=f hp=242 atk=88 def=80 spe=40 s_atk=131 s_def=131 item=おうごんのみ moves=はねる,ほえる,はらだいこ,いやしのすず hidden_power=あく/46
+
+party 2p: 3
+マグマッグ type=ほのお lv=50 sex=m hp=70 atk=120 def=63 spe=161 s_atk=74 s_def=100 moves=まきびし,ナイトヘッド,くろいまなざし,なみのり hidden_power=かくとう/52
+ルギア type=ひこう/エスパー lv=50 sex=none hp=147 atk=129 def=133 spe=52 s_atk=50 s_def=46 moves=はねる,ほえる,まきつく,すなあらし happiness=62 hidden_power=いわ/70
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=144 atk=62 def=127 spe=92 s_atk=91 s_def=111 item=おうごんのみ moves=でんこうせっか,しんぴのまもり,ねむる,じたばた happiness=150 hidden_power=こおり/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move1

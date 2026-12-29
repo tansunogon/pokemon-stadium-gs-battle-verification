@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+キレイハナ type=くさ lv=50 sex=f hp=154 atk=98 def=70 spe=68 s_atk=79 s_def=140 moves=ナイトヘッド,みちづれ,みがわり,まきびし hidden_power=ひこう/39
+ランターン type=みず/でんき lv=55 sex=f hp=15 atk=63 def=87 spe=139 s_atk=137 s_def=101 item=せんせいのツメ moves=ナイトヘッド,どくどく,バトンタッチ,まもる happiness=141 hidden_power=あく/39
+バルキー type=かくとう lv=55 sex=m hp=11 atk=119 def=77 spe=123 s_atk=114 s_def=40 moves=ちきゅうなげ,まきびし,でんこうせっか,はねる hidden_power=くさ/32
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=94 atk=118 def=126 spe=107 s_atk=83 s_def=77 item=きせきのみ moves=たいあたり,でんじは,まきつく,はらだいこ hidden_power=ドラゴン/57
+
+party 2p: 5
+マリル type=みず lv=50 sex=m hp=57 atk=120 def=66 spe=91 s_atk=55 s_def=115 item=きあいのハチマキ moves=どくどく,まきびし,きしかいせい,アンコール hidden_power=はがね/51
+ゴローニャ type=じめん/いわ lv=14 sex=f hp=62 atk=124 def=106 spe=46 s_atk=129 s_def=43 item=きあいのハチマキ moves=ちきゅうなげ,きしかいせい,たいあたり,アンコール happiness=26 hidden_power=エスパー/32
+リザード type=ほのお lv=10 sex=m hp=56 atk=82 def=47 spe=70 s_atk=62 s_def=41 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,はねる happiness=77 hidden_power=こおり/32
+エレキッド type=でんき lv=50 sex=m hp=179 atk=84 def=63 spe=40 s_atk=108 s_def=82 item=きあいのハチマキ moves=みらいよち,はらだいこ,じたばた,まきつく hidden_power=むし/69
+トサキント type=みず lv=50 sex=f hp=200 atk=42 def=54 spe=49 s_atk=64 s_def=126 item=きせきのみ moves=まきびし,ほろびのうた,ねむりごな,がまん hidden_power=こおり/38
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 84/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 6/39 => 222
+2p focus_band: 31/256 => no
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 8
+choose: 1p=move1 2p=switch4
+
+turn 9
+choose: 1p=move3 2p=move2
+1p crit: 83/256 => no
+1p damage: 30/39 => 246

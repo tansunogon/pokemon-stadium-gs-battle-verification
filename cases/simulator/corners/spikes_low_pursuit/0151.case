@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ゴマゾウ type=じめん lv=50 sex=m hp=18 atk=47 def=78 spe=126 s_atk=74 s_def=85 moves=ほろびのうた,バトンタッチ,みねうち,こうそくスピン hidden_power=みず/52
+サンドパン type=じめん lv=50 sex=f hp=182 atk=107 def=73 spe=86 s_atk=140 s_def=102 moves=はねる,ねむりごな,だましうち,ふきとばし happiness=57 hidden_power=こおり/44
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=144 atk=67 def=78 spe=124 s_atk=51 s_def=99 item=きあいのハチマキ moves=はねる,ねむる,へんしん,こうそくスピン hidden_power=ドラゴン/42
+
+party 2p: 4
+ニョロボン type=みず/かくとう lv=17 sex=m hp=131 atk=132 def=114 spe=159 s_atk=83 s_def=72 moves=まきびし,ちきゅうなげ,バトンタッチ,おいうち hidden_power=こおり/59
+ニドラン♀ type=どく lv=50 sex=f hp=128 atk=64 def=101 spe=40 s_atk=84 s_def=137 item=たべのこし moves=はねる,おいうち,ふくろだたき,いやしのすず hidden_power=くさ/36
+オクタン type=みず lv=50 sex=f hp=186 atk=106 def=41 spe=94 s_atk=45 s_def=57 item=たべのこし moves=みがわり,アンコール,ギガドレイン,どろぼう happiness=48 hidden_power=ひこう/43
+エアームド type=ひこう/はがね lv=50 sex=m hp=151 atk=76 def=76 spe=126 s_atk=117 s_def=121 item=きのみ moves=ほえる,みがわり,カウンター,たいあたり hidden_power=ひこう/65
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p accuracy: 1/256 => yes
+1p sleep: 15/19 => 3
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+2p crit: 133/256 => no
+2p damage: 17/39 => 233
+2p crit: 252/256 => no
+2p damage: 21/39 => 237
+2p crit: 256/256 => no
+2p damage: 39/39 => 255

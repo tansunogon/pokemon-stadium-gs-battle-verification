@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 4
+ミュウツー type=エスパー lv=50 sex=none hp=91 atk=107 def=56 spe=83 s_atk=90 s_def=115 moves=ほろびのうた,バトンタッチ,リフレクター,じばく happiness=114 hidden_power=あく/36
+リングマ type=ノーマル lv=50 sex=m hp=158 atk=76 def=41 spe=134 s_atk=123 s_def=64 moves=はねる,きしかいせい,しんぴのまもり,ねむる happiness=102 hidden_power=こおり/51
+マタドガス type=どく lv=50 sex=f hp=140 atk=63 def=68 spe=66 s_atk=71 s_def=96 item=おうごんのみ moves=はねる,バトンタッチ,みらいよち,くろいまなざし happiness=212 hidden_power=どく/48
+ミルタンク type=ノーマル lv=50 sex=f hp=100 atk=129 def=91 spe=123 s_atk=70 s_def=77 item=きのみ moves=はねる,ふきとばし,みねうち,こらえる happiness=78 hidden_power=じめん/56
+
+party 2p: 2
+ガーディ type=ほのお lv=84 sex=m hp=150 atk=79 def=54 spe=146 s_atk=111 s_def=128 moves=まきびし,ちきゅうなげ,がまん,いやしのすず hidden_power=エスパー/52
+フシギソウ type=くさ/どく lv=50 sex=m hp=171 atk=103 def=85 spe=68 s_atk=108 s_def=129 item=せんせいのツメ moves=はねる,こうそくスピン,なみのり,リフレクター happiness=222 hidden_power=かくとう/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 47/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+2p quick_claw: 61/256 => no
+replace: 1p=4
+
+turn 6
+choose: 1p=switch3 2p=switch1
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=move2 2p=move1
+replace: 1p=4

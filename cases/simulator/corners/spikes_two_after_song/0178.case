@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ヌオー type=みず/じめん lv=50 sex=m hp=16 atk=106 def=85 spe=89 s_atk=83 s_def=63 item=きあいのハチマキ moves=はねる,たいあたり,おいうち,みらいよち happiness=149 hidden_power=こおり/65
+イシツブテ type=じめん/いわ lv=50 sex=f hp=18 atk=76 def=136 spe=96 s_atk=53 s_def=76 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,きしかいせい hidden_power=こおり/44
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=185 atk=53 def=130 spe=88 s_atk=47 s_def=133 moves=はねる,はらだいこ,くろいまなざし,きしかいせい hidden_power=ほのお/56
+ヘルガー type=ほのお/あく lv=50 sex=f hp=142 atk=76 def=43 spe=129 s_atk=48 s_def=53 item=たべのこし moves=みちづれ,じばく,ふきとばし,あさのひざし hidden_power=みず/41
+
+party 2p: 4
+ニドリーナ type=どく lv=14 sex=f hp=136 atk=132 def=106 spe=99 s_atk=117 s_def=105 moves=ちきゅうなげ,カウンター,とっしん,ふくろだたき hidden_power=あく/43
+ゴマゾウ type=じめん lv=50 sex=f hp=57 atk=84 def=51 spe=95 s_atk=61 s_def=116 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,まきびし,ふくろだたき hidden_power=ドラゴン/48
+ピジョン type=ノーマル/ひこう lv=16 sex=f hp=170 atk=91 def=56 spe=141 s_atk=81 s_def=85 moves=ちきゅうなげ,まきびし,あさのひざし,だましうち hidden_power=みず/31
+イワーク type=じめん/いわ lv=50 sex=m hp=180 atk=89 def=75 spe=128 s_atk=77 s_def=78 item=きのみジュース moves=じたばた,みがわり,おいうち,ゆびをふる hidden_power=かくとう/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 50/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+2p quick_claw: 163/256 => no
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+
+turn 7
+choose: 1p=move4 2p=move4
+2p metronome: すてみタックル
+2p crit: 8/256 => yes
+2p damage: 18/39 => 234
+1p focus_band: 3/256 => yes
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move3
+2p crit: 168/256 => no
+2p damage: 7/39 => 223

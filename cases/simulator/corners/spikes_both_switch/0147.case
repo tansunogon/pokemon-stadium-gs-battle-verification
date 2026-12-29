@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ヌオー type=みず/じめん lv=50 sex=f hp=16 atk=53 def=107 spe=89 s_atk=54 s_def=45 moves=どくのこな,ミラーコート,リフレクター,ほろびのうた hidden_power=ドラゴン/45
+ダグトリオ type=じめん lv=16 sex=m hp=11 atk=103 def=140 spe=80 s_atk=54 s_def=58 item=せんせいのツメ moves=ちきゅうなげ,はかいこうせん,どくどく,ギガドレイン happiness=131 hidden_power=どく/69
+シャワーズ type=みず lv=15 sex=m hp=37 atk=126 def=110 spe=97 s_atk=87 s_def=86 moves=ナイトヘッド,まきびし,はねる happiness=173 hidden_power=みず/69
+ケーシィ type=エスパー lv=50 sex=m hp=117 atk=138 def=57 spe=130 s_atk=97 s_def=123 item=きせきのみ moves=だいばくはつ,ゆびをふる,まもる,でんじは hidden_power=こおり/51
+マグマラシ type=ほのお lv=50 sex=m hp=72 atk=94 def=51 spe=105 s_atk=97 s_def=42 item=きせきのみ moves=おいうち,あさのひざし,いやしのすず,ミラーコート hidden_power=ひこう/49
+
+party 2p: 4
+ギャロップ type=ほのお lv=14 sex=m hp=152 atk=86 def=120 spe=61 s_atk=59 s_def=112 moves=ナイトヘッド,ふくろだたき,じたばた,でんこうせっか hidden_power=いわ/67
+ピクシー type=ノーマル lv=10 sex=f hp=17 atk=136 def=118 spe=109 s_atk=78 s_def=82 moves=ナイトヘッド,やどりぎのタネ,いやしのすず,みねうち hidden_power=ほのお/37
+オコリザル type=かくとう lv=32 sex=m hp=18 atk=41 def=116 spe=76 s_atk=103 s_def=48 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる happiness=123 hidden_power=かくとう/64
+ライコウ type=でんき lv=50 sex=none hp=104 atk=45 def=55 spe=140 s_atk=97 s_def=123 moves=こらえる,ほろびのうた,まきつく,じばく happiness=73 hidden_power=エスパー/58
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 87/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=1 2p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=switch3 2p=move4
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move4
+2p crit: 15/256 => yes
+2p damage: 37/39 => 253
+1p metronome: がまん
+1p bide_turns: 1/2 => 3

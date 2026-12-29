@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ウパー type=みず/じめん lv=50 sex=m hp=15 atk=127 def=115 spe=80 s_atk=61 s_def=84 moves=ほろびのうた,バトンタッチ,みがわり,いやしのすず happiness=69 hidden_power=ひこう/52
+マリルリ type=みず lv=50 sex=m hp=89 atk=67 def=59 spe=101 s_atk=137 s_def=96 moves=はねる,でんじは,まきびし,みねうち hidden_power=ひこう/53
+ニドリーナ type=どく lv=50 sex=f hp=122 atk=46 def=72 spe=58 s_atk=61 s_def=64 item=たべのこし moves=はねる,まきびし,くろいまなざし,バトンタッチ hidden_power=いわ/64
+
+party 2p: 4
+ピッピ type=ノーマル lv=14 sex=m hp=120 atk=40 def=98 spe=183 s_atk=99 s_def=72 moves=まきびし,ちきゅうなげ,バトンタッチ,じばく hidden_power=むし/59
+カイリキー type=かくとう lv=50 sex=m hp=224 atk=86 def=74 spe=67 s_atk=76 s_def=52 item=おうごんのみ moves=はねる,おいうち,だましうち,ふくろだたき hidden_power=むし/66
+スターミー type=みず/エスパー lv=50 sex=none hp=71 atk=84 def=49 spe=65 s_atk=93 s_def=133 moves=ねむりごな,みねうち,はらだいこ,いたみわけ hidden_power=あく/45
+コラッタ type=ノーマル lv=50 sex=f hp=198 atk=47 def=51 spe=95 s_atk=98 s_def=118 moves=こらえる,がまん,いたみわけ,あさのひざし hidden_power=みず/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 9/39 => 225
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 9/256 => yes
+2p damage: 27/39 => 243

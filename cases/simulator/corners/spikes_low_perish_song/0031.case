@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+ライコウ type=でんき lv=50 sex=none hp=17 atk=132 def=89 spe=84 s_atk=50 s_def=77 moves=ほろびのうた,バトンタッチ,こらえる,じばく hidden_power=かくとう/43
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=74 atk=116 def=72 spe=57 s_atk=132 s_def=122 moves=はねる,くろいまなざし,いやしのすず,すなあらし happiness=47 hidden_power=ドラゴン/53
+ドンファン type=じめん lv=50 sex=f hp=184 atk=84 def=54 spe=132 s_atk=109 s_def=55 item=きあいのハチマキ moves=はねる,ほえる,あやしいひかり,いやしのすず hidden_power=あく/49
+ゴルバット type=どく/ひこう lv=50 sex=f hp=112 atk=118 def=64 spe=96 s_atk=48 s_def=135 moves=はねる,どくどく,のろい,みちづれ happiness=27 hidden_power=くさ/31
+
+party 2p: 3
+ニドキング type=どく/じめん lv=15 sex=m hp=185 atk=116 def=90 spe=178 s_atk=135 s_def=91 moves=まきびし,ナイトヘッド,たいあたり,ふくろだたき happiness=104 hidden_power=くさ/32
+マグマッグ type=ほのお lv=50 sex=m hp=125 atk=49 def=92 spe=42 s_atk=54 s_def=93 item=きせきのみ moves=はねる,だいばくはつ,しんぴのまもり,みねうち hidden_power=こおり/58
+アリゲイツ type=みず lv=50 sex=m hp=158 atk=77 def=91 spe=103 s_atk=48 s_def=69 item=きせきのみ moves=ふきとばし,でんじは,あさのひざし,みらいよち hidden_power=はがね/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 9
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 242/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move1

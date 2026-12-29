@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+モココ type=でんき lv=50 sex=f hp=117 atk=72 def=88 spe=167 s_atk=103 s_def=105 moves=まきびし,ナイトヘッド,いやしのすず,みねうち hidden_power=ゴースト/40
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=186 atk=47 def=113 spe=48 s_atk=124 s_def=76 item=きのみジュース moves=はねる,おいうち,あやしいひかり,でんじは hidden_power=はがね/38
+マリルリ type=みず lv=50 sex=f hp=107 atk=70 def=46 spe=59 s_atk=128 s_def=102 item=きせきのみ moves=ねむりごな,みがわり,じこさいせい,ねむる hidden_power=あく/46
+
+party 2p: 3
+キマワリ type=くさ lv=50 sex=f hp=57 atk=123 def=85 spe=127 s_atk=67 s_def=67 moves=ほろびのうた,バトンタッチ,はかいこうせん,こうそくスピン hidden_power=あく/47
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=175 atk=74 def=125 spe=68 s_atk=118 s_def=47 moves=はねる,とっしん,カウンター,きしかいせい hidden_power=どく/34
+サンド type=じめん lv=50 sex=f hp=128 atk=71 def=98 spe=52 s_atk=116 s_def=77 item=たべのこし moves=はねる,あさのひざし,ねむりごな,どくどく happiness=207 hidden_power=ほのお/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253

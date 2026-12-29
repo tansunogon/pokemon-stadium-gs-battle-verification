@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+リングマ type=ノーマル lv=100 sex=f hp=118 atk=134 def=55 spe=51 s_atk=44 s_def=95 moves=ナイトヘッド,こうそくスピン,でんじは,アンコール happiness=242 hidden_power=じめん/36
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=11 atk=50 def=93 spe=42 s_atk=47 s_def=107 item=せんせいのツメ moves=ちきゅうなげ,ねむりごな,まもる,やどりぎのタネ happiness=159 hidden_power=エスパー/59
+エレブー type=でんき lv=50 sex=m hp=34 atk=57 def=95 spe=113 s_atk=140 s_def=79 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/67
+モルフォン type=どく/むし lv=50 sex=f hp=130 atk=92 def=78 spe=69 s_atk=113 s_def=123 item=せんせいのツメ moves=でんこうせっか,まきびし,はらだいこ,カウンター hidden_power=くさ/46
+サナギラス type=じめん/いわ lv=50 sex=f hp=110 atk=101 def=69 spe=62 s_atk=46 s_def=139 item=きせきのみ moves=ほえる,ふきとばし,はかいこうせん,みがわり hidden_power=エスパー/32
+
+party 2p: 3
+モココ type=でんき lv=50 sex=m hp=101 atk=74 def=119 spe=87 s_atk=134 s_def=88 moves=はねる,みねうち,なみのり,じこさいせい hidden_power=エスパー/55
+マリル type=みず lv=10 sex=f hp=55 atk=93 def=105 spe=77 s_atk=50 s_def=128 item=せんせいのツメ moves=ナイトヘッド,みらいよち,カウンター,どくどく hidden_power=あく/46
+ヘラクロス type=かくとう/むし lv=10 sex=m hp=57 atk=88 def=135 spe=60 s_atk=40 s_def=119 item=きあいのハチマキ moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=くさ/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 167/256 => no
+1p quick_claw: 34/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 2p=2
+replace: 2p=1

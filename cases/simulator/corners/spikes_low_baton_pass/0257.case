@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ゴマゾウ type=じめん lv=50 sex=f hp=57 atk=125 def=87 spe=128 s_atk=70 s_def=113 moves=ほろびのうた,バトンタッチ,ほえる,やどりぎのタネ happiness=221 hidden_power=じめん/37
+トサキント type=みず lv=50 sex=m hp=146 atk=109 def=113 spe=121 s_atk=120 s_def=73 moves=はねる,じたばた,くろいまなざし,あさのひざし hidden_power=かくとう/54
+コイキング type=みず lv=50 sex=f hp=215 atk=62 def=81 spe=77 s_atk=80 s_def=52 item=きのみ moves=はねる,あさのひざし,ねむりごな,でんこうせっか hidden_power=でんき/43
+
+party 2p: 4
+ベロリンガ type=ノーマル lv=50 sex=m hp=179 atk=91 def=88 spe=175 s_atk=105 s_def=109 moves=まきびし,ちきゅうなげ,たいあたり,がまん happiness=207 hidden_power=ドラゴン/57
+メタモン type=ノーマル lv=50 sex=none hp=175 atk=127 def=111 spe=23 s_atk=134 s_def=63 moves=はねる,へんしん,ほえる,はかいこうせん hidden_power=いわ/32
+リザード type=ほのお lv=50 sex=m hp=155 atk=59 def=121 spe=71 s_atk=63 s_def=82 item=きあいのハチマキ moves=どくどく,みがわり,ギガドレイン,じたばた happiness=65 hidden_power=かくとう/67
+モルフォン type=どく/むし lv=50 sex=f hp=109 atk=120 def=40 spe=125 s_atk=121 s_def=103 item=きのみジュース moves=みがわり,こうそくスピン,バトンタッチ,あさのひざし hidden_power=ドラゴン/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 247/256 => no
+1p damage: 25/39 => 241
+
+turn 7
+choose: 1p=move4 2p=move4
+1p crit: 1/256 => yes
+1p damage: 5/39 => 221
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 124/256 => yes

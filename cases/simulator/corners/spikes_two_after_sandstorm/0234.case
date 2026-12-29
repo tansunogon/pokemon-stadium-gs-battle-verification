@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+カメール type=みず lv=50 sex=m hp=11 atk=52 def=77 spe=54 s_atk=73 s_def=139 moves=どくどく,まきびし,みねうち,だましうち hidden_power=こおり/68
+ピィ type=ノーマル lv=55 sex=f hp=11 atk=82 def=136 spe=85 s_atk=42 s_def=125 item=たべのこし moves=ナイトヘッド,ふくろだたき,たいあたり,じこさいせい happiness=71 hidden_power=こおり/47
+パルシェン type=みず/こおり lv=50 sex=m hp=114 atk=43 def=106 spe=117 s_atk=70 s_def=116 moves=ちきゅうなげ,まきびし,はねる hidden_power=むし/66
+ニャース type=ノーマル lv=50 sex=f hp=156 atk=116 def=136 spe=52 s_atk=99 s_def=119 item=きあいのハチマキ moves=がまん,くろいまなざし,ふきとばし,はらだいこ hidden_power=はがね/34
+
+party 2p: 5
+プテラ type=ひこう/いわ lv=10 sex=m hp=152 atk=77 def=42 spe=81 s_atk=61 s_def=107 moves=ナイトヘッド,カウンター,はかいこうせん,でんじは hidden_power=みず/51
+エレブー type=でんき lv=10 sex=f hp=56 atk=111 def=82 spe=72 s_atk=89 s_def=122 item=たべのこし moves=ちきゅうなげ,こらえる,バトンタッチ,こうそくスピン hidden_power=ほのお/46
+メタモン type=ノーマル lv=100 sex=none hp=58 atk=128 def=41 spe=51 s_atk=108 s_def=102 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=くさ/44
+ゴマゾウ type=じめん lv=50 sex=m hp=112 atk=110 def=96 spe=81 s_atk=40 s_def=50 item=せんせいのツメ moves=みねうち,とっしん,ちきゅうなげ,いやしのすず happiness=213 hidden_power=いわ/51
+リザードン type=ほのお/ひこう lv=50 sex=m hp=134 atk=105 def=69 spe=72 s_atk=100 s_def=88 item=きのみ moves=はらだいこ,アンコール,すなあらし,たいあたり hidden_power=かくとう/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=switch2
+replace: 2p=3
+replace: 2p=5
+
+turn 9
+choose: 1p=move4 2p=switch1

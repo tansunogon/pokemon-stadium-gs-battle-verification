@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マルマイン type=でんき lv=50 sex=none hp=62 atk=120 def=40 spe=87 s_atk=63 s_def=112 item=きあいのハチマキ moves=どくどく,ゆびをふる,ギガドレイン,ほろびのうた happiness=248 hidden_power=むし/67
+ドガース type=どく lv=100 sex=m hp=57 atk=137 def=43 spe=58 s_atk=116 s_def=43 moves=ナイトヘッド,のろい,じばく,へんしん hidden_power=はがね/70
+バリヤード type=エスパー lv=15 sex=m hp=57 atk=47 def=65 spe=51 s_atk=105 s_def=122 moves=ナイトヘッド,まきびし,はねる happiness=130 hidden_power=いわ/53
+ニューラ type=こおり/あく lv=50 sex=m hp=146 atk=59 def=117 spe=57 s_atk=138 s_def=52 item=たべのこし moves=こうそくスピン,だいばくはつ,じこさいせい,リフレクター hidden_power=ひこう/67
+
+party 2p: 4
+ムウマ type=ゴースト lv=55 sex=f hp=112 atk=53 def=70 spe=131 s_atk=53 s_def=125 moves=ナイトヘッド,はらだいこ,ほろびのうた,きしかいせい hidden_power=いわ/42
+ウリムー type=こおり/じめん lv=50 sex=f hp=114 atk=106 def=45 spe=65 s_atk=54 s_def=61 item=せんせいのツメ moves=ちきゅうなげ,まきびし,リフレクター,ミラーコート hidden_power=でんき/42
+ブースター type=ほのお lv=50 sex=m hp=18 atk=67 def=95 spe=137 s_atk=97 s_def=85 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,すなあらし,はねる happiness=92 hidden_power=こおり/59
+マンキー type=かくとう lv=50 sex=f hp=191 atk=126 def=75 spe=116 s_atk=54 s_def=90 item=きせきのみ moves=たいあたり,どくどく,まきつく,ほえる hidden_power=じめん/47
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 25/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 9/256 => yes
+1p damage: 37/39 => 253
+2p focus_band: 41/256 => no
+replace: 2p=2
+replace: 2p=1
+
+turn 9
+choose: 1p=move2 2p=move4
+1p crit: 17/256 => yes

@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+オーダイル type=みず lv=50 sex=m hp=16 atk=106 def=132 spe=112 s_atk=137 s_def=110 moves=ほろびのうた,バトンタッチ,じばく,こらえる happiness=23 hidden_power=ほのお/51
+エーフィ type=エスパー lv=50 sex=m hp=177 atk=112 def=135 spe=79 s_atk=67 s_def=101 moves=はねる,みらいよち,バトンタッチ,みちづれ hidden_power=くさ/32
+コダック type=みず lv=50 sex=m hp=126 atk=100 def=81 spe=75 s_atk=45 s_def=96 item=きのみ moves=はねる,あやしいひかり,しんぴのまもり,ちきゅうなげ happiness=81 hidden_power=どく/60
+
+party 2p: 3
+フーディン type=エスパー lv=15 sex=m hp=191 atk=131 def=117 spe=190 s_atk=124 s_def=118 moves=まきびし,ナイトヘッド,たいあたり,しんぴのまもり hidden_power=むし/63
+エンテイ type=ほのお lv=50 sex=none hp=157 atk=134 def=88 spe=62 s_atk=132 s_def=94 item=たべのこし moves=はねる,カウンター,がまん,ほろびのうた happiness=24 hidden_power=こおり/51
+カイリキー type=かくとう lv=50 sex=m hp=98 atk=97 def=55 spe=78 s_atk=95 s_def=109 item=たべのこし moves=くろいまなざし,みねうち,ねむりごな,だましうち hidden_power=エスパー/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+1p confuse_turns: 3/4 => 4
+2p confusion: 2/2 => no
+
+turn 7
+choose: 1p=move1 2p=switch3

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ムウマ type=ゴースト lv=50 sex=m hp=57 atk=134 def=111 spe=126 s_atk=107 s_def=57 moves=ほろびのうた,バトンタッチ,まきびし,みねうち hidden_power=ほのお/52
+セレビィ type=くさ/エスパー lv=50 sex=none hp=82 atk=102 def=118 spe=89 s_atk=98 s_def=71 moves=はねる,でんじは,たいあたり,しんぴのまもり happiness=139 hidden_power=エスパー/40
+デリバード type=こおり/ひこう lv=50 sex=m hp=249 atk=94 def=135 spe=113 s_atk=65 s_def=87 item=たべのこし moves=はねる,みらいよち,がまん,たいあたり hidden_power=はがね/59
+
+party 2p: 4
+エビワラー type=かくとう lv=50 sex=m hp=90 atk=111 def=68 spe=200 s_atk=84 s_def=71 moves=まきびし,ナイトヘッド,のろい,とっしん happiness=183 hidden_power=ひこう/61
+ピィ type=ノーマル lv=50 sex=f hp=168 atk=49 def=93 spe=32 s_atk=128 s_def=119 moves=はねる,おいうち,ふきとばし,いたみわけ hidden_power=くさ/66
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=200 atk=116 def=48 spe=112 s_atk=52 s_def=45 moves=くろいまなざし,はかいこうせん,みねうち,ギガドレイン hidden_power=ひこう/45
+キュウコン type=ほのお lv=50 sex=f hp=132 atk=118 def=55 spe=68 s_atk=106 s_def=69 item=せんせいのツメ moves=リフレクター,ゆびをふる,ミラーコート,すなあらし hidden_power=こおり/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p paralysis: 188/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p paralysis: 61/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+1p crit: 9/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 166/256 => yes
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move3 2p=switch1
+1p bide_turns: 1/2 => 3

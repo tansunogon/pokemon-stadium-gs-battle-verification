@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=11 atk=67 def=63 spe=80 s_atk=48 s_def=43 moves=ほろびのうた,バトンタッチ,まきつく,とっしん hidden_power=ひこう/47
+リングマ type=ノーマル lv=50 sex=m hp=143 atk=50 def=131 spe=103 s_atk=52 s_def=137 moves=はねる,まもる,ねむる,がまん happiness=185 hidden_power=いわ/66
+サワムラー type=かくとう lv=50 sex=m hp=213 atk=87 def=108 spe=119 s_atk=51 s_def=109 item=きのみ moves=はねる,いやしのすず,まきびし,ミラーコート hidden_power=いわ/34
+
+party 2p: 4
+ゴローン type=じめん/いわ lv=10 sex=m hp=146 atk=134 def=119 spe=179 s_atk=90 s_def=64 moves=まきびし,ナイトヘッド,すなあらし,みねうち happiness=9 hidden_power=はがね/51
+ギャロップ type=ほのお lv=50 sex=m hp=226 atk=140 def=135 spe=16 s_atk=78 s_def=136 item=たべのこし moves=はねる,すなあらし,バトンタッチ,だいばくはつ hidden_power=ほのお/59
+オムスター type=みず/いわ lv=50 sex=m hp=114 atk=60 def=67 spe=73 s_atk=49 s_def=79 item=せんせいのツメ moves=ちきゅうなげ,あさのひざし,みがわり,じこさいせい happiness=3 hidden_power=くさ/51
+セレビィ type=くさ/エスパー lv=50 sex=none hp=135 atk=66 def=139 spe=60 s_atk=107 s_def=54 item=たべのこし moves=まきびし,ゆびをふる,すなあらし,リフレクター happiness=247 hidden_power=ほのお/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218

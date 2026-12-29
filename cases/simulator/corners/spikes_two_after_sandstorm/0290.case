@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=16 atk=140 def=89 spe=104 s_atk=93 s_def=69 item=きあいのハチマキ moves=はねる,たいあたり,じばく,みねうち happiness=250 hidden_power=こおり/69
+ウインディ type=ほのお lv=48 sex=m hp=16 atk=48 def=85 spe=52 s_atk=113 s_def=50 item=せんせいのツメ moves=ちきゅうなげ,まきびし,しんぴのまもり,どろぼう happiness=102 hidden_power=むし/43
+ニョロモ type=みず lv=10 sex=f hp=101 atk=117 def=112 spe=92 s_atk=64 s_def=99 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=でんき/40
+
+party 2p: 3
+ズバット type=どく/ひこう lv=14 sex=m hp=130 atk=72 def=77 spe=92 s_atk=106 s_def=66 moves=ちきゅうなげ,ふきとばし,すなあらし,あやしいひかり hidden_power=はがね/61
+マダツボミ type=くさ/どく lv=15 sex=f hp=56 atk=47 def=106 spe=64 s_atk=74 s_def=51 moves=ナイトヘッド,こらえる,みらいよち,とっしん hidden_power=むし/47
+ゼニガメ type=みず lv=97 sex=m hp=12 atk=127 def=44 spe=108 s_atk=63 s_def=65 item=きあいのハチマキ moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=でんき/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 44/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1

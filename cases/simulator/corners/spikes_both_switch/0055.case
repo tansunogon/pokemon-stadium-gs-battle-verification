@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ロコン type=ほのお lv=50 sex=f hp=59 atk=125 def=45 spe=71 s_atk=111 s_def=134 moves=どくのこな,まきつく,どくどく,リフレクター hidden_power=どく/34
+カビゴン type=ノーマル lv=22 sex=m hp=11 atk=127 def=66 spe=101 s_atk=61 s_def=123 moves=ちきゅうなげ,とっしん,くろいまなざし,でんこうせっか happiness=228 hidden_power=ゴースト/53
+ピカチュウ type=でんき lv=100 sex=m hp=13 atk=114 def=121 spe=94 s_atk=43 s_def=47 moves=ナイトヘッド,まきびし,はねる hidden_power=ひこう/66
+クロバット type=どく/ひこう lv=50 sex=f hp=109 atk=104 def=109 spe=75 s_atk=122 s_def=46 item=きせきのみ moves=じばく,ふくろだたき,ほえる,きしかいせい hidden_power=エスパー/49
+レディバ type=ひこう/むし lv=50 sex=m hp=177 atk=100 def=108 spe=43 s_atk=50 s_def=49 item=きあいのハチマキ moves=がまん,ねむる,バトンタッチ,だましうち happiness=110 hidden_power=ひこう/70
+
+party 2p: 4
+パラス type=くさ/むし lv=55 sex=f hp=198 atk=130 def=90 spe=116 s_atk=57 s_def=138 moves=ナイトヘッド,すなあらし,じこさいせい,だましうち happiness=77 hidden_power=ほのお/41
+ゼニガメ type=みず lv=10 sex=m hp=25 atk=64 def=59 spe=57 s_atk=133 s_def=58 item=せんせいのツメ moves=ちきゅうなげ,いやしのすず,ほえる,こうそくスピン hidden_power=くさ/68
+ブースター type=ほのお lv=10 sex=m hp=115 atk=87 def=92 spe=65 s_atk=51 s_def=96 moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/66
+ハクリュー type=ドラゴン lv=50 sex=m hp=160 atk=77 def=65 spe=133 s_atk=65 s_def=134 item=おうごんのみ moves=あやしいひかり,すなあらし,どくどく,ねむる hidden_power=エスパー/66
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 180/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=1 2p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move1 2p=move1
+1p crit: 147/256 => no
+1p damage: 34/39 => 250
+replace: 1p=5 2p=4

@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 4
+コイキング type=みず lv=50 sex=m hp=16 atk=50 def=50 spe=87 s_atk=63 s_def=100 moves=ほろびのうた,バトンタッチ,のろい,ギガドレイン hidden_power=ゴースト/66
+レアコイル type=でんき/はがね lv=50 sex=none hp=197 atk=102 def=117 spe=127 s_atk=80 s_def=140 moves=はねる,いたみわけ,カウンター,あさのひざし hidden_power=エスパー/41
+カイロス type=むし lv=50 sex=m hp=160 atk=127 def=44 spe=73 s_atk=55 s_def=82 moves=はねる,でんこうせっか,くろいまなざし,がまん hidden_power=くさ/69
+カラカラ type=じめん lv=50 sex=m hp=210 atk=124 def=47 spe=130 s_atk=139 s_def=121 item=たべのこし moves=はねる,ふきとばし,ギガドレイン,こうそくスピン hidden_power=エスパー/54
+
+party 2p: 3
+ゲンガー type=どく/ゴースト lv=14 sex=f hp=200 atk=90 def=61 spe=156 s_atk=99 s_def=43 moves=まきびし,ナイトヘッド,ふくろだたき,こらえる hidden_power=いわ/47
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=193 atk=136 def=49 spe=66 s_atk=119 s_def=121 item=きせきのみ moves=はねる,おいうち,へんしん,みねうち hidden_power=でんき/66
+マルマイン type=でんき lv=50 sex=none hp=108 atk=94 def=78 spe=134 s_atk=65 s_def=103 item=きのみ moves=ゆびをふる,はらだいこ,きしかいせい,バトンタッチ hidden_power=はがね/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 98/256 => no
+2p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move4 2p=switch3
+1p bide_turns: 2/2 => 4
+
+turn 7
+choose: 1p=move1 2p=move3

@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+フーディン type=エスパー lv=14 sex=m hp=184 atk=42 def=48 spe=46 s_atk=103 s_def=41 moves=ちきゅうなげ,ほえる,こらえる,ギガドレイン hidden_power=ほのお/64
+ピッピ type=ノーマル lv=23 sex=f hp=17 atk=45 def=66 spe=107 s_atk=104 s_def=47 item=きあいのハチマキ moves=ちきゅうなげ,はらだいこ,とっしん,きしかいせい happiness=51 hidden_power=かくとう/36
+キングドラ type=みず/ドラゴン lv=16 sex=f hp=62 atk=44 def=67 spe=65 s_atk=117 s_def=127 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=あく/42
+
+party 2p: 4
+ドンファン type=じめん lv=50 sex=f hp=16 atk=116 def=82 spe=80 s_atk=56 s_def=56 moves=はねる,すなあらし,ちきゅうなげ,はかいこうせん happiness=126 hidden_power=こおり/47
+クヌギダマ type=むし lv=16 sex=m hp=26 atk=81 def=99 spe=42 s_atk=62 s_def=57 item=せんせいのツメ moves=ちきゅうなげ,でんこうせっか,みがわり,どろぼう hidden_power=かくとう/52
+カメックス type=みず lv=55 sex=m hp=18 atk=140 def=122 spe=137 s_atk=48 s_def=120 moves=ナイトヘッド,まきびし,だいばくはつ,はねる happiness=177 hidden_power=みず/32
+オムナイト type=みず/いわ lv=50 sex=m hp=166 atk=140 def=48 spe=67 s_atk=90 s_def=46 item=きのみ moves=バトンタッチ,おいうち,カウンター,でんこうせっか happiness=170 hidden_power=ゴースト/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 36/39 => 252
+1p focus_band: 234/256 => no
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move4 2p=move1
+1p crit: 10/256 => yes
+1p damage: 35/39 => 251

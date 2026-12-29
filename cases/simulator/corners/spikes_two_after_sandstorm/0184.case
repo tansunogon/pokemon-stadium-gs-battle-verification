@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+パルシェン type=みず/こおり lv=50 sex=m hp=17 atk=103 def=73 spe=76 s_atk=127 s_def=50 moves=どくのこな,どくどく,ゆびをふる,みちづれ hidden_power=かくとう/68
+アンノーン type=エスパー lv=50 sex=none hp=17 atk=114 def=86 spe=75 s_atk=130 s_def=65 moves=ナイトヘッド,だいばくはつ,あさのひざし,がまん happiness=0 hidden_power=かくとう/62
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=51 atk=78 def=49 spe=81 s_atk=52 s_def=122 moves=ナイトヘッド,まきびし,はねる happiness=38 hidden_power=でんき/67
+スピアー type=どく/むし lv=50 sex=m hp=87 atk=81 def=136 spe=54 s_atk=129 s_def=52 item=きのみ moves=バトンタッチ,ふくろだたき,まきびし,まもる happiness=12 hidden_power=こおり/62
+バクフーン type=ほのお lv=50 sex=m hp=178 atk=138 def=84 spe=89 s_atk=86 s_def=111 item=きせきのみ moves=こらえる,みらいよち,まもる,みがわり hidden_power=でんき/52
+
+party 2p: 5
+ニョロボン type=みず/かくとう lv=15 sex=m hp=163 atk=107 def=91 spe=50 s_atk=76 s_def=130 moves=ナイトヘッド,バトンタッチ,みねうち,あさのひざし happiness=157 hidden_power=じめん/54
+ムチュール type=こおり/エスパー lv=15 sex=f hp=59 atk=74 def=132 spe=73 s_atk=52 s_def=78 item=せんせいのツメ moves=ナイトヘッド,カウンター,みねうち,ねむりごな hidden_power=どく/63
+イトマル type=どく/むし lv=50 sex=m hp=59 atk=117 def=119 spe=103 s_atk=66 s_def=86 moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=ドラゴン/52
+デンリュウ type=でんき lv=50 sex=f hp=112 atk=50 def=126 spe=120 s_atk=113 s_def=80 item=きのみ moves=すなあらし,カウンター,とっしん,まもる happiness=52 hidden_power=こおり/42
+サンド type=じめん lv=50 sex=f hp=125 atk=114 def=125 spe=82 s_atk=50 s_def=87 item=おうごんのみ moves=たいあたり,ねむる,ちきゅうなげ,ほろびのうた happiness=101 hidden_power=じめん/35
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move4 2p=switch1
+
+turn 9
+choose: 1p=move4 2p=move1
+1p protect: 195/255 => yes

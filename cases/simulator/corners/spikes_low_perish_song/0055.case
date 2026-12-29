@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=62 atk=136 def=54 spe=95 s_atk=119 s_def=127 moves=ほろびのうた,バトンタッチ,じばく,ふきとばし hidden_power=かくとう/32
+チコリータ type=くさ lv=50 sex=m hp=147 atk=90 def=61 spe=128 s_atk=46 s_def=121 moves=はねる,きしかいせい,あやしいひかり,だましうち hidden_power=エスパー/60
+ミニリュウ type=ドラゴン lv=50 sex=m hp=193 atk=131 def=130 spe=137 s_atk=82 s_def=64 moves=はねる,おいうち,まもる,まきびし happiness=171 hidden_power=こおり/54
+
+party 2p: 3
+メタモン type=ノーマル lv=55 sex=none hp=98 atk=43 def=71 spe=187 s_atk=93 s_def=84 moves=まきびし,ナイトヘッド,こらえる,くろいまなざし hidden_power=いわ/67
+ヒマナッツ type=くさ lv=50 sex=f hp=107 atk=114 def=78 spe=45 s_atk=84 s_def=125 item=たべのこし moves=はねる,おいうち,きしかいせい,だましうち happiness=174 hidden_power=ほのお/32
+レアコイル type=でんき/はがね lv=50 sex=none hp=119 atk=54 def=120 spe=117 s_atk=135 s_def=138 item=きせきのみ moves=はかいこうせん,でんこうせっか,だいばくはつ,ミラーコート hidden_power=あく/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move1 2p=move4
+2p crit: 219/256 => no
+2p damage: 28/39 => 244
+
+turn 10
+choose: 1p=move2 2p=move4
+1p crit: 215/256 => no
+1p damage: 35/39 => 251
+2p crit: 16/256 => yes
+2p damage: 4/39 => 220

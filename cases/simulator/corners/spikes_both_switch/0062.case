@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マンタイン type=みず/ひこう lv=16 sex=m hp=173 atk=107 def=59 spe=47 s_atk=125 s_def=111 moves=ちきゅうなげ,バトンタッチ,やどりぎのタネ,きしかいせい hidden_power=あく/52
+アーボ type=どく lv=50 sex=f hp=22 atk=50 def=121 spe=78 s_atk=84 s_def=73 item=きあいのハチマキ moves=ナイトヘッド,ねむる,みねうち,アンコール hidden_power=みず/46
+メガニウム type=くさ lv=50 sex=m hp=83 atk=57 def=74 spe=127 s_atk=64 s_def=76 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる happiness=236 hidden_power=でんき/38
+ガラガラ type=じめん lv=50 sex=f hp=123 atk=63 def=64 spe=62 s_atk=111 s_def=122 moves=だいばくはつ,のろい,でんこうせっか,あやしいひかり happiness=11 hidden_power=ひこう/36
+
+party 2p: 4
+ロコン type=ほのお lv=50 sex=f hp=18 atk=127 def=118 spe=63 s_atk=40 s_def=59 moves=はねる,いやしのすず,バトンタッチ,あさのひざし hidden_power=エスパー/46
+ディグダ type=じめん lv=16 sex=f hp=57 atk=113 def=49 spe=51 s_atk=87 s_def=59 item=せんせいのツメ moves=ナイトヘッド,だましうち,じたばた,ほろびのうた hidden_power=かくとう/31
+エンテイ type=ほのお lv=50 sex=none hp=58 atk=121 def=109 spe=46 s_atk=60 s_def=46 moves=ナイトヘッド,まきびし,はねる hidden_power=こおり/52
+ウソッキー type=いわ lv=50 sex=f hp=165 atk=75 def=92 spe=78 s_atk=63 s_def=96 item=たべのこし moves=こうそくスピン,まもる,あやしいひかり,リフレクター hidden_power=みず/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 2/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move4 2p=move2
+2p protect: 133/255 => yes
+
+turn 9
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+1p encore_turns: 1/4 => 3

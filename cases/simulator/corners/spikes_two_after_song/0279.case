@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ツボツボ type=むし/いわ lv=50 sex=m hp=132 atk=48 def=72 spe=90 s_atk=80 s_def=84 moves=ちきゅうなげ,あさのひざし,リフレクター,みらいよち hidden_power=むし/67
+キングラー type=みず lv=50 sex=f hp=58 atk=60 def=51 spe=127 s_atk=67 s_def=79 item=きのみ moves=ほろびのうた,バトンタッチ,でんこうせっか,どくどく happiness=226 hidden_power=みず/44
+サンド type=じめん lv=10 sex=f hp=175 atk=42 def=42 spe=199 s_atk=112 s_def=78 moves=ナイトヘッド,まきびし,あさのひざし,まきつく happiness=2 hidden_power=はがね/36
+リザード type=ほのお lv=50 sex=m hp=96 atk=115 def=102 spe=93 s_atk=49 s_def=54 moves=こらえる,まきびし,あやしいひかり,でんじは hidden_power=こおり/41
+
+party 2p: 3
+コラッタ type=ノーマル lv=50 sex=m hp=57 atk=116 def=106 spe=93 s_atk=51 s_def=126 moves=どくのこな,いたみわけ,アンコール,カウンター happiness=184 hidden_power=みず/64
+ニョロボン type=みず/かくとう lv=50 sex=f hp=11 atk=116 def=127 spe=131 s_atk=112 s_def=54 item=たべのこし moves=まきびし,ナイトヘッド,バトンタッチ,へんしん happiness=169 hidden_power=むし/33
+ゴルダック type=みず lv=50 sex=f hp=152 atk=73 def=119 spe=41 s_atk=125 s_def=109 moves=はねる,みちづれ,へんしん,じばく hidden_power=いわ/35
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 1p=2 2p=2
+replace: 2p=1
+
+turn 7
+choose: 1p=move2 2p=move3
+replace: 1p=4

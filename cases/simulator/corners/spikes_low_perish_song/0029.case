@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+バリヤード type=エスパー lv=50 sex=f hp=60 atk=76 def=64 spe=87 s_atk=76 s_def=87 moves=ほろびのうた,バトンタッチ,ちきゅうなげ,リフレクター hidden_power=くさ/50
+アズマオウ type=みず lv=50 sex=m hp=123 atk=131 def=54 spe=81 s_atk=115 s_def=49 moves=はねる,ふくろだたき,たいあたり,みねうち hidden_power=こおり/59
+ドククラゲ type=みず/どく lv=50 sex=f hp=240 atk=116 def=135 spe=50 s_atk=109 s_def=70 item=きあいのハチマキ moves=はねる,アンコール,あやしいひかり,じたばた happiness=180 hidden_power=こおり/42
+メリープ type=でんき lv=50 sex=f hp=186 atk=91 def=57 spe=101 s_atk=66 s_def=108 item=たべのこし moves=はねる,あさのひざし,やどりぎのタネ,とっしん hidden_power=ゴースト/44
+
+party 2p: 4
+ヒトデマン type=みず lv=59 sex=none hp=148 atk=62 def=81 spe=167 s_atk=100 s_def=123 moves=まきびし,ちきゅうなげ,ほえる,のろい hidden_power=ドラゴン/62
+ズバット type=どく/ひこう lv=50 sex=m hp=245 atk=91 def=103 spe=22 s_atk=106 s_def=123 item=おうごんのみ moves=はねる,がまん,でんこうせっか,でんじは hidden_power=じめん/68
+サンド type=じめん lv=50 sex=f hp=142 atk=94 def=131 spe=96 s_atk=114 s_def=137 item=たべのこし moves=じこさいせい,しんぴのまもり,ほろびのうた,じたばた hidden_power=こおり/39
+オーダイル type=みず lv=50 sex=m hp=85 atk=54 def=128 spe=51 s_atk=134 s_def=61 item=きのみジュース moves=でんこうせっか,のろい,いたみわけ,だましうち hidden_power=エスパー/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=4
+
+turn 9
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 35/39 => 251
+
+turn 10
+choose: 1p=move2 2p=move3

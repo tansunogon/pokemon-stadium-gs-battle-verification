@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 2
+ピクシー type=ノーマル lv=16 sex=f hp=55 atk=140 def=91 spe=166 s_atk=112 s_def=47 item=ひかりのこな moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=はがね/64
+ウリムー type=こおり/じめん lv=50 sex=m hp=142 atk=75 def=102 spe=46 s_atk=95 s_def=84 moves=じばく,ふくろだたき,いたみわけ,ほえる hidden_power=はがね/53
+
+party 2p: 4
+ロコン type=ほのお lv=50 sex=f hp=18 atk=84 def=116 spe=29 s_atk=89 s_def=122 item=ひかりのこな moves=はねる,バトンタッチ,どくどく,ふくろだたき hidden_power=でんき/65
+サイドン type=じめん/いわ lv=50 sex=f hp=244 atk=132 def=59 spe=62 s_atk=112 s_def=120 item=ひかりのこな moves=はねる,みらいよち,ねむりごな,やどりぎのタネ hidden_power=じめん/47
+リザード type=ほのお lv=50 sex=m hp=15 atk=62 def=122 spe=140 s_atk=122 s_def=111 item=きあいのハチマキ moves=はねる,あさのひざし,へんしん,がまん hidden_power=でんき/41
+ビードル type=どく/むし lv=50 sex=f hp=116 atk=60 def=96 spe=114 s_atk=91 s_def=119 item=おうごんのみ moves=じばく,へんしん,みねうち,だましうち hidden_power=いわ/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 1/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+1p accuracy: 1/256 => yes
+2p accuracy: 1/256 => yes
+2p sleep: 10/19 => 2
+
+turn 5
+choose: 1p=move3 2p=switch1
+replace: 2p=3
+1p future_damage: 21/39 => 237
+1p future_accuracy: 210/256 => no
+2p future_damage: 16/39 => 232
+2p future_accuracy: 223/256 => no
+
+turn 6
+choose: 1p=move4 2p=move1
+
+turn 7
+choose: 1p=move4 2p=move1

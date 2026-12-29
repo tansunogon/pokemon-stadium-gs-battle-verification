@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=105 atk=102 def=50 spe=81 s_atk=139 s_def=62 moves=ちきゅうなげ,こうそくスピン,バトンタッチ,まきびし hidden_power=くさ/57
+ブビィ type=ほのお lv=50 sex=m hp=62 atk=66 def=135 spe=122 s_atk=57 s_def=98 item=きあいのハチマキ moves=ナイトヘッド,あさのひざし,じたばた,だましうち hidden_power=あく/49
+エーフィ type=エスパー lv=50 sex=m hp=102 atk=67 def=62 spe=95 s_atk=72 s_def=74 moves=ナイトヘッド,まきびし,だましうち,はねる hidden_power=かくとう/59
+
+party 2p: 4
+スリーパー type=エスパー lv=50 sex=f hp=51 atk=126 def=133 spe=124 s_atk=47 s_def=134 item=きあいのハチマキ moves=どくのこな,でんじは,ちきゅうなげ,じばく happiness=67 hidden_power=エスパー/42
+トサキント type=みず lv=55 sex=m hp=55 atk=103 def=59 spe=80 s_atk=115 s_def=79 item=せんせいのツメ moves=ナイトヘッド,なみのり,がまん,ねむりごな hidden_power=ひこう/58
+イトマル type=どく/むし lv=100 sex=m hp=51 atk=85 def=47 spe=64 s_atk=79 s_def=58 moves=ナイトヘッド,まきびし,だましうち,はねる hidden_power=どく/62
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=161 atk=42 def=59 spe=95 s_atk=50 s_def=60 moves=ギガドレイン,じたばた,でんじは,こうそくスピン hidden_power=はがね/49
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 33/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=switch1 2p=move2
+
+turn 9
+choose: 1p=move3 2p=move4
+2p crit: 3/256 => yes
+2p damage: 9/39 => 225
+replace: 1p=2
+replace: 1p=1

@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ブビィ type=ほのお lv=50 sex=m hp=51 atk=93 def=140 spe=42 s_atk=124 s_def=123 moves=はねる,バトンタッチ,どろぼう,なみのり hidden_power=かくとう/39
+ドンファン type=じめん lv=50 sex=m hp=160 atk=50 def=52 spe=58 s_atk=143 s_def=88 item=きあいのハチマキ moves=はねる,みらいよち,ねむりごな,みねうち hidden_power=かくとう/64
+ゴルバット type=どく/ひこう lv=50 sex=f hp=44 atk=59 def=105 spe=104 s_atk=50 s_def=55 item=きあいのハチマキ moves=はねる,まきつく,ちきゅうなげ,みがわり hidden_power=ひこう/48
+メノクラゲ type=みず/どく lv=50 sex=m hp=194 atk=137 def=43 spe=91 s_atk=91 s_def=91 item=きあいのハチマキ moves=じばく,たいあたり,きしかいせい,おいうち hidden_power=エスパー/69
+
+party 2p: 3
+スターミー type=みず/エスパー lv=50 sex=none hp=26 atk=130 def=127 spe=196 s_atk=143 s_def=101 item=きあいのハチマキ moves=まきびし,ナイトヘッド,おいうち,みらいよち hidden_power=ほのお/69
+マタドガス type=どく lv=50 sex=f hp=68 atk=97 def=63 spe=59 s_atk=57 s_def=99 moves=ほえる,がまん,いたみわけ,どくどく hidden_power=かくとう/34
+エンテイ type=ほのお lv=50 sex=none hp=102 atk=73 def=64 spe=107 s_atk=77 s_def=105 moves=まきつく,まきびし,じたばた,ギガドレイン hidden_power=こおり/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 1/256 => yes
+1p sleep: 10/19 => 2
+
+turn 5
+choose: 1p=switch1 2p=move3
+replace: 1p=3
+1p future_damage: 2/39 => 218
+1p future_accuracy: 124/256 => yes
+1p focus_band: 30/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=switch2 2p=move1
+2p accuracy: 79/256 => yes
+2p crit: 125/256 => no
+2p damage: 19/39 => 235
+2p trap_turns: 4/4 => 6
+replace: 1p=3

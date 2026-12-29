@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+モンジャラ type=くさ lv=50 sex=f hp=16 atk=134 def=41 spe=123 s_atk=65 s_def=62 item=きあいのハチマキ moves=どくのこな,やどりぎのタネ,カウンター,リフレクター happiness=56 hidden_power=こおり/34
+マリル type=みず lv=50 sex=m hp=17 atk=90 def=73 spe=130 s_atk=52 s_def=53 item=せんせいのツメ moves=ちきゅうなげ,はかいこうせん,とっしん,しんぴのまもり hidden_power=いわ/58
+トゲピー type=ノーマル lv=100 sex=m hp=16 atk=113 def=131 spe=104 s_atk=86 s_def=96 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる hidden_power=はがね/42
+
+party 2p: 4
+シードラ type=みず lv=14 sex=m hp=109 atk=75 def=117 spe=63 s_atk=117 s_def=74 moves=ナイトヘッド,しんぴのまもり,みらいよち,アンコール hidden_power=ゴースト/55
+スピアー type=どく/むし lv=15 sex=m hp=61 atk=119 def=55 spe=46 s_atk=121 s_def=130 item=きあいのハチマキ moves=ナイトヘッド,あさのひざし,ほろびのうた,こらえる happiness=156 hidden_power=ほのお/64
+カポエラー type=かくとう lv=14 sex=m hp=114 atk=102 def=72 spe=120 s_atk=77 s_def=136 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,すなあらし,はねる happiness=237 hidden_power=ひこう/37
+エアームド type=ひこう/はがね lv=50 sex=m hp=187 atk=40 def=133 spe=128 s_atk=102 s_def=44 moves=みらいよち,ギガドレイン,まきびし,おいうち happiness=221 hidden_power=でんき/62
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 120/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1

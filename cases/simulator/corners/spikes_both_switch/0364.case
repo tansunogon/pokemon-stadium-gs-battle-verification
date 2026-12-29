@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+クロバット type=どく/ひこう lv=50 sex=m hp=107 atk=65 def=137 spe=40 s_atk=138 s_def=67 moves=ナイトヘッド,なみのり,みねうち,ねむる hidden_power=いわ/69
+ウインディ type=ほのお lv=14 sex=m hp=16 atk=75 def=58 spe=56 s_atk=79 s_def=77 item=きあいのハチマキ moves=ちきゅうなげ,アンコール,みがわり,あやしいひかり hidden_power=かくとう/60
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=34 atk=46 def=72 spe=52 s_atk=123 s_def=72 moves=ナイトヘッド,まきびし,はねる happiness=2 hidden_power=くさ/39
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=143 atk=53 def=139 spe=76 s_atk=52 s_def=126 item=きのみ moves=じこさいせい,みちづれ,やどりぎのタネ,リフレクター happiness=67 hidden_power=むし/70
+
+party 2p: 3
+アーボ type=どく lv=50 sex=f hp=57 atk=101 def=94 spe=47 s_atk=80 s_def=47 moves=どくのこな,いやしのすず,バトンタッチ,カウンター hidden_power=こおり/34
+ニャース type=ノーマル lv=14 sex=f hp=16 atk=62 def=78 spe=122 s_atk=80 s_def=98 item=せんせいのツメ moves=ちきゅうなげ,みらいよち,なみのり,まきびし hidden_power=ゴースト/41
+キングドラ type=みず/ドラゴン lv=14 sex=f hp=61 atk=108 def=58 spe=62 s_atk=119 s_def=128 moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 8/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=3 2p=1
+replace: 2p=3
+
+turn 8
+choose: 1p=move2 2p=move2
+
+turn 9
+choose: 1p=move2 2p=move1

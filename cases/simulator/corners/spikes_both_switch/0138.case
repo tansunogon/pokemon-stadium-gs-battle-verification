@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ベイリーフ type=くさ lv=50 sex=m hp=57 atk=133 def=75 spe=48 s_atk=49 s_def=128 moves=はねる,でんこうせっか,くろいまなざし,カウンター happiness=1 hidden_power=ほのお/32
+ゴローン type=じめん/いわ lv=50 sex=f hp=57 atk=81 def=81 spe=104 s_atk=94 s_def=87 item=せんせいのツメ moves=ちきゅうなげ,なみのり,すなあらし,だいばくはつ hidden_power=ほのお/33
+ポポッコ type=くさ/ひこう lv=100 sex=m hp=20 atk=140 def=100 spe=108 s_atk=71 s_def=117 moves=ちきゅうなげ,まきびし,はねる happiness=5 hidden_power=エスパー/51
+ベロリンガ type=ノーマル lv=50 sex=f hp=71 atk=76 def=131 spe=91 s_atk=133 s_def=59 item=たべのこし moves=くろいまなざし,じばく,ほろびのうた,まきびし hidden_power=ひこう/36
+
+party 2p: 5
+マリル type=みず lv=50 sex=f hp=197 atk=78 def=57 spe=129 s_atk=122 s_def=75 moves=ちきゅうなげ,こらえる,アンコール,じばく hidden_power=いわ/36
+アズマオウ type=みず lv=50 sex=f hp=57 atk=45 def=93 spe=79 s_atk=139 s_def=122 moves=ナイトヘッド,ほえる,ゆびをふる,おいうち hidden_power=ほのお/44
+ニョロモ type=みず lv=16 sex=f hp=116 atk=69 def=129 spe=90 s_atk=121 s_def=67 moves=ちきゅうなげ,まきびし,はねる hidden_power=ドラゴン/31
+ゴローン type=じめん/いわ lv=50 sex=f hp=174 atk=66 def=62 spe=83 s_atk=120 s_def=113 item=たべのこし moves=いたみわけ,みらいよち,ミラーコート,くろいまなざし happiness=134 hidden_power=どく/44
+ピチュー type=でんき lv=50 sex=f hp=105 atk=106 def=66 spe=74 s_atk=83 s_def=75 moves=だいばくはつ,カウンター,ほろびのうた,リフレクター hidden_power=むし/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 25/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=1 2p=4
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=move3 2p=move3

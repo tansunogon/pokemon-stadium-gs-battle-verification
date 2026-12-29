@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 4
+キャタピー type=むし lv=50 sex=f hp=11 atk=120 def=119 spe=105 s_atk=109 s_def=119 moves=ほろびのうた,バトンタッチ,アンコール,みちづれ hidden_power=ひこう/43
+コイル type=でんき/はがね lv=50 sex=none hp=106 atk=46 def=138 spe=47 s_atk=95 s_def=105 moves=はねる,カウンター,みねうち,すなあらし hidden_power=こおり/48
+ドーブル type=ノーマル lv=50 sex=m hp=153 atk=126 def=50 spe=55 s_atk=109 s_def=104 moves=はねる,ミラーコート,ねむりごな,まきつく hidden_power=どく/69
+ナッシー type=くさ/エスパー lv=50 sex=m hp=153 atk=95 def=81 spe=129 s_atk=64 s_def=76 item=きのみ moves=はねる,なみのり,みがわり,みちづれ hidden_power=ゴースト/65
+
+party 2p: 3
+ポリゴン２ type=ノーマル lv=10 sex=none hp=142 atk=65 def=57 spe=183 s_atk=93 s_def=94 moves=まきびし,ナイトヘッド,あやしいひかり,だいばくはつ hidden_power=ひこう/49
+ベトベトン type=どく lv=50 sex=f hp=100 atk=51 def=41 spe=40 s_atk=67 s_def=45 item=きあいのハチマキ moves=はねる,ゆびをふる,あやしいひかり,くろいまなざし happiness=171 hidden_power=ほのお/42
+マンタイン type=みず/ひこう lv=50 sex=m hp=113 atk=90 def=80 spe=72 s_atk=93 s_def=138 moves=だましうち,じばく,じこさいせい,あやしいひかり hidden_power=むし/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+replace: 1p=4
+2p confuse_turns: 2/4 => 3
+
+turn 6
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+1p confusion: 2/2 => no

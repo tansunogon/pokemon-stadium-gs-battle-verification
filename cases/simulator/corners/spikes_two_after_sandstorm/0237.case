@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+サワムラー type=かくとう lv=15 sex=m hp=173 atk=65 def=129 spe=118 s_atk=62 s_def=118 moves=ナイトヘッド,おいうち,でんこうせっか,ちきゅうなげ hidden_power=どく/47
+ルージュラ type=こおり/エスパー lv=10 sex=f hp=51 atk=49 def=127 spe=67 s_atk=126 s_def=40 item=きあいのハチマキ moves=ナイトヘッド,じこさいせい,ねむりごな,へんしん happiness=208 hidden_power=ドラゴン/66
+ヨルノズク type=ノーマル/ひこう lv=14 sex=m hp=17 atk=75 def=48 spe=106 s_atk=138 s_def=140 moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=でんき/68
+
+party 2p: 3
+ビリリダマ type=でんき lv=50 sex=none hp=16 atk=125 def=61 spe=48 s_atk=115 s_def=59 moves=どくのこな,へんしん,じばく,あやしいひかり hidden_power=ひこう/64
+ヒトカゲ type=ほのお lv=50 sex=m hp=11 atk=50 def=54 spe=72 s_atk=112 s_def=105 item=せんせいのツメ moves=ちきゅうなげ,みがわり,くろいまなざし,じたばた hidden_power=でんき/39
+ミニリュウ type=ドラゴン lv=15 sex=m hp=16 atk=62 def=77 spe=129 s_atk=127 s_def=61 moves=ちきゅうなげ,まきびし,はねる hidden_power=はがね/52
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 103/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1

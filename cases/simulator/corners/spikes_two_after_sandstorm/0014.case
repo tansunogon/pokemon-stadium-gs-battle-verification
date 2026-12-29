@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ポポッコ type=くさ/ひこう lv=20 sex=m hp=199 atk=84 def=137 spe=69 s_atk=109 s_def=122 moves=ちきゅうなげ,へんしん,ゆびをふる,ほろびのうた happiness=50 hidden_power=ほのお/61
+メガニウム type=くさ lv=36 sex=m hp=114 atk=111 def=115 spe=63 s_atk=82 s_def=113 moves=ナイトヘッド,たいあたり,ふくろだたき,おいうち hidden_power=あく/52
+ピジョット type=ノーマル/ひこう lv=100 sex=m hp=58 atk=64 def=97 spe=94 s_atk=99 s_def=51 moves=ナイトヘッド,まきびし,はねる hidden_power=みず/69
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=150 atk=70 def=100 spe=131 s_atk=70 s_def=138 item=おうごんのみ moves=おいうち,ちきゅうなげ,しんぴのまもり,カウンター hidden_power=みず/66
+
+party 2p: 5
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=22 atk=118 def=100 spe=128 s_atk=110 s_def=65 moves=はねる,リフレクター,ねむりごな,きしかいせい hidden_power=でんき/50
+ニドラン♀ type=どく lv=100 sex=f hp=37 atk=136 def=97 spe=101 s_atk=112 s_def=40 item=せんせいのツメ moves=ちきゅうなげ,でんじは,ふくろだたき,ミラーコート hidden_power=かくとう/44
+カメール type=みず lv=55 sex=m hp=114 atk=85 def=111 spe=82 s_atk=62 s_def=111 moves=ちきゅうなげ,まきびし,すなあらし,はねる happiness=164 hidden_power=ほのお/67
+バルキー type=かくとう lv=50 sex=m hp=122 atk=118 def=102 spe=88 s_atk=130 s_def=74 item=たべのこし moves=すなあらし,くろいまなざし,みねうち,ほえる hidden_power=くさ/36
+ドーブル type=ノーマル lv=50 sex=m hp=85 atk=60 def=63 spe=101 s_atk=115 s_def=67 item=たべのこし moves=いやしのすず,みがわり,じばく,しんぴのまもり hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 11/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move4 2p=move2
+
+turn 9
+choose: 1p=move3 2p=move1
+1p metronome: うたう
+1p accuracy: 48/256 => yes
+1p sleep: 12/19 => 3

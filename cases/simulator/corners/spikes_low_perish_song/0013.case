@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+アンノーン type=エスパー lv=50 sex=none hp=18 atk=93 def=86 spe=119 s_atk=75 s_def=41 moves=ほろびのうた,バトンタッチ,おいうち,カウンター happiness=74 hidden_power=くさ/31
+コイル type=でんき/はがね lv=50 sex=none hp=82 atk=118 def=90 spe=83 s_atk=117 s_def=55 moves=はねる,とっしん,じばく,ふくろだたき hidden_power=あく/68
+リザード type=ほのお lv=50 sex=m hp=208 atk=139 def=54 spe=125 s_atk=43 s_def=119 item=きあいのハチマキ moves=はねる,リフレクター,はかいこうせん,なみのり happiness=23 hidden_power=むし/49
+キレイハナ type=くさ lv=50 sex=f hp=246 atk=127 def=58 spe=75 s_atk=54 s_def=74 item=おうごんのみ moves=はねる,ふくろだたき,みねうち,みらいよち hidden_power=ドラゴン/45
+
+party 2p: 4
+ギャラドス type=みず/ひこう lv=16 sex=f hp=200 atk=73 def=103 spe=170 s_atk=123 s_def=74 moves=まきびし,ナイトヘッド,じたばた,ねむる hidden_power=ひこう/47
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=217 atk=116 def=49 spe=56 s_atk=75 s_def=90 item=せんせいのツメ moves=はねる,いたみわけ,ふきとばし,リフレクター hidden_power=あく/69
+クヌギダマ type=むし lv=50 sex=m hp=76 atk=64 def=55 spe=69 s_atk=82 s_def=84 item=たべのこし moves=ちきゅうなげ,ふくろだたき,すなあらし,へんしん hidden_power=むし/52
+ヘルガー type=ほのお/あく lv=50 sex=f hp=136 atk=97 def=62 spe=139 s_atk=104 s_def=69 item=きあいのハチマキ moves=あさのひざし,はらだいこ,がまん,でんこうせっか hidden_power=ひこう/35
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 125/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 153/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 37/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 17/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p quick_claw: 37/256 => yes
+replace: 2p=3
+
+turn 9
+choose: 1p=move1 2p=move3
+
+turn 10
+choose: 1p=move4 2p=move1
+1p crit: 3/256 => yes
+1p damage: 39/39 => 255

@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニョロゾ type=みず lv=94 sex=m hp=124 atk=139 def=58 spe=102 s_atk=133 s_def=95 moves=ちきゅうなげ,たいあたり,なみのり,みがわり hidden_power=くさ/60
+ハガネール type=じめん/はがね lv=50 sex=m hp=62 atk=41 def=74 spe=57 s_atk=140 s_def=40 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,リフレクター,ねむりごな happiness=91 hidden_power=じめん/52
+エビワラー type=かくとう lv=50 sex=m hp=117 atk=126 def=78 spe=196 s_atk=108 s_def=102 moves=ナイトヘッド,まきびし,ねむりごな,みねうち hidden_power=ゴースト/56
+カラカラ type=じめん lv=50 sex=f hp=91 atk=119 def=48 spe=80 s_atk=112 s_def=68 moves=いやしのすず,みちづれ,こうそくスピン,ほろびのうた happiness=113 hidden_power=いわ/36
+
+party 2p: 4
+ナッシー type=くさ/エスパー lv=50 sex=f hp=107 atk=52 def=76 spe=125 s_atk=128 s_def=70 moves=どくどく,しんぴのまもり,まきつく,とっしん hidden_power=こおり/40
+イワーク type=じめん/いわ lv=55 sex=f hp=51 atk=52 def=87 spe=159 s_atk=40 s_def=64 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,バトンタッチ,ふくろだたき hidden_power=エスパー/34
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=141 atk=69 def=82 spe=139 s_atk=121 s_def=124 moves=はねる,バトンタッチ,しんぴのまもり,だましうち hidden_power=みず/47
+ヒマナッツ type=くさ lv=50 sex=f hp=174 atk=76 def=69 spe=83 s_atk=74 s_def=84 item=おうごんのみ moves=がまん,だましうち,ミラーコート,ゆびをふる happiness=40 hidden_power=かくとう/37
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 33/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move3 2p=move1
+2p accuracy: 146/256 => yes
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 187/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 177/256 => yes
+2p crit: 5/256 => yes
+2p damage: 5/39 => 221

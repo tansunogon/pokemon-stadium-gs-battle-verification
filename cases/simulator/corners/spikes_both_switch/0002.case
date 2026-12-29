@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+クヌギダマ type=むし lv=50 sex=m hp=57 atk=61 def=120 spe=91 s_atk=57 s_def=110 item=きあいのハチマキ moves=どくどく,ミラーコート,みらいよち,へんしん happiness=134 hidden_power=ひこう/55
+ウソッキー type=いわ lv=10 sex=m hp=62 atk=78 def=53 spe=89 s_atk=84 s_def=126 moves=ちきゅうなげ,じこさいせい,すなあらし,あやしいひかり hidden_power=みず/69
+オドシシ type=ノーマル lv=100 sex=f hp=63 atk=85 def=121 spe=122 s_atk=86 s_def=136 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/31
+ラプラス type=みず/こおり lv=50 sex=f hp=189 atk=42 def=117 spe=113 s_atk=139 s_def=101 item=たべのこし moves=のろい,カウンター,どろぼう,ちきゅうなげ hidden_power=ゴースト/32
+
+party 2p: 5
+メリープ type=でんき lv=50 sex=m hp=102 atk=94 def=123 spe=74 s_atk=71 s_def=88 moves=ちきゅうなげ,こらえる,まもる,はらだいこ hidden_power=ドラゴン/61
+ポリゴン type=ノーマル lv=55 sex=none hp=11 atk=83 def=43 spe=65 s_atk=51 s_def=80 item=きあいのハチマキ moves=ちきゅうなげ,でんじは,がまん,ふくろだたき hidden_power=むし/69
+ナッシー type=くさ/エスパー lv=55 sex=m hp=115 atk=128 def=51 spe=58 s_atk=132 s_def=65 moves=ちきゅうなげ,まきびし,はねる happiness=191 hidden_power=ゴースト/56
+アーボック type=どく lv=50 sex=f hp=184 atk=97 def=131 spe=62 s_atk=126 s_def=125 item=きせきのみ moves=みちづれ,じこさいせい,リフレクター,ねむる hidden_power=あく/40
+ウソッキー type=いわ lv=50 sex=m hp=141 atk=111 def=135 spe=85 s_atk=74 s_def=92 item=きあいのハチマキ moves=アンコール,あやしいひかり,とっしん,ちきゅうなげ hidden_power=じめん/66
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+replace: 1p=1 2p=5
+replace: 1p=3
+
+turn 8
+choose: 1p=move3 2p=switch1
+
+turn 9
+choose: 1p=move1 2p=switch3
+replace: 2p=4

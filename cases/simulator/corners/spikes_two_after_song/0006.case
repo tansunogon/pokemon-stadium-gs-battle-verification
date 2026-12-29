@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ゴルバット type=どく/ひこう lv=50 sex=m hp=181 atk=69 def=131 spe=125 s_atk=136 s_def=100 moves=ナイトヘッド,のろい,とっしん,まもる happiness=14 hidden_power=ドラゴン/51
+ソーナンス type=エスパー lv=16 sex=f hp=57 atk=119 def=53 spe=59 s_atk=49 s_def=136 item=きのみジュース moves=まきびし,ちきゅうなげ,バトンタッチ,たいあたり happiness=55 hidden_power=ドラゴン/34
+ユンゲラー type=エスパー lv=50 sex=m hp=87 atk=75 def=74 spe=82 s_atk=83 s_def=87 moves=はねる,ねむる,バトンタッチ,あやしいひかり hidden_power=じめん/43
+ピッピ type=ノーマル lv=50 sex=f hp=158 atk=88 def=40 spe=57 s_atk=54 s_def=63 item=きのみジュース moves=がまん,おいうち,へんしん,でんこうせっか hidden_power=エスパー/44
+トサキント type=みず lv=50 sex=f hp=159 atk=128 def=40 spe=136 s_atk=107 s_def=84 item=きあいのハチマキ moves=でんじは,じばく,しんぴのまもり,こうそくスピン hidden_power=かくとう/45
+
+party 2p: 3
+ハリーセン type=みず/どく lv=50 sex=f hp=57 atk=89 def=118 spe=65 s_atk=111 s_def=114 moves=どくのこな,ねむる,こうそくスピン,やどりぎのタネ hidden_power=いわ/43
+ブーバー type=ほのお lv=50 sex=m hp=17 atk=115 def=117 spe=53 s_atk=127 s_def=48 item=おうごんのみ moves=ほろびのうた,バトンタッチ,じたばた,じばく happiness=74 hidden_power=あく/52
+ウソッキー type=いわ lv=50 sex=f hp=89 atk=114 def=87 spe=132 s_atk=110 s_def=77 moves=ナイトヘッド,まきびし,ミラーコート,ふきとばし hidden_power=むし/43
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move4 2p=move1
+1p protect: 151/255 => yes

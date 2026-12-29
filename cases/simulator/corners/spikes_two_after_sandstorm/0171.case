@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+サンドパン type=じめん lv=50 sex=m hp=11 atk=86 def=96 spe=90 s_atk=130 s_def=119 moves=どくのこな,じこさいせい,はかいこうせん,ふきとばし hidden_power=かくとう/67
+ライチュウ type=でんき lv=16 sex=m hp=17 atk=92 def=114 spe=74 s_atk=79 s_def=106 item=せんせいのツメ moves=ナイトヘッド,ほろびのうた,じこさいせい,ミラーコート happiness=150 hidden_power=みず/59
+ニューラ type=こおり/あく lv=14 sex=m hp=16 atk=97 def=88 spe=130 s_atk=131 s_def=98 moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=ゴースト/52
+バタフリー type=ひこう/むし lv=50 sex=m hp=159 atk=61 def=48 spe=115 s_atk=58 s_def=105 item=きあいのハチマキ moves=くろいまなざし,がまん,だいばくはつ,こうそくスピン hidden_power=みず/51
+
+party 2p: 4
+ケーシィ type=エスパー lv=10 sex=m hp=200 atk=85 def=65 spe=132 s_atk=48 s_def=90 moves=ナイトヘッド,とっしん,でんこうせっか,いやしのすず hidden_power=いわ/42
+ムチュール type=こおり/エスパー lv=15 sex=f hp=18 atk=56 def=40 spe=48 s_atk=65 s_def=91 item=せんせいのツメ moves=ちきゅうなげ,みらいよち,リフレクター,きしかいせい happiness=241 hidden_power=ひこう/46
+ミュウ type=エスパー lv=14 sex=none hp=18 atk=139 def=136 spe=79 s_atk=92 s_def=130 moves=ナイトヘッド,まきびし,はねる happiness=235 hidden_power=どく/59
+クサイハナ type=くさ/どく lv=50 sex=f hp=185 atk=77 def=121 spe=81 s_atk=57 s_def=96 moves=じたばた,すなあらし,じこさいせい,たいあたり hidden_power=どく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 129/256 => no
+2p quick_claw: 40/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=switch1
+
+turn 9
+choose: 1p=move1 2p=move4

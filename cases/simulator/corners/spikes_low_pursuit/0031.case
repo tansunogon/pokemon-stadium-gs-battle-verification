@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+オムナイト type=みず/いわ lv=50 sex=m hp=57 atk=49 def=138 spe=86 s_atk=68 s_def=100 moves=ほろびのうた,バトンタッチ,こらえる,とっしん happiness=75 hidden_power=こおり/39
+ニョロモ type=みず lv=50 sex=m hp=78 atk=49 def=60 spe=66 s_atk=72 s_def=122 moves=はねる,あやしいひかり,ふきとばし,じたばた hidden_power=でんき/52
+ニドキング type=どく/じめん lv=50 sex=m hp=159 atk=78 def=83 spe=73 s_atk=47 s_def=102 moves=はねる,どろぼう,ほろびのうた,すなあらし hidden_power=どく/52
+
+party 2p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=103 atk=67 def=46 spe=178 s_atk=60 s_def=84 moves=まきびし,ナイトヘッド,バトンタッチ,どろぼう happiness=101 hidden_power=みず/37
+デルビル type=ほのお/あく lv=50 sex=f hp=120 atk=67 def=112 spe=67 s_atk=126 s_def=41 item=たべのこし moves=はねる,おいうち,じこさいせい,まもる happiness=120 hidden_power=エスパー/45
+ベトベター type=どく lv=50 sex=m hp=118 atk=79 def=66 spe=86 s_atk=69 s_def=110 item=きのみジュース moves=だいばくはつ,ねむる,こうそくスピン,ちきゅうなげ hidden_power=でんき/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p confuse_turns: 4/4 => 5
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confusion: 2/2 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p confusion: 2/2 => no
+2p crit: 16/256 => yes
+2p damage: 10/39 => 226
+
+turn 6
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+2p confusion: 1/2 => yes

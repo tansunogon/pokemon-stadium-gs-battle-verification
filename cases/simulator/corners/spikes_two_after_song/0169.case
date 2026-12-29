@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+デリバード type=こおり/ひこう lv=61 sex=m hp=106 atk=137 def=92 spe=128 s_atk=59 s_def=67 moves=ちきゅうなげ,どくどく,あさのひざし,じばく hidden_power=むし/56
+ジュゴン type=みず/こおり lv=50 sex=m hp=19 atk=65 def=119 spe=49 s_atk=82 s_def=122 item=きのみ moves=ほろびのうた,バトンタッチ,ふきとばし,たいあたり happiness=19 hidden_power=じめん/56
+チコリータ type=くさ lv=57 sex=m hp=88 atk=86 def=91 spe=193 s_atk=113 s_def=127 moves=ちきゅうなげ,まきびし,だましうち,おいうち happiness=114 hidden_power=こおり/70
+
+party 2p: 5
+オコリザル type=かくとう lv=50 sex=f hp=62 atk=90 def=72 spe=129 s_atk=86 s_def=108 moves=どくどく,なみのり,リフレクター,でんこうせっか happiness=153 hidden_power=くさ/47
+ミュウツー type=エスパー lv=16 sex=none hp=58 atk=65 def=115 spe=82 s_atk=103 s_def=103 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,とっしん happiness=60 hidden_power=じめん/61
+ヌオー type=みず/じめん lv=50 sex=m hp=68 atk=58 def=67 spe=130 s_atk=86 s_def=97 moves=はねる,しんぴのまもり,ゆびをふる,でんこうせっか hidden_power=はがね/57
+エイパム type=ノーマル lv=50 sex=m hp=126 atk=111 def=83 spe=119 s_atk=59 s_def=111 moves=ほえる,ギガドレイン,みねうち,まもる hidden_power=かくとう/51
+シェルダー type=みず lv=50 sex=m hp=97 atk=50 def=100 spe=50 s_atk=112 s_def=60 item=きのみジュース moves=しんぴのまもり,カウンター,きしかいせい,みがわり happiness=143 hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 1p=2 2p=2
+replace: 2p=1
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+replace: 1p=1 2p=4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 70/256 => no
+2p damage: 12/39 => 228

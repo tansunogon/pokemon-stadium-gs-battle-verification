@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 3
+バンギラス type=いわ/あく lv=50 sex=m hp=16 atk=137 def=67 spe=32 s_atk=99 s_def=98 item=ひかりのこな moves=はねる,バトンタッチ,まきびし,ねむる hidden_power=かくとう/52
+タッツー type=みず lv=50 sex=f hp=213 atk=129 def=60 spe=127 s_atk=102 s_def=50 item=ひかりのこな moves=はねる,みらいよち,ねむりごな,あさのひざし happiness=99 hidden_power=ひこう/37
+アーボック type=どく lv=50 sex=m hp=15 atk=79 def=53 spe=107 s_atk=42 s_def=94 moves=はねる,とっしん,でんじは,どろぼう hidden_power=あく/69
+
+party 2p: 3
+ピクシー type=ノーマル lv=15 sex=m hp=13 atk=41 def=104 spe=164 s_atk=102 s_def=137 moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=みず/65
+コンパン type=どく/むし lv=50 sex=f hp=145 atk=92 def=74 spe=80 s_atk=136 s_def=40 moves=くろいまなざし,おいうち,でんじは,みらいよち hidden_power=かくとう/39
+オムナイト type=みず/いわ lv=50 sex=f hp=130 atk=83 def=123 spe=61 s_atk=80 s_def=137 item=たべのこし moves=ねむる,ちきゅうなげ,みらいよち,いやしのすず happiness=198 hidden_power=どく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+2p accuracy: 1/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+2p accuracy: 1/256 => yes
+1p accuracy: 1/256 => yes
+1p sleep: 17/19 => 3
+
+turn 5
+choose: 1p=switch1 2p=move3
+replace: 1p=3
+1p future_damage: 3/39 => 219
+1p future_accuracy: 66/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move1

@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+イノムー type=こおり/じめん lv=50 sex=f hp=41 atk=95 def=129 spe=96 s_atk=98 s_def=97 moves=ほろびのうた,バトンタッチ,どろぼう,こらえる hidden_power=ひこう/39
+マンキー type=かくとう lv=50 sex=f hp=112 atk=51 def=49 spe=63 s_atk=82 s_def=79 moves=はねる,カウンター,こうそくスピン,でんじは hidden_power=ひこう/32
+ピィ type=ノーマル lv=50 sex=f hp=240 atk=75 def=139 spe=64 s_atk=91 s_def=118 item=きあいのハチマキ moves=はねる,こうそくスピン,まもる,どくどく happiness=25 hidden_power=どく/49
+
+party 2p: 2
+メリープ type=でんき lv=36 sex=f hp=144 atk=68 def=97 spe=177 s_atk=47 s_def=54 moves=まきびし,ちきゅうなげ,ミラーコート,がまん hidden_power=ひこう/44
+ムウマ type=ゴースト lv=50 sex=f hp=166 atk=67 def=75 spe=62 s_atk=83 s_def=119 item=きあいのハチマキ moves=はねる,きしかいせい,のろい,バトンタッチ hidden_power=ほのお/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 16/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move3
+1p protect: 203/255 => yes

@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+ケンタロス type=ノーマル lv=50 sex=m hp=57 atk=56 def=132 spe=123 s_atk=74 s_def=70 moves=ほろびのうた,バトンタッチ,いたみわけ,すなあらし hidden_power=エスパー/49
+クラブ type=みず lv=50 sex=f hp=60 atk=91 def=98 spe=55 s_atk=81 s_def=72 moves=はねる,どくどく,でんじは,おいうち hidden_power=ゴースト/32
+ムウマ type=ゴースト lv=50 sex=m hp=248 atk=110 def=129 spe=73 s_atk=125 s_def=139 item=たべのこし moves=はねる,ねむる,なみのり,あさのひざし hidden_power=かくとう/62
+
+party 2p: 4
+ベロリンガ type=ノーマル lv=50 sex=m hp=85 atk=97 def=61 spe=146 s_atk=97 s_def=68 moves=まきびし,ちきゅうなげ,みがわり,みちづれ happiness=163 hidden_power=むし/62
+バクフーン type=ほのお lv=50 sex=m hp=208 atk=73 def=129 spe=55 s_atk=81 s_def=134 item=たべのこし moves=はねる,へんしん,たいあたり,とっしん hidden_power=いわ/52
+メガニウム type=くさ lv=50 sex=m hp=93 atk=60 def=101 spe=100 s_atk=50 s_def=104 moves=ちきゅうなげ,しんぴのまもり,ねむりごな,おいうち hidden_power=じめん/69
+タマタマ type=くさ/エスパー lv=50 sex=f hp=94 atk=76 def=137 spe=101 s_atk=73 s_def=104 moves=アンコール,みがわり,とっしん,がまん happiness=80 hidden_power=はがね/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=switch4
+
+turn 7
+choose: 1p=move4 2p=move2

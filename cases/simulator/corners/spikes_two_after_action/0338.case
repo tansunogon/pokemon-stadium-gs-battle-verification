@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+ムチュール type=こおり/エスパー lv=50 sex=f hp=101 atk=84 def=124 spe=94 s_atk=64 s_def=105 moves=どくのこな,おいうち,ほえる,ふきとばし hidden_power=かくとう/68
+ブースター type=ほのお lv=50 sex=m hp=55 atk=66 def=79 spe=46 s_atk=91 s_def=110 item=せんせいのツメ moves=ちきゅうなげ,リフレクター,ゆびをふる,どろぼう hidden_power=みず/53
+エーフィ type=エスパー lv=55 sex=f hp=16 atk=92 def=90 spe=110 s_atk=127 s_def=55 moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=じめん/41
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=166 atk=56 def=113 spe=43 s_atk=98 s_def=52 item=おうごんのみ moves=みらいよち,きしかいせい,でんじは,すなあらし hidden_power=でんき/55
+パラセクト type=くさ/むし lv=50 sex=m hp=128 atk=64 def=102 spe=101 s_atk=40 s_def=88 item=きのみ moves=こうそくスピン,はらだいこ,じばく,こらえる happiness=97 hidden_power=はがね/60
+
+party 2p: 4
+ハガネール type=じめん/はがね lv=100 sex=m hp=127 atk=54 def=131 spe=54 s_atk=101 s_def=74 moves=ちきゅうなげ,ねむる,おいうち,がまん hidden_power=ゴースト/62
+タッツー type=みず lv=50 sex=f hp=57 atk=132 def=108 spe=81 s_atk=137 s_def=113 moves=ちきゅうなげ,へんしん,はかいこうせん,ほえる hidden_power=じめん/39
+ベロリンガ type=ノーマル lv=15 sex=f hp=56 atk=128 def=52 spe=72 s_atk=132 s_def=105 moves=ちきゅうなげ,まきびし,でんこうせっか,はねる happiness=242 hidden_power=じめん/42
+オクタン type=みず lv=50 sex=f hp=179 atk=88 def=78 spe=68 s_atk=100 s_def=74 moves=おいうち,みちづれ,だいばくはつ,みらいよち hidden_power=かくとう/33
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 39/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+replace: 1p=2
+replace: 1p=1
+replace: 1p=5
+
+turn 8
+choose: 1p=move4 2p=move3
+1p protect: 230/255 => yes
+2p crit: 4/256 => yes
+2p damage: 10/39 => 226
+
+turn 9
+choose: 1p=move1 2p=move3
+2p crit: 187/256 => no
+2p damage: 32/39 => 248
+1p crit: 92/256 => no
+1p damage: 33/39 => 249
+replace: 2p=2
+replace: 2p=1

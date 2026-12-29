@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+レアコイル type=でんき/はがね lv=50 sex=none hp=62 atk=104 def=42 spe=114 s_atk=120 s_def=105 moves=ほろびのうた,バトンタッチ,とっしん,ミラーコート hidden_power=ゴースト/40
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=80 atk=124 def=139 spe=53 s_atk=47 s_def=50 moves=はねる,ねむる,いたみわけ,みらいよち happiness=40 hidden_power=かくとう/60
+ニドリーナ type=どく lv=50 sex=f hp=103 atk=43 def=46 spe=59 s_atk=45 s_def=88 item=たべのこし moves=はねる,すなあらし,ねむりごな,ちきゅうなげ hidden_power=むし/36
+イシツブテ type=じめん/いわ lv=50 sex=f hp=135 atk=92 def=42 spe=85 s_atk=108 s_def=40 item=きあいのハチマキ moves=はねる,しんぴのまもり,どろぼう,いたみわけ hidden_power=ゴースト/42
+
+party 2p: 3
+サイホーン type=じめん/いわ lv=55 sex=f hp=192 atk=125 def=56 spe=181 s_atk=47 s_def=104 moves=まきびし,ナイトヘッド,じばく,ほろびのうた hidden_power=はがね/46
+アズマオウ type=みず lv=50 sex=m hp=101 atk=136 def=41 spe=45 s_atk=54 s_def=98 moves=はねる,じこさいせい,こうそくスピン,だいばくはつ hidden_power=こおり/59
+ライコウ type=でんき lv=50 sex=none hp=172 atk=48 def=116 spe=104 s_atk=46 s_def=94 moves=ちきゅうなげ,みらいよち,ゆびをふる,まきつく hidden_power=むし/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=3
+
+turn 9
+choose: 1p=move1 2p=switch1
+
+turn 10
+choose: 1p=move4 2p=move2

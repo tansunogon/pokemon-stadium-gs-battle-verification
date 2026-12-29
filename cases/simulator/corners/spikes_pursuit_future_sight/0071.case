@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 4
+フシギソウ type=くさ/どく lv=50 sex=m hp=62 atk=52 def=139 spe=53 s_atk=137 s_def=139 item=ひかりのこな moves=はねる,バトンタッチ,とっしん,ほろびのうた happiness=141 hidden_power=いわ/42
+ウパー type=みず/じめん lv=50 sex=m hp=276 atk=45 def=140 spe=76 s_atk=183 s_def=85 item=ひかりのこな moves=はねる,みらいよち,はかいこうせん,まもる happiness=158 hidden_power=むし/53
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=43 atk=99 def=81 spe=68 s_atk=49 s_def=138 item=きあいのハチマキ moves=はねる,まきつく,いやしのすず,だいばくはつ happiness=45 hidden_power=むし/67
+チョンチー type=みず/でんき lv=50 sex=f hp=101 atk=62 def=58 spe=62 s_atk=129 s_def=78 item=たべのこし moves=ねむる,のろい,ちきゅうなげ,どろぼう hidden_power=はがね/42
+
+party 2p: 3
+メノクラゲ type=みず/どく lv=55 sex=m hp=16 atk=79 def=43 spe=91 s_atk=183 s_def=117 moves=まきびし,ナイトヘッド,おいうち,みらいよち hidden_power=ゴースト/54
+ラッキー type=ノーマル lv=50 sex=f hp=146 atk=137 def=113 spe=120 s_atk=55 s_def=40 item=きのみ moves=でんこうせっか,こうそくスピン,バトンタッチ,きしかいせい hidden_power=みず/57
+サンド type=じめん lv=50 sex=f hp=174 atk=64 def=128 spe=44 s_atk=78 s_def=84 item=たべのこし moves=リフレクター,でんこうせっか,まきびし,いやしのすず hidden_power=ゴースト/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+2p accuracy: 1/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 1/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p crit: 238/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 211/256 => yes
+replace: 1p=3
+2p future_damage: 37/39 => 253
+2p future_accuracy: 132/256 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move3 2p=move1
+replace: 2p=3
+
+turn 7
+choose: 1p=move2 2p=move3

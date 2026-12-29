@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 5
+カイロス type=むし lv=50 sex=f hp=164 atk=111 def=78 spe=92 s_atk=135 s_def=96 moves=ちきゅうなげ,はかいこうせん,とっしん,ふきとばし hidden_power=じめん/44
+ウリムー type=こおり/じめん lv=50 sex=f hp=57 atk=126 def=45 spe=99 s_atk=117 s_def=48 item=せんせいのツメ moves=ちきゅうなげ,まもる,バトンタッチ,あやしいひかり hidden_power=エスパー/31
+チコリータ type=くさ lv=100 sex=m hp=64 atk=116 def=100 spe=83 s_atk=121 s_def=135 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=エスパー/44
+サンダース type=でんき lv=50 sex=m hp=172 atk=97 def=68 spe=90 s_atk=111 s_def=69 item=きのみ moves=なみのり,ちきゅうなげ,アンコール,まきびし hidden_power=エスパー/61
+キマワリ type=くさ lv=50 sex=f hp=194 atk=41 def=82 spe=127 s_atk=129 s_def=68 moves=こうそくスピン,たいあたり,おいうち,だいばくはつ happiness=53 hidden_power=こおり/44
+
+party 2p: 4
+オドシシ type=ノーマル lv=50 sex=m hp=57 atk=45 def=115 spe=99 s_atk=97 s_def=135 moves=はねる,しんぴのまもり,ゆびをふる,カウンター happiness=251 hidden_power=こおり/56
+ポリゴン type=ノーマル lv=50 sex=none hp=57 atk=95 def=50 spe=95 s_atk=56 s_def=76 item=きあいのハチマキ moves=ナイトヘッド,ふきとばし,はらだいこ,まきびし hidden_power=むし/69
+ルギア type=ひこう/エスパー lv=55 sex=none hp=102 atk=48 def=45 spe=121 s_atk=98 s_def=123 moves=ナイトヘッド,まきびし,すなあらし,はねる hidden_power=みず/34
+フーディン type=エスパー lv=50 sex=m hp=127 atk=110 def=115 spe=67 s_atk=121 s_def=136 item=おうごんのみ moves=とっしん,ねむりごな,いやしのすず,おいうち happiness=181 hidden_power=こおり/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 26/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 148/256 => yes
+1p focus_band: 149/256 => no
+replace: 1p=2
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move4
+1p encore_turns: 4/4 => 6
+2p crit: 17/256 => yes
+2p damage: 23/39 => 239
+2p accuracy: 54/256 => yes
+replace: 1p=5

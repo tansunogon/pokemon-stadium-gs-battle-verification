@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+パラセクト type=くさ/むし lv=50 sex=f hp=57 atk=78 def=61 spe=122 s_atk=40 s_def=74 moves=どくのこな,がまん,みらいよち,のろい hidden_power=あく/31
+タッツー type=みず lv=16 sex=f hp=11 atk=138 def=79 spe=138 s_atk=86 s_def=41 item=せんせいのツメ moves=ちきゅうなげ,アンコール,こうそくスピン,すなあらし hidden_power=でんき/39
+パラス type=くさ/むし lv=50 sex=m hp=11 atk=88 def=97 spe=106 s_atk=64 s_def=88 moves=ちきゅうなげ,まきびし,とっしん,はねる hidden_power=あく/59
+ニョロボン type=みず/かくとう lv=50 sex=f hp=61 atk=126 def=50 spe=96 s_atk=128 s_def=131 item=きのみジュース moves=はかいこうせん,すなあらし,カウンター,いたみわけ happiness=3 hidden_power=むし/39
+
+party 2p: 5
+マグマッグ type=ほのお lv=50 sex=m hp=179 atk=98 def=112 spe=106 s_atk=45 s_def=131 moves=ナイトヘッド,なみのり,バトンタッチ,あやしいひかり hidden_power=エスパー/52
+ブルー type=ノーマル lv=10 sex=f hp=19 atk=133 def=114 spe=50 s_atk=65 s_def=134 item=たべのこし moves=ちきゅうなげ,みがわり,ゆびをふる,おいうち hidden_power=かくとう/67
+オドシシ type=ノーマル lv=10 sex=m hp=51 atk=86 def=90 spe=72 s_atk=60 s_def=81 moves=ちきゅうなげ,まきびし,とっしん,はねる happiness=192 hidden_power=どく/66
+キュウコン type=ほのお lv=50 sex=m hp=132 atk=59 def=125 spe=84 s_atk=79 s_def=135 item=きあいのハチマキ moves=まきびし,でんじは,ねむる,でんこうせっか happiness=150 hidden_power=じめん/57
+ニョロモ type=みず lv=50 sex=f hp=199 atk=130 def=61 spe=84 s_atk=109 s_def=123 item=きせきのみ moves=でんじは,ねむる,アンコール,ほろびのうた happiness=58 hidden_power=いわ/41
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 1/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move4
+1p crit: 58/256 => no
+1p damage: 37/39 => 253
+1p accuracy: 203/256 => yes
+replace: 2p=4
+
+turn 9
+choose: 1p=none 2p=move3

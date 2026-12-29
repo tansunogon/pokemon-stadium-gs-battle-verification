@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+パラス type=くさ/むし lv=50 sex=f hp=62 atk=140 def=46 spe=114 s_atk=98 s_def=80 moves=ほろびのうた,バトンタッチ,しんぴのまもり,カウンター happiness=118 hidden_power=こおり/49
+バリヤード type=エスパー lv=50 sex=f hp=122 atk=94 def=100 spe=59 s_atk=78 s_def=71 moves=はねる,でんじは,まきびし,ほえる hidden_power=いわ/43
+ピカチュウ type=でんき lv=50 sex=m hp=215 atk=122 def=82 spe=95 s_atk=83 s_def=121 item=きせきのみ moves=はねる,いたみわけ,たいあたり,しんぴのまもり hidden_power=どく/65
+ロコン type=ほのお lv=50 sex=f hp=165 atk=72 def=89 spe=60 s_atk=121 s_def=130 item=きのみジュース moves=はねる,しんぴのまもり,みちづれ,がまん happiness=222 hidden_power=ほのお/36
+
+party 2p: 2
+ワニノコ type=みず lv=55 sex=m hp=111 atk=112 def=48 spe=148 s_atk=48 s_def=69 moves=まきびし,ちきゅうなげ,じたばた,ねむる happiness=99 hidden_power=でんき/47
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=155 atk=100 def=99 spe=43 s_atk=86 s_def=134 moves=はねる,ちきゅうなげ,どろぼう,すなあらし hidden_power=いわ/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 9
+choose: 1p=move2 2p=move2
+
+turn 10
+choose: 1p=move1 2p=move2

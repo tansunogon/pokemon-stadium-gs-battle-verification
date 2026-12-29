@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=17 atk=40 def=51 spe=94 s_atk=99 s_def=54 moves=ほろびのうた,バトンタッチ,まきつく,じたばた hidden_power=ゴースト/52
+ケーシィ type=エスパー lv=50 sex=f hp=82 atk=125 def=129 spe=105 s_atk=135 s_def=121 moves=はねる,いたみわけ,みねうち,じこさいせい hidden_power=むし/36
+リザード type=ほのお lv=50 sex=m hp=250 atk=98 def=90 spe=71 s_atk=128 s_def=100 moves=はねる,こうそくスピン,バトンタッチ,ほろびのうた hidden_power=エスパー/65
+
+party 2p: 3
+ムウマ type=ゴースト lv=15 sex=m hp=133 atk=51 def=102 spe=146 s_atk=56 s_def=122 moves=まきびし,ちきゅうなげ,へんしん,ほろびのうた happiness=234 hidden_power=こおり/58
+ドククラゲ type=みず/どく lv=50 sex=m hp=140 atk=68 def=103 spe=47 s_atk=63 s_def=64 item=きのみ moves=はねる,アンコール,こうそくスピン,すなあらし hidden_power=くさ/70
+オムナイト type=みず/いわ lv=50 sex=m hp=122 atk=87 def=118 spe=103 s_atk=90 s_def=90 moves=アンコール,ねむる,ミラーコート,へんしん hidden_power=でんき/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+2p encore_turns: 1/4 => 3
+
+turn 10
+choose: 1p=move2 2p=move4
+1p crit: 228/256 => no
+1p damage: 24/39 => 240

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ヒトデマン type=みず lv=100 sex=none hp=152 atk=108 def=59 spe=54 s_atk=70 s_def=71 moves=ナイトヘッド,まもる,しんぴのまもり,みねうち hidden_power=あく/32
+カラカラ type=じめん lv=63 sex=f hp=61 atk=93 def=47 spe=89 s_atk=85 s_def=116 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,まもる hidden_power=くさ/45
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=171 atk=113 def=40 spe=46 s_atk=75 s_def=140 moves=はねる,まきびし,しんぴのまもり,みらいよち hidden_power=みず/44
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=110 atk=49 def=133 spe=47 s_atk=79 s_def=111 moves=なみのり,みがわり,いたみわけ,どくどく hidden_power=みず/57
+
+party 2p: 5
+ニドクイン type=どく/じめん lv=50 sex=f hp=114 atk=101 def=41 spe=134 s_atk=51 s_def=90 item=きあいのハチマキ moves=はねる,でんこうせっか,はらだいこ,おいうち hidden_power=かくとう/69
+クラブ type=みず lv=50 sex=m hp=64 atk=77 def=119 spe=73 s_atk=69 s_def=83 item=たべのこし moves=ほろびのうた,バトンタッチ,のろい,やどりぎのタネ happiness=197 hidden_power=くさ/69
+ワニノコ type=みず lv=60 sex=m hp=107 atk=91 def=45 spe=135 s_atk=54 s_def=62 moves=ナイトヘッド,まきびし,ねむる,こうそくスピン happiness=158 hidden_power=じめん/39
+カメックス type=みず lv=50 sex=m hp=155 atk=80 def=78 spe=43 s_atk=74 s_def=99 item=きのみジュース moves=あやしいひかり,じばく,みらいよち,ふきとばし hidden_power=ゴースト/32
+ソーナンス type=エスパー lv=50 sex=f hp=62 atk=64 def=87 spe=99 s_atk=129 s_def=130 item=きせきのみ moves=まきびし,なみのり,くろいまなざし,はらだいこ hidden_power=あく/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=4 2p=1
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 190/256 => no
+2p damage: 2/39 => 218
+replace: 2p=5
+
+turn 8
+choose: 1p=move2 2p=move4

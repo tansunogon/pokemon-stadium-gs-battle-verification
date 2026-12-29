@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ミニリュウ type=ドラゴン lv=16 sex=f hp=143 atk=90 def=76 spe=68 s_atk=92 s_def=86 moves=ナイトヘッド,だいばくはつ,じたばた,がまん hidden_power=じめん/48
+ハリーセン type=みず/どく lv=15 sex=m hp=17 atk=44 def=114 spe=135 s_atk=89 s_def=43 item=せんせいのツメ moves=ナイトヘッド,がまん,まきつく,いたみわけ happiness=179 hidden_power=はがね/67
+バクフーン type=ほのお lv=50 sex=m hp=114 atk=129 def=78 spe=77 s_atk=140 s_def=80 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=ほのお/54
+
+party 2p: 4
+コイキング type=みず lv=50 sex=m hp=18 atk=65 def=75 spe=93 s_atk=82 s_def=45 moves=はねる,ミラーコート,どくどく,リフレクター happiness=174 hidden_power=こおり/67
+ゴーリキー type=かくとう lv=16 sex=f hp=16 atk=111 def=52 spe=61 s_atk=119 s_def=87 item=たべのこし moves=ナイトヘッド,いやしのすず,ギガドレイン,まもる hidden_power=エスパー/32
+セレビィ type=くさ/エスパー lv=100 sex=none hp=57 atk=69 def=84 spe=62 s_atk=51 s_def=131 moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/57
+ヤドン type=みず/エスパー lv=50 sex=f hp=116 atk=40 def=134 spe=113 s_atk=100 s_def=128 item=せんせいのツメ moves=みちづれ,ねむりごな,ふくろだたき,はかいこうせん hidden_power=ひこう/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 28/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move2 2p=move4
+2p quick_claw: 147/256 => no
+2p crit: 1/256 => yes
+2p damage: 29/39 => 245
+2p accuracy: 78/256 => yes
+1p crit: 216/256 => no
+1p damage: 19/39 => 235

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 両方が交代したターンに、代わりに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+モココ type=でんき lv=50 sex=m hp=96 atk=63 def=88 spe=131 s_atk=119 s_def=75 item=きあいのハチマキ moves=どくどく,きしかいせい,だいばくはつ,しんぴのまもり hidden_power=ひこう/66
+ドククラゲ type=みず/どく lv=50 sex=f hp=18 atk=82 def=76 spe=65 s_atk=104 s_def=126 moves=ちきゅうなげ,すなあらし,だましうち,あやしいひかり hidden_power=でんき/46
+イーブイ type=ノーマル lv=15 sex=m hp=58 atk=76 def=63 spe=133 s_atk=44 s_def=49 moves=ちきゅうなげ,まきびし,はねる hidden_power=ゴースト/54
+サイドン type=じめん/いわ lv=50 sex=m hp=146 atk=119 def=66 spe=87 s_atk=78 s_def=134 item=たべのこし moves=ふきとばし,まきつく,おいうち,なみのり hidden_power=じめん/54
+
+party 2p: 4
+オクタン type=みず lv=84 sex=f hp=195 atk=59 def=64 spe=91 s_atk=82 s_def=47 moves=ちきゅうなげ,でんじは,いたみわけ,まきびし hidden_power=ほのお/36
+トランセル type=むし lv=16 sex=f hp=51 atk=88 def=101 spe=58 s_atk=105 s_def=112 item=たべのこし moves=ナイトヘッド,リフレクター,いやしのすず,おいうち hidden_power=こおり/43
+チコリータ type=くさ lv=50 sex=m hp=34 atk=66 def=79 spe=66 s_atk=52 s_def=51 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる happiness=62 hidden_power=むし/44
+ムウマ type=ゴースト lv=50 sex=m hp=93 atk=43 def=91 spe=131 s_atk=110 s_def=137 item=たべのこし moves=まきつく,どろぼう,ふきとばし,たいあたり hidden_power=こおり/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 2/2 => 2p
+replace: 1p=1
+replace: 1p=3
+
+turn 8
+choose: 1p=move3 2p=move3
+
+turn 9
+choose: 1p=move1 2p=switch4

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+モココ type=でんき lv=10 sex=m hp=180 atk=88 def=110 spe=46 s_atk=130 s_def=83 moves=ナイトヘッド,でんじは,はかいこうせん,はらだいこ hidden_power=ひこう/54
+ピッピ type=ノーマル lv=14 sex=m hp=51 atk=117 def=40 spe=108 s_atk=140 s_def=100 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,なみのり happiness=68 hidden_power=ドラゴン/69
+ニョロトノ type=みず lv=50 sex=m hp=165 atk=128 def=116 spe=74 s_atk=68 s_def=114 moves=はねる,まきびし,アンコール,みねうち hidden_power=かくとう/56
+パラス type=くさ/むし lv=50 sex=f hp=78 atk=92 def=63 spe=91 s_atk=45 s_def=77 moves=みがわり,みねうち,しんぴのまもり,みらいよち hidden_power=くさ/34
+
+party 2p: 3
+タッツー type=みず lv=50 sex=m hp=11 atk=57 def=103 spe=82 s_atk=118 s_def=115 item=きあいのハチマキ moves=どくのこな,あさのひざし,みらいよち,いやしのすず happiness=95 hidden_power=ゴースト/61
+オコリザル type=かくとう lv=50 sex=f hp=16 atk=130 def=109 spe=43 s_atk=116 s_def=59 item=きのみ moves=ほろびのうた,バトンタッチ,でんこうせっか,ゆびをふる hidden_power=あく/47
+エアームド type=ひこう/はがね lv=50 sex=m hp=198 atk=52 def=131 spe=119 s_atk=133 s_def=97 moves=ちきゅうなげ,まきびし,はらだいこ,でんじは happiness=74 hidden_power=エスパー/54
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+1p quick_claw: 53/256 => yes
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 60/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 2p=1
+
+turn 7
+choose: 1p=switch4 2p=move3

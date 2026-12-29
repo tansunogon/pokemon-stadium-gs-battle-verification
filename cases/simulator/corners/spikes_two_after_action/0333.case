@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+フォレトス type=むし/はがね lv=50 sex=m hp=62 atk=47 def=81 spe=72 s_atk=103 s_def=82 item=きあいのハチマキ moves=どくどく,じたばた,ほろびのうた,きしかいせい happiness=192 hidden_power=みず/64
+ゼニガメ type=みず lv=100 sex=m hp=17 atk=79 def=43 spe=124 s_atk=49 s_def=85 item=せんせいのツメ moves=ナイトヘッド,ちきゅうなげ,はかいこうせん,こうそくスピン hidden_power=ドラゴン/51
+ハリーセン type=みず/どく lv=50 sex=m hp=61 atk=114 def=44 spe=58 s_atk=123 s_def=68 moves=ちきゅうなげ,まきびし,じばく,はねる happiness=115 hidden_power=こおり/67
+セレビィ type=くさ/エスパー lv=50 sex=none hp=197 atk=72 def=79 spe=74 s_atk=62 s_def=84 item=きせきのみ moves=のろい,でんこうせっか,どくどく,じたばた hidden_power=ほのお/69
+
+party 2p: 4
+ベトベター type=どく lv=55 sex=m hp=142 atk=66 def=50 spe=118 s_atk=133 s_def=59 moves=ちきゅうなげ,いやしのすず,がまん,こうそくスピン hidden_power=むし/66
+パウワウ type=みず lv=15 sex=m hp=105 atk=52 def=125 spe=76 s_atk=131 s_def=72 item=たべのこし moves=ナイトヘッド,いやしのすず,みねうち,ギガドレイン hidden_power=かくとう/54
+ミルタンク type=ノーマル lv=55 sex=f hp=57 atk=50 def=46 spe=49 s_atk=83 s_def=40 moves=ちきゅうなげ,まきびし,じばく,はねる hidden_power=じめん/46
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=109 atk=104 def=113 spe=56 s_atk=132 s_def=112 moves=はらだいこ,のろい,ミラーコート,ゆびをふる hidden_power=ほのお/62
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 31/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 25/39 => 241
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+replace: 1p=4
+
+turn 8
+choose: 1p=move3 2p=move1
+1p accuracy: 255/256 => no
+
+turn 9
+choose: 1p=move2 2p=move3
+1p crit: 100/256 => no
+1p damage: 29/39 => 245

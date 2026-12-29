@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ハピナス type=ノーマル lv=50 sex=f hp=157 atk=57 def=139 spe=48 s_atk=135 s_def=115 moves=ちきゅうなげ,なみのり,まもる,たいあたり happiness=159 hidden_power=ゴースト/67
+ミュウツー type=エスパー lv=50 sex=none hp=18 atk=43 def=86 spe=117 s_atk=60 s_def=80 moves=まきびし,ちきゅうなげ,バトンタッチ,カウンター happiness=168 hidden_power=エスパー/45
+イトマル type=どく/むし lv=50 sex=m hp=73 atk=126 def=101 spe=73 s_atk=73 s_def=67 moves=はねる,ちきゅうなげ,カウンター,しんぴのまもり hidden_power=ゴースト/67
+スピアー type=どく/むし lv=50 sex=f hp=133 atk=126 def=67 spe=102 s_atk=72 s_def=46 item=せんせいのツメ moves=みねうち,たいあたり,どくどく,みがわり hidden_power=ドラゴン/32
+
+party 2p: 4
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=56 atk=69 def=98 spe=66 s_atk=104 s_def=95 moves=どくどく,いやしのすず,カウンター,やどりぎのタネ hidden_power=ほのお/53
+サンドパン type=じめん lv=50 sex=f hp=57 atk=44 def=46 spe=106 s_atk=130 s_def=126 item=きせきのみ moves=ほろびのうた,バトンタッチ,だましうち,はかいこうせん happiness=121 hidden_power=はがね/38
+オコリザル type=かくとう lv=16 sex=f hp=71 atk=127 def=68 spe=194 s_atk=83 s_def=117 moves=ナイトヘッド,まきびし,いやしのすず,どろぼう happiness=60 hidden_power=みず/31
+オコリザル type=かくとう lv=50 sex=f hp=145 atk=43 def=67 spe=126 s_atk=55 s_def=94 item=たべのこし moves=やどりぎのタネ,じたばた,アンコール,バトンタッチ happiness=110 hidden_power=むし/37
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move1 2p=move1
+2p accuracy: 99/256 => yes
+replace: 2p=4
+
+turn 8
+choose: 1p=move4 2p=move1
+2p accuracy: 230/256 => no
+1p crit: 8/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 93/256 => yes

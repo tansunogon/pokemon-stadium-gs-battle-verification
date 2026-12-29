@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 3
+フシギソウ type=くさ/どく lv=10 sex=m hp=44 atk=139 def=40 spe=150 s_atk=162 s_def=82 moves=まきびし,ちきゅうなげ,おいうち,みらいよち hidden_power=いわ/45
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=173 atk=64 def=129 spe=58 s_atk=105 s_def=105 item=おうごんのみ moves=リフレクター,いやしのすず,いたみわけ,まきつく happiness=76 hidden_power=どく/36
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=107 atk=91 def=44 spe=131 s_atk=44 s_def=133 item=きせきのみ moves=のろい,ゆびをふる,しんぴのまもり,はらだいこ happiness=75 hidden_power=かくとう/49
+
+party 2p: 4
+デンリュウ type=でんき lv=50 sex=m hp=11 atk=113 def=91 spe=39 s_atk=69 s_def=77 moves=はねる,バトンタッチ,じたばた,どくどく happiness=246 hidden_power=くさ/69
+カメックス type=みず lv=50 sex=m hp=257 atk=56 def=123 spe=74 s_atk=162 s_def=86 item=ひかりのこな moves=はねる,みらいよち,でんじは,だいばくはつ hidden_power=エスパー/48
+ドンファン type=じめん lv=50 sex=f hp=53 atk=115 def=41 spe=58 s_atk=140 s_def=60 item=きあいのハチマキ moves=はねる,なみのり,ふくろだたき,はかいこうせん hidden_power=でんき/49
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=78 atk=53 def=98 spe=43 s_atk=94 s_def=95 item=たべのこし moves=がまん,でんじは,みちづれ,こらえる hidden_power=こおり/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=move2
+1p accuracy: 1/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move3
+1p accuracy: 1/256 => yes
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p paralysis: 63/256 => yes
+replace: 2p=3
+2p future_damage: 7/39 => 223
+2p future_accuracy: 209/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=switch2
+
+turn 7
+choose: 1p=move3 2p=move2

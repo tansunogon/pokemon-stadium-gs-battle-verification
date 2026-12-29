@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+サワムラー type=かくとう lv=50 sex=m hp=51 atk=88 def=125 spe=85 s_atk=136 s_def=105 item=きあいのハチマキ moves=どくどく,へんしん,まもる,いやしのすず hidden_power=ひこう/59
+ランターン type=みず/でんき lv=16 sex=m hp=18 atk=83 def=67 spe=162 s_atk=98 s_def=105 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,のろい happiness=43 hidden_power=エスパー/67
+ブーバー type=ほのお lv=50 sex=m hp=142 atk=51 def=86 spe=48 s_atk=122 s_def=108 moves=はねる,ほえる,ねむりごな,ほろびのうた hidden_power=こおり/61
+コイル type=でんき/はがね lv=50 sex=none hp=188 atk=118 def=136 spe=82 s_atk=108 s_def=52 item=おうごんのみ moves=みらいよち,カウンター,あさのひざし,でんこうせっか hidden_power=はがね/36
+
+party 2p: 4
+タッツー type=みず lv=50 sex=m hp=125 atk=55 def=62 spe=83 s_atk=44 s_def=109 moves=ちきゅうなげ,リフレクター,じたばた,すなあらし hidden_power=ゴースト/57
+マグマラシ type=ほのお lv=50 sex=m hp=18 atk=108 def=51 spe=66 s_atk=43 s_def=99 item=たべのこし moves=ほろびのうた,バトンタッチ,アンコール,いたみわけ hidden_power=ほのお/56
+ゴルダック type=みず lv=16 sex=m hp=84 atk=77 def=132 spe=171 s_atk=50 s_def=98 moves=ナイトヘッド,まきびし,あやしいひかり,いたみわけ hidden_power=ゴースト/60
+ベイリーフ type=くさ lv=50 sex=f hp=99 atk=83 def=110 spe=129 s_atk=73 s_def=102 item=たべのこし moves=いやしのすず,ちきゅうなげ,へんしん,どくどく hidden_power=どく/50
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 40/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 130/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+
+turn 7
+choose: 1p=move3 2p=move1
+1p protect: 79/255 => yes
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move1
+replace: 2p=4

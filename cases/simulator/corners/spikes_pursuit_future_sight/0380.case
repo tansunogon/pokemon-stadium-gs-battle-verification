@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: おいうち を受けて交代したポケモンがすぐに倒れたターンに、みらいよち が当たる
+rule: normal
+
+party 1p: 2
+ミュウツー type=エスパー lv=14 sex=none hp=21 atk=41 def=98 spe=147 s_atk=187 s_def=95 item=きあいのハチマキ moves=まきびし,ナイトヘッド,おいうち,みらいよち hidden_power=いわ/44
+ポッポ type=ノーマル/ひこう lv=50 sex=m hp=151 atk=133 def=123 spe=73 s_atk=54 s_def=106 item=きのみジュース moves=ちきゅうなげ,だいばくはつ,カウンター,じこさいせい happiness=59 hidden_power=エスパー/55
+
+party 2p: 4
+ランターン type=みず/でんき lv=50 sex=m hp=16 atk=72 def=41 spe=50 s_atk=97 s_def=122 moves=はねる,バトンタッチ,じばく,へんしん hidden_power=むし/68
+ドンファン type=じめん lv=50 sex=m hp=287 atk=119 def=41 spe=106 s_atk=187 s_def=47 item=ひかりのこな moves=はねる,みらいよち,あやしいひかり,ほろびのうた hidden_power=でんき/60
+ガラガラ type=じめん lv=50 sex=m hp=29 atk=84 def=41 spe=87 s_atk=86 s_def=105 moves=はねる,きしかいせい,こらえる,バトンタッチ happiness=165 hidden_power=エスパー/65
+カブトプス type=みず/いわ lv=50 sex=m hp=156 atk=81 def=136 spe=105 s_atk=76 s_def=95 item=おうごんのみ moves=みがわり,カウンター,きしかいせい,でんこうせっか hidden_power=かくとう/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move3
+1p accuracy: 1/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p confusion: 1/2 => yes
+replace: 2p=3
+1p future_damage: 28/39 => 244
+1p future_accuracy: 218/256 => no
+2p future_damage: 23/39 => 239
+2p future_accuracy: 151/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move3 2p=move3
+2p protect: 177/255 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+1p crit: 222/256 => no
+1p damage: 9/39 => 225

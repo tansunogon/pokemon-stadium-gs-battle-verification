@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に バトンタッチ を使う
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=50 sex=m hp=16 atk=136 def=105 spe=125 s_atk=122 s_def=137 moves=ほろびのうた,バトンタッチ,ミラーコート,でんじは hidden_power=エスパー/62
+バルキー type=かくとう lv=50 sex=m hp=166 atk=134 def=117 spe=88 s_atk=96 s_def=87 moves=はねる,まきびし,まもる,すなあらし hidden_power=ひこう/64
+サイドン type=じめん/いわ lv=50 sex=f hp=207 atk=100 def=67 spe=55 s_atk=66 s_def=74 item=きのみ moves=はねる,すなあらし,リフレクター,へんしん hidden_power=ほのお/42
+
+party 2p: 2
+ニドラン♂ type=どく lv=14 sex=m hp=149 atk=98 def=95 spe=166 s_atk=111 s_def=95 moves=まきびし,ナイトヘッド,じばく,ねむる hidden_power=じめん/48
+ロコン type=ほのお lv=50 sex=f hp=208 atk=118 def=61 spe=45 s_atk=104 s_def=127 moves=はねる,やどりぎのタネ,あさのひざし,ねむる hidden_power=あく/65
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move4

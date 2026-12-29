@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが交代し、相手が おいうち を使う
+rule: normal
+
+party 1p: 3
+ポリゴン２ type=ノーマル lv=50 sex=none hp=16 atk=105 def=60 spe=121 s_atk=84 s_def=85 moves=ほろびのうた,バトンタッチ,ねむる,しんぴのまもり hidden_power=あく/61
+ポリゴン２ type=ノーマル lv=50 sex=none hp=195 atk=53 def=68 spe=76 s_atk=75 s_def=101 moves=はねる,あやしいひかり,だいばくはつ,なみのり hidden_power=ゴースト/54
+スピアー type=どく/むし lv=50 sex=m hp=207 atk=68 def=40 spe=121 s_atk=61 s_def=92 item=きのみ moves=はねる,みらいよち,くろいまなざし,リフレクター hidden_power=どく/56
+
+party 2p: 2
+カメール type=みず lv=15 sex=m hp=101 atk=42 def=137 spe=170 s_atk=81 s_def=99 moves=まきびし,ちきゅうなげ,どろぼう,じこさいせい hidden_power=いわ/41
+オムナイト type=みず/いわ lv=50 sex=m hp=218 atk=93 def=87 spe=45 s_atk=105 s_def=109 moves=はねる,おいうち,ミラーコート,ねむりごな hidden_power=でんき/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move3 2p=move4
+2p accuracy: 130/256 => yes
+2p sleep: 12/19 => 3
+
+turn 7
+choose: 1p=move1 2p=move3

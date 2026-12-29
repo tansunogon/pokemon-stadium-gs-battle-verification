@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+キリンリキ type=ノーマル/エスパー lv=74 sex=m hp=124 atk=102 def=121 spe=86 s_atk=66 s_def=75 moves=ナイトヘッド,みねうち,まきびし,やどりぎのタネ happiness=169 hidden_power=ドラゴン/52
+エンテイ type=ほのお lv=55 sex=none hp=57 atk=125 def=81 spe=59 s_atk=91 s_def=79 moves=ちきゅうなげ,はかいこうせん,のろい,ほえる happiness=46 hidden_power=むし/55
+メノクラゲ type=みず/どく lv=100 sex=f hp=57 atk=59 def=81 spe=86 s_atk=61 s_def=46 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,はねる hidden_power=かくとう/45
+スターミー type=みず/エスパー lv=50 sex=none hp=94 atk=121 def=98 spe=46 s_atk=60 s_def=121 item=おうごんのみ moves=だいばくはつ,がまん,たいあたり,だましうち hidden_power=あく/39
+
+party 2p: 4
+ラフレシア type=くさ/どく lv=50 sex=m hp=75 atk=94 def=104 spe=139 s_atk=44 s_def=132 moves=どくどく,ふくろだたき,なみのり,いやしのすず hidden_power=こおり/68
+ポリゴン type=ノーマル lv=50 sex=none hp=62 atk=50 def=62 spe=69 s_atk=138 s_def=42 item=せんせいのツメ moves=ちきゅうなげ,ゆびをふる,おいうち,とっしん hidden_power=こおり/42
+ピチュー type=でんき lv=50 sex=f hp=114 atk=83 def=53 spe=130 s_atk=139 s_def=90 moves=ナイトヘッド,まきびし,だいばくはつ,はねる hidden_power=かくとう/32
+サンダー type=でんき/ひこう lv=50 sex=none hp=173 atk=56 def=140 spe=136 s_atk=49 s_def=54 item=きせきのみ moves=じこさいせい,はかいこうせん,すなあらし,ギガドレイン happiness=94 hidden_power=いわ/66
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 18/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 34/39 => 250
+1p focus_band: 30/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 38/39 => 254
+1p focus_band: 31/256 => no
+replace: 1p=2
+replace: 1p=1
+
+turn 9
+choose: 1p=move1 2p=move1

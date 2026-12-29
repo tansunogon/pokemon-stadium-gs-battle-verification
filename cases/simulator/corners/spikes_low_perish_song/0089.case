@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 3
+カメックス type=みず lv=50 sex=f hp=11 atk=68 def=83 spe=96 s_atk=61 s_def=83 moves=ほろびのうた,バトンタッチ,みちづれ,ねむる happiness=148 hidden_power=どく/43
+ジュゴン type=みず/こおり lv=50 sex=f hp=99 atk=110 def=91 spe=130 s_atk=69 s_def=62 moves=はねる,あさのひざし,みがわり,まきつく hidden_power=あく/45
+レディアン type=ひこう/むし lv=50 sex=m hp=113 atk=62 def=115 spe=66 s_atk=66 s_def=125 item=きのみ moves=はねる,ほえる,じばく,ふきとばし hidden_power=ほのお/63
+
+party 2p: 4
+ベイリーフ type=くさ lv=10 sex=m hp=94 atk=130 def=131 spe=160 s_atk=120 s_def=106 moves=まきびし,ナイトヘッド,カウンター,だいばくはつ happiness=77 hidden_power=ひこう/36
+ミルタンク type=ノーマル lv=50 sex=f hp=130 atk=55 def=106 spe=38 s_atk=93 s_def=97 moves=はねる,じたばた,リフレクター,ふきとばし hidden_power=みず/60
+ミニリュウ type=ドラゴン lv=50 sex=m hp=90 atk=70 def=52 spe=47 s_atk=46 s_def=104 item=たべのこし moves=どくどく,たいあたり,みがわり,あさのひざし hidden_power=むし/69
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=161 atk=131 def=132 spe=64 s_atk=54 s_def=64 item=きのみ moves=カウンター,あさのひざし,みねうち,とっしん happiness=30 hidden_power=ほのお/55
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+
+turn 9
+choose: 1p=move3 2p=switch3
+1p crit: 40/256 => no
+1p damage: 34/39 => 250

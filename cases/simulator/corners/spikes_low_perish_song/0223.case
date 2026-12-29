@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが、先に ほろびのうた を使う
+rule: normal
+
+party 1p: 4
+ゴローン type=じめん/いわ lv=50 sex=m hp=56 atk=133 def=47 spe=109 s_atk=135 s_def=97 moves=ほろびのうた,バトンタッチ,まきびし,すなあらし happiness=132 hidden_power=エスパー/51
+マグマッグ type=ほのお lv=50 sex=m hp=77 atk=60 def=47 spe=96 s_atk=42 s_def=58 moves=はねる,バトンタッチ,どくどく,じこさいせい happiness=14 hidden_power=はがね/54
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=188 atk=133 def=59 spe=101 s_atk=81 s_def=40 item=きのみ moves=はねる,みちづれ,じたばた,ちきゅうなげ hidden_power=かくとう/45
+サンダー type=でんき/ひこう lv=50 sex=none hp=123 atk=98 def=85 spe=40 s_atk=123 s_def=121 item=たべのこし moves=はねる,やどりぎのタネ,ほろびのうた,どくどく hidden_power=むし/37
+
+party 2p: 2
+エイパム type=ノーマル lv=55 sex=f hp=108 atk=56 def=55 spe=144 s_atk=139 s_def=109 moves=まきびし,ナイトヘッド,アンコール,たいあたり hidden_power=くさ/36
+ピカチュウ type=でんき lv=50 sex=m hp=153 atk=130 def=65 spe=69 s_atk=45 s_def=100 item=たべのこし moves=はねる,ほえる,まきつく,こらえる happiness=116 hidden_power=こおり/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 9
+choose: 1p=switch3 2p=move1
+
+turn 10
+choose: 1p=move2 2p=move2
