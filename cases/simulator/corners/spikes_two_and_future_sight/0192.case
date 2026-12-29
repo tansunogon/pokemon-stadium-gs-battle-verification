@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ハリーセン type=みず/どく lv=50 sex=f hp=11 atk=126 def=129 spe=54 s_atk=69 s_def=87 moves=どくどく,とっしん,じたばた,おいうち hidden_power=ゴースト/38
+カラカラ type=じめん lv=55 sex=f hp=51 atk=116 def=73 spe=82 s_atk=69 s_def=79 item=たべのこし moves=ちきゅうなげ,でんこうせっか,すなあらし,カウンター hidden_power=あく/41
+サンダース type=でんき lv=14 sex=m hp=16 atk=69 def=77 spe=137 s_atk=184 s_def=84 moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち hidden_power=こおり/34
+ムウマ type=ゴースト lv=50 sex=f hp=20 atk=90 def=125 spe=132 s_atk=140 s_def=106 item=せんせいのツメ moves=のろい,はかいこうせん,へんしん,どくどく happiness=94 hidden_power=くさ/34
+ポリゴン type=ノーマル lv=50 sex=none hp=100 atk=44 def=102 spe=81 s_atk=70 s_def=80 item=きのみジュース moves=はらだいこ,なみのり,いやしのすず,カウンター happiness=38 hidden_power=じめん/64
+
+party 2p: 5
+スピアー type=どく/むし lv=10 sex=f hp=168 atk=55 def=54 spe=120 s_atk=104 s_def=93 moves=ちきゅうなげ,みねうち,みがわり,はかいこうせん hidden_power=くさ/46
+ニョロボン type=みず/かくとう lv=50 sex=f hp=60 atk=41 def=67 spe=42 s_atk=106 s_def=126 item=せんせいのツメ moves=ナイトヘッド,ゆびをふる,のろい,みらいよち hidden_power=むし/37
+ミニリュウ type=ドラゴン lv=15 sex=m hp=16 atk=71 def=56 spe=127 s_atk=166 s_def=77 moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち hidden_power=かくとう/52
+ミュウ type=エスパー lv=50 sex=none hp=33 atk=88 def=47 spe=115 s_atk=95 s_def=96 item=たべのこし moves=バトンタッチ,へんしん,いやしのすず,こうそくスピン happiness=172 hidden_power=あく/37
+シェルダー type=みず lv=50 sex=m hp=79 atk=96 def=59 spe=52 s_atk=49 s_def=68 item=おうごんのみ moves=まもる,でんじは,だいばくはつ,ふくろだたき hidden_power=じめん/64
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 39/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 19/39 => 235
+replace: 2p=2
+replace: 2p=5
+1p future_damage: 27/39 => 243
+1p future_accuracy: 119/256 => yes
+2p future_damage: 11/39 => 227
+2p future_accuracy: 182/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move2
+1p quick_claw: 61/256 => no

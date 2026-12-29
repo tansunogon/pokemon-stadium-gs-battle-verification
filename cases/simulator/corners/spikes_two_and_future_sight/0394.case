@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ガーディ type=ほのお lv=55 sex=m hp=183 atk=83 def=41 spe=132 s_atk=44 s_def=96 moves=ナイトヘッド,みがわり,はらだいこ,みらいよち happiness=121 hidden_power=ドラゴン/55
+ビリリダマ type=でんき lv=14 sex=none hp=62 atk=120 def=98 spe=81 s_atk=126 s_def=56 item=せんせいのツメ moves=ちきゅうなげ,みねうち,リフレクター,はらだいこ hidden_power=でんき/60
+マルマイン type=でんき lv=10 sex=none hp=57 atk=86 def=84 spe=113 s_atk=230 s_def=50 moves=ちきゅうなげ,まきびし,じばく,みらいよち hidden_power=こおり/35
+ゴルダック type=みず lv=50 sex=f hp=19 atk=51 def=88 spe=80 s_atk=116 s_def=43 moves=ねむりごな,みちづれ,まもる,まきびし hidden_power=でんき/44
+ベイリーフ type=くさ lv=50 sex=m hp=94 atk=48 def=91 spe=42 s_atk=138 s_def=78 item=きせきのみ moves=みがわり,でんこうせっか,へんしん,いやしのすず happiness=193 hidden_power=くさ/41
+
+party 2p: 4
+イシツブテ type=じめん/いわ lv=50 sex=m hp=62 atk=107 def=110 spe=83 s_atk=69 s_def=131 moves=はねる,アンコール,ギガドレイン,カウンター hidden_power=むし/69
+ピチュー type=でんき lv=55 sex=f hp=16 atk=131 def=119 spe=87 s_atk=52 s_def=122 item=きあいのハチマキ moves=ちきゅうなげ,いたみわけ,はらだいこ,こうそくスピン hidden_power=ゴースト/31
+サワムラー type=かくとう lv=50 sex=m hp=11 atk=86 def=40 spe=73 s_atk=240 s_def=54 moves=ナイトヘッド,まきびし,じばく,みらいよち hidden_power=みず/48
+ドンファン type=じめん lv=50 sex=m hp=20 atk=89 def=97 spe=41 s_atk=50 s_def=79 item=せんせいのツメ moves=みらいよち,みねうち,まきつく,リフレクター hidden_power=かくとう/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 43/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 4/39 => 220
+replace: 1p=2 2p=2
+replace: 1p=5 2p=1
+replace: 2p=4
+1p future_damage: 38/39 => 254
+1p future_accuracy: 229/256 => yes
+2p future_damage: 39/39 => 255
+2p future_accuracy: 162/256 => yes

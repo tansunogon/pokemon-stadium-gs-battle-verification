@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ヒメグマ type=ノーマル lv=50 sex=f hp=88 atk=50 def=95 spe=124 s_atk=73 s_def=49 moves=はねる,だましうち,がまん,でんこうせっか hidden_power=かくとう/45
+バリヤード type=エスパー lv=14 sex=m hp=83 atk=108 def=67 spe=133 s_atk=78 s_def=75 moves=ちきゅうなげ,ほえる,あやしいひかり,たいあたり hidden_power=ほのお/69
+ニョロゾ type=みず lv=50 sex=f hp=16 atk=111 def=70 spe=133 s_atk=63 s_def=86 moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=かくとう/36
+ムウマ type=ゴースト lv=50 sex=m hp=17 atk=62 def=109 spe=54 s_atk=89 s_def=80 item=たべのこし moves=はかいこうせん,どくどく,こうそくスピン,みがわり hidden_power=はがね/58
+
+party 2p: 4
+リザード type=ほのお lv=87 sex=m hp=112 atk=51 def=120 spe=42 s_atk=135 s_def=42 moves=ちきゅうなげ,まきつく,はらだいこ,カウンター hidden_power=ゴースト/41
+バルキー type=かくとう lv=81 sex=m hp=16 atk=136 def=59 spe=85 s_atk=89 s_def=59 item=せんせいのツメ moves=ちきゅうなげ,ふきとばし,いたみわけ,まきつく hidden_power=こおり/51
+プリン type=ノーマル lv=15 sex=f hp=57 atk=91 def=117 spe=93 s_atk=152 s_def=83 moves=ちきゅうなげ,まきびし,じばく,みらいよち happiness=234 hidden_power=ひこう/43
+エアームド type=ひこう/はがね lv=50 sex=f hp=37 atk=66 def=82 spe=53 s_atk=85 s_def=69 item=たべのこし moves=いやしのすず,ねむりごな,ギガドレイン,あやしいひかり hidden_power=はがね/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 25/39 => 241
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=1
+2p future_damage: 39/39 => 255
+2p future_accuracy: 103/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move4 2p=move1

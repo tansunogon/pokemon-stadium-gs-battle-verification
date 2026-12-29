@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ゴルダック type=みず lv=14 sex=f hp=193 atk=94 def=67 spe=70 s_atk=89 s_def=107 moves=ナイトヘッド,いやしのすず,おいうち,ゆびをふる hidden_power=むし/32
+ブビィ type=ほのお lv=11 sex=m hp=17 atk=47 def=99 spe=100 s_atk=134 s_def=60 item=きあいのハチマキ moves=ちきゅうなげ,だいばくはつ,じたばた,こらえる hidden_power=ほのお/54
+アズマオウ type=みず lv=50 sex=m hp=16 atk=72 def=138 spe=140 s_atk=111 s_def=126 moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=かくとう/57
+ガーディ type=ほのお lv=50 sex=f hp=78 atk=109 def=115 spe=57 s_atk=95 s_def=137 item=きせきのみ moves=どくどく,ゆびをふる,ふくろだたき,やどりぎのタネ hidden_power=かくとう/40
+
+party 2p: 4
+ゴーリキー type=かくとう lv=50 sex=m hp=16 atk=115 def=115 spe=80 s_atk=68 s_def=74 moves=はねる,カウンター,とっしん,なみのり hidden_power=ひこう/48
+オコリザル type=かくとう lv=15 sex=f hp=12 atk=119 def=68 spe=75 s_atk=53 s_def=139 item=せんせいのツメ moves=ちきゅうなげ,ねむる,バトンタッチ,だいばくはつ hidden_power=くさ/43
+オーダイル type=みず lv=15 sex=m hp=54 atk=104 def=125 spe=111 s_atk=238 s_def=75 moves=ナイトヘッド,まきびし,じばく,みらいよち hidden_power=ほのお/54
+ニドキング type=どく/じめん lv=50 sex=m hp=61 atk=60 def=129 spe=109 s_atk=137 s_def=119 item=おうごんのみ moves=しんぴのまもり,ふきとばし,こらえる,やどりぎのタネ hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 8/39 => 224
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=1
+2p future_damage: 38/39 => 254
+2p future_accuracy: 103/256 => yes
+replace: 1p=2 2p=4
+replace: 1p=1
+
+turn 9
+choose: 1p=move4 2p=move2
+1p metronome: だいもんじ
+1p crit: 10/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 46/256 => yes
+1p secondary: 25/256 => yes
+2p force_switch: 4

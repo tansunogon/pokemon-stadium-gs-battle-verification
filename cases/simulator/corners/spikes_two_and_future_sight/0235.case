@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+スターミー type=みず/エスパー lv=50 sex=none hp=11 atk=71 def=119 spe=60 s_atk=91 s_def=137 moves=どくのこな,あさのひざし,へんしん,どろぼう happiness=238 hidden_power=くさ/43
+オコリザル type=かくとう lv=100 sex=m hp=11 atk=78 def=118 spe=130 s_atk=72 s_def=128 item=せんせいのツメ moves=ナイトヘッド,まもる,まきつく,みらいよち hidden_power=いわ/70
+メリープ type=でんき lv=55 sex=f hp=16 atk=123 def=42 spe=87 s_atk=201 s_def=71 moves=ナイトヘッド,まきびし,だいばくはつ,みらいよち hidden_power=どく/41
+パルシェン type=みず/こおり lv=50 sex=m hp=26 atk=71 def=116 spe=79 s_atk=106 s_def=43 item=きせきのみ moves=ほえる,しんぴのまもり,なみのり,アンコール hidden_power=いわ/64
+
+party 2p: 4
+テッポウオ type=みず lv=10 sex=m hp=172 atk=95 def=44 spe=132 s_atk=81 s_def=119 moves=ナイトヘッド,ねむりごな,ふくろだたき,だましうち hidden_power=くさ/55
+ダグトリオ type=じめん lv=10 sex=m hp=114 atk=129 def=138 spe=93 s_atk=120 s_def=87 moves=ナイトヘッド,おいうち,ギガドレイン,いたみわけ hidden_power=はがね/66
+シャワーズ type=みず lv=14 sex=m hp=62 atk=129 def=52 spe=117 s_atk=107 s_def=89 moves=ナイトヘッド,まきびし,たいあたり,はねる hidden_power=こおり/34
+ベイリーフ type=くさ lv=50 sex=f hp=22 atk=85 def=65 spe=48 s_atk=40 s_def=117 item=きのみ moves=しんぴのまもり,でんじは,じたばた,のろい hidden_power=いわ/34
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 66/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 3/39 => 219
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 3/39 => 219
+1p future_accuracy: 100/256 => yes
+replace: 1p=4 2p=2
+replace: 2p=1
+
+turn 9
+choose: 1p=move3 2p=move4
+2p crit: 43/256 => no
+2p damage: 9/39 => 225
+1p crit: 92/256 => no
+1p damage: 6/39 => 222

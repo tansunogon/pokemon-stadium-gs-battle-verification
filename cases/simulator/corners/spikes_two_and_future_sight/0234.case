@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+パルシェン type=みず/こおり lv=50 sex=f hp=51 atk=139 def=66 spe=140 s_atk=85 s_def=45 moves=どくのこな,リフレクター,だいばくはつ,みねうち happiness=229 hidden_power=あく/44
+ゴーリキー type=かくとう lv=83 sex=m hp=23 atk=61 def=41 spe=72 s_atk=97 s_def=94 item=せんせいのツメ moves=ナイトヘッド,あさのひざし,みちづれ,ゆびをふる happiness=139 hidden_power=じめん/57
+ケーシィ type=エスパー lv=50 sex=m hp=61 atk=55 def=103 spe=110 s_atk=237 s_def=53 moves=ナイトヘッド,まきびし,みちづれ,みらいよち hidden_power=ゴースト/32
+ワンリキー type=かくとう lv=50 sex=m hp=80 atk=65 def=113 spe=98 s_atk=123 s_def=136 moves=だましうち,がまん,はかいこうせん,ほろびのうた hidden_power=ドラゴン/59
+
+party 2p: 4
+カブトプス type=みず/いわ lv=50 sex=f hp=117 atk=40 def=71 spe=45 s_atk=44 s_def=66 moves=ナイトヘッド,はかいこうせん,みねうち,どくどく hidden_power=ゴースト/32
+マグカルゴ type=ほのお/いわ lv=22 sex=f hp=94 atk=52 def=114 spe=47 s_atk=78 s_def=118 moves=ナイトヘッド,へんしん,くろいまなざし,のろい happiness=156 hidden_power=じめん/47
+ニョロボン type=みず/かくとう lv=55 sex=m hp=51 atk=127 def=98 spe=41 s_atk=142 s_def=131 moves=ちきゅうなげ,まきびし,みちづれ,みらいよち happiness=179 hidden_power=ひこう/57
+カラカラ type=じめん lv=50 sex=m hp=191 atk=90 def=133 spe=125 s_atk=53 s_def=120 moves=ミラーコート,ちきゅうなげ,おいうち,へんしん happiness=72 hidden_power=みず/58
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 57/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p future_damage: 34/39 => 250
+1p future_accuracy: 16/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move1
+1p crit: 4/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 118/256 => yes

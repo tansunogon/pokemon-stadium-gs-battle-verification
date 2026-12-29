@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ハピナス type=ノーマル lv=10 sex=f hp=193 atk=74 def=44 spe=83 s_atk=66 s_def=87 moves=ナイトヘッド,しんぴのまもり,ふきとばし,ゆびをふる hidden_power=エスパー/34
+カイロス type=むし lv=14 sex=f hp=16 atk=65 def=44 spe=83 s_atk=99 s_def=140 item=きあいのハチマキ moves=ちきゅうなげ,へんしん,やどりぎのタネ,ほろびのうた happiness=14 hidden_power=かくとう/45
+マリル type=みず lv=50 sex=f hp=79 atk=60 def=64 spe=41 s_atk=74 s_def=50 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,みちづれ,はねる happiness=48 hidden_power=みず/37
+ヌオー type=みず/じめん lv=50 sex=m hp=87 atk=102 def=137 spe=125 s_atk=108 s_def=95 item=きあいのハチマキ moves=はらだいこ,どろぼう,ゆびをふる,じばく hidden_power=あく/60
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=113 atk=104 def=92 spe=80 s_atk=65 s_def=67 moves=あさのひざし,じこさいせい,まきつく,カウンター hidden_power=はがね/50
+
+party 2p: 4
+パルシェン type=みず/こおり lv=50 sex=f hp=11 atk=140 def=73 spe=70 s_atk=83 s_def=59 moves=はねる,ギガドレイン,でんこうせっか,まもる hidden_power=むし/40
+ジュゴン type=みず/こおり lv=14 sex=f hp=15 atk=61 def=110 spe=99 s_atk=98 s_def=120 item=せんせいのツメ moves=ちきゅうなげ,きしかいせい,みちづれ,じこさいせい hidden_power=こおり/47
+ドガース type=どく lv=77 sex=m hp=51 atk=61 def=90 spe=41 s_atk=210 s_def=86 moves=ナイトヘッド,まきびし,みちづれ,みらいよち happiness=241 hidden_power=みず/60
+ルギア type=ひこう/エスパー lv=50 sex=none hp=187 atk=102 def=65 spe=40 s_atk=93 s_def=44 item=おうごんのみ moves=ミラーコート,がまん,みがわり,カウンター hidden_power=いわ/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 56/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 7
+choose: 1p=move4 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 8
+choose: 1p=move3 2p=move3
+both speed_tie: 2/2 => 2p
+2p future_damage: 19/39 => 235
+2p future_accuracy: 229/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=4 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move4
+1p metronome: かなしばり
+1p accuracy: 59/256 => yes

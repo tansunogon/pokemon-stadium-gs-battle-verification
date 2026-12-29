@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ニドキング type=どく/じめん lv=50 sex=m hp=16 atk=92 def=135 spe=135 s_atk=77 s_def=73 moves=どくのこな,きしかいせい,まもる,はらだいこ hidden_power=でんき/65
+スピアー type=どく/むし lv=14 sex=m hp=51 atk=83 def=83 spe=102 s_atk=43 s_def=135 item=せんせいのツメ moves=ナイトヘッド,どくどく,じたばた,みねうち hidden_power=あく/51
+ポニータ type=ほのお lv=100 sex=f hp=101 atk=106 def=52 spe=119 s_atk=210 s_def=92 moves=ナイトヘッド,まきびし,じばく,みらいよち happiness=104 hidden_power=いわ/37
+チコリータ type=くさ lv=50 sex=m hp=114 atk=125 def=108 spe=91 s_atk=105 s_def=69 item=たべのこし moves=がまん,ギガドレイン,いやしのすず,ほろびのうた happiness=79 hidden_power=じめん/59
+
+party 2p: 4
+コクーン type=どく/むし lv=15 sex=m hp=182 atk=99 def=77 spe=83 s_atk=70 s_def=75 moves=ナイトヘッド,とっしん,まきつく,ミラーコート hidden_power=ひこう/65
+メガニウム type=くさ lv=50 sex=m hp=16 atk=119 def=96 spe=118 s_atk=117 s_def=87 moves=ナイトヘッド,はらだいこ,こうそくスピン,やどりぎのタネ hidden_power=こおり/43
+ウツドン type=くさ/どく lv=100 sex=f hp=114 atk=136 def=87 spe=104 s_atk=236 s_def=51 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち happiness=226 hidden_power=こおり/39
+ヒトデマン type=みず lv=50 sex=none hp=142 atk=107 def=109 spe=93 s_atk=111 s_def=129 item=たべのこし moves=はかいこうせん,こらえる,ゆびをふる,あさのひざし hidden_power=くさ/60
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 51/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 25/39 => 241
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+1p future_damage: 7/39 => 223
+1p future_accuracy: 229/256 => yes
+replace: 1p=4 2p=1
+
+turn 9
+choose: 1p=move2 2p=move1
+1p crit: 1/256 => yes
+1p damage: 11/39 => 227

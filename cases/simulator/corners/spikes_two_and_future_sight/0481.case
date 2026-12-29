@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ヤンヤンマ type=ひこう/むし lv=10 sex=m hp=135 atk=55 def=82 spe=119 s_atk=42 s_def=111 moves=ナイトヘッド,こうそくスピン,まもる,みがわり hidden_power=みず/51
+クサイハナ type=くさ/どく lv=16 sex=f hp=13 atk=60 def=124 spe=86 s_atk=109 s_def=59 item=せんせいのツメ moves=ちきゅうなげ,おいうち,ねむりごな,じたばた hidden_power=どく/31
+チョンチー type=みず/でんき lv=10 sex=m hp=51 atk=56 def=139 spe=106 s_atk=160 s_def=107 moves=ちきゅうなげ,まきびし,じばく,みらいよち hidden_power=ゴースト/66
+マンタイン type=みず/ひこう lv=50 sex=m hp=13 atk=40 def=125 spe=118 s_atk=95 s_def=107 item=おうごんのみ moves=まきつく,じたばた,みらいよち,すなあらし hidden_power=はがね/66
+
+party 2p: 4
+カブトプス type=みず/いわ lv=50 sex=m hp=11 atk=87 def=108 spe=47 s_atk=114 s_def=47 moves=どくのこな,こらえる,あやしいひかり,いたみわけ hidden_power=むし/56
+ビードル type=どく/むし lv=10 sex=m hp=18 atk=116 def=66 spe=88 s_atk=84 s_def=88 item=きあいのハチマキ moves=ちきゅうなげ,あやしいひかり,おいうち,きしかいせい hidden_power=ひこう/57
+ペルシアン type=ノーマル lv=50 sex=f hp=11 atk=94 def=47 spe=98 s_atk=187 s_def=46 moves=ナイトヘッド,まきびし,たいあたり,みらいよち happiness=174 hidden_power=あく/35
+プテラ type=ひこう/いわ lv=50 sex=m hp=32 atk=117 def=79 spe=78 s_atk=105 s_def=51 item=せんせいのツメ moves=ほえる,じこさいせい,あやしいひかり,バトンタッチ hidden_power=いわ/62
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 18/39 => 234
+replace: 1p=2 2p=2
+replace: 2p=1
+2p future_damage: 38/39 => 254
+2p future_accuracy: 230/256 => no
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 160/256 => no
+2p quick_claw: 61/256 => no
+2p confuse_turns: 1/4 => 2

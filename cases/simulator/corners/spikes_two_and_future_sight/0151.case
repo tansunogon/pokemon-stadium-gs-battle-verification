@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+クサイハナ type=くさ/どく lv=50 sex=m hp=62 atk=86 def=63 spe=45 s_atk=58 s_def=95 moves=どくどく,ほえる,みちづれ,しんぴのまもり happiness=156 hidden_power=いわ/69
+ブビィ type=ほのお lv=50 sex=m hp=102 atk=44 def=86 spe=79 s_atk=134 s_def=98 item=せんせいのツメ moves=ちきゅうなげ,ミラーコート,とっしん,すなあらし happiness=126 hidden_power=じめん/69
+ピカチュウ type=でんき lv=50 sex=f hp=11 atk=47 def=42 spe=129 s_atk=187 s_def=100 item=きあいのハチマキ moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち hidden_power=ひこう/42
+オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=33 atk=100 def=109 spe=123 s_atk=81 s_def=68 item=たべのこし moves=だいばくはつ,はかいこうせん,だましうち,どろぼう happiness=229 hidden_power=ドラゴン/53
+
+party 2p: 4
+カブトプス type=みず/いわ lv=55 sex=m hp=200 atk=124 def=56 spe=57 s_atk=57 s_def=67 moves=ちきゅうなげ,ギガドレイン,はかいこうせん,たいあたり hidden_power=かくとう/69
+ニドクイン type=どく/じめん lv=100 sex=f hp=57 atk=82 def=110 spe=75 s_atk=128 s_def=54 item=せんせいのツメ moves=ナイトヘッド,アンコール,はかいこうせん,あさのひざし happiness=214 hidden_power=どく/47
+ゴーリキー type=かくとう lv=10 sex=m hp=57 atk=88 def=41 spe=104 s_atk=207 s_def=102 moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=みず/69
+マダツボミ type=くさ/どく lv=50 sex=m hp=48 atk=113 def=59 spe=53 s_atk=135 s_def=125 item=きあいのハチマキ moves=のろい,みねうち,やどりぎのタネ,どくどく hidden_power=あく/66
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 61/256 => no
+2p quick_claw: 19/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+replace: 2p=2
+replace: 2p=1
+1p future_damage: 39/39 => 255
+1p future_accuracy: 192/256 => yes
+2p future_damage: 7/39 => 223
+2p future_accuracy: 94/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move1
+1p crit: 10/256 => yes
+1p damage: 27/39 => 243

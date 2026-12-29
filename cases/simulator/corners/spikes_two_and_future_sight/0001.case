@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+カメックス type=みず lv=50 sex=m hp=62 atk=71 def=52 spe=100 s_atk=117 s_def=94 moves=どくのこな,こらえる,ゆびをふる,みらいよち happiness=63 hidden_power=いわ/44
+クヌギダマ type=むし lv=100 sex=m hp=17 atk=128 def=50 spe=92 s_atk=84 s_def=65 moves=ちきゅうなげ,どくどく,でんじは,きしかいせい hidden_power=むし/54
+ドガース type=どく lv=15 sex=m hp=11 atk=100 def=70 spe=57 s_atk=180 s_def=133 item=きあいのハチマキ moves=ナイトヘッド,まきびし,じばく,みらいよち hidden_power=あく/67
+ウツボット type=くさ/どく lv=50 sex=m hp=131 atk=42 def=137 spe=108 s_atk=118 s_def=64 item=きのみジュース moves=リフレクター,のろい,でんじは,どくどく hidden_power=こおり/55
+アーボ type=どく lv=50 sex=f hp=101 atk=105 def=78 spe=64 s_atk=63 s_def=81 item=たべのこし moves=とっしん,いやしのすず,やどりぎのタネ,バトンタッチ hidden_power=みず/44
+
+party 2p: 4
+デルビル type=ほのお/あく lv=55 sex=m hp=108 atk=73 def=48 spe=131 s_atk=93 s_def=118 moves=ちきゅうなげ,みらいよち,でんじは,だましうち hidden_power=くさ/69
+ツボツボ type=むし/いわ lv=16 sex=m hp=114 atk=89 def=121 spe=63 s_atk=81 s_def=77 item=たべのこし moves=ナイトヘッド,ミラーコート,こらえる,すなあらし hidden_power=むし/67
+ニューラ type=こおり/あく lv=10 sex=m hp=17 atk=95 def=66 spe=89 s_atk=126 s_def=118 moves=ちきゅうなげ,まきびし,たいあたり,はねる happiness=13 hidden_power=こおり/56
+ヒメグマ type=ノーマル lv=50 sex=m hp=194 atk=85 def=119 spe=105 s_atk=57 s_def=135 item=たべのこし moves=カウンター,いやしのすず,まきびし,ふくろだたき hidden_power=いわ/53
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 1/256 => yes
+1p focus_band: 165/256 => no
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 30/39 => 246
+1p future_accuracy: 230/256 => no
+replace: 1p=5
+
+turn 9
+choose: 1p=move3 2p=switch4
+1p accuracy: 132/256 => yes

@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ピカチュウ type=でんき lv=50 sex=f hp=57 atk=85 def=63 spe=83 s_atk=114 s_def=90 moves=どくのこな,ねむりごな,がまん,ふきとばし hidden_power=みず/36
+ハリーセン type=みず/どく lv=15 sex=m hp=51 atk=50 def=98 spe=132 s_atk=90 s_def=122 moves=ちきゅうなげ,どろぼう,みちづれ,だましうち hidden_power=エスパー/57
+ギャロップ type=ほのお lv=14 sex=m hp=11 atk=119 def=98 spe=127 s_atk=157 s_def=95 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=じめん/52
+デルビル type=ほのお/あく lv=50 sex=f hp=175 atk=69 def=105 spe=51 s_atk=74 s_def=83 item=たべのこし moves=こうそくスピン,だましうち,ゆびをふる,まきつく hidden_power=こおり/46
+
+party 2p: 4
+シードラ type=みず lv=50 sex=f hp=121 atk=43 def=41 spe=96 s_atk=100 s_def=86 moves=ナイトヘッド,でんこうせっか,しんぴのまもり,みちづれ hidden_power=こおり/36
+ジュゴン type=みず/こおり lv=50 sex=f hp=18 atk=88 def=82 spe=42 s_atk=97 s_def=61 item=たべのこし moves=ちきゅうなげ,まきびし,なみのり,ミラーコート happiness=124 hidden_power=こおり/34
+ガーディ type=ほのお lv=10 sex=m hp=16 atk=45 def=114 spe=126 s_atk=128 s_def=112 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち hidden_power=かくとう/58
+イトマル type=どく/むし lv=50 sex=f hp=86 atk=60 def=99 spe=44 s_atk=103 s_def=137 item=たべのこし moves=とっしん,みちづれ,アンコール,どろぼう hidden_power=ゴースト/32
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 36/39 => 252
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 32/39 => 248
+1p future_accuracy: 93/256 => yes
+replace: 1p=4 2p=2
+
+turn 9
+choose: 1p=move4 2p=move2
+1p accuracy: 131/256 => yes
+1p crit: 172/256 => no
+1p damage: 35/39 => 251
+replace: 2p=4

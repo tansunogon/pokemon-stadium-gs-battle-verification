@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 5
+ペルシアン type=ノーマル lv=50 sex=f hp=51 atk=88 def=69 spe=116 s_atk=131 s_def=52 item=きあいのハチマキ moves=どくのこな,なみのり,くろいまなざし,まもる hidden_power=どく/43
+デンリュウ type=でんき lv=50 sex=f hp=56 atk=84 def=104 spe=63 s_atk=91 s_def=83 item=せんせいのツメ moves=ちきゅうなげ,おいうち,がまん,ふきとばし hidden_power=はがね/46
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=17 atk=125 def=76 spe=108 s_atk=102 s_def=97 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,みちづれ,はねる hidden_power=ゴースト/66
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=40 atk=70 def=106 spe=69 s_atk=55 s_def=62 moves=いたみわけ,みねうち,いやしのすず,しんぴのまもり hidden_power=かくとう/51
+ランターン type=みず/でんき lv=50 sex=m hp=157 atk=59 def=114 spe=52 s_atk=42 s_def=133 moves=カウンター,みちづれ,みらいよち,こうそくスピン happiness=28 hidden_power=はがね/62
+
+party 2p: 4
+バルキー type=かくとう lv=50 sex=m hp=173 atk=75 def=66 spe=116 s_atk=76 s_def=110 moves=ちきゅうなげ,どろぼう,やどりぎのタネ,だましうち hidden_power=はがね/54
+マルマイン type=でんき lv=50 sex=none hp=57 atk=75 def=72 spe=90 s_atk=101 s_def=81 moves=ちきゅうなげ,ねむる,じたばた,じこさいせい hidden_power=みず/60
+サワムラー type=かくとう lv=15 sex=m hp=57 atk=82 def=51 spe=110 s_atk=180 s_def=121 moves=ナイトヘッド,まきびし,みちづれ,みらいよち hidden_power=かくとう/32
+ニドラン♂ type=どく lv=50 sex=m hp=46 atk=81 def=66 spe=68 s_atk=63 s_def=57 item=きのみ moves=ふくろだたき,こらえる,まもる,なみのり happiness=8 hidden_power=むし/64
+
+turn 1
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p future_damage: 33/39 => 249
+2p future_accuracy: 42/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 1p=5
+
+turn 9
+choose: 1p=move4 2p=move2
+2p crit: 107/256 => no
+2p damage: 14/39 => 230
+2p secondary: 133/256 => yes
+1p crit: 232/256 => no
+1p damage: 39/39 => 255

@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが、2 匹続けて まきびし で HP 0 になり、同じターンに みらいよち が当たる
+rule: normal
+
+party 1p: 4
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=118 atk=51 def=63 spe=66 s_atk=85 s_def=112 moves=ナイトヘッド,リフレクター,ふきとばし,おいうち happiness=188 hidden_power=はがね/61
+パウワウ type=みず lv=100 sex=f hp=11 atk=69 def=93 spe=107 s_atk=134 s_def=71 item=せんせいのツメ moves=ナイトヘッド,はかいこうせん,じたばた,たいあたり hidden_power=ほのお/33
+トサキント type=みず lv=15 sex=f hp=101 atk=45 def=140 spe=84 s_atk=191 s_def=85 moves=ちきゅうなげ,まきびし,とっしん,みらいよち hidden_power=ドラゴン/47
+カラカラ type=じめん lv=50 sex=f hp=16 atk=104 def=94 spe=123 s_atk=96 s_def=101 item=たべのこし moves=だいばくはつ,まきびし,ふくろだたき,リフレクター hidden_power=ひこう/31
+
+party 2p: 5
+マダツボミ type=くさ/どく lv=50 sex=m hp=57 atk=133 def=127 spe=137 s_atk=111 s_def=103 item=きあいのハチマキ moves=どくどく,じたばた,アンコール,はかいこうせん hidden_power=どく/65
+カメール type=みず lv=10 sex=m hp=101 atk=74 def=112 spe=119 s_atk=91 s_def=114 item=きあいのハチマキ moves=ナイトヘッド,いやしのすず,まきつく,はらだいこ hidden_power=かくとう/66
+ストライク type=ひこう/むし lv=100 sex=m hp=16 atk=130 def=71 spe=140 s_atk=126 s_def=122 moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=ほのお/54
+キレイハナ type=くさ lv=50 sex=m hp=16 atk=68 def=87 spe=99 s_atk=54 s_def=56 item=きあいのハチマキ moves=みねうち,どくどく,アンコール,くろいまなざし happiness=37 hidden_power=どく/70
+エビワラー type=かくとう lv=50 sex=m hp=148 atk=90 def=68 spe=128 s_atk=91 s_def=107 item=きあいのハチマキ moves=こうそくスピン,ふくろだたき,じたばた,だましうち happiness=195 hidden_power=はがね/62
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 20/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 31/39 => 247
+1p future_accuracy: 218/256 => yes
+2p future_damage: 15/39 => 231
+2p future_accuracy: 230/256 => no
+replace: 2p=2
+replace: 2p=1
+replace: 2p=5
+
+turn 9
+choose: 1p=move1 2p=switch4
+2p focus_band: 83/256 => no
+replace: 2p=5
