@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+サナギラス type=じめん/いわ lv=50 sex=f hp=11 atk=73 def=140 spe=49 s_atk=98 s_def=128 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=ゴースト/41
+スイクン type=みず lv=50 sex=none hp=112 atk=65 def=107 spe=118 s_atk=54 s_def=94 moves=はねる,リフレクター,あやしいひかり,ふくろだたき hidden_power=ドラゴン/48
+ミニリュウ type=ドラゴン lv=50 sex=m hp=214 atk=79 def=43 spe=98 s_atk=116 s_def=55 item=きせきのみ moves=はねる,どろぼう,でんこうせっか,カウンター hidden_power=ゴースト/65
+カラカラ type=じめん lv=50 sex=f hp=171 atk=78 def=88 spe=117 s_atk=49 s_def=55 item=たべのこし moves=バトンタッチ,なみのり,しんぴのまもり,ギガドレイン hidden_power=じめん/32
+
+party 2p: 3
+ディグダ type=じめん lv=10 sex=f hp=117 atk=70 def=48 spe=127 s_atk=97 s_def=87 moves=まきびし,ちきゅうなげ,ゆびをふる,ふくろだたき happiness=242 hidden_power=ほのお/34
+サンダース type=でんき lv=50 sex=m hp=144 atk=106 def=134 spe=67 s_atk=45 s_def=63 moves=はねる,とっしん,じたばた,あさのひざし happiness=249 hidden_power=ゴースト/65
+ビードル type=どく/むし lv=50 sex=m hp=181 atk=106 def=58 spe=79 s_atk=51 s_def=99 item=おうごんのみ moves=ほろびのうた,まきびし,こらえる,みねうち happiness=127 hidden_power=むし/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 1/256 => yes
+1p focus_band: 4/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=switch1 2p=move1
+replace: 1p=3

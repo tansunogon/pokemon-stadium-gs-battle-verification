@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 2
+スターミー type=みず/エスパー lv=100 sex=none hp=84 atk=115 def=63 spe=64 s_atk=54 s_def=79 moves=まきびし,ちきゅうなげ,へんしん,まきつく hidden_power=ひこう/37
+ソーナンス type=エスパー lv=50 sex=f hp=49 atk=47 def=82 spe=72 s_atk=97 s_def=134 moves=はねる,とっしん,きしかいせい,じばく happiness=0 hidden_power=ひこう/31
+
+party 2p: 3
+スリーパー type=エスパー lv=50 sex=f hp=101 atk=77 def=92 spe=12 s_atk=95 s_def=98 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント happiness=239 hidden_power=じめん/39
+ケーシィ type=エスパー lv=50 sex=f hp=83 atk=123 def=119 spe=64 s_atk=109 s_def=55 moves=はねる,でんこうせっか,いたみわけ,どろぼう happiness=103 hidden_power=じめん/42
+ニョロモ type=みず lv=50 sex=f hp=267 atk=95 def=133 spe=108 s_atk=45 s_def=98 item=きのみジュース moves=はねる,ミラーコート,しんぴのまもり,いたみわけ happiness=66 hidden_power=じめん/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 1/256 => yes
+2p focus_band: 6/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 14/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 153/256 => yes

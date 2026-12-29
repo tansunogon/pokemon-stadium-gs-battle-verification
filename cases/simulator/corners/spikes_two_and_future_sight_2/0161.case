@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+シェルダー type=みず lv=50 sex=f hp=55 atk=139 def=105 spe=71 s_atk=48 s_def=73 moves=はねる,いやしのすず,へんしん,がまん happiness=36 hidden_power=かくとう/49
+クラブ type=みず lv=100 sex=f hp=51 atk=133 def=121 spe=85 s_atk=106 s_def=88 moves=ちきゅうなげ,やどりぎのタネ,だいばくはつ,いたみわけ hidden_power=はがね/36
+デンリュウ type=でんき lv=16 sex=m hp=16 atk=131 def=117 spe=84 s_atk=131 s_def=72 moves=ナイトヘッド,まきびし,とっしん,みらいよち happiness=119 hidden_power=いわ/68
+グライガー type=じめん/ひこう lv=50 sex=m hp=31 atk=123 def=68 spe=136 s_atk=77 s_def=59 item=せんせいのツメ moves=ミラーコート,だいばくはつ,じたばた,リフレクター hidden_power=ゴースト/68
+フーディン type=エスパー lv=50 sex=m hp=132 atk=64 def=77 spe=130 s_atk=124 s_def=77 item=せんせいのツメ moves=どろぼう,だいばくはつ,ねむりごな,でんじは hidden_power=ゴースト/36
+
+party 2p: 4
+フォレトス type=むし/はがね lv=50 sex=m hp=123 atk=57 def=108 spe=139 s_atk=68 s_def=70 moves=ちきゅうなげ,だいばくはつ,おいうち,ゆびをふる hidden_power=こおり/66
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=114 atk=43 def=64 spe=119 s_atk=126 s_def=100 item=せんせいのツメ moves=ナイトヘッド,みがわり,こうそくスピン,じばく hidden_power=はがね/54
+ユンゲラー type=エスパー lv=15 sex=m hp=17 atk=46 def=75 spe=109 s_atk=106 s_def=103 moves=ナイトヘッド,まきびし,とっしん,はねる hidden_power=かくとう/55
+スピアー type=どく/むし lv=50 sex=f hp=38 atk=134 def=74 spe=82 s_atk=70 s_def=93 item=きせきのみ moves=はかいこうせん,だましうち,リフレクター,みねうち happiness=112 hidden_power=はがね/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 8/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 1/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+1p future_damage: 16/39 => 232
+1p future_accuracy: 69/256 => yes
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p metronome: がまん
+2p bide_turns: 2/2 => 4

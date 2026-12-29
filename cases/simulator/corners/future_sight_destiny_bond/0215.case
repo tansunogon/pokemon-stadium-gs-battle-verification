@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+バタフリー type=ひこう/むし lv=50 sex=f hp=50 atk=49 def=80 spe=125 s_atk=212 s_def=102 moves=はねる,みらいよち,おいうち,こうそくスピン happiness=134 hidden_power=ひこう/46
+ウソッキー type=いわ lv=50 sex=f hp=249 atk=62 def=58 spe=113 s_atk=128 s_def=124 item=たべのこし moves=みらいよち,はねる,じばく,おいうち hidden_power=むし/40
+サンダー type=でんき/ひこう lv=50 sex=none hp=188 atk=85 def=65 spe=76 s_atk=66 s_def=131 item=きのみジュース moves=みらいよち,はねる,だましうち,だいばくはつ hidden_power=いわ/35
+
+party 2p: 3
+ギャラドス type=みず/ひこう lv=50 sex=f hp=36 atk=57 def=128 spe=108 s_atk=197 s_def=128 item=きあいのハチマキ moves=はねる,みらいよち,みちづれ,リフレクター happiness=61 hidden_power=かくとう/34
+マルマイン type=でんき lv=50 sex=none hp=211 atk=70 def=62 spe=65 s_atk=52 s_def=126 item=きのみ moves=みらいよち,はねる,バトンタッチ,みがわり hidden_power=ゴースト/59
+ポリゴン type=ノーマル lv=50 sex=none hp=205 atk=102 def=88 spe=43 s_atk=47 s_def=58 moves=みらいよち,はねる,ギガドレイン,まきつく hidden_power=どく/54
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 4/39 => 220
+1p future_accuracy: 104/256 => yes
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 26/39 => 242
+2p future_accuracy: 117/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1

@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ディグダ type=じめん lv=50 sex=m hp=57 atk=50 def=58 spe=69 s_atk=81 s_def=96 moves=どくどく,ほろびのうた,あやしいひかり,じばく happiness=247 hidden_power=みず/69
+ヘルガー type=ほのお/あく lv=50 sex=f hp=16 atk=128 def=56 spe=44 s_atk=106 s_def=140 item=せんせいのツメ moves=ナイトヘッド,バトンタッチ,なみのり,ギガドレイン hidden_power=はがね/44
+ニョロゾ type=みず lv=100 sex=m hp=11 atk=52 def=135 spe=48 s_atk=233 s_def=93 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,みらいよち hidden_power=くさ/59
+タマタマ type=くさ/エスパー lv=50 sex=f hp=110 atk=128 def=114 spe=59 s_atk=114 s_def=127 moves=でんこうせっか,ギガドレイン,リフレクター,こらえる happiness=114 hidden_power=じめん/48
+ゴースト type=どく/ゴースト lv=50 sex=f hp=187 atk=42 def=66 spe=85 s_atk=77 s_def=103 item=きあいのハチマキ moves=ギガドレイン,とっしん,やどりぎのタネ,あやしいひかり hidden_power=かくとう/42
+
+party 2p: 4
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=145 atk=122 def=84 spe=48 s_atk=99 s_def=92 moves=ちきゅうなげ,ミラーコート,みがわり,だましうち hidden_power=はがね/67
+コイル type=でんき/はがね lv=14 sex=none hp=57 atk=44 def=46 spe=100 s_atk=116 s_def=75 item=せんせいのツメ moves=ちきゅうなげ,ねむる,たいあたり,いやしのすず hidden_power=はがね/32
+タマタマ type=くさ/エスパー lv=10 sex=f hp=111 atk=70 def=131 spe=48 s_atk=152 s_def=119 moves=ナイトヘッド,まきびし,だいばくはつ,みらいよち hidden_power=でんき/50
+エビワラー type=かくとう lv=50 sex=m hp=138 atk=98 def=81 spe=74 s_atk=74 s_def=138 item=きあいのハチマキ moves=はかいこうせん,みらいよち,みがわり,まもる hidden_power=ドラゴン/42
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 42/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 6
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p
+
+turn 7
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 8
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 256/256 => no
+1p damage: 10/39 => 226
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+1p future_damage: 27/39 => 243
+1p future_accuracy: 135/256 => yes
+replace: 1p=4 2p=4
+
+turn 9
+choose: 1p=move3 2p=move2
+2p future_damage: 23/39 => 239
+2p future_accuracy: 72/256 => yes

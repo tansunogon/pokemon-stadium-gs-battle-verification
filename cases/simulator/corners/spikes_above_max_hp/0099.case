@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ラッキー type=ノーマル lv=50 sex=f hp=112 atk=134 def=122 spe=22 s_atk=74 s_def=42 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=でんき/41
+キュウコン type=ほのお lv=50 sex=f hp=124 atk=65 def=130 spe=43 s_atk=66 s_def=80 moves=はねる,くろいまなざし,はかいこうせん,ねむる happiness=173 hidden_power=ほのお/67
+エーフィ type=エスパー lv=50 sex=m hp=249 atk=68 def=118 spe=40 s_atk=89 s_def=134 item=おうごんのみ moves=はねる,カウンター,やどりぎのタネ,じこさいせい hidden_power=でんき/47
+メタモン type=ノーマル lv=50 sex=none hp=101 atk=81 def=116 spe=67 s_atk=118 s_def=97 item=おうごんのみ moves=ちきゅうなげ,はらだいこ,きしかいせい,みちづれ hidden_power=ドラゴン/66
+
+party 2p: 3
+ヒノアラシ type=ほのお lv=100 sex=m hp=102 atk=84 def=41 spe=104 s_atk=112 s_def=88 moves=まきびし,ちきゅうなげ,ゆびをふる,みらいよち hidden_power=みず/67
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=38 atk=85 def=133 spe=105 s_atk=60 s_def=118 moves=はねる,とっしん,じたばた,でんじは hidden_power=はがね/32
+オコリザル type=かくとう lv=50 sex=f hp=175 atk=109 def=136 spe=135 s_atk=139 s_def=90 item=きせきのみ moves=ふくろだたき,へんしん,だいばくはつ,ねむる hidden_power=こおり/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 1/256 => yes
+1p focus_band: 1/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move1

@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+トサキント type=みず lv=50 sex=m hp=139 atk=44 def=72 spe=108 s_atk=120 s_def=88 item=きのみ moves=はねる,みらいよち,のろい,ねむる hidden_power=くさ/67
+ドーブル type=ノーマル lv=50 sex=m hp=161 atk=97 def=93 spe=95 s_atk=134 s_def=92 item=たべのこし moves=みらいよち,はねる,くろいまなざし,まきびし happiness=169 hidden_power=はがね/67
+ヒマナッツ type=くさ lv=50 sex=m hp=146 atk=115 def=41 spe=112 s_atk=65 s_def=117 item=おうごんのみ moves=みらいよち,はねる,みねうち,おいうち happiness=189 hidden_power=かくとう/67
+
+party 2p: 3
+プリン type=ノーマル lv=50 sex=m hp=33 atk=82 def=40 spe=95 s_atk=234 s_def=62 item=たべのこし moves=はねる,みらいよち,みちづれ,ゆびをふる happiness=0 hidden_power=でんき/64
+ゴルダック type=みず lv=50 sex=m hp=222 atk=101 def=73 spe=139 s_atk=138 s_def=138 item=せんせいのツメ moves=みらいよち,はねる,のろい,へんしん happiness=18 hidden_power=じめん/58
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=207 atk=67 def=121 spe=44 s_atk=134 s_def=81 item=きあいのハチマキ moves=みらいよち,はねる,こらえる,たいあたり hidden_power=こおり/39
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 32/39 => 248
+1p future_accuracy: 149/256 => yes
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 20/39 => 236
+2p future_accuracy: 133/256 => yes
+
+turn 5
+choose: 1p=move4 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243

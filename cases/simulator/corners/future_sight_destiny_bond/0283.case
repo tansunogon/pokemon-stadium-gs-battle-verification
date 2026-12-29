@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=60 atk=128 def=132 spe=112 s_atk=111 s_def=41 item=たべのこし moves=はねる,みらいよち,おいうち,いやしのすず happiness=169 hidden_power=いわ/36
+コラッタ type=ノーマル lv=50 sex=f hp=188 atk=61 def=84 spe=88 s_atk=83 s_def=40 moves=みらいよち,はねる,ゆびをふる,カウンター hidden_power=でんき/49
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=174 atk=75 def=126 spe=93 s_atk=96 s_def=102 item=たべのこし moves=みらいよち,はねる,じたばた,くろいまなざし hidden_power=かくとう/45
+
+party 2p: 3
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=29 atk=42 def=126 spe=112 s_atk=157 s_def=48 item=せんせいのツメ moves=はねる,みらいよち,みちづれ,がまん happiness=43 hidden_power=かくとう/40
+ビードル type=どく/むし lv=50 sex=m hp=224 atk=61 def=44 spe=115 s_atk=40 s_def=114 moves=みらいよち,はねる,だましうち,みねうち happiness=71 hidden_power=ドラゴン/52
+ツボツボ type=むし/いわ lv=50 sex=f hp=198 atk=66 def=123 spe=85 s_atk=76 s_def=47 item=おうごんのみ moves=みらいよち,はねる,ふくろだたき,くろいまなざし hidden_power=ゴースト/47
+
+turn 1
+choose: 1p=move2 2p=move2
+2p quick_claw: 179/256 => no
+both speed_tie: 1/2 => 1p
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 24/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 71/256 => no
+both speed_tie: 2/2 => 2p
+1p future_damage: 5/39 => 221
+1p future_accuracy: 85/256 => yes
+2p future_damage: 3/39 => 219
+2p future_accuracy: 65/256 => yes
+replace: 1p=2 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move4
+1p metronome: マッハパンチ
+1p crit: 18/256 => no
+1p damage: 26/39 => 242

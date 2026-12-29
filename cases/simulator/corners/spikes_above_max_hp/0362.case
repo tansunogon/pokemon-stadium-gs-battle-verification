@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+ブーバー type=ほのお lv=100 sex=m hp=130 atk=107 def=135 spe=105 s_atk=127 s_def=99 moves=まきびし,ちきゅうなげ,しんぴのまもり,のろい hidden_power=ゴースト/68
+ウパー type=みず/じめん lv=50 sex=m hp=96 atk=139 def=110 spe=81 s_atk=50 s_def=62 moves=はねる,たいあたり,じたばた,あやしいひかり hidden_power=エスパー/62
+ウパー type=みず/じめん lv=50 sex=m hp=82 atk=63 def=106 spe=130 s_atk=100 s_def=75 item=きのみジュース moves=がまん,ゆびをふる,ふきとばし,カウンター hidden_power=エスパー/57
+
+party 2p: 4
+ミュウ type=エスパー lv=50 sex=none hp=114 atk=50 def=69 spe=55 s_atk=51 s_def=95 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=ひこう/64
+ハリーセン type=みず/どく lv=50 sex=f hp=69 atk=48 def=95 spe=54 s_atk=70 s_def=83 moves=はねる,はかいこうせん,みがわり,じたばた hidden_power=かくとう/44
+フシギダネ type=くさ/どく lv=50 sex=m hp=272 atk=92 def=94 spe=82 s_atk=111 s_def=66 item=たべのこし moves=はねる,まもる,こらえる,みちづれ hidden_power=むし/69
+ヒマナッツ type=くさ lv=50 sex=m hp=142 atk=46 def=123 spe=73 s_atk=92 s_def=129 item=きのみ moves=しんぴのまもり,ゆびをふる,はかいこうせん,アンコール happiness=254 hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 1/256 => yes
+2p focus_band: 29/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move1 2p=move2
+2p protect: 188/255 => yes

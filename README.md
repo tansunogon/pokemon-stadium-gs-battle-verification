@@ -37,6 +37,13 @@
 - `corners/spikes_three_and_future_sight/`: 2P 側の代わりのポケモンが、3 匹続けて まきびし で倒れる場面。
 - `corners/spikes_survive_at_zero/`: まきびし で HP 0 のポケモンが攻撃を耐える場面と、そのあとで最大HPを超えた HP の扱い。
 
+0008 のあとに、次の 4 つを合わせて 1600 件足しました。**足したケースでの検証は、まだ行っていません。**
+
+- `corners/spikes_two_and_future_sight_2/`: `corners/spikes_two_and_future_sight/` と同じ場面を、別の乱数で作ったもの。
+- `corners/future_sight_destiny_bond/`: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる場面。
+- `corners/spikes_released_last_move/`: その場で出た みらいよち のあとに、アンコール・かなしばり・うらみ を使う場面。
+- `corners/spikes_above_max_hp/`: 最大HPを超えたポケモンが プレゼント を受ける場面と、じたばた・きしかいせい を使う場面。
+
 ## 結果
 
 | 回 | シミュレーター | ドキュメント | ケース | 一致率 |

@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+シードラ type=みず lv=15 sex=m hp=131 atk=63 def=66 spe=76 s_atk=54 s_def=87 moves=ナイトヘッド,だいばくはつ,ギガドレイン,なみのり hidden_power=かくとう/57
+ベトベトン type=どく lv=16 sex=m hp=17 atk=135 def=46 spe=107 s_atk=86 s_def=45 moves=ちきゅうなげ,やどりぎのタネ,あさのひざし,じばく hidden_power=いわ/64
+ビリリダマ type=でんき lv=10 sex=none hp=19 atk=135 def=133 spe=117 s_atk=115 s_def=136 moves=ちきゅうなげ,まきびし,だましうち,みらいよち hidden_power=ドラゴン/33
+
+party 2p: 5
+シャワーズ type=みず lv=50 sex=m hp=16 atk=81 def=84 spe=80 s_atk=105 s_def=58 item=きあいのハチマキ moves=どくどく,とっしん,のろい,じこさいせい hidden_power=ゴースト/52
+イーブイ type=ノーマル lv=15 sex=m hp=17 atk=103 def=129 spe=91 s_atk=42 s_def=67 moves=ちきゅうなげ,まもる,アンコール,あさのひざし hidden_power=エスパー/70
+ガルーラ type=ノーマル lv=16 sex=f hp=11 atk=82 def=132 spe=65 s_atk=110 s_def=110 moves=ナイトヘッド,まきびし,はねる hidden_power=エスパー/37
+ヒメグマ type=ノーマル lv=50 sex=f hp=245 atk=133 def=98 spe=111 s_atk=89 s_def=94 item=きせきのみ moves=アンコール,はねる,ねむりごな,くろいまなざし happiness=133 hidden_power=こおり/32
+チコリータ type=くさ lv=50 sex=m hp=190 atk=42 def=64 spe=81 s_atk=113 s_def=100 item=おうごんのみ moves=ねむる,あやしいひかり,ほろびのうた,しんぴのまもり hidden_power=はがね/62
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 2/39 => 218
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 27/39 => 243
+1p future_accuracy: 248/256 => no
+2p encore_turns: 1/4 => 3
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 34/39 => 250
+
+turn 11
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 16/39 => 232

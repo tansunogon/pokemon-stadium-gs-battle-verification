@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+ロコン type=ほのお lv=50 sex=m hp=61 atk=120 def=107 spe=132 s_atk=63 s_def=73 moves=はねる,バトンタッチ,まきつく,だいばくはつ happiness=7 hidden_power=あく/55
+ギャロップ type=ほのお lv=50 sex=m hp=93 atk=78 def=93 spe=96 s_atk=81 s_def=86 moves=ちきゅうなげ,カウンター,しんぴのまもり,こらえる hidden_power=じめん/62
+ワンリキー type=かくとう lv=34 sex=m hp=62 atk=109 def=62 spe=45 s_atk=134 s_def=82 moves=ちきゅうなげ,まきびし,とっしん,みらいよち hidden_power=でんき/31
+スピアー type=どく/むし lv=50 sex=m hp=193 atk=69 def=57 spe=74 s_atk=79 s_def=100 moves=おいうち,こうそくスピン,どろぼう,こらえる happiness=224 hidden_power=みず/65
+
+party 2p: 4
+ブビィ type=ほのお lv=55 sex=m hp=197 atk=85 def=92 spe=41 s_atk=119 s_def=45 moves=ちきゅうなげ,カウンター,あやしいひかり,じこさいせい hidden_power=ひこう/44
+ニドリーノ type=どく lv=82 sex=m hp=51 atk=105 def=101 spe=96 s_atk=76 s_def=128 moves=ちきゅうなげ,ギガドレイン,ねむる,くろいまなざし happiness=123 hidden_power=みず/42
+ブルー type=ノーマル lv=55 sex=f hp=38 atk=96 def=46 spe=134 s_atk=99 s_def=48 moves=ちきゅうなげ,まきびし,とっしん,はねる happiness=230 hidden_power=かくとう/53
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=190 atk=105 def=99 spe=74 s_atk=82 s_def=83 item=おうごんのみ moves=ねむる,じこさいせい,とっしん,くろいまなざし happiness=71 hidden_power=エスパー/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 23/39 => 239
+1p future_accuracy: 70/256 => yes
+replace: 1p=4 2p=2
+replace: 2p=4
+
+turn 9
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 7/256 => yes
+1p damage: 25/39 => 241

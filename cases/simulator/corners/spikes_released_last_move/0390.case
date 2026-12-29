@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+オオタチ type=ノーマル lv=50 sex=f hp=51 atk=53 def=132 spe=50 s_atk=91 s_def=100 moves=どくのこな,なみのり,でんじは,ほろびのうた happiness=39 hidden_power=ひこう/32
+エンテイ type=ほのお lv=16 sex=none hp=57 atk=119 def=129 spe=41 s_atk=122 s_def=88 item=せんせいのツメ moves=ちきゅうなげ,たいあたり,どくどく,しんぴのまもり hidden_power=かくとう/47
+ブースター type=ほのお lv=55 sex=f hp=54 atk=73 def=66 spe=85 s_atk=80 s_def=61 moves=ちきゅうなげ,まきびし,はねる happiness=117 hidden_power=かくとう/40
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=133 atk=78 def=83 spe=137 s_atk=42 s_def=82 moves=かなしばり,はねる,ねむりごな,だいばくはつ hidden_power=むし/62
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=167 atk=42 def=53 spe=95 s_atk=126 s_def=104 item=せんせいのツメ moves=すなあらし,とっしん,なみのり,くろいまなざし hidden_power=ひこう/58
+
+party 2p: 4
+サンダース type=でんき lv=50 sex=f hp=131 atk=81 def=63 spe=125 s_atk=113 s_def=106 moves=ちきゅうなげ,みちづれ,じばく,じこさいせい hidden_power=ひこう/41
+ムチュール type=こおり/エスパー lv=50 sex=f hp=20 atk=94 def=76 spe=133 s_atk=132 s_def=84 item=せんせいのツメ moves=ナイトヘッド,ミラーコート,ふくろだたき,なみのり hidden_power=あく/31
+ニャース type=ノーマル lv=50 sex=m hp=63 atk=78 def=60 spe=44 s_atk=170 s_def=104 moves=ナイトヘッド,まきびし,ねごと,みらいよち hidden_power=じめん/56
+バクフーン type=ほのお lv=50 sex=m hp=195 atk=100 def=121 spe=138 s_atk=114 s_def=96 item=たべのこし moves=だましうち,とっしん,いやしのすず,みがわり hidden_power=じめん/51
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p sleep: 11/19 => 3
+2p sleep_talk: みらいよち
+2p future_damage: 39/39 => 255
+2p future_accuracy: 147/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move3
+1p accuracy: 1/256 => yes
+2p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=move2 2p=move4

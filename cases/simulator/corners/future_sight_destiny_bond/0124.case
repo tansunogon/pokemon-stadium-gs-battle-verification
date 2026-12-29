@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 2
+グライガー type=じめん/ひこう lv=50 sex=m hp=137 atk=84 def=81 spe=98 s_atk=105 s_def=130 item=きのみジュース moves=はねる,みらいよち,じたばた,ほえる hidden_power=あく/62
+ヒマナッツ type=くさ lv=50 sex=m hp=125 atk=91 def=75 spe=53 s_atk=81 s_def=86 moves=みらいよち,はねる,すなあらし,ゆびをふる hidden_power=エスパー/66
+
+party 2p: 2
+モルフォン type=どく/むし lv=50 sex=m hp=13 atk=111 def=128 spe=54 s_atk=115 s_def=137 item=おうごんのみ moves=はねる,みらいよち,みちづれ,でんじは hidden_power=こおり/52
+ルギア type=ひこう/エスパー lv=50 sex=none hp=120 atk=108 def=125 spe=133 s_atk=73 s_def=90 item=せんせいのツメ moves=みらいよち,はねる,まもる,はらだいこ hidden_power=こおり/32
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 27/39 => 243
+1p future_accuracy: 6/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 45/256 => yes
+2p future_damage: 16/39 => 232
+2p future_accuracy: 19/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+2p quick_claw: 42/256 => yes

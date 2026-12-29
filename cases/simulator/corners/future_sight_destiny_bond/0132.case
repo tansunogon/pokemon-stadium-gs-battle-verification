@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+チコリータ type=くさ lv=50 sex=f hp=77 atk=57 def=56 spe=132 s_atk=201 s_def=110 item=たべのこし moves=はねる,みらいよち,リフレクター,ほえる hidden_power=じめん/33
+ラッキー type=ノーマル lv=50 sex=f hp=211 atk=75 def=111 spe=80 s_atk=77 s_def=60 item=きのみ moves=みらいよち,はねる,みちづれ,でんこうせっか happiness=73 hidden_power=あく/53
+ポリゴン type=ノーマル lv=50 sex=none hp=211 atk=63 def=102 spe=46 s_atk=96 s_def=138 item=きのみ moves=みらいよち,はねる,ミラーコート,ギガドレイン hidden_power=ひこう/44
+
+party 2p: 3
+アンノーン type=エスパー lv=50 sex=none hp=45 atk=112 def=110 spe=74 s_atk=234 s_def=133 item=たべのこし moves=はねる,みらいよち,みちづれ,ねむりごな happiness=94 hidden_power=ゴースト/47
+リザードン type=ほのお/ひこう lv=50 sex=f hp=217 atk=67 def=102 spe=62 s_atk=66 s_def=105 item=おうごんのみ moves=みらいよち,はねる,はらだいこ,でんじは hidden_power=はがね/47
+ガルーラ type=ノーマル lv=50 sex=f hp=110 atk=81 def=57 spe=91 s_atk=46 s_def=57 moves=みらいよち,はねる,こうそくスピン,とっしん happiness=125 hidden_power=ほのお/62
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 34/39 => 250
+1p future_accuracy: 178/256 => yes
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 2/39 => 218
+2p future_accuracy: 86/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2

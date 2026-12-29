@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 2
+ハガネール type=じめん/はがね lv=50 sex=f hp=67 atk=54 def=122 spe=96 s_atk=181 s_def=114 item=たべのこし moves=はねる,みらいよち,きしかいせい,おいうち hidden_power=エスパー/43
+ニョロボン type=みず/かくとう lv=50 sex=f hp=137 atk=113 def=68 spe=71 s_atk=91 s_def=81 item=たべのこし moves=みらいよち,はねる,でんこうせっか,しんぴのまもり hidden_power=ゴースト/42
+
+party 2p: 2
+ゴマゾウ type=じめん lv=50 sex=f hp=20 atk=40 def=76 spe=75 s_atk=249 s_def=40 moves=はねる,みらいよち,みちづれ,ちきゅうなげ hidden_power=いわ/47
+ギャラドス type=みず/ひこう lv=50 sex=f hp=221 atk=101 def=133 spe=41 s_atk=46 s_def=134 item=きのみジュース moves=みらいよち,はねる,だいばくはつ,がまん hidden_power=ゴースト/43
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 22/39 => 238
+1p future_accuracy: 160/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 8/39 => 224
+2p future_accuracy: 216/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move1

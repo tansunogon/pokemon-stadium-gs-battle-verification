@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+スターミー type=みず/エスパー lv=100 sex=none hp=200 atk=49 def=119 spe=131 s_atk=110 s_def=139 moves=ちきゅうなげ,すなあらし,ねむりごな,みらいよち happiness=96 hidden_power=エスパー/52
+ブーバー type=ほのお lv=55 sex=m hp=16 atk=81 def=92 spe=61 s_atk=49 s_def=125 moves=ちきゅうなげ,はかいこうせん,ねむりごな,ミラーコート hidden_power=エスパー/54
+ブラッキー type=あく lv=10 sex=m hp=62 atk=80 def=111 spe=67 s_atk=129 s_def=52 moves=ナイトヘッド,まきびし,でんこうせっか,はねる hidden_power=こおり/44
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=159 atk=110 def=49 spe=72 s_atk=91 s_def=46 item=たべのこし moves=ねむる,だいばくはつ,みねうち,あやしいひかり hidden_power=ドラゴン/60
+
+party 2p: 4
+バクフーン type=ほのお lv=50 sex=m hp=101 atk=111 def=140 spe=139 s_atk=132 s_def=126 item=きあいのハチマキ moves=どくのこな,ギガドレイン,でんじは,ちきゅうなげ hidden_power=エスパー/53
+ラプラス type=みず/こおり lv=14 sex=f hp=56 atk=138 def=67 spe=93 s_atk=84 s_def=132 item=たべのこし moves=ナイトヘッド,はらだいこ,でんこうせっか,ねむる hidden_power=ほのお/42
+ブースター type=ほのお lv=55 sex=m hp=11 atk=118 def=113 spe=124 s_atk=200 s_def=66 moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=ゴースト/51
+ニドキング type=どく/じめん lv=50 sex=m hp=160 atk=42 def=88 spe=121 s_atk=74 s_def=136 moves=ふくろだたき,とっしん,やどりぎのタネ,こうそくスピン hidden_power=でんき/47
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+replace: 2p=2
+replace: 2p=1
+2p future_damage: 30/39 => 246
+2p future_accuracy: 216/256 => yes
+replace: 1p=2 2p=4
+replace: 1p=1
+
+turn 9
+choose: 1p=move4 2p=move1
+2p crit: 5/256 => yes
+2p damage: 26/39 => 242
+2p crit: 57/256 => no

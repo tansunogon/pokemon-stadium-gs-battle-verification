@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ウソッキー type=いわ lv=10 sex=m hp=129 atk=105 def=99 spe=126 s_atk=122 s_def=108 moves=ナイトヘッド,のろい,ミラーコート,リフレクター hidden_power=ゴースト/59
+ジュゴン type=みず/こおり lv=15 sex=f hp=57 atk=56 def=109 spe=45 s_atk=116 s_def=124 item=せんせいのツメ moves=ナイトヘッド,きしかいせい,バトンタッチ,ギガドレイン hidden_power=みず/32
+ナッシー type=くさ/エスパー lv=15 sex=f hp=16 atk=76 def=137 spe=100 s_atk=51 s_def=125 moves=ナイトヘッド,まきびし,だいばくはつ,はねる hidden_power=みず/36
+フシギソウ type=くさ/どく lv=50 sex=m hp=18 atk=74 def=125 spe=42 s_atk=87 s_def=123 item=きあいのハチマキ moves=みねうち,ほろびのうた,バトンタッチ,まきびし happiness=30 hidden_power=みず/67
+マンタイン type=みず/ひこう lv=50 sex=f hp=188 atk=105 def=102 spe=122 s_atk=136 s_def=62 item=きせきのみ moves=みらいよち,ほろびのうた,ちきゅうなげ,ふきとばし happiness=62 hidden_power=どく/46
+
+party 2p: 5
+アリゲイツ type=みず lv=50 sex=m hp=11 atk=77 def=71 spe=107 s_atk=68 s_def=103 item=きあいのハチマキ moves=どくどく,あさのひざし,あやしいひかり,おいうち hidden_power=かくとう/48
+ゴルダック type=みず lv=50 sex=f hp=16 atk=106 def=40 spe=117 s_atk=68 s_def=78 item=きあいのハチマキ moves=ナイトヘッド,あさのひざし,じこさいせい,へんしん hidden_power=いわ/50
+セレビィ type=くさ/エスパー lv=14 sex=none hp=16 atk=49 def=51 spe=135 s_atk=247 s_def=50 moves=ちきゅうなげ,まきびし,だいばくはつ,みらいよち hidden_power=どく/37
+セレビィ type=くさ/エスパー lv=50 sex=none hp=27 atk=68 def=71 spe=58 s_atk=78 s_def=45 item=せんせいのツメ moves=きしかいせい,こらえる,へんしん,カウンター happiness=21 hidden_power=ゴースト/61
+アリアドス type=どく/むし lv=50 sex=f hp=71 atk=46 def=82 spe=111 s_atk=97 s_def=136 item=たべのこし moves=ゆびをふる,ふくろだたき,みちづれ,いやしのすず happiness=242 hidden_power=くさ/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 16/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 19/39 => 235
+replace: 1p=2 2p=2
+replace: 1p=5 2p=1
+replace: 2p=5
+2p future_damage: 35/39 => 251
+2p future_accuracy: 230/256 => no
+
+turn 9
+choose: 1p=move2 2p=move4

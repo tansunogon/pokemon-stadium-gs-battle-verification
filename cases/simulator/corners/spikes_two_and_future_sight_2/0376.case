@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ウリムー type=こおり/じめん lv=10 sex=m hp=143 atk=82 def=79 spe=89 s_atk=136 s_def=119 moves=ナイトヘッド,みらいよち,しんぴのまもり,カウンター happiness=57 hidden_power=くさ/67
+ブラッキー type=あく lv=50 sex=m hp=73 atk=69 def=109 spe=135 s_atk=68 s_def=79 item=きあいのハチマキ moves=ちきゅうなげ,ふきとばし,なみのり,カウンター happiness=19 hidden_power=みず/42
+アーボ type=どく lv=15 sex=m hp=17 atk=123 def=116 spe=76 s_atk=170 s_def=95 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=どく/55
+ズバット type=どく/ひこう lv=50 sex=f hp=27 atk=95 def=77 spe=117 s_atk=106 s_def=40 item=せんせいのツメ moves=がまん,ねむる,しんぴのまもり,リフレクター happiness=61 hidden_power=じめん/32
+ニドラン♀ type=どく lv=50 sex=f hp=122 atk=63 def=87 spe=69 s_atk=135 s_def=120 item=せんせいのツメ moves=あさのひざし,ゆびをふる,ほえる,じこさいせい hidden_power=でんき/60
+
+party 2p: 4
+ウツボット type=くさ/どく lv=50 sex=f hp=11 atk=114 def=69 spe=74 s_atk=121 s_def=120 item=きあいのハチマキ moves=はねる,リフレクター,どろぼう,すなあらし hidden_power=くさ/39
+ゴーリキー type=かくとう lv=50 sex=m hp=53 atk=107 def=105 spe=112 s_atk=66 s_def=128 item=せんせいのツメ moves=ナイトヘッド,いたみわけ,ほえる,カウンター happiness=25 hidden_power=はがね/50
+ヒノアラシ type=ほのお lv=16 sex=m hp=17 atk=121 def=81 spe=46 s_atk=142 s_def=104 item=きあいのハチマキ moves=ナイトヘッド,まきびし,じばく,みらいよち happiness=22 hidden_power=くさ/42
+ラッキー type=ノーマル lv=50 sex=f hp=19 atk=97 def=83 spe=85 s_atk=103 s_def=98 item=せんせいのツメ moves=こうそくスピン,くろいまなざし,だましうち,みらいよち hidden_power=いわ/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 16/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 38/39 => 254
+1p accuracy: 1/256 => yes
+2p focus_band: 174/256 => no
+replace: 2p=2
+replace: 2p=1
+2p future_damage: 29/39 => 245
+2p future_accuracy: 232/256 => no
+replace: 2p=4
+
+turn 9
+choose: 1p=move2 2p=move3
+2p quick_claw: 173/256 => no
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+replace: 1p=2

@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+デリバード type=こおり/ひこう lv=10 sex=m hp=182 atk=86 def=43 spe=100 s_atk=65 s_def=42 moves=ナイトヘッド,じばく,みねうち,こうそくスピン hidden_power=こおり/54
+ヌオー type=みず/じめん lv=55 sex=m hp=16 atk=58 def=137 spe=136 s_atk=78 s_def=123 item=たべのこし moves=ちきゅうなげ,ねむりごな,しんぴのまもり,じばく happiness=49 hidden_power=ゴースト/57
+マルマイン type=でんき lv=55 sex=none hp=52 atk=128 def=93 spe=52 s_atk=170 s_def=104 moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち hidden_power=エスパー/53
+カブトプス type=みず/いわ lv=50 sex=m hp=139 atk=125 def=56 spe=134 s_atk=123 s_def=118 item=おうごんのみ moves=じばく,あさのひざし,たいあたり,じこさいせい hidden_power=はがね/51
+プテラ type=ひこう/いわ lv=50 sex=m hp=176 atk=40 def=100 spe=58 s_atk=55 s_def=64 item=きあいのハチマキ moves=あさのひざし,はらだいこ,みがわり,じこさいせい happiness=216 hidden_power=くさ/45
+
+party 2p: 4
+ゴースト type=どく/ゴースト lv=50 sex=f hp=11 atk=99 def=80 spe=103 s_atk=85 s_def=120 item=きあいのハチマキ moves=どくどく,でんじは,ミラーコート,おいうち hidden_power=あく/32
+ミルタンク type=ノーマル lv=14 sex=f hp=56 atk=87 def=109 spe=92 s_atk=114 s_def=61 item=せんせいのツメ moves=ナイトヘッド,まきつく,いたみわけ,たいあたり hidden_power=でんき/61
+タッツー type=みず lv=46 sex=f hp=56 atk=137 def=76 spe=110 s_atk=249 s_def=44 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=ひこう/34
+オタチ type=ノーマル lv=50 sex=m hp=172 atk=80 def=102 spe=56 s_atk=54 s_def=81 item=おうごんのみ moves=ふくろだたき,はらだいこ,じたばた,すなあらし happiness=161 hidden_power=でんき/56
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 2/39 => 218
+replace: 2p=2
+replace: 2p=1
+2p future_damage: 11/39 => 227
+2p future_accuracy: 121/256 => yes
+replace: 1p=2 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+replace: 1p=1

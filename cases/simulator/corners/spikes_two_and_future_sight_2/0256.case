@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+オニスズメ type=ノーマル/ひこう lv=14 sex=f hp=126 atk=61 def=131 spe=127 s_atk=122 s_def=94 moves=ちきゅうなげ,みねうち,だましうち,じばく hidden_power=いわ/49
+ヒメグマ type=ノーマル lv=50 sex=m hp=11 atk=103 def=72 spe=119 s_atk=96 s_def=115 moves=ちきゅうなげ,バトンタッチ,どくどく,こうそくスピン hidden_power=ゴースト/69
+ゼニガメ type=みず lv=50 sex=f hp=17 atk=50 def=54 spe=99 s_atk=151 s_def=137 moves=ちきゅうなげ,まきびし,みちづれ,みらいよち hidden_power=ひこう/35
+エレキッド type=でんき lv=50 sex=m hp=87 atk=119 def=94 spe=125 s_atk=45 s_def=126 item=おうごんのみ moves=きしかいせい,なみのり,まきびし,ねむる hidden_power=あく/47
+
+party 2p: 5
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=16 atk=67 def=139 spe=85 s_atk=57 s_def=93 moves=どくどく,でんじは,リフレクター,はかいこうせん happiness=63 hidden_power=はがね/69
+ルージュラ type=こおり/エスパー lv=10 sex=f hp=57 atk=127 def=94 spe=52 s_atk=106 s_def=45 item=せんせいのツメ moves=ちきゅうなげ,あさのひざし,アンコール,みがわり happiness=36 hidden_power=ゴースト/50
+ライコウ type=でんき lv=15 sex=none hp=57 atk=111 def=87 spe=102 s_atk=139 s_def=66 moves=ナイトヘッド,まきびし,みちづれ,みらいよち happiness=177 hidden_power=あく/40
+ランターン type=みず/でんき lv=50 sex=m hp=92 atk=87 def=103 spe=123 s_atk=90 s_def=95 item=たべのこし moves=みらいよち,じこさいせい,へんしん,みねうち hidden_power=じめん/51
+スリープ type=エスパー lv=50 sex=f hp=129 atk=129 def=139 spe=62 s_atk=52 s_def=107 item=せんせいのツメ moves=のろい,でんこうせっか,でんじは,みらいよち hidden_power=みず/36
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 206/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p future_damage: 17/39 => 233
+1p future_accuracy: 28/256 => yes
+2p future_damage: 11/39 => 227
+2p future_accuracy: 104/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 2p=5
+
+turn 9
+choose: 1p=move2 2p=move4
+2p quick_claw: 34/256 => yes
+1p crit: 18/256 => no
+1p damage: 3/39 => 219

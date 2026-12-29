@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+マンキー type=かくとう lv=50 sex=f hp=14 atk=76 def=85 spe=42 s_atk=179 s_def=132 item=おうごんのみ moves=はねる,みらいよち,みちづれ,はかいこうせん hidden_power=いわ/46
+ピィ type=ノーマル lv=50 sex=f hp=222 atk=64 def=44 spe=52 s_atk=107 s_def=93 item=きあいのハチマキ moves=みらいよち,はねる,いやしのすず,みがわり hidden_power=ほのお/52
+ガラガラ type=じめん lv=50 sex=f hp=120 atk=66 def=80 spe=76 s_atk=72 s_def=84 item=たべのこし moves=みらいよち,はねる,こらえる,ミラーコート happiness=44 hidden_power=あく/46
+
+party 2p: 3
+パルシェン type=みず/こおり lv=50 sex=f hp=168 atk=106 def=123 spe=72 s_atk=127 s_def=102 item=きあいのハチマキ moves=はねる,みらいよち,あやしいひかり,どろぼう hidden_power=ゴースト/41
+パルシェン type=みず/こおり lv=50 sex=f hp=149 atk=132 def=90 spe=82 s_atk=41 s_def=76 item=きのみジュース moves=みらいよち,はねる,だいばくはつ,ねむる happiness=134 hidden_power=どく/36
+ベイリーフ type=くさ lv=50 sex=m hp=166 atk=77 def=131 spe=94 s_atk=75 s_def=101 item=たべのこし moves=みらいよち,はねる,どくどく,だましうち happiness=210 hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p future_damage: 26/39 => 242
+1p future_accuracy: 229/256 => yes
+2p future_damage: 3/39 => 219
+2p future_accuracy: 229/256 => yes
+2p focus_band: 41/256 => no
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move1 2p=move1

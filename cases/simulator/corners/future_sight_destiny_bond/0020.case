@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+カラカラ type=じめん lv=50 sex=m hp=30 atk=90 def=106 spe=92 s_atk=198 s_def=125 moves=はねる,みらいよち,みちづれ,ねむる hidden_power=はがね/57
+キャタピー type=むし lv=50 sex=m hp=234 atk=72 def=115 spe=92 s_atk=105 s_def=108 item=せんせいのツメ moves=みらいよち,はねる,ちきゅうなげ,アンコール happiness=130 hidden_power=いわ/64
+ミニリュウ type=ドラゴン lv=50 sex=m hp=220 atk=46 def=92 spe=107 s_atk=62 s_def=62 item=きのみ moves=みらいよち,はねる,ふきとばし,こうそくスピン hidden_power=ひこう/52
+
+party 2p: 2
+タッツー type=みず lv=50 sex=f hp=82 atk=88 def=120 spe=121 s_atk=223 s_def=42 item=きのみジュース moves=はねる,みらいよち,どくどく,へんしん hidden_power=ひこう/31
+サニーゴ type=みず/いわ lv=50 sex=f hp=171 atk=77 def=87 spe=72 s_atk=72 s_def=92 item=きあいのハチマキ moves=みらいよち,はねる,きしかいせい,アンコール hidden_power=でんき/43
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p future_damage: 28/39 => 244
+1p future_accuracy: 152/256 => yes
+2p future_damage: 18/39 => 234
+2p future_accuracy: 127/256 => yes
+replace: 1p=3 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move3

@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+ノコッチ type=ノーマル lv=31 sex=f hp=148 atk=108 def=95 spe=93 s_atk=83 s_def=140 moves=ナイトヘッド,ねむりごな,いやしのすず,やどりぎのタネ happiness=174 hidden_power=エスパー/40
+サイドン type=じめん/いわ lv=50 sex=f hp=51 atk=104 def=126 spe=73 s_atk=124 s_def=46 moves=ナイトヘッド,なみのり,でんじは,いたみわけ hidden_power=ほのお/39
+エイパム type=ノーマル lv=61 sex=f hp=18 atk=46 def=113 spe=189 s_atk=124 s_def=84 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち happiness=52 hidden_power=みず/44
+
+party 2p: 4
+カメール type=みず lv=50 sex=f hp=35 atk=111 def=80 spe=129 s_atk=139 s_def=70 item=きあいのハチマキ moves=どくどく,たいあたり,ギガドレイン,じたばた hidden_power=かくとう/49
+ニドクイン type=どく/じめん lv=50 sex=f hp=56 atk=117 def=137 spe=42 s_atk=139 s_def=66 item=せんせいのツメ moves=ナイトヘッド,いやしのすず,みねうち,ふきとばし hidden_power=どく/57
+レディバ type=ひこう/むし lv=14 sex=f hp=62 atk=45 def=126 spe=111 s_atk=114 s_def=101 moves=ちきゅうなげ,まきびし,はねる hidden_power=はがね/42
+キャタピー type=むし lv=50 sex=f hp=151 atk=56 def=41 spe=21 s_atk=115 s_def=104 moves=アンコール,はねる,ねむりごな,がまん hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 221/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 2/39 => 218
+1p future_accuracy: 169/256 => yes
+2p encore_turns: 2/4 => 4
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+1p accuracy: 1/256 => yes
+
+turn 11
+choose: 1p=move4 2p=move3
+1p crit: 88/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 162/256 => yes
+2p accuracy: 192/256 => no

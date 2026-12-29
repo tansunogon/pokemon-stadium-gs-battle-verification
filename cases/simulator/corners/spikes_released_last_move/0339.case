@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=18 atk=98 def=118 spe=44 s_atk=63 s_def=105 moves=はねる,ねむりごな,みらいよち,ふきとばし happiness=132 hidden_power=ほのお/47
+ミルタンク type=ノーマル lv=100 sex=f hp=15 atk=127 def=85 spe=105 s_atk=40 s_def=87 item=きあいのハチマキ moves=ナイトヘッド,がまん,へんしん,でんこうせっか happiness=248 hidden_power=どく/67
+ハクリュー type=ドラゴン lv=50 sex=f hp=16 atk=75 def=118 spe=50 s_atk=106 s_def=134 moves=ちきゅうなげ,まきびし,はねる hidden_power=ドラゴン/32
+ハピナス type=ノーマル lv=50 sex=f hp=198 atk=58 def=68 spe=37 s_atk=71 s_def=123 item=たべのこし moves=かなしばり,はねる,ねむりごな,バトンタッチ hidden_power=じめん/57
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=125 atk=59 def=72 spe=113 s_atk=110 s_def=92 item=きあいのハチマキ moves=ねむる,じたばた,どくどく,ふくろだたき happiness=6 hidden_power=エスパー/41
+
+party 2p: 5
+ヤドラン type=みず/エスパー lv=16 sex=f hp=147 atk=111 def=101 spe=40 s_atk=110 s_def=117 moves=ナイトヘッド,あさのひざし,ちきゅうなげ,やどりぎのタネ happiness=17 hidden_power=あく/45
+アリゲイツ type=みず lv=14 sex=m hp=115 atk=117 def=97 spe=98 s_atk=125 s_def=97 item=せんせいのツメ moves=ちきゅうなげ,きしかいせい,じたばた,ミラーコート hidden_power=ドラゴン/46
+スターミー type=みず/エスパー lv=15 sex=none hp=58 atk=75 def=66 spe=174 s_atk=238 s_def=50 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だましうち,みらいよち hidden_power=むし/70
+イワーク type=じめん/いわ lv=50 sex=m hp=160 atk=98 def=64 spe=118 s_atk=87 s_def=73 item=おうごんのみ moves=どろぼう,ちきゅうなげ,のろい,だましうち happiness=180 hidden_power=むし/66
+アリゲイツ type=みず lv=50 sex=f hp=192 atk=44 def=136 spe=96 s_atk=93 s_def=54 item=きのみジュース moves=まきびし,いやしのすず,どくどく,がまん hidden_power=いわ/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 126/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 17/39 => 233
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 35/39 => 251
+2p future_accuracy: 200/256 => yes
+1p accuracy: 1/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move3 2p=move4
+1p accuracy: 57/256 => yes
+1p sleep: 11/19 => 3

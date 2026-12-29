@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+チコリータ type=くさ lv=16 sex=m hp=156 atk=76 def=106 spe=107 s_atk=137 s_def=137 moves=ちきゅうなげ,ねむりごな,じばく,たいあたり happiness=245 hidden_power=むし/44
+オムスター type=みず/いわ lv=16 sex=m hp=16 atk=128 def=77 spe=125 s_atk=137 s_def=96 item=きあいのハチマキ moves=ちきゅうなげ,どくどく,いやしのすず,リフレクター happiness=29 hidden_power=でんき/42
+オドシシ type=ノーマル lv=55 sex=m hp=20 atk=59 def=112 spe=20 s_atk=168 s_def=51 moves=ナイトヘッド,まきびし,ねごと,みらいよち happiness=88 hidden_power=くさ/61
+ゴルダック type=みず lv=50 sex=m hp=116 atk=111 def=86 spe=130 s_atk=139 s_def=76 item=きのみ moves=じばく,なみのり,でんこうせっか,まきつく happiness=188 hidden_power=ひこう/53
+
+party 2p: 4
+オオタチ type=ノーマル lv=50 sex=f hp=18 atk=112 def=108 spe=44 s_atk=106 s_def=132 moves=どくどく,きしかいせい,みらいよち,でんこうせっか hidden_power=はがね/47
+エーフィ type=エスパー lv=14 sex=m hp=18 atk=50 def=44 spe=90 s_atk=94 s_def=74 item=きあいのハチマキ moves=ちきゅうなげ,でんじは,いたみわけ,でんこうせっか hidden_power=ドラゴン/40
+テッポウオ type=みず lv=16 sex=f hp=62 atk=76 def=96 spe=53 s_atk=51 s_def=59 moves=ちきゅうなげ,まきびし,はねる hidden_power=こおり/49
+ヒノアラシ type=ほのお lv=50 sex=m hp=137 atk=140 def=111 spe=99 s_atk=88 s_def=119 item=きあいのハチマキ moves=かなしばり,はねる,ねむりごな,どろぼう happiness=3 hidden_power=ドラゴン/36
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 16/19 => 3
+1p sleep_talk: みらいよち
+1p future_damage: 12/39 => 228
+1p future_accuracy: 9/256 => yes
+
+turn 10
+choose: 1p=move3 2p=move1
+2p accuracy: 1/256 => yes
+1p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=move2 2p=move1
+2p accuracy: 111/256 => yes

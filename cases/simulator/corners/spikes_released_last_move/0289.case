@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+マルマイン type=でんき lv=55 sex=none hp=144 atk=111 def=51 spe=67 s_atk=116 s_def=107 moves=ナイトヘッド,みちづれ,あさのひざし,どくどく happiness=249 hidden_power=ひこう/42
+イシツブテ type=じめん/いわ lv=16 sex=f hp=17 atk=107 def=120 spe=110 s_atk=86 s_def=55 item=せんせいのツメ moves=ちきゅうなげ,とっしん,まきつく,ねむる happiness=106 hidden_power=ゴースト/41
+バルキー type=かくとう lv=14 sex=m hp=20 atk=128 def=131 spe=27 s_atk=102 s_def=102 item=きあいのハチマキ moves=ナイトヘッド,まきびし,ねごと,みらいよち hidden_power=くさ/65
+メガニウム type=くさ lv=50 sex=m hp=140 atk=112 def=78 spe=40 s_atk=70 s_def=68 item=きせきのみ moves=いたみわけ,ゆびをふる,だいばくはつ,ギガドレイン hidden_power=でんき/39
+
+party 2p: 4
+シェルダー type=みず lv=50 sex=m hp=62 atk=58 def=60 spe=73 s_atk=64 s_def=115 item=きあいのハチマキ moves=はねる,ゆびをふる,みがわり,でんじは happiness=0 hidden_power=ひこう/54
+ブースター type=ほのお lv=15 sex=m hp=17 atk=81 def=117 spe=119 s_atk=120 s_def=52 item=たべのこし moves=ちきゅうなげ,どろぼう,ギガドレイン,はかいこうせん hidden_power=エスパー/41
+メガニウム type=くさ lv=16 sex=m hp=15 atk=133 def=140 spe=58 s_atk=74 s_def=51 moves=ちきゅうなげ,まきびし,はねる hidden_power=こおり/69
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=105 atk=70 def=135 spe=184 s_atk=95 s_def=106 item=たべのこし moves=かなしばり,はねる,ねむりごな,だいばくはつ happiness=93 hidden_power=じめん/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 11/19 => 3
+1p sleep_talk: みらいよち
+1p future_damage: 5/39 => 221
+1p future_accuracy: 229/256 => yes
+
+turn 10
+choose: 1p=move3 2p=move1
+2p accuracy: 1/256 => yes
+1p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=switch2 2p=move3
+replace: 1p=4

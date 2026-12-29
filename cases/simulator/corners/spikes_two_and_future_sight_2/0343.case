@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+カイリキー type=かくとう lv=50 sex=m hp=18 atk=108 def=41 spe=99 s_atk=68 s_def=62 item=きあいのハチマキ moves=どくのこな,がまん,あさのひざし,きしかいせい hidden_power=ほのお/54
+ワンリキー type=かくとう lv=10 sex=m hp=16 atk=61 def=127 spe=110 s_atk=109 s_def=43 item=せんせいのツメ moves=ナイトヘッド,みねうち,いやしのすず,でんじは happiness=204 hidden_power=みず/42
+ケーシィ type=エスパー lv=100 sex=f hp=17 atk=123 def=64 spe=82 s_atk=138 s_def=123 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち happiness=16 hidden_power=むし/36
+オムスター type=みず/いわ lv=50 sex=m hp=31 atk=109 def=87 spe=50 s_atk=66 s_def=132 item=きのみジュース moves=カウンター,おいうち,ふくろだたき,みねうち happiness=18 hidden_power=こおり/56
+
+party 2p: 5
+ミルタンク type=ノーマル lv=16 sex=f hp=110 atk=116 def=48 spe=140 s_atk=104 s_def=102 moves=ナイトヘッド,しんぴのまもり,ふくろだたき,リフレクター hidden_power=かくとう/33
+サンダース type=でんき lv=14 sex=m hp=11 atk=77 def=62 spe=130 s_atk=90 s_def=81 item=せんせいのツメ moves=ちきゅうなげ,はかいこうせん,バトンタッチ,アンコール happiness=180 hidden_power=でんき/69
+ウインディ type=ほのお lv=16 sex=m hp=114 atk=122 def=58 spe=119 s_atk=148 s_def=106 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,みらいよち happiness=63 hidden_power=ドラゴン/39
+サンド type=じめん lv=50 sex=m hp=37 atk=120 def=61 spe=42 s_atk=86 s_def=107 moves=ミラーコート,どくどく,がまん,でんこうせっか hidden_power=あく/57
+ドククラゲ type=みず/どく lv=50 sex=f hp=89 atk=43 def=43 spe=98 s_atk=139 s_def=84 moves=あさのひざし,カウンター,バトンタッチ,だいばくはつ hidden_power=あく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 3/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+2p focus_band: 30/256 => yes
+2p crit: 256/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 1/256 => yes
+1p focus_band: 31/256 => no
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 36/39 => 252
+1p future_accuracy: 229/256 => yes
+1p focus_band: 32/256 => no
+replace: 1p=4 2p=2
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move3
+1p crit: 12/256 => yes
+1p damage: 5/39 => 221
+2p bide_turns: 1/2 => 3

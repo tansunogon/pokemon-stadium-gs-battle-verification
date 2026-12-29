@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ニドクイン type=どく/じめん lv=50 sex=f hp=11 atk=125 def=59 spe=13 s_atk=105 s_def=43 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=いわ/49
+マタドガス type=どく lv=50 sex=m hp=164 atk=111 def=122 spe=92 s_atk=103 s_def=83 moves=はねる,とっしん,くろいまなざし,でんじは hidden_power=どく/58
+キレイハナ type=くさ lv=50 sex=f hp=247 atk=63 def=72 spe=96 s_atk=93 s_def=132 item=たべのこし moves=はねる,でんこうせっか,どろぼう,しんぴのまもり hidden_power=くさ/33
+ミュウツー type=エスパー lv=50 sex=none hp=154 atk=63 def=101 spe=113 s_atk=93 s_def=136 item=きのみジュース moves=いたみわけ,ねむりごな,あさのひざし,アンコール hidden_power=はがね/66
+
+party 2p: 3
+リザード type=ほのお lv=10 sex=f hp=107 atk=63 def=41 spe=159 s_atk=55 s_def=60 moves=まきびし,ナイトヘッド,ふきとばし,だましうち hidden_power=どく/40
+ギャロップ type=ほのお lv=50 sex=f hp=88 atk=46 def=54 spe=102 s_atk=93 s_def=61 moves=はねる,たいあたり,プレゼント,ほろびのうた hidden_power=ドラゴン/50
+ニョロゾ type=みず lv=50 sex=f hp=171 atk=50 def=135 spe=69 s_atk=89 s_def=60 moves=こうそくスピン,どろぼう,ふきとばし,どくどく happiness=180 hidden_power=みず/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 1/256 => yes
+1p focus_band: 10/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p present: 213/256 => heal
+
+turn 7
+choose: 1p=switch4 2p=move2
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p accuracy: 242/256 => yes

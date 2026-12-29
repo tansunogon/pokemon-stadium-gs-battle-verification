@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+エアームド type=ひこう/はがね lv=50 sex=f hp=154 atk=126 def=125 spe=120 s_atk=188 s_def=133 item=たべのこし moves=はねる,みらいよち,ふくろだたき,アンコール hidden_power=ほのお/34
+ルギア type=ひこう/エスパー lv=50 sex=none hp=198 atk=116 def=109 spe=55 s_atk=50 s_def=89 moves=みらいよち,はねる,まきつく,みねうち hidden_power=はがね/35
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=185 atk=106 def=50 spe=75 s_atk=103 s_def=123 item=たべのこし moves=みらいよち,はねる,リフレクター,でんじは happiness=18 hidden_power=エスパー/34
+
+party 2p: 2
+キュウコン type=ほのお lv=50 sex=f hp=50 atk=111 def=117 spe=120 s_atk=236 s_def=70 moves=はねる,みらいよち,みちづれ,なみのり hidden_power=どく/47
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=195 atk=84 def=56 spe=60 s_atk=105 s_def=62 item=たべのこし moves=みらいよち,はねる,へんしん,みねうち hidden_power=こおり/37
+
+turn 1
+choose: 1p=move2 2p=move2
+both speed_tie: 2/2 => 2p
+
+turn 2
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p future_damage: 4/39 => 220
+1p future_accuracy: 180/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 21/39 => 237
+2p future_accuracy: 229/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 5/256 => yes
+2p damage: 33/39 => 249

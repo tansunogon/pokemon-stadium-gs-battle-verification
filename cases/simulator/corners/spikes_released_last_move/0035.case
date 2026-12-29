@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+サナギラス type=じめん/いわ lv=15 sex=m hp=110 atk=75 def=139 spe=61 s_atk=99 s_def=85 moves=ナイトヘッド,ほろびのうた,あさのひざし,がまん hidden_power=どく/51
+セレビィ type=くさ/エスパー lv=87 sex=none hp=17 atk=53 def=107 spe=82 s_atk=113 s_def=53 item=きあいのハチマキ moves=ちきゅうなげ,あやしいひかり,すなあらし,やどりぎのタネ hidden_power=でんき/56
+リングマ type=ノーマル lv=100 sex=f hp=22 atk=67 def=67 spe=133 s_atk=180 s_def=136 moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち hidden_power=でんき/41
+サイホーン type=じめん/いわ lv=50 sex=m hp=61 atk=62 def=95 spe=137 s_atk=66 s_def=48 item=きあいのハチマキ moves=ねむりごな,いやしのすず,あやしいひかり,でんじは hidden_power=あく/52
+
+party 2p: 4
+ドンファン type=じめん lv=50 sex=m hp=17 atk=50 def=137 spe=73 s_atk=135 s_def=82 moves=はねる,がまん,どろぼう,ミラーコート hidden_power=みず/52
+ツボツボ type=むし/いわ lv=16 sex=m hp=88 atk=62 def=86 spe=104 s_atk=108 s_def=101 item=せんせいのツメ moves=ナイトヘッド,たいあたり,やどりぎのタネ,まもる hidden_power=むし/56
+イトマル type=どく/むし lv=16 sex=f hp=110 atk=43 def=93 spe=97 s_atk=100 s_def=136 moves=ちきゅうなげ,まきびし,はねる hidden_power=あく/31
+アーボック type=どく lv=50 sex=f hp=197 atk=97 def=76 spe=47 s_atk=124 s_def=76 item=おうごんのみ moves=アンコール,はねる,ねむりごな,だましうち hidden_power=じめん/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 55/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 10/39 => 226
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 1/39 => 217
+1p future_accuracy: 92/256 => yes
+2p encore_turns: 2/4 => 4
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 11/39 => 227
+
+turn 11
+choose: 1p=move3 2p=move2
+1p crit: 195/256 => no
+1p damage: 23/39 => 239

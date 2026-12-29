@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+カイリキー type=かくとう lv=50 sex=m hp=16 atk=55 def=52 spe=126 s_atk=79 s_def=139 moves=はねる,ゆびをふる,くろいまなざし,みらいよち hidden_power=ドラゴン/51
+ノコッチ type=ノーマル lv=100 sex=m hp=28 atk=131 def=90 spe=65 s_atk=109 s_def=100 item=せんせいのツメ moves=ナイトヘッド,ねむる,のろい,あさのひざし hidden_power=かくとう/66
+ピジョット type=ノーマル/ひこう lv=100 sex=f hp=101 atk=72 def=95 spe=58 s_atk=75 s_def=107 moves=ナイトヘッド,まきびし,はねる happiness=238 hidden_power=こおり/45
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=219 atk=87 def=132 spe=64 s_atk=134 s_def=72 moves=かなしばり,はねる,ねむりごな,ふくろだたき hidden_power=こおり/66
+サンド type=じめん lv=50 sex=m hp=77 atk=126 def=49 spe=53 s_atk=118 s_def=77 item=きせきのみ moves=たいあたり,がまん,アンコール,まきびし hidden_power=みず/52
+
+party 2p: 4
+カイリュー type=ひこう/ドラゴン lv=14 sex=m hp=149 atk=46 def=107 spe=137 s_atk=96 s_def=52 moves=ナイトヘッド,とっしん,どくどく,バトンタッチ hidden_power=じめん/54
+マタドガス type=どく lv=27 sex=m hp=101 atk=102 def=130 spe=83 s_atk=128 s_def=69 item=せんせいのツメ moves=ちきゅうなげ,でんこうせっか,ねむりごな,のろい happiness=112 hidden_power=はがね/70
+ワンリキー type=かくとう lv=100 sex=m hp=115 atk=52 def=99 spe=54 s_atk=154 s_def=81 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,ねごと,みらいよち hidden_power=どく/65
+トランセル type=むし lv=50 sex=m hp=143 atk=50 def=108 spe=59 s_atk=106 s_def=119 item=きのみ moves=まきつく,くろいまなざし,なみのり,みらいよち hidden_power=くさ/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 99/256 => no
+2p quick_claw: 2/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p sleep: 12/19 => 3
+2p sleep_talk: みらいよち
+2p future_damage: 12/39 => 228
+2p future_accuracy: 212/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move3
+1p accuracy: 1/256 => yes
+2p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=move3 2p=switch1
+1p accuracy: 23/256 => yes

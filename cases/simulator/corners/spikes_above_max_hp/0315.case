@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+エレブー type=でんき lv=50 sex=f hp=17 atk=117 def=69 spe=16 s_atk=137 s_def=71 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=かくとう/32
+ニョロモ type=みず lv=50 sex=m hp=99 atk=87 def=105 spe=124 s_atk=121 s_def=117 moves=はねる,どろぼう,だましうち,のろい hidden_power=くさ/53
+プリン type=ノーマル lv=50 sex=f hp=267 atk=111 def=131 spe=112 s_atk=78 s_def=106 item=きせきのみ moves=はねる,みらいよち,ゆびをふる,みねうち hidden_power=どく/69
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=158 atk=58 def=90 spe=116 s_atk=85 s_def=122 item=きせきのみ moves=あやしいひかり,ほえる,いやしのすず,ギガドレイン hidden_power=くさ/59
+
+party 2p: 4
+ジュゴン type=みず/こおり lv=16 sex=m hp=155 atk=51 def=98 spe=134 s_atk=48 s_def=67 moves=まきびし,ナイトヘッド,がまん,ねむりごな happiness=24 hidden_power=でんき/65
+スリープ type=エスパー lv=50 sex=m hp=113 atk=81 def=83 spe=61 s_atk=140 s_def=73 item=せんせいのツメ moves=はねる,とっしん,プレゼント,ねむる hidden_power=ひこう/62
+ピカチュウ type=でんき lv=50 sex=f hp=115 atk=118 def=47 spe=90 s_atk=62 s_def=74 item=きあいのハチマキ moves=いたみわけ,へんしん,あやしいひかり,ギガドレイン happiness=54 hidden_power=どく/50
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=71 atk=137 def=101 spe=70 s_atk=139 s_def=114 item=おうごんのみ moves=がまん,くろいまなざし,カウンター,こらえる hidden_power=エスパー/62
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 43/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 1/256 => yes
+1p focus_band: 24/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+2p quick_claw: 73/256 => no
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p present: 212/256 => heal
+
+turn 7
+choose: 1p=move1 2p=move3
+2p quick_claw: 126/256 => no
+2p accuracy: 29/256 => yes
+2p crit: 204/256 => no
+2p present: 228/256 => heal

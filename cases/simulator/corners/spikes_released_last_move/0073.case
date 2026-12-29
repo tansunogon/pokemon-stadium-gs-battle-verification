@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+キングドラ type=みず/ドラゴン lv=46 sex=f hp=114 atk=127 def=135 spe=121 s_atk=76 s_def=71 moves=ナイトヘッド,ふくろだたき,はかいこうせん,ゆびをふる hidden_power=ひこう/50
+イトマル type=どく/むし lv=15 sex=f hp=11 atk=115 def=60 spe=125 s_atk=131 s_def=79 item=きあいのハチマキ moves=ちきゅうなげ,アンコール,でんこうせっか,こらえる hidden_power=ひこう/33
+パラス type=くさ/むし lv=10 sex=f hp=116 atk=78 def=118 spe=127 s_atk=140 s_def=90 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=66 hidden_power=あく/49
+ピクシー type=ノーマル lv=50 sex=f hp=112 atk=130 def=60 spe=62 s_atk=61 s_def=122 item=きのみ moves=ちきゅうなげ,はらだいこ,がまん,きしかいせい happiness=253 hidden_power=あく/47
+
+party 2p: 5
+エレブー type=でんき lv=50 sex=f hp=52 atk=124 def=61 spe=96 s_atk=66 s_def=75 moves=はねる,カウンター,のろい,ねむりごな hidden_power=どく/31
+サイホーン type=じめん/いわ lv=10 sex=f hp=16 atk=59 def=95 spe=67 s_atk=57 s_def=132 item=きあいのハチマキ moves=ちきゅうなげ,ふきとばし,ほえる,あさのひざし hidden_power=くさ/34
+ドーブル type=ノーマル lv=100 sex=f hp=11 atk=61 def=48 spe=84 s_atk=133 s_def=64 moves=ちきゅうなげ,まきびし,はねる hidden_power=くさ/37
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=163 atk=89 def=91 spe=16 s_atk=55 s_def=78 item=きのみ moves=アンコール,はねる,ねむりごな,ギガドレイン hidden_power=みず/56
+ハガネール type=じめん/はがね lv=50 sex=f hp=191 atk=57 def=129 spe=80 s_atk=130 s_def=122 item=きあいのハチマキ moves=まきびし,カウンター,がまん,だましうち hidden_power=みず/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 38/39 => 254
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 6/39 => 222
+1p future_accuracy: 197/256 => yes
+2p encore_turns: 1/4 => 3
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 28/39 => 244
+
+turn 11
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221

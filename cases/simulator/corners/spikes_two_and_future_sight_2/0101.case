@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ゴース type=どく/ゴースト lv=50 sex=m hp=62 atk=90 def=90 spe=51 s_atk=126 s_def=102 moves=はねる,なみのり,まもる,バトンタッチ happiness=109 hidden_power=ドラゴン/70
+リングマ type=ノーマル lv=10 sex=f hp=11 atk=78 def=42 spe=120 s_atk=68 s_def=108 item=せんせいのツメ moves=ナイトヘッド,こうそくスピン,ギガドレイン,いたみわけ hidden_power=あく/39
+バタフリー type=ひこう/むし lv=22 sex=m hp=57 atk=52 def=79 spe=109 s_atk=222 s_def=117 moves=ナイトヘッド,まきびし,じばく,みらいよち happiness=41 hidden_power=でんき/55
+ビリリダマ type=でんき lv=50 sex=none hp=28 atk=102 def=59 spe=127 s_atk=125 s_def=64 item=たべのこし moves=はらだいこ,どろぼう,でんこうせっか,じたばた happiness=99 hidden_power=ゴースト/66
+サニーゴ type=みず/いわ lv=50 sex=f hp=161 atk=61 def=109 spe=52 s_atk=140 s_def=99 item=せんせいのツメ moves=みちづれ,だましうち,ちきゅうなげ,やどりぎのタネ hidden_power=でんき/46
+
+party 2p: 4
+ヤドキング type=みず/エスパー lv=55 sex=f hp=113 atk=47 def=88 spe=100 s_atk=94 s_def=73 moves=ナイトヘッド,じばく,どろぼう,でんじは hidden_power=ゴースト/50
+イワーク type=じめん/いわ lv=10 sex=f hp=11 atk=96 def=110 spe=88 s_atk=121 s_def=40 moves=ちきゅうなげ,リフレクター,ふきとばし,はかいこうせん hidden_power=あく/49
+ニョロボン type=みず/かくとう lv=50 sex=m hp=25 atk=70 def=135 spe=65 s_atk=117 s_def=111 moves=ナイトヘッド,まきびし,たいあたり,はねる hidden_power=ゴースト/57
+スリープ type=エスパー lv=50 sex=f hp=35 atk=86 def=44 spe=48 s_atk=98 s_def=121 item=きのみジュース moves=じばく,はらだいこ,ふきとばし,のろい hidden_power=ひこう/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 8/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 37/39 => 253
+replace: 1p=2 2p=2
+replace: 1p=1 2p=4
+1p future_damage: 24/39 => 240
+1p future_accuracy: 174/256 => yes
+replace: 1p=4 2p=1
+
+turn 9
+choose: 1p=move1 2p=move3
+2p crit: 53/256 => no
+2p damage: 28/39 => 244
+2p secondary: 256/256 => no
+replace: 1p=5

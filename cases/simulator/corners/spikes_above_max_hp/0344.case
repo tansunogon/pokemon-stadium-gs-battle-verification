@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+コラッタ type=ノーマル lv=50 sex=m hp=100 atk=127 def=72 spe=67 s_atk=53 s_def=49 moves=まきびし,ナイトヘッド,ほえる,ほろびのうた hidden_power=こおり/64
+ラプラス type=みず/こおり lv=50 sex=m hp=29 atk=85 def=99 spe=96 s_atk=131 s_def=76 item=せんせいのツメ moves=はねる,とっしん,きしかいせい,いやしのすず hidden_power=ドラゴン/62
+オコリザル type=かくとう lv=50 sex=m hp=86 atk=88 def=120 spe=123 s_atk=76 s_def=49 item=きあいのハチマキ moves=じたばた,カウンター,はかいこうせん,ほろびのうた hidden_power=みず/57
+
+party 2p: 3
+ウリムー type=こおり/じめん lv=50 sex=m hp=57 atk=132 def=134 spe=38 s_atk=45 s_def=61 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント hidden_power=みず/54
+オタチ type=ノーマル lv=50 sex=m hp=127 atk=139 def=115 spe=45 s_atk=123 s_def=133 moves=はねる,カウンター,まきつく,がまん hidden_power=ゴースト/62
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=286 atk=140 def=93 spe=120 s_atk=109 s_def=77 item=きあいのハチマキ moves=はねる,だいばくはつ,どくどく,カウンター hidden_power=くさ/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 208/256 => no
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p quick_claw: 150/256 => no
+1p crit: 256/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 1/256 => yes
+2p focus_band: 2/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move3 2p=switch1
+replace: 2p=3

@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=98 atk=45 def=102 spe=119 s_atk=136 s_def=65 moves=まきびし,ちきゅうなげ,あやしいひかり,でんじは happiness=65 hidden_power=はがね/37
+コラッタ type=ノーマル lv=50 sex=f hp=97 atk=101 def=100 spe=59 s_atk=85 s_def=128 moves=はねる,たいあたり,きしかいせい,ミラーコート hidden_power=こおり/41
+ガルーラ type=ノーマル lv=50 sex=f hp=131 atk=80 def=89 spe=51 s_atk=44 s_def=137 item=せんせいのツメ moves=ギガドレイン,みらいよち,あさのひざし,じたばた hidden_power=あく/35
+モココ type=でんき lv=50 sex=f hp=188 atk=96 def=100 spe=138 s_atk=48 s_def=117 item=おうごんのみ moves=みちづれ,ギガドレイン,ふきとばし,みがわり happiness=51 hidden_power=じめん/39
+
+party 2p: 3
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=57 atk=86 def=103 spe=14 s_atk=49 s_def=69 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=はがね/61
+ニョロトノ type=みず lv=50 sex=f hp=170 atk=71 def=98 spe=67 s_atk=66 s_def=53 moves=はねる,まもる,じこさいせい,ふきとばし hidden_power=ドラゴン/39
+ピチュー type=でんき lv=50 sex=f hp=290 atk=90 def=76 spe=90 s_atk=94 s_def=76 item=きあいのハチマキ moves=はねる,きしかいせい,ねむる,バトンタッチ happiness=113 hidden_power=みず/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 1/256 => yes
+2p focus_band: 11/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move4 2p=move3

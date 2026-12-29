@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+ミルタンク type=ノーマル lv=100 sex=f hp=187 atk=100 def=121 spe=51 s_atk=90 s_def=59 moves=ちきゅうなげ,しんぴのまもり,みらいよち,ほえる hidden_power=みず/35
+ラッキー type=ノーマル lv=14 sex=f hp=24 atk=130 def=54 spe=133 s_atk=140 s_def=85 item=せんせいのツメ moves=ナイトヘッド,こらえる,のろい,バトンタッチ hidden_power=こおり/62
+ミュウツー type=エスパー lv=15 sex=none hp=115 atk=100 def=140 spe=77 s_atk=188 s_def=105 moves=ちきゅうなげ,まきびし,だましうち,みらいよち hidden_power=エスパー/41
+
+party 2p: 5
+エンテイ type=ほのお lv=50 sex=none hp=114 atk=130 def=128 spe=63 s_atk=69 s_def=111 item=きあいのハチマキ moves=どくのこな,まもる,どくどく,ふきとばし hidden_power=ほのお/68
+カブトプス type=みず/いわ lv=21 sex=m hp=15 atk=59 def=113 spe=99 s_atk=128 s_def=135 moves=ちきゅうなげ,すなあらし,なみのり,とっしん hidden_power=ほのお/37
+ピッピ type=ノーマル lv=100 sex=m hp=17 atk=108 def=136 spe=134 s_atk=80 s_def=134 moves=ちきゅうなげ,まきびし,はねる hidden_power=こおり/54
+ヒトカゲ type=ほのお lv=50 sex=m hp=208 atk=117 def=105 spe=35 s_atk=86 s_def=138 item=たべのこし moves=アンコール,はねる,ねむりごな,ふきとばし happiness=217 hidden_power=こおり/37
+リザード type=ほのお lv=50 sex=m hp=170 atk=60 def=62 spe=134 s_atk=63 s_def=96 item=おうごんのみ moves=ちきゅうなげ,ねむりごな,だましうち,アンコール hidden_power=エスパー/66
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 172/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 1/39 => 217
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 15/39 => 231
+1p future_accuracy: 90/256 => yes
+2p encore_turns: 4/4 => 6
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 36/39 => 252
+
+turn 11
+choose: 1p=move4 2p=move2
+1p crit: 2/256 => yes
+1p damage: 13/39 => 229

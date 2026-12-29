@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+ブースター type=ほのお lv=50 sex=m hp=101 atk=75 def=92 spe=58 s_atk=86 s_def=98 item=きあいのハチマキ moves=どくどく,ほえる,ギガドレイン,じたばた happiness=239 hidden_power=ドラゴン/34
+ブラッキー type=あく lv=50 sex=m hp=18 atk=92 def=95 spe=43 s_atk=79 s_def=101 item=せんせいのツメ moves=ナイトヘッド,すなあらし,どくどく,こらえる happiness=200 hidden_power=ゴースト/59
+サワムラー type=かくとう lv=85 sex=m hp=114 atk=132 def=128 spe=57 s_atk=86 s_def=71 moves=ナイトヘッド,まきびし,はねる hidden_power=くさ/70
+バタフリー type=ひこう/むし lv=50 sex=f hp=223 atk=96 def=127 spe=22 s_atk=137 s_def=44 item=きのみ moves=かなしばり,はねる,ねむりごな,まきつく happiness=73 hidden_power=あく/50
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=99 atk=107 def=55 spe=71 s_atk=97 s_def=60 item=たべのこし moves=じたばた,じこさいせい,リフレクター,あやしいひかり happiness=5 hidden_power=こおり/57
+
+party 2p: 4
+フシギソウ type=くさ/どく lv=100 sex=m hp=164 atk=135 def=112 spe=95 s_atk=53 s_def=55 moves=ちきゅうなげ,なみのり,じばく,きしかいせい hidden_power=むし/68
+カブト type=みず/いわ lv=16 sex=f hp=58 atk=120 def=60 spe=129 s_atk=94 s_def=64 item=たべのこし moves=ナイトヘッド,でんこうせっか,しんぴのまもり,ほえる happiness=181 hidden_power=むし/44
+ウツボット type=くさ/どく lv=100 sex=f hp=108 atk=57 def=138 spe=180 s_atk=133 s_def=131 moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち happiness=214 hidden_power=エスパー/42
+サニーゴ type=みず/いわ lv=50 sex=f hp=135 atk=51 def=58 spe=125 s_atk=111 s_def=76 moves=あさのひざし,リフレクター,アンコール,なみのり hidden_power=ドラゴン/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 130/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 13/39 => 229
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 31/39 => 247
+2p future_accuracy: 72/256 => yes
+1p accuracy: 1/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move1 2p=move3
+2p crit: 96/256 => no
+2p damage: 25/39 => 241
+1p accuracy: 141/256 => no

@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+エアームド type=ひこう/はがね lv=50 sex=m hp=168 atk=66 def=40 spe=67 s_atk=172 s_def=74 item=おうごんのみ moves=はねる,みらいよち,いやしのすず,くろいまなざし hidden_power=こおり/69
+ヒトカゲ type=ほのお lv=50 sex=m hp=176 atk=54 def=80 spe=115 s_atk=51 s_def=40 moves=みらいよち,はねる,ちきゅうなげ,どくどく happiness=116 hidden_power=ゴースト/61
+イトマル type=どく/むし lv=50 sex=f hp=122 atk=84 def=60 spe=114 s_atk=90 s_def=64 item=きせきのみ moves=みらいよち,はねる,すなあらし,じばく happiness=28 hidden_power=かくとう/38
+
+party 2p: 3
+ピカチュウ type=でんき lv=50 sex=m hp=32 atk=85 def=90 spe=62 s_atk=236 s_def=138 item=きせきのみ moves=はねる,みらいよち,みちづれ,ミラーコート happiness=201 hidden_power=むし/52
+ニョロゾ type=みず lv=50 sex=f hp=112 atk=119 def=46 spe=59 s_atk=65 s_def=64 moves=みらいよち,はねる,リフレクター,ふきとばし happiness=149 hidden_power=かくとう/36
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=206 atk=44 def=115 spe=114 s_atk=51 s_def=132 item=きあいのハチマキ moves=みらいよち,はねる,みがわり,どろぼう hidden_power=ゴースト/62
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 5/39 => 221
+1p future_accuracy: 229/256 => yes
+replace: 1p=2 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 16/39 => 232
+2p future_accuracy: 191/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 14/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 160/256 => yes

@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ベトベトン type=どく lv=50 sex=m hp=114 atk=75 def=89 spe=117 s_atk=56 s_def=64 moves=どくのこな,まもる,ねむる,ほろびのうた happiness=154 hidden_power=ドラゴン/55
+ガーディ type=ほのお lv=100 sex=m hp=101 atk=112 def=78 spe=83 s_atk=75 s_def=62 item=せんせいのツメ moves=ちきゅうなげ,ミラーコート,こうそくスピン,すなあらし happiness=4 hidden_power=いわ/70
+ポリゴン２ type=ノーマル lv=50 sex=none hp=18 atk=67 def=132 spe=135 s_atk=224 s_def=87 moves=ちきゅうなげ,まきびし,とっしん,みらいよち hidden_power=ドラゴン/50
+ヒマナッツ type=くさ lv=50 sex=m hp=50 atk=89 def=117 spe=52 s_atk=61 s_def=45 moves=のろい,ミラーコート,リフレクター,まきびし hidden_power=じめん/54
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=196 atk=136 def=67 spe=95 s_atk=88 s_def=139 moves=はかいこうせん,ギガドレイン,みちづれ,こらえる hidden_power=こおり/47
+
+party 2p: 5
+ドードー type=ノーマル/ひこう lv=100 sex=f hp=130 atk=90 def=114 spe=86 s_atk=93 s_def=60 moves=ナイトヘッド,でんこうせっか,じばく,ほろびのうた happiness=36 hidden_power=いわ/42
+サイホーン type=じめん/いわ lv=100 sex=m hp=114 atk=53 def=77 spe=94 s_atk=94 s_def=77 item=たべのこし moves=ちきゅうなげ,のろい,まもる,ギガドレイン happiness=109 hidden_power=エスパー/62
+フシギソウ type=くさ/どく lv=16 sex=f hp=57 atk=60 def=46 spe=40 s_atk=121 s_def=73 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,とっしん,はねる hidden_power=ひこう/36
+オムスター type=みず/いわ lv=50 sex=m hp=24 atk=102 def=61 spe=46 s_atk=106 s_def=47 item=きのみ moves=ちきゅうなげ,カウンター,ミラーコート,とっしん hidden_power=みず/49
+ゴーリキー type=かくとう lv=50 sex=m hp=78 atk=92 def=48 spe=82 s_atk=44 s_def=131 item=せんせいのツメ moves=ほろびのうた,みらいよち,まもる,はらだいこ hidden_power=こおり/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 51/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 1/256 => yes
+2p focus_band: 12/256 => yes
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 1/256 => yes
+replace: 1p=2 2p=2
+replace: 1p=1
+1p future_damage: 33/39 => 249
+1p future_accuracy: 8/256 => yes
+replace: 1p=5 2p=4
+
+turn 9
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+replace: 2p=5

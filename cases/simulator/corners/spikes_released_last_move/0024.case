@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+バリヤード type=エスパー lv=91 sex=m hp=178 atk=41 def=120 spe=46 s_atk=47 s_def=132 moves=ナイトヘッド,なみのり,だいばくはつ,すなあらし hidden_power=くさ/56
+ヌオー type=みず/じめん lv=10 sex=m hp=33 atk=113 def=130 spe=92 s_atk=61 s_def=71 item=たべのこし moves=ナイトヘッド,ギガドレイン,あやしいひかり,しんぴのまもり hidden_power=ほのお/54
+ヤドン type=みず/エスパー lv=50 sex=f hp=134 atk=116 def=112 spe=140 s_atk=181 s_def=119 item=きあいのハチマキ moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち hidden_power=エスパー/35
+ガーディ type=ほのお lv=50 sex=f hp=127 atk=78 def=44 spe=49 s_atk=69 s_def=124 item=きのみジュース moves=まきびし,くろいまなざし,いやしのすず,はらだいこ hidden_power=かくとう/50
+
+party 2p: 5
+マルマイン type=でんき lv=50 sex=none hp=104 atk=98 def=42 spe=91 s_atk=100 s_def=118 moves=はねる,ふくろだたき,みがわり,みねうち hidden_power=あく/49
+ニョロゾ type=みず lv=15 sex=m hp=11 atk=82 def=70 spe=122 s_atk=43 s_def=71 moves=ちきゅうなげ,しんぴのまもり,くろいまなざし,リフレクター hidden_power=かくとう/65
+キングラー type=みず lv=95 sex=f hp=51 atk=69 def=89 spe=60 s_atk=125 s_def=123 moves=ナイトヘッド,まきびし,はねる hidden_power=はがね/35
+リングマ type=ノーマル lv=50 sex=f hp=211 atk=130 def=71 spe=104 s_atk=78 s_def=77 item=おうごんのみ moves=かなしばり,はねる,ねむりごな,みねうち hidden_power=ドラゴン/43
+オドシシ type=ノーマル lv=50 sex=m hp=149 atk=84 def=110 spe=46 s_atk=112 s_def=49 item=きせきのみ moves=リフレクター,でんこうせっか,みらいよち,きしかいせい hidden_power=ドラゴン/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 17/39 => 233
+1p future_accuracy: 48/256 => yes
+2p accuracy: 1/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move3 2p=move1
+1p crit: 186/256 => no
+1p damage: 22/39 => 238
+2p accuracy: 12/256 => yes
+2p disable_turns: 2/7 => 2

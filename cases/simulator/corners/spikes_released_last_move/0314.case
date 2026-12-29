@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+フシギバナ type=くさ/どく lv=50 sex=m hp=58 atk=75 def=87 spe=113 s_atk=140 s_def=111 moves=どくのこな,はかいこうせん,ねむる,ほろびのうた hidden_power=みず/47
+ウツドン type=くさ/どく lv=39 sex=m hp=11 atk=51 def=62 spe=63 s_atk=76 s_def=135 item=せんせいのツメ moves=ちきゅうなげ,みがわり,みねうち,へんしん hidden_power=エスパー/52
+アリゲイツ type=みず lv=50 sex=m hp=57 atk=92 def=84 spe=98 s_atk=122 s_def=140 moves=ちきゅうなげ,まきびし,はねる happiness=241 hidden_power=じめん/52
+ミュウ type=エスパー lv=50 sex=none hp=186 atk=78 def=48 spe=28 s_atk=88 s_def=79 item=せんせいのツメ moves=アンコール,はねる,ねむりごな,まもる happiness=33 hidden_power=エスパー/57
+
+party 2p: 4
+ガラガラ type=じめん lv=55 sex=f hp=197 atk=136 def=110 spe=110 s_atk=69 s_def=82 moves=ちきゅうなげ,ゆびをふる,みねうち,みらいよち happiness=31 hidden_power=じめん/46
+ワニノコ type=みず lv=10 sex=m hp=45 atk=72 def=120 spe=104 s_atk=102 s_def=87 moves=ちきゅうなげ,ふくろだたき,アンコール,いたみわけ hidden_power=じめん/60
+トゲチック type=ノーマル/ひこう lv=50 sex=f hp=58 atk=60 def=116 spe=149 s_atk=227 s_def=136 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち happiness=185 hidden_power=はがね/41
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=106 atk=63 def=58 spe=108 s_atk=40 s_def=137 moves=ギガドレイン,ゆびをふる,きしかいせい,こうそくスピン hidden_power=かくとう/60
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 193/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+1p quick_claw: 118/256 => no
+2p future_damage: 39/39 => 255
+2p future_accuracy: 229/256 => yes
+1p encore_turns: 1/4 => 3
+
+turn 10
+choose: 1p=move2 2p=move4
+1p quick_claw: 61/256 => no
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 1/256 => yes
+
+turn 11
+choose: 1p=move3 2p=move2
+1p quick_claw: 67/256 => no
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p accuracy: 24/256 => yes
+1p accuracy: 20/256 => yes
+1p sleep: 5/19 => 2

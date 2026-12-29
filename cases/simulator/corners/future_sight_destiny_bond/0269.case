@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 2
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=46 atk=92 def=44 spe=46 s_atk=231 s_def=48 moves=はねる,みらいよち,みちづれ,だましうち happiness=55 hidden_power=いわ/57
+スピアー type=どく/むし lv=50 sex=m hp=128 atk=108 def=110 spe=130 s_atk=105 s_def=102 item=きあいのハチマキ moves=みらいよち,はねる,ミラーコート,とっしん happiness=129 hidden_power=エスパー/56
+
+party 2p: 2
+キレイハナ type=くさ lv=50 sex=f hp=178 atk=85 def=123 spe=131 s_atk=217 s_def=52 moves=はねる,みらいよち,ギガドレイン,じこさいせい happiness=24 hidden_power=ゴースト/33
+ハリーセン type=みず/どく lv=50 sex=f hp=186 atk=129 def=64 spe=101 s_atk=113 s_def=126 item=せんせいのツメ moves=みらいよち,はねる,こうそくスピン,どくどく hidden_power=ほのお/42
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p future_damage: 10/39 => 226
+1p future_accuracy: 63/256 => yes
+2p future_damage: 34/39 => 250
+2p future_accuracy: 40/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 176/256 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+2p quick_claw: 3/256 => yes

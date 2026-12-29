@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 3
+オクタン type=みず lv=100 sex=m hp=157 atk=42 def=60 spe=129 s_atk=76 s_def=122 moves=ナイトヘッド,みねうち,ギガドレイン,どくどく hidden_power=むし/61
+パラセクト type=くさ/むし lv=98 sex=m hp=114 atk=52 def=100 spe=117 s_atk=101 s_def=59 item=たべのこし moves=ちきゅうなげ,なみのり,のろい,じたばた hidden_power=かくとう/68
+ニョロボン type=みず/かくとう lv=55 sex=m hp=75 atk=135 def=70 spe=98 s_atk=137 s_def=75 moves=ナイトヘッド,まきびし,だましうち,みらいよち hidden_power=はがね/68
+
+party 2p: 4
+パラセクト type=くさ/むし lv=50 sex=f hp=114 atk=65 def=103 spe=133 s_atk=78 s_def=65 moves=どくどく,ふくろだたき,あさのひざし,だましうち hidden_power=ほのお/36
+キュウコン type=ほのお lv=100 sex=f hp=105 atk=76 def=111 spe=117 s_atk=52 s_def=69 item=せんせいのツメ moves=ナイトヘッド,やどりぎのタネ,みちづれ,どろぼう happiness=137 hidden_power=ひこう/48
+ピカチュウ type=でんき lv=65 sex=m hp=62 atk=106 def=40 spe=91 s_atk=119 s_def=64 moves=ちきゅうなげ,まきびし,はねる hidden_power=エスパー/64
+ニドキング type=どく/じめん lv=50 sex=m hp=161 atk=126 def=98 spe=29 s_atk=65 s_def=41 moves=アンコール,はねる,ねむりごな,じたばた happiness=141 hidden_power=ドラゴン/63
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 59/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 11/39 => 227
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 23/39 => 239
+1p future_accuracy: 155/256 => yes
+2p encore_turns: 4/4 => 6
+
+turn 10
+choose: 1p=move4 2p=move2
+1p crit: 256/256 => no
+1p damage: 10/39 => 226

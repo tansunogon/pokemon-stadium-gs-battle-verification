@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+ハリーセン type=みず/どく lv=50 sex=f hp=135 atk=139 def=40 spe=73 s_atk=120 s_def=63 moves=まきびし,ナイトヘッド,すなあらし,でんじは hidden_power=ゴースト/43
+ゼニガメ type=みず lv=50 sex=m hp=35 atk=40 def=112 spe=43 s_atk=79 s_def=42 item=せんせいのツメ moves=はねる,とっしん,きしかいせい,ねむる hidden_power=でんき/59
+ズバット type=どく/ひこう lv=50 sex=m hp=191 atk=121 def=86 spe=112 s_atk=43 s_def=41 item=おうごんのみ moves=とっしん,みらいよち,はかいこうせん,カウンター hidden_power=いわ/57
+
+party 2p: 4
+ドンファン type=じめん lv=50 sex=m hp=57 atk=62 def=80 spe=45 s_atk=96 s_def=105 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント happiness=39 hidden_power=いわ/61
+キレイハナ type=くさ lv=50 sex=f hp=61 atk=83 def=136 spe=122 s_atk=51 s_def=64 moves=はねる,ねむりごな,すなあらし,どくどく hidden_power=あく/39
+ゴローン type=じめん/いわ lv=50 sex=f hp=202 atk=79 def=46 spe=109 s_atk=41 s_def=42 item=せんせいのツメ moves=はねる,まもる,ちきゅうなげ,だましうち hidden_power=あく/37
+グライガー type=じめん/ひこう lv=50 sex=f hp=120 atk=94 def=136 spe=95 s_atk=112 s_def=76 item=きのみジュース moves=でんじは,あさのひざし,きしかいせい,ミラーコート happiness=13 hidden_power=くさ/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p quick_claw: 25/256 => yes
+1p crit: 256/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 1/256 => yes
+2p focus_band: 5/256 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+
+turn 7
+choose: 1p=move4 2p=move2
+2p protect: 251/255 => yes

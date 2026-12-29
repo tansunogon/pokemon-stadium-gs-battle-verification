@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+チコリータ type=くさ lv=50 sex=f hp=170 atk=104 def=84 spe=71 s_atk=77 s_def=79 moves=ナイトヘッド,どくどく,きしかいせい,なみのり hidden_power=むし/38
+ガラガラ type=じめん lv=15 sex=f hp=19 atk=77 def=107 spe=72 s_atk=106 s_def=89 item=せんせいのツメ moves=ちきゅうなげ,はかいこうせん,とっしん,リフレクター happiness=98 hidden_power=くさ/31
+マンキー type=かくとう lv=85 sex=f hp=51 atk=112 def=112 spe=42 s_atk=239 s_def=46 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,みらいよち hidden_power=でんき/47
+チコリータ type=くさ lv=50 sex=m hp=22 atk=77 def=44 spe=78 s_atk=137 s_def=132 item=おうごんのみ moves=ほえる,こらえる,カウンター,とっしん happiness=134 hidden_power=あく/34
+ヤドン type=みず/エスパー lv=50 sex=m hp=64 atk=127 def=106 spe=66 s_atk=41 s_def=100 item=たべのこし moves=ゆびをふる,へんしん,こうそくスピン,リフレクター hidden_power=ドラゴン/56
+
+party 2p: 4
+チョンチー type=みず/でんき lv=50 sex=f hp=57 atk=71 def=55 spe=67 s_atk=129 s_def=62 moves=どくのこな,あやしいひかり,じたばた,ねむりごな hidden_power=でんき/43
+ナッシー type=くさ/エスパー lv=16 sex=f hp=17 atk=87 def=122 spe=83 s_atk=65 s_def=103 item=きあいのハチマキ moves=ちきゅうなげ,ギガドレイン,みがわり,どくどく happiness=172 hidden_power=かくとう/47
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=86 atk=41 def=90 spe=60 s_atk=43 s_def=101 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,はねる happiness=150 hidden_power=こおり/35
+ブラッキー type=あく lv=50 sex=m hp=27 atk=135 def=89 spe=90 s_atk=103 s_def=88 item=きのみジュース moves=はかいこうせん,はらだいこ,なみのり,まもる hidden_power=ひこう/60
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 92/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 14/39 => 230
+1p focus_band: 6/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=switch5 2p=move4

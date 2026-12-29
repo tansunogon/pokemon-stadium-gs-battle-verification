@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+カブト type=みず/いわ lv=50 sex=m hp=91 atk=138 def=69 spe=70 s_atk=204 s_def=44 item=きのみジュース moves=はねる,みらいよち,じたばた,ねむりごな happiness=108 hidden_power=みず/52
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=127 atk=74 def=54 spe=111 s_atk=62 s_def=66 item=きせきのみ moves=みらいよち,はねる,はらだいこ,なみのり hidden_power=ひこう/47
+ロコン type=ほのお lv=50 sex=f hp=223 atk=66 def=99 spe=140 s_atk=89 s_def=52 item=おうごんのみ moves=みらいよち,はねる,バトンタッチ,ふきとばし hidden_power=でんき/36
+
+party 2p: 3
+ズバット type=どく/ひこう lv=50 sex=f hp=38 atk=45 def=65 spe=88 s_atk=137 s_def=101 item=たべのこし moves=はねる,みらいよち,みちづれ,すなあらし happiness=8 hidden_power=みず/42
+パラス type=くさ/むし lv=50 sex=m hp=149 atk=88 def=111 spe=91 s_atk=60 s_def=59 item=たべのこし moves=みらいよち,はねる,バトンタッチ,まきつく hidden_power=はがね/52
+クヌギダマ type=むし lv=50 sex=m hp=196 atk=114 def=106 spe=112 s_atk=91 s_def=48 item=きせきのみ moves=みらいよち,はねる,でんこうせっか,まもる hidden_power=どく/64
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 16/39 => 232
+1p future_accuracy: 61/256 => yes
+2p future_damage: 21/39 => 237
+2p future_accuracy: 40/256 => yes
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move4
+2p protect: 244/255 => yes
+replace: 1p=2

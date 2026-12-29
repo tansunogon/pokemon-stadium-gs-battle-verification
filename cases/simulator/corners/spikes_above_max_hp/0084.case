@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+シードラ type=みず lv=55 sex=f hp=73 atk=139 def=70 spe=150 s_atk=42 s_def=54 moves=まきびし,ちきゅうなげ,こらえる,ギガドレイン happiness=24 hidden_power=ひこう/31
+ニューラ type=こおり/あく lv=50 sex=m hp=90 atk=58 def=86 spe=130 s_atk=81 s_def=118 moves=はねる,とっしん,プレゼント,ギガドレイン hidden_power=いわ/67
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=168 atk=61 def=101 spe=116 s_atk=121 s_def=75 item=たべのこし moves=ほえる,あさのひざし,アンコール,ちきゅうなげ hidden_power=ほのお/49
+
+party 2p: 4
+ピクシー type=ノーマル lv=50 sex=f hp=62 atk=49 def=48 spe=49 s_atk=51 s_def=67 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=はがね/46
+ヒノアラシ type=ほのお lv=50 sex=m hp=95 atk=78 def=68 spe=58 s_atk=108 s_def=60 moves=はねる,アンコール,ミラーコート,ゆびをふる hidden_power=ほのお/44
+ノコッチ type=ノーマル lv=50 sex=m hp=276 atk=65 def=75 spe=95 s_atk=109 s_def=80 item=きあいのハチマキ moves=はねる,まもる,がまん,ほえる happiness=24 hidden_power=どく/56
+グランブル type=ノーマル lv=50 sex=f hp=62 atk=49 def=60 spe=49 s_atk=76 s_def=79 item=おうごんのみ moves=だいばくはつ,ミラーコート,でんじは,まきびし happiness=62 hidden_power=エスパー/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 256/256 => no
+1p damage: 25/39 => 241
+1p accuracy: 1/256 => yes
+2p focus_band: 3/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p present: 207/256 => heal
+
+turn 7
+choose: 1p=move3 2p=move3
+1p accuracy: 230/256 => no
+1p crit: 120/256 => no
+1p damage: 6/39 => 222

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+ニドリーノ type=どく lv=50 sex=m hp=15 atk=68 def=115 spe=44 s_atk=76 s_def=51 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント happiness=27 hidden_power=どく/40
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=195 atk=73 def=113 spe=90 s_atk=55 s_def=132 moves=はねる,とっしん,あやしいひかり,がまん happiness=239 hidden_power=どく/46
+ハピナス type=ノーマル lv=50 sex=f hp=241 atk=76 def=106 spe=46 s_atk=82 s_def=132 item=たべのこし moves=はねる,ねむりごな,どくどく,あさのひざし hidden_power=かくとう/53
+
+party 2p: 3
+ヒメグマ type=ノーマル lv=14 sex=f hp=157 atk=52 def=124 spe=107 s_atk=77 s_def=71 moves=まきびし,ちきゅうなげ,カウンター,ふきとばし happiness=202 hidden_power=いわ/41
+ウリムー type=こおり/じめん lv=50 sex=f hp=145 atk=90 def=127 spe=134 s_atk=140 s_def=123 item=せんせいのツメ moves=はねる,とっしん,きしかいせい,ねむりごな hidden_power=あく/37
+アンノーン type=エスパー lv=50 sex=none hp=108 atk=78 def=88 spe=100 s_atk=128 s_def=120 item=おうごんのみ moves=でんじは,やどりぎのタネ,まきびし,ゆびをふる happiness=96 hidden_power=いわ/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 57/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 1/256 => yes
+1p focus_band: 23/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move4
+2p quick_claw: 21/256 => yes
+2p accuracy: 192/256 => no
+1p accuracy: 16/256 => yes

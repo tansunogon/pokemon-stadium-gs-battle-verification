@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 2
+スピアー type=どく/むし lv=50 sex=m hp=176 atk=111 def=82 spe=84 s_atk=250 s_def=62 item=せんせいのツメ moves=はねる,みらいよち,はらだいこ,まきびし hidden_power=ドラゴン/62
+レディアン type=ひこう/むし lv=50 sex=f hp=203 atk=108 def=116 spe=55 s_atk=80 s_def=104 item=たべのこし moves=みらいよち,はねる,ふくろだたき,はらだいこ happiness=110 hidden_power=ほのお/33
+
+party 2p: 3
+シェルダー type=みず lv=50 sex=f hp=42 atk=86 def=87 spe=66 s_atk=126 s_def=125 moves=はねる,みらいよち,みちづれ,やどりぎのタネ hidden_power=かくとう/33
+ユンゲラー type=エスパー lv=50 sex=m hp=123 atk=98 def=89 spe=105 s_atk=129 s_def=76 item=きのみ moves=みらいよち,はねる,たいあたり,ほろびのうた hidden_power=ひこう/70
+ブーバー type=ほのお lv=50 sex=f hp=233 atk=108 def=101 spe=75 s_atk=117 s_def=69 moves=みらいよち,はねる,みちづれ,みがわり happiness=19 hidden_power=エスパー/41
+
+turn 1
+choose: 1p=move2 2p=move2
+1p quick_claw: 56/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p quick_claw: 32/256 => yes
+1p future_damage: 11/39 => 227
+1p future_accuracy: 17/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 33/39 => 249
+2p future_accuracy: 59/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move4

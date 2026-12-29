@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+マグマラシ type=ほのお lv=50 sex=f hp=98 atk=69 def=66 spe=66 s_atk=103 s_def=140 moves=はねる,みらいよち,いやしのすず,ねむりごな happiness=124 hidden_power=じめん/36
+ワンリキー type=かくとう lv=50 sex=m hp=215 atk=129 def=72 spe=58 s_atk=86 s_def=113 moves=みらいよち,はねる,じばく,じたばた happiness=94 hidden_power=じめん/53
+マグマラシ type=ほのお lv=50 sex=m hp=190 atk=83 def=129 spe=60 s_atk=104 s_def=140 item=おうごんのみ moves=みらいよち,はねる,みちづれ,みねうち hidden_power=ゴースト/60
+
+party 2p: 3
+サイドン type=じめん/いわ lv=50 sex=m hp=31 atk=138 def=110 spe=44 s_atk=193 s_def=75 item=きせきのみ moves=はねる,みらいよち,みちづれ,こうそくスピン hidden_power=むし/62
+カラカラ type=じめん lv=50 sex=m hp=151 atk=62 def=67 spe=97 s_atk=64 s_def=43 item=きのみ moves=みらいよち,はねる,ねむる,みねうち hidden_power=でんき/57
+デンリュウ type=でんき lv=50 sex=m hp=152 atk=122 def=133 spe=116 s_atk=111 s_def=60 moves=みらいよち,はねる,のろい,まきつく hidden_power=どく/57
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 11/39 => 227
+1p future_accuracy: 69/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 1/39 => 217
+2p future_accuracy: 137/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2

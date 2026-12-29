@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ニドリーナ type=どく lv=50 sex=f hp=90 atk=67 def=127 spe=40 s_atk=66 s_def=42 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント hidden_power=くさ/47
+プクリン type=ノーマル lv=50 sex=m hp=141 atk=51 def=95 spe=115 s_atk=85 s_def=65 moves=はねる,いやしのすず,あやしいひかり,ギガドレイン happiness=14 hidden_power=こおり/58
+リングマ type=ノーマル lv=50 sex=m hp=232 atk=137 def=110 spe=107 s_atk=140 s_def=51 item=きのみ moves=はねる,ちきゅうなげ,へんしん,どろぼう hidden_power=こおり/59
+ニドラン♀ type=どく lv=50 sex=f hp=102 atk=82 def=71 spe=105 s_atk=66 s_def=119 item=せんせいのツメ moves=はらだいこ,きしかいせい,たいあたり,なみのり hidden_power=じめん/39
+
+party 2p: 3
+ピカチュウ type=でんき lv=89 sex=m hp=159 atk=81 def=76 spe=70 s_atk=99 s_def=129 moves=まきびし,ナイトヘッド,じたばた,ほろびのうた hidden_power=エスパー/64
+トサキント type=みず lv=50 sex=m hp=164 atk=95 def=61 spe=83 s_atk=138 s_def=107 moves=はねる,とっしん,プレゼント,あさのひざし happiness=160 hidden_power=ドラゴン/60
+バクフーン type=ほのお lv=50 sex=m hp=174 atk=120 def=60 spe=109 s_atk=86 s_def=118 item=きせきのみ moves=どろぼう,いやしのすず,こうそくスピン,ほえる happiness=131 hidden_power=じめん/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 31/39 => 247
+2p accuracy: 1/256 => yes
+1p focus_band: 10/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p present: 208/256 => heal
+
+turn 7
+choose: 1p=move2 2p=switch1
+replace: 1p=3

@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+テッポウオ type=みず lv=50 sex=m hp=16 atk=116 def=129 spe=26 s_atk=92 s_def=105 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント happiness=20 hidden_power=かくとう/63
+オコリザル type=かくとう lv=50 sex=m hp=80 atk=42 def=117 spe=65 s_atk=43 s_def=91 moves=はねる,へんしん,がまん,みちづれ hidden_power=みず/51
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=234 atk=95 def=93 spe=120 s_atk=51 s_def=130 item=せんせいのツメ moves=はねる,とっしん,あさのひざし,まきびし hidden_power=ひこう/49
+ワニノコ type=みず lv=50 sex=m hp=146 atk=80 def=48 spe=91 s_atk=127 s_def=110 item=おうごんのみ moves=なみのり,どろぼう,おいうち,いやしのすず happiness=245 hidden_power=むし/68
+
+party 2p: 3
+ハネッコ type=くさ/ひこう lv=15 sex=f hp=200 atk=52 def=53 spe=136 s_atk=119 s_def=118 moves=まきびし,ちきゅうなげ,じばく,いたみわけ happiness=113 hidden_power=ほのお/32
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=49 atk=111 def=91 spe=93 s_atk=54 s_def=51 moves=はねる,とっしん,じたばた,やどりぎのタネ happiness=79 hidden_power=ドラゴン/35
+アーボック type=どく lv=50 sex=f hp=92 atk=40 def=122 spe=76 s_atk=69 s_def=87 item=きのみジュース moves=みらいよち,へんしん,ちきゅうなげ,たいあたり happiness=222 hidden_power=みず/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 1/256 => yes
+1p focus_band: 25/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move4 2p=move3
+1p quick_claw: 203/256 => no

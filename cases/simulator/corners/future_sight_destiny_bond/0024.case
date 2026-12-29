@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+メガニウム type=くさ lv=50 sex=m hp=46 atk=72 def=140 spe=124 s_atk=148 s_def=97 moves=はねる,みらいよち,のろい,しんぴのまもり hidden_power=みず/66
+コイキング type=みず lv=50 sex=m hp=180 atk=110 def=60 spe=90 s_atk=45 s_def=85 item=きのみジュース moves=みらいよち,はねる,はらだいこ,アンコール hidden_power=ほのお/64
+シェルダー type=みず lv=50 sex=f hp=152 atk=53 def=125 spe=131 s_atk=107 s_def=122 item=きせきのみ moves=みらいよち,はねる,みちづれ,とっしん happiness=210 hidden_power=みず/50
+
+party 2p: 3
+コイル type=でんき/はがね lv=50 sex=none hp=21 atk=50 def=86 spe=113 s_atk=207 s_def=46 item=せんせいのツメ moves=はねる,みらいよち,みちづれ,ミラーコート hidden_power=でんき/44
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=181 atk=94 def=106 spe=57 s_atk=50 s_def=44 item=きのみジュース moves=みらいよち,はねる,いやしのすず,あさのひざし hidden_power=あく/50
+ププリン type=ノーマル lv=50 sex=f hp=128 atk=116 def=42 spe=65 s_atk=130 s_def=128 item=きせきのみ moves=みらいよち,はねる,ミラーコート,くろいまなざし happiness=250 hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move2 2p=move2
+2p quick_claw: 44/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 195/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 154/256 => no
+1p future_damage: 11/39 => 227
+1p future_accuracy: 57/256 => yes
+replace: 1p=3 2p=3
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 1/39 => 217
+2p future_accuracy: 79/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1

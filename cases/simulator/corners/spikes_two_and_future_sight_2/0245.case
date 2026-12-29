@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+イシツブテ type=じめん/いわ lv=50 sex=f hp=57 atk=88 def=106 spe=77 s_atk=88 s_def=77 moves=はねる,こうそくスピン,くろいまなざし,ほろびのうた hidden_power=はがね/35
+コイキング type=みず lv=100 sex=f hp=56 atk=129 def=67 spe=99 s_atk=120 s_def=60 item=せんせいのツメ moves=ナイトヘッド,ミラーコート,みがわり,どろぼう happiness=208 hidden_power=ひこう/47
+ププリン type=ノーマル lv=14 sex=f hp=57 atk=123 def=124 spe=99 s_atk=185 s_def=127 moves=ちきゅうなげ,まきびし,とっしん,みらいよち happiness=81 hidden_power=じめん/49
+ガラガラ type=じめん lv=50 sex=f hp=153 atk=136 def=69 spe=43 s_atk=54 s_def=52 item=せんせいのツメ moves=じばく,すなあらし,なみのり,でんじは hidden_power=ゴースト/47
+
+party 2p: 4
+ロコン type=ほのお lv=50 sex=f hp=117 atk=112 def=107 spe=52 s_atk=71 s_def=107 moves=ちきゅうなげ,リフレクター,しんぴのまもり,はかいこうせん hidden_power=じめん/39
+テッポウオ type=みず lv=55 sex=f hp=114 atk=41 def=57 spe=41 s_atk=52 s_def=71 moves=ちきゅうなげ,みちづれ,くろいまなざし,こらえる hidden_power=エスパー/36
+スターミー type=みず/エスパー lv=50 sex=none hp=15 atk=44 def=127 spe=79 s_atk=116 s_def=105 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち hidden_power=どく/58
+ミュウツー type=エスパー lv=50 sex=none hp=83 atk=55 def=62 spe=137 s_atk=122 s_def=65 moves=じたばた,みらいよち,はらだいこ,ギガドレイン hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 31/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 1/256 => yes
+replace: 2p=2
+replace: 2p=4
+1p future_damage: 35/39 => 251
+1p future_accuracy: 223/256 => yes
+2p future_damage: 36/39 => 252
+2p future_accuracy: 170/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move4
+1p quick_claw: 50/256 => yes
+2p crit: 18/256 => no
+2p damage: 23/39 => 239

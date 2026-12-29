@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ツボツボ type=むし/いわ lv=50 sex=f hp=11 atk=93 def=108 spe=33 s_atk=83 s_def=117 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント hidden_power=みず/33
+マンタイン type=みず/ひこう lv=50 sex=f hp=193 atk=47 def=44 spe=44 s_atk=108 s_def=49 moves=はねる,ねむりごな,いやしのすず,ねむる hidden_power=じめん/46
+スイクン type=みず lv=50 sex=none hp=244 atk=70 def=107 spe=105 s_atk=139 s_def=106 item=きあいのハチマキ moves=はねる,あさのひざし,まもる,じこさいせい hidden_power=いわ/51
+ハクリュー type=ドラゴン lv=50 sex=m hp=134 atk=136 def=116 spe=93 s_atk=72 s_def=40 item=おうごんのみ moves=ふきとばし,こらえる,ねむりごな,みがわり happiness=89 hidden_power=ほのお/54
+
+party 2p: 3
+ハネッコ type=くさ/ひこう lv=10 sex=f hp=132 atk=96 def=54 spe=123 s_atk=49 s_def=119 moves=まきびし,ナイトヘッド,きしかいせい,へんしん happiness=178 hidden_power=みず/49
+ハリーセン type=みず/どく lv=50 sex=m hp=90 atk=62 def=86 spe=118 s_atk=84 s_def=70 item=せんせいのツメ moves=はねる,たいあたり,じたばた,だましうち hidden_power=でんき/55
+ププリン type=ノーマル lv=50 sex=m hp=134 atk=60 def=102 spe=102 s_atk=100 s_def=122 item=きのみ moves=ギガドレイン,まきつく,がまん,ミラーコート hidden_power=ゴースト/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 10/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 1/256 => yes
+1p focus_band: 22/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=switch1

@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=16 atk=101 def=94 spe=115 s_atk=112 s_def=89 moves=どくどく,がまん,しんぴのまもり,まもる hidden_power=あく/42
+フォレトス type=むし/はがね lv=50 sex=f hp=18 atk=62 def=91 spe=55 s_atk=58 s_def=140 item=せんせいのツメ moves=ちきゅうなげ,がまん,すなあらし,アンコール happiness=174 hidden_power=じめん/36
+プリン type=ノーマル lv=50 sex=m hp=16 atk=114 def=113 spe=100 s_atk=67 s_def=41 moves=ナイトヘッド,まきびし,じばく,はねる hidden_power=いわ/52
+ビードル type=どく/むし lv=50 sex=f hp=37 atk=81 def=48 spe=44 s_atk=120 s_def=68 item=きのみ moves=きしかいせい,あさのひざし,カウンター,ゆびをふる happiness=147 hidden_power=ひこう/48
+ワンリキー type=かくとう lv=50 sex=m hp=125 atk=92 def=56 spe=50 s_atk=115 s_def=136 item=きせきのみ moves=どくどく,どろぼう,ほえる,いたみわけ hidden_power=こおり/69
+
+party 2p: 5
+トゲピー type=ノーマル lv=15 sex=m hp=110 atk=101 def=61 spe=44 s_atk=138 s_def=49 moves=ナイトヘッド,でんじは,あさのひざし,がまん hidden_power=どく/42
+ブースター type=ほのお lv=16 sex=m hp=52 atk=110 def=131 spe=90 s_atk=106 s_def=90 item=たべのこし moves=ちきゅうなげ,でんじは,まきびし,まもる hidden_power=でんき/69
+ワタッコ type=くさ/ひこう lv=14 sex=m hp=54 atk=54 def=87 spe=49 s_atk=244 s_def=95 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,じばく,みらいよち hidden_power=じめん/51
+トゲピー type=ノーマル lv=50 sex=m hp=35 atk=115 def=40 spe=135 s_atk=48 s_def=78 item=せんせいのツメ moves=ふきとばし,こうそくスピン,まきびし,はらだいこ happiness=79 hidden_power=エスパー/56
+ライコウ type=でんき lv=50 sex=none hp=183 atk=123 def=109 spe=64 s_atk=122 s_def=89 item=おうごんのみ moves=のろい,なみのり,でんじは,どくどく hidden_power=はがね/35
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 22/39 => 238
+2p focus_band: 31/256 => no
+replace: 1p=2 2p=2
+replace: 1p=1 2p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p

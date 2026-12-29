@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+リングマ type=ノーマル lv=50 sex=m hp=15 atk=84 def=70 spe=59 s_atk=107 s_def=115 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント happiness=208 hidden_power=じめん/57
+モンジャラ type=くさ lv=50 sex=m hp=75 atk=83 def=95 spe=124 s_atk=46 s_def=78 moves=はねる,はらだいこ,じばく,ミラーコート hidden_power=いわ/61
+ヒトデマン type=みず lv=50 sex=none hp=262 atk=102 def=62 spe=125 s_atk=104 s_def=139 item=きあいのハチマキ moves=はねる,バトンタッチ,アンコール,あさのひざし happiness=199 hidden_power=あく/36
+サンダー type=でんき/ひこう lv=50 sex=none hp=85 atk=62 def=107 spe=139 s_atk=96 s_def=137 item=たべのこし moves=なみのり,ミラーコート,ねむる,あやしいひかり hidden_power=くさ/53
+
+party 2p: 3
+ポリゴン type=ノーマル lv=14 sex=none hp=154 atk=40 def=63 spe=153 s_atk=127 s_def=100 moves=まきびし,ちきゅうなげ,とっしん,みちづれ hidden_power=むし/37
+ノコッチ type=ノーマル lv=50 sex=f hp=144 atk=74 def=93 spe=100 s_atk=119 s_def=92 moves=はねる,とっしん,きしかいせい,みがわり happiness=237 hidden_power=あく/37
+リングマ type=ノーマル lv=50 sex=m hp=155 atk=53 def=56 spe=113 s_atk=97 s_def=107 moves=いやしのすず,とっしん,ねむりごな,バトンタッチ hidden_power=みず/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 1/256 => yes
+1p focus_band: 21/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=switch1 2p=move2
+replace: 1p=4

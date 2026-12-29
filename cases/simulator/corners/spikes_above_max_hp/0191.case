@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 4
+ゴーリキー type=かくとう lv=50 sex=m hp=17 atk=66 def=51 spe=53 s_atk=126 s_def=88 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,カウンター,プレゼント happiness=43 hidden_power=いわ/60
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=183 atk=124 def=66 spe=88 s_atk=116 s_def=135 moves=はねる,ミラーコート,だましうち,へんしん happiness=50 hidden_power=どく/57
+グランブル type=ノーマル lv=50 sex=f hp=246 atk=57 def=83 spe=77 s_atk=110 s_def=52 item=きのみジュース moves=はねる,まきつく,リフレクター,じこさいせい happiness=126 hidden_power=はがね/55
+アリゲイツ type=みず lv=50 sex=f hp=60 atk=41 def=58 spe=101 s_atk=54 s_def=72 item=おうごんのみ moves=アンコール,ほろびのうた,じこさいせい,がまん hidden_power=どく/46
+
+party 2p: 3
+ルージュラ type=こおり/エスパー lv=16 sex=f hp=79 atk=124 def=47 spe=164 s_atk=91 s_def=50 moves=まきびし,ちきゅうなげ,のろい,みらいよち hidden_power=ドラゴン/53
+ランターン type=みず/でんき lv=50 sex=m hp=184 atk=55 def=135 spe=94 s_atk=113 s_def=95 moves=はねる,とっしん,プレゼント,ミラーコート hidden_power=みず/65
+リザード type=ほのお lv=50 sex=m hp=128 atk=128 def=109 spe=123 s_atk=51 s_def=90 item=たべのこし moves=おいうち,どろぼう,みらいよち,やどりぎのタネ hidden_power=みず/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 1/256 => yes
+1p focus_band: 27/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p present: 208/256 => heal
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 10/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 217/256 => no

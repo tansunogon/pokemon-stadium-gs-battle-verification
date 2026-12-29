@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+ハガネール type=じめん/はがね lv=50 sex=m hp=17 atk=52 def=61 spe=115 s_atk=62 s_def=82 moves=どくのこな,ミラーコート,あさのひざし,おいうち hidden_power=あく/65
+キングラー type=みず lv=58 sex=m hp=17 atk=121 def=57 spe=138 s_atk=47 s_def=121 item=せんせいのツメ moves=ちきゅうなげ,ふくろだたき,みちづれ,はらだいこ happiness=62 hidden_power=ドラゴン/61
+ガルーラ type=ノーマル lv=10 sex=f hp=80 atk=123 def=56 spe=55 s_atk=191 s_def=82 item=きあいのハチマキ moves=ナイトヘッド,まきびし,だましうち,みらいよち hidden_power=かくとう/57
+スターミー type=みず/エスパー lv=50 sex=none hp=148 atk=59 def=70 spe=124 s_atk=68 s_def=105 item=きのみ moves=みがわり,まもる,だましうち,ちきゅうなげ hidden_power=エスパー/69
+
+party 2p: 4
+ナゾノクサ type=くさ/どく lv=16 sex=f hp=168 atk=107 def=41 spe=108 s_atk=61 s_def=77 moves=ちきゅうなげ,じばく,あさのひざし,いたみわけ happiness=15 hidden_power=かくとう/38
+ヒノアラシ type=ほのお lv=15 sex=m hp=59 atk=117 def=55 spe=104 s_atk=62 s_def=107 item=たべのこし moves=ちきゅうなげ,きしかいせい,しんぴのまもり,ほえる hidden_power=あく/54
+ネイティ type=ひこう/エスパー lv=79 sex=f hp=11 atk=138 def=49 spe=135 s_atk=145 s_def=123 moves=ちきゅうなげ,まきびし,だましうち,みらいよち happiness=43 hidden_power=はがね/39
+エーフィ type=エスパー lv=50 sex=m hp=169 atk=103 def=68 spe=94 s_atk=67 s_def=106 item=きのみジュース moves=どくどく,たいあたり,おいうち,カウンター hidden_power=むし/59
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 40/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 20/39 => 236
+1p focus_band: 7/256 => yes
+1p crit: 256/256 => no
+1p damage: 23/39 => 239
+replace: 2p=2
+replace: 2p=4
+1p future_damage: 7/39 => 223
+1p future_accuracy: 183/256 => yes
+2p future_damage: 39/39 => 255
+2p future_accuracy: 229/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move1
+1p protect: 174/255 => yes

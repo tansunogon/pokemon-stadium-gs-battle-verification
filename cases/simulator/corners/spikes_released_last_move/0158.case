@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+マグカルゴ type=ほのお/いわ lv=14 sex=f hp=174 atk=127 def=139 spe=63 s_atk=112 s_def=62 moves=ナイトヘッド,こうそくスピン,でんじは,いたみわけ happiness=14 hidden_power=はがね/31
+メリープ type=でんき lv=16 sex=f hp=101 atk=89 def=60 spe=43 s_atk=79 s_def=137 item=せんせいのツメ moves=ナイトヘッド,いたみわけ,みねうち,リフレクター hidden_power=かくとう/49
+オタチ type=ノーマル lv=50 sex=f hp=18 atk=83 def=110 spe=196 s_atk=190 s_def=44 item=きあいのハチマキ moves=ナイトヘッド,まきびし,でんこうせっか,みらいよち happiness=105 hidden_power=くさ/44
+ハッサム type=むし/はがね lv=50 sex=f hp=78 atk=61 def=107 spe=119 s_atk=83 s_def=81 item=たべのこし moves=でんじは,じこさいせい,じばく,じたばた hidden_power=ひこう/33
+
+party 2p: 4
+ニョロモ type=みず lv=50 sex=f hp=15 atk=56 def=44 spe=85 s_atk=119 s_def=63 moves=はねる,くろいまなざし,おいうち,ミラーコート hidden_power=みず/43
+サイホーン type=じめん/いわ lv=100 sex=f hp=18 atk=106 def=126 spe=108 s_atk=68 s_def=40 moves=ナイトヘッド,ほろびのうた,へんしん,こらえる hidden_power=ドラゴン/36
+ライチュウ type=でんき lv=14 sex=f hp=51 atk=131 def=71 spe=98 s_atk=58 s_def=40 moves=ちきゅうなげ,まきびし,はねる happiness=159 hidden_power=むし/50
+ヤドン type=みず/エスパー lv=50 sex=f hp=232 atk=72 def=72 spe=53 s_atk=112 s_def=85 item=きのみ moves=かなしばり,はねる,ねむりごな,はかいこうせん hidden_power=エスパー/35
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 49/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 12/39 => 228
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move4 2p=move1
+1p future_damage: 17/39 => 233
+1p future_accuracy: 110/256 => yes
+2p accuracy: 1/256 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+
+turn 11
+choose: 1p=move3 2p=move2
+1p crit: 30/256 => no
+1p damage: 15/39 => 231

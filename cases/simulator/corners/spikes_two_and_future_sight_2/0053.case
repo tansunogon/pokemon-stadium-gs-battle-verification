@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+エーフィ type=エスパー lv=14 sex=m hp=152 atk=72 def=85 spe=87 s_atk=42 s_def=127 moves=ちきゅうなげ,じたばた,いやしのすず,だいばくはつ hidden_power=ひこう/66
+ユンゲラー type=エスパー lv=55 sex=m hp=29 atk=85 def=133 spe=83 s_atk=134 s_def=90 item=せんせいのツメ moves=ナイトヘッド,どろぼう,あやしいひかり,なみのり hidden_power=どく/66
+フシギバナ type=くさ/どく lv=50 sex=m hp=17 atk=101 def=129 spe=140 s_atk=146 s_def=54 item=きあいのハチマキ moves=ナイトヘッド,まきびし,みちづれ,みらいよち happiness=148 hidden_power=どく/52
+イノムー type=こおり/じめん lv=50 sex=f hp=32 atk=114 def=65 spe=62 s_atk=40 s_def=58 item=せんせいのツメ moves=まきびし,ギガドレイン,みがわり,みねうち happiness=177 hidden_power=ドラゴン/34
+
+party 2p: 4
+メガニウム type=くさ lv=50 sex=f hp=16 atk=69 def=100 spe=107 s_atk=45 s_def=86 item=きあいのハチマキ moves=どくどく,やどりぎのタネ,みねうち,とっしん happiness=113 hidden_power=むし/37
+ムウマ type=ゴースト lv=28 sex=m hp=62 atk=129 def=91 spe=134 s_atk=72 s_def=40 item=せんせいのツメ moves=ちきゅうなげ,でんこうせっか,アンコール,ミラーコート happiness=36 hidden_power=いわ/67
+テッポウオ type=みず lv=16 sex=f hp=54 atk=48 def=137 spe=122 s_atk=221 s_def=125 moves=ちきゅうなげ,まきびし,たいあたり,みらいよち happiness=62 hidden_power=くさ/45
+ユンゲラー type=エスパー lv=50 sex=f hp=14 atk=66 def=100 spe=104 s_atk=129 s_def=85 item=きせきのみ moves=しんぴのまもり,じばく,でんじは,だましうち hidden_power=むし/34
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 54/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 1/256 => yes
+1p focus_band: 234/256 => no
+replace: 1p=2 2p=2
+replace: 1p=4 2p=1
+replace: 2p=4
+1p future_damage: 21/39 => 237
+1p future_accuracy: 103/256 => yes
+1p focus_band: 62/256 => no
+2p future_damage: 7/39 => 223
+2p future_accuracy: 152/256 => yes
+1p focus_band: 4/256 => yes

@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+ムウマ type=ゴースト lv=50 sex=f hp=52 atk=47 def=40 spe=76 s_atk=119 s_def=138 item=きあいのハチマキ moves=はねる,たいあたり,きしかいせい,アンコール happiness=118 hidden_power=むし/31
+マグマッグ type=ほのお lv=14 sex=f hp=62 atk=97 def=98 spe=47 s_atk=112 s_def=43 moves=ちきゅうなげ,じたばた,がまん,アンコール hidden_power=みず/32
+マンタイン type=みず/ひこう lv=100 sex=f hp=111 atk=122 def=78 spe=98 s_atk=67 s_def=102 moves=ナイトヘッド,まきびし,はねる happiness=153 hidden_power=くさ/39
+カメール type=みず lv=50 sex=m hp=249 atk=140 def=135 spe=39 s_atk=125 s_def=75 item=きのみジュース moves=うらみ,はねる,ねむりごな,まきびし hidden_power=ドラゴン/67
+バクフーン type=ほのお lv=50 sex=m hp=109 atk=116 def=76 spe=111 s_atk=58 s_def=139 moves=あさのひざし,やどりぎのタネ,だいばくはつ,はかいこうせん hidden_power=ドラゴン/49
+
+party 2p: 4
+マグカルゴ type=ほのお/いわ lv=46 sex=f hp=163 atk=68 def=54 spe=108 s_atk=71 s_def=135 moves=ナイトヘッド,まきつく,こうそくスピン,まきびし hidden_power=ほのお/47
+アズマオウ type=みず lv=55 sex=f hp=16 atk=132 def=105 spe=72 s_atk=94 s_def=98 item=きあいのハチマキ moves=ちきゅうなげ,だましうち,のろい,はかいこうせん happiness=98 hidden_power=むし/40
+ウツドン type=くさ/どく lv=100 sex=m hp=115 atk=47 def=80 spe=164 s_atk=145 s_def=52 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,でんこうせっか,みらいよち happiness=159 hidden_power=いわ/64
+チョンチー type=みず/でんき lv=50 sex=f hp=92 atk=45 def=73 spe=101 s_atk=133 s_def=108 item=おうごんのみ moves=たいあたり,あやしいひかり,どろぼう,だましうち hidden_power=みず/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 26/39 => 242
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move1 2p=move4
+2p future_damage: 5/39 => 221
+2p future_accuracy: 191/256 => yes
+
+turn 10
+choose: 1p=move2 2p=move4
+
+turn 11
+choose: 1p=move3 2p=move1
+1p accuracy: 65/256 => yes
+1p sleep: 1/19 => 1

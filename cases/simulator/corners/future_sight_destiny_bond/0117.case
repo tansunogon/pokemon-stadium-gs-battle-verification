@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+バクフーン type=ほのお lv=50 sex=m hp=136 atk=89 def=55 spe=138 s_atk=154 s_def=58 item=きせきのみ moves=はねる,みらいよち,こらえる,まもる hidden_power=エスパー/44
+アーボ type=どく lv=50 sex=m hp=175 atk=125 def=72 spe=93 s_atk=64 s_def=70 moves=みらいよち,はねる,みがわり,やどりぎのタネ hidden_power=じめん/61
+アリゲイツ type=みず lv=50 sex=f hp=249 atk=132 def=72 spe=91 s_atk=54 s_def=123 item=たべのこし moves=みらいよち,はねる,まきつく,くろいまなざし hidden_power=いわ/44
+
+party 2p: 3
+パラス type=くさ/むし lv=50 sex=m hp=19 atk=70 def=124 spe=104 s_atk=231 s_def=132 item=せんせいのツメ moves=はねる,みらいよち,みちづれ,ゆびをふる happiness=214 hidden_power=むし/69
+ヒノアラシ type=ほのお lv=50 sex=f hp=116 atk=102 def=85 spe=70 s_atk=92 s_def=132 item=おうごんのみ moves=みらいよち,はねる,まきびし,でんこうせっか hidden_power=どく/37
+ビリリダマ type=でんき lv=50 sex=none hp=232 atk=63 def=131 spe=43 s_atk=43 s_def=126 moves=みらいよち,はねる,ねむりごな,カウンター hidden_power=どく/46
+
+turn 1
+choose: 1p=move2 2p=move2
+2p quick_claw: 88/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 188/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 49/256 => yes
+1p future_damage: 2/39 => 218
+1p future_accuracy: 48/256 => yes
+2p future_damage: 39/39 => 255
+2p future_accuracy: 30/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move3

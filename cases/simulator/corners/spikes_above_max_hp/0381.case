@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: 最大HPを超えたポケモンへの プレゼント と、そのポケモンの じたばた・きしかいせい
+rule: normal
+
+party 1p: 3
+メノクラゲ type=みず/どく lv=50 sex=m hp=11 atk=99 def=103 spe=36 s_atk=86 s_def=65 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はねる,プレゼント hidden_power=ひこう/56
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=73 atk=53 def=132 spe=50 s_atk=94 s_def=48 moves=はねる,ちきゅうなげ,きしかいせい,どくどく hidden_power=あく/54
+ガラガラ type=じめん lv=50 sex=f hp=245 atk=64 def=62 spe=120 s_atk=107 s_def=57 item=おうごんのみ moves=はねる,まきつく,がまん,じこさいせい hidden_power=ほのお/42
+
+party 2p: 4
+メタモン type=ノーマル lv=10 sex=none hp=99 atk=47 def=56 spe=117 s_atk=69 s_def=133 moves=まきびし,ナイトヘッド,どろぼう,じたばた hidden_power=はがね/69
+ゴルバット type=どく/ひこう lv=50 sex=m hp=20 atk=80 def=97 spe=81 s_atk=52 s_def=135 moves=はねる,とっしん,きしかいせい,がまん hidden_power=くさ/56
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=109 atk=82 def=61 spe=102 s_atk=79 s_def=127 moves=ふくろだたき,あやしいひかり,あさのひざし,やどりぎのタネ hidden_power=みず/60
+キャタピー type=むし lv=50 sex=f hp=171 atk=98 def=50 spe=117 s_atk=103 s_def=65 item=きせきのみ moves=あやしいひかり,こうそくスピン,カウンター,たいあたり hidden_power=いわ/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 256/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 1/256 => yes
+1p focus_band: 18/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=switch3
+1p accuracy: 177/256 => yes
+1p crit: 90/256 => no
+1p damage: 32/39 => 248
+1p trap_turns: 1/4 => 3

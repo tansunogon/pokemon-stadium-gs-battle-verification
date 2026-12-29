@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 4
+サニーゴ type=みず/いわ lv=50 sex=m hp=88 atk=43 def=50 spe=80 s_atk=61 s_def=89 moves=どくどく,こらえる,ねむる,はかいこうせん hidden_power=でんき/59
+ムチュール type=こおり/エスパー lv=14 sex=f hp=62 atk=95 def=105 spe=59 s_atk=122 s_def=62 item=せんせいのツメ moves=ちきゅうなげ,はらだいこ,はかいこうせん,リフレクター hidden_power=あく/68
+イトマル type=どく/むし lv=16 sex=f hp=11 atk=117 def=74 spe=130 s_atk=229 s_def=74 moves=ナイトヘッド,まきびし,じばく,みらいよち hidden_power=じめん/31
+サワムラー type=かくとう lv=50 sex=m hp=26 atk=47 def=122 spe=112 s_atk=78 s_def=116 item=たべのこし moves=いたみわけ,ギガドレイン,どくどく,ふきとばし hidden_power=エスパー/57
+
+party 2p: 4
+エアームド type=ひこう/はがね lv=77 sex=f hp=154 atk=58 def=75 spe=79 s_atk=43 s_def=111 moves=ナイトヘッド,でんこうせっか,まきびし,すなあらし happiness=197 hidden_power=ほのお/44
+サンダース type=でんき lv=55 sex=m hp=15 atk=107 def=136 spe=126 s_atk=69 s_def=66 moves=ちきゅうなげ,こうそくスピン,あやしいひかり,リフレクター hidden_power=こおり/59
+キマワリ type=くさ lv=10 sex=f hp=17 atk=51 def=140 spe=57 s_atk=186 s_def=61 item=きあいのハチマキ moves=ナイトヘッド,まきびし,じばく,みらいよち happiness=137 hidden_power=どく/35
+フシギソウ type=くさ/どく lv=50 sex=m hp=26 atk=45 def=78 spe=117 s_atk=69 s_def=104 item=きのみ moves=ほえる,ミラーコート,みらいよち,まきつく hidden_power=はがね/57
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 45/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 18/39 => 234
+2p focus_band: 16/256 => yes
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 10/39 => 226
+1p future_accuracy: 243/256 => no
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+2p focus_band: 216/256 => no
+replace: 2p=2
+replace: 2p=1

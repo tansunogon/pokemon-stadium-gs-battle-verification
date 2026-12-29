@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+モンジャラ type=くさ lv=16 sex=m hp=114 atk=88 def=89 spe=81 s_atk=103 s_def=128 moves=ナイトヘッド,はかいこうせん,ゆびをふる,だましうち hidden_power=ドラゴン/61
+アリゲイツ type=みず lv=14 sex=m hp=33 atk=137 def=99 spe=118 s_atk=54 s_def=53 moves=ちきゅうなげ,ミラーコート,きしかいせい,ほろびのうた hidden_power=あく/54
+ガーディ type=ほのお lv=15 sex=m hp=18 atk=128 def=122 spe=94 s_atk=203 s_def=120 moves=ちきゅうなげ,まきびし,じばく,みらいよち happiness=182 hidden_power=どく/42
+ガラガラ type=じめん lv=50 sex=f hp=83 atk=56 def=63 spe=75 s_atk=52 s_def=57 moves=すなあらし,ゆびをふる,リフレクター,ふくろだたき happiness=135 hidden_power=いわ/41
+カイリキー type=かくとう lv=50 sex=f hp=182 atk=64 def=114 spe=56 s_atk=125 s_def=75 item=たべのこし moves=みらいよち,ねむる,きしかいせい,どくどく hidden_power=ひこう/37
+
+party 2p: 4
+フシギソウ type=くさ/どく lv=50 sex=f hp=18 atk=104 def=40 spe=46 s_atk=116 s_def=90 item=きあいのハチマキ moves=どくのこな,へんしん,じばく,でんこうせっか happiness=236 hidden_power=どく/42
+テッポウオ type=みず lv=29 sex=m hp=16 atk=76 def=107 spe=135 s_atk=100 s_def=76 moves=ナイトヘッド,へんしん,みがわり,みちづれ hidden_power=くさ/62
+パラス type=くさ/むし lv=16 sex=m hp=16 atk=50 def=80 spe=126 s_atk=237 s_def=92 moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=あく/51
+ランターン type=みず/でんき lv=50 sex=f hp=104 atk=43 def=96 spe=57 s_atk=70 s_def=91 item=たべのこし moves=まもる,こらえる,みねうち,じばく happiness=86 hidden_power=でんき/36
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+1p future_damage: 20/39 => 236
+1p future_accuracy: 229/256 => yes
+2p future_damage: 17/39 => 233
+2p future_accuracy: 59/256 => yes
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move1 2p=move1
+2p protect: 36/255 => yes

@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=190 atk=44 def=121 spe=119 s_atk=165 s_def=121 moves=はねる,みらいよち,でんじは,バトンタッチ happiness=248 hidden_power=むし/56
+ベトベター type=どく lv=50 sex=f hp=238 atk=95 def=109 spe=73 s_atk=56 s_def=55 item=おうごんのみ moves=みらいよち,はねる,じたばた,まもる hidden_power=くさ/46
+ルギア type=ひこう/エスパー lv=50 sex=none hp=138 atk=65 def=127 spe=69 s_atk=96 s_def=52 moves=みらいよち,はねる,いたみわけ,みがわり hidden_power=エスパー/54
+
+party 2p: 3
+アリアドス type=どく/むし lv=50 sex=f hp=16 atk=134 def=100 spe=56 s_atk=161 s_def=109 moves=はねる,みらいよち,みちづれ,くろいまなざし hidden_power=ほのお/36
+フシギバナ type=くさ/どく lv=50 sex=f hp=190 atk=111 def=109 spe=120 s_atk=110 s_def=51 item=たべのこし moves=みらいよち,はねる,へんしん,じたばた hidden_power=じめん/46
+スリープ type=エスパー lv=50 sex=f hp=182 atk=97 def=100 spe=121 s_atk=42 s_def=135 item=せんせいのツメ moves=みらいよち,はねる,とっしん,がまん hidden_power=エスパー/38
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p future_damage: 3/39 => 219
+1p future_accuracy: 229/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p future_damage: 13/39 => 229
+2p future_accuracy: 27/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move2
+1p protect: 74/255 => yes

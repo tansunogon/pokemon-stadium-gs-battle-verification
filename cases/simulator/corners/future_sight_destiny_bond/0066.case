@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: 両方の みらいよち が同じターンに当たり、みちづれ で相手も倒れる
+rule: normal
+
+party 1p: 3
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=57 atk=95 def=47 spe=58 s_atk=205 s_def=58 item=たべのこし moves=はねる,みらいよち,みちづれ,みねうち hidden_power=じめん/39
+トランセル type=むし lv=50 sex=m hp=168 atk=57 def=62 spe=53 s_atk=132 s_def=94 moves=みらいよち,はねる,ねむりごな,とっしん hidden_power=いわ/57
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=138 atk=125 def=62 spe=66 s_atk=101 s_def=97 item=きのみジュース moves=みらいよち,はねる,はかいこうせん,カウンター happiness=87 hidden_power=こおり/64
+
+party 2p: 2
+ロコン type=ほのお lv=50 sex=f hp=184 atk=94 def=55 spe=113 s_atk=235 s_def=97 moves=はねる,みらいよち,みちづれ,ふきとばし hidden_power=じめん/44
+アズマオウ type=みず lv=50 sex=f hp=135 atk=102 def=96 spe=89 s_atk=89 s_def=77 item=きのみジュース moves=みらいよち,はねる,じばく,ゆびをふる hidden_power=どく/38
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p future_damage: 24/39 => 240
+1p future_accuracy: 230/256 => no
+2p future_damage: 33/39 => 249
+2p future_accuracy: 85/256 => yes
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move2
+1p accuracy: 143/256 => yes
+1p sleep: 9/19 => 2

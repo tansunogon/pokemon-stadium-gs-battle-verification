@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 4
+ケーシィ type=エスパー lv=100 sex=m hp=135 atk=125 def=40 spe=56 s_atk=42 s_def=100 moves=ナイトヘッド,だましうち,はかいこうせん,でんじは hidden_power=ドラゴン/36
+キャタピー type=むし lv=11 sex=m hp=11 atk=96 def=96 spe=58 s_atk=108 s_def=54 item=せんせいのツメ moves=ナイトヘッド,どろぼう,ゆびをふる,はらだいこ hidden_power=こおり/57
+ギャラドス type=みず/ひこう lv=14 sex=m hp=21 atk=118 def=87 spe=25 s_atk=123 s_def=65 moves=ちきゅうなげ,まきびし,ねごと,みらいよち hidden_power=ほのお/51
+ヤドン type=みず/エスパー lv=50 sex=f hp=80 atk=82 def=42 spe=124 s_atk=91 s_def=94 item=たべのこし moves=まもる,ギガドレイン,ちきゅうなげ,ゆびをふる hidden_power=くさ/45
+
+party 2p: 5
+カイリキー type=かくとう lv=50 sex=m hp=101 atk=122 def=61 spe=50 s_atk=87 s_def=84 moves=どくのこな,ゆびをふる,あやしいひかり,ねむりごな hidden_power=かくとう/61
+パルシェン type=みず/こおり lv=10 sex=m hp=12 atk=64 def=87 spe=76 s_atk=125 s_def=104 moves=ナイトヘッド,まもる,じばく,でんじは hidden_power=ひこう/65
+ププリン type=ノーマル lv=10 sex=f hp=15 atk=40 def=61 spe=59 s_atk=70 s_def=109 moves=ナイトヘッド,まきびし,はねる hidden_power=こおり/69
+グライガー type=じめん/ひこう lv=50 sex=f hp=105 atk=131 def=91 spe=160 s_atk=54 s_def=117 item=きあいのハチマキ moves=かなしばり,はねる,ねむりごな,いやしのすず hidden_power=ドラゴン/47
+ムチュール type=こおり/エスパー lv=50 sex=f hp=175 atk=58 def=133 spe=94 s_atk=122 s_def=89 item=きせきのみ moves=ほろびのうた,でんこうせっか,ミラーコート,じたばた happiness=101 hidden_power=こおり/48
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+1p quick_claw: 234/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2
+replace: 2p=1
+replace: 2p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p sleep: 6/19 => 2
+1p sleep_talk: みらいよち
+1p future_damage: 30/39 => 246
+1p future_accuracy: 229/256 => yes
+
+turn 10
+choose: 1p=move3 2p=move1
+2p accuracy: 1/256 => yes
+1p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=move2 2p=move2

@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: その場で出た みらいよち のあとの アンコール・かなしばり・うらみ
+rule: normal
+
+party 1p: 5
+ウツボット type=くさ/どく lv=50 sex=m hp=57 atk=51 def=64 spe=122 s_atk=46 s_def=126 moves=どくどく,じこさいせい,でんじは,のろい hidden_power=じめん/58
+マリルリ type=みず lv=14 sex=m hp=11 atk=122 def=41 spe=59 s_atk=133 s_def=127 item=たべのこし moves=ちきゅうなげ,みねうち,しんぴのまもり,なみのり hidden_power=むし/66
+サンダース type=でんき lv=14 sex=m hp=114 atk=44 def=133 spe=79 s_atk=96 s_def=111 moves=ちきゅうなげ,まきびし,はねる hidden_power=はがね/59
+ムウマ type=ゴースト lv=50 sex=f hp=186 atk=92 def=77 spe=192 s_atk=93 s_def=43 item=きあいのハチマキ moves=アンコール,はねる,ねむりごな,ふくろだたき happiness=197 hidden_power=くさ/46
+マンキー type=かくとう lv=50 sex=f hp=95 atk=77 def=54 spe=139 s_atk=80 s_def=81 item=せんせいのツメ moves=じたばた,ゆびをふる,のろい,バトンタッチ hidden_power=くさ/33
+
+party 2p: 4
+キャタピー type=むし lv=50 sex=m hp=167 atk=64 def=59 spe=121 s_atk=62 s_def=120 moves=ちきゅうなげ,はらだいこ,いたみわけ,ミラーコート happiness=208 hidden_power=はがね/67
+ピィ type=ノーマル lv=10 sex=f hp=17 atk=75 def=133 spe=94 s_atk=123 s_def=118 item=せんせいのツメ moves=ナイトヘッド,みがわり,とっしん,ミラーコート happiness=222 hidden_power=でんき/56
+ビードル type=どく/むし lv=100 sex=f hp=18 atk=137 def=114 spe=23 s_atk=196 s_def=125 moves=ちきゅうなげ,まきびし,ねごと,みらいよち happiness=105 hidden_power=ドラゴン/34
+ハクリュー type=ドラゴン lv=50 sex=m hp=61 atk=130 def=108 spe=81 s_atk=102 s_def=122 item=きあいのハチマキ moves=こうそくスピン,リフレクター,みちづれ,ミラーコート hidden_power=あく/51
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+2p quick_claw: 63/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p sleep: 18/19 => 3
+2p sleep_talk: みらいよち
+2p future_damage: 15/39 => 231
+2p future_accuracy: 229/256 => yes
+
+turn 10
+choose: 1p=move1 2p=move3
+2p sleep_talk: みらいよち
+
+turn 11
+choose: 1p=move1 2p=move4

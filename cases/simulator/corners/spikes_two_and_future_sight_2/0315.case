@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: `spikes_two_and_future_sight` と同じ場面を、別の乱数で作ったもの
+rule: normal
+
+party 1p: 5
+ハガネール type=じめん/はがね lv=50 sex=m hp=62 atk=116 def=100 spe=102 s_atk=126 s_def=119 item=きあいのハチマキ moves=どくどく,のろい,しんぴのまもり,いやしのすず hidden_power=いわ/58
+モルフォン type=どく/むし lv=16 sex=m hp=51 atk=122 def=75 spe=104 s_atk=66 s_def=132 item=きあいのハチマキ moves=ちきゅうなげ,じたばた,ふくろだたき,やどりぎのタネ hidden_power=ほのお/62
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=99 atk=103 def=112 spe=134 s_atk=76 s_def=68 moves=ナイトヘッド,まきびし,とっしん,はねる hidden_power=でんき/49
+ガラガラ type=じめん lv=50 sex=f hp=74 atk=99 def=66 spe=57 s_atk=116 s_def=89 item=たべのこし moves=こうそくスピン,おいうち,ほえる,じばく hidden_power=じめん/34
+ムチュール type=こおり/エスパー lv=50 sex=f hp=103 atk=62 def=51 spe=77 s_atk=100 s_def=116 item=おうごんのみ moves=あやしいひかり,いやしのすず,まもる,じばく hidden_power=むし/54
+
+party 2p: 4
+エイパム type=ノーマル lv=55 sex=f hp=183 atk=48 def=63 spe=52 s_atk=83 s_def=108 moves=ちきゅうなげ,きしかいせい,こうそくスピン,まきびし hidden_power=いわ/36
+エレキッド type=でんき lv=50 sex=f hp=18 atk=85 def=41 spe=128 s_atk=44 s_def=71 moves=ナイトヘッド,はかいこうせん,へんしん,きしかいせい hidden_power=かくとう/41
+ピチュー type=でんき lv=87 sex=m hp=51 atk=93 def=81 spe=46 s_atk=192 s_def=60 item=きあいのハチマキ moves=ナイトヘッド,まきびし,たいあたり,みらいよち hidden_power=ドラゴン/70
+フーディン type=エスパー lv=50 sex=m hp=139 atk=59 def=48 spe=113 s_atk=107 s_def=55 item=きあいのハチマキ moves=とっしん,ほろびのうた,じこさいせい,やどりぎのタネ hidden_power=ほのお/57
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 1/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 1/256 => yes
+2p focus_band: 30/256 => yes
+2p crit: 256/256 => no
+2p damage: 23/39 => 239
+2p accuracy: 1/256 => yes
+replace: 1p=2
+replace: 1p=1
+replace: 1p=4
+
+turn 9
+choose: 1p=move2 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+2p focus_band: 30/256 => yes
+replace: 2p=1
