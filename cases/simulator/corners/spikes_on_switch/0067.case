@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=51 atk=139 def=124 spe=121 s_atk=77 s_def=124 item=たべのこし moves=ちきゅうなげ,みらいよち,だいばくはつ,じたばた happiness=82 hidden_power=ひこう/46
+スピアー type=どく/むし lv=100 sex=f hp=58 atk=75 def=86 spe=114 s_atk=67 s_def=57 moves=ちきゅうなげ,まきびし,バトンタッチ hidden_power=エスパー/44
+ジュゴン type=みず/こおり lv=50 sex=f hp=195 atk=126 def=120 spe=60 s_atk=99 s_def=66 moves=まきつく,おいうち,みらいよち,しんぴのまもり hidden_power=はがね/33
+
+party 2p: 4
+ペルシアン type=ノーマル lv=50 sex=m hp=56 atk=138 def=45 spe=46 s_atk=58 s_def=119 item=たべのこし moves=ナイトヘッド,きしかいせい,あやしいひかり,こうそくスピン hidden_power=いわ/54
+ニョロモ type=みず lv=50 sex=f hp=115 atk=96 def=70 spe=91 s_atk=55 s_def=113 moves=ナイトヘッド,まきびし,おいうち happiness=110 hidden_power=むし/42
+スターミー type=みず/エスパー lv=50 sex=none hp=137 atk=75 def=99 spe=120 s_atk=47 s_def=70 item=たべのこし moves=でんじは,へんしん,ふくろだたき,ねむる hidden_power=いわ/32
+アンノーン type=エスパー lv=50 sex=none hp=66 atk=52 def=78 spe=137 s_atk=50 s_def=80 item=おうごんのみ moves=はかいこうせん,おいうち,まきつく,だいばくはつ happiness=92 hidden_power=でんき/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=switch3
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 18/256 => no
+2p damage: 8/39 => 224
+replace: 1p=3

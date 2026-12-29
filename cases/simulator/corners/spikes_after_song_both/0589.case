@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ハリーセン type=みず/どく lv=50 sex=f hp=72 atk=132 def=121 spe=163 s_atk=67 s_def=131 item=おうごんのみ moves=ほろびのうた,バトンタッチ,だましうち,アンコール hidden_power=みず/36
+グライガー type=じめん/ひこう lv=16 sex=f hp=182 atk=62 def=41 spe=197 s_atk=51 s_def=107 moves=ちきゅうなげ,まきびし,こうそくスピン,しんぴのまもり hidden_power=くさ/34
+
+party 2p: 2
+サイドン type=じめん/いわ lv=71 sex=f hp=25 atk=46 def=104 spe=193 s_atk=120 s_def=69 item=たべのこし moves=まきびし,ナイトヘッド,バトンタッチ,こらえる hidden_power=ひこう/32
+オドシシ type=ノーマル lv=50 sex=f hp=113 atk=110 def=55 spe=67 s_atk=71 s_def=44 moves=はねる,みねうち,みがわり,こらえる hidden_power=くさ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+2p protect: 181/255 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+2p protect: 208/255 => no

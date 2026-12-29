@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オクタン type=みず lv=50 sex=m hp=11 atk=51 def=79 spe=11 s_atk=52 s_def=111 item=たべのこし moves=ほろびのうた,バトンタッチ,きしかいせい,まもる happiness=210 hidden_power=でんき/60
+コイキング type=みず lv=50 sex=m hp=147 atk=91 def=41 spe=94 s_atk=104 s_def=99 moves=はねる,なみのり,だいばくはつ,ふきとばし happiness=104 hidden_power=かくとう/67
+オコリザル type=かくとう lv=50 sex=m hp=79 atk=53 def=58 spe=89 s_atk=128 s_def=49 moves=はらだいこ,いたみわけ,アンコール,ふくろだたき happiness=72 hidden_power=ひこう/61
+
+party 2p: 3
+サンド type=じめん lv=10 sex=m hp=152 atk=130 def=44 spe=189 s_atk=92 s_def=42 moves=まきびし,ナイトヘッド,アンコール,ねむりごな hidden_power=こおり/69
+カラカラ type=じめん lv=50 sex=f hp=188 atk=107 def=84 spe=57 s_atk=44 s_def=124 moves=はねる,バトンタッチ,みちづれ,いたみわけ hidden_power=ゴースト/42
+ゴローン type=じめん/いわ lv=50 sex=m hp=181 atk=116 def=60 spe=116 s_atk=64 s_def=103 item=きあいのハチマキ moves=すなあらし,でんじは,ミラーコート,じばく happiness=247 hidden_power=エスパー/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+1p encore_turns: 4/4 => 6

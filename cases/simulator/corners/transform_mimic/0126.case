@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=128 atk=40 def=83 spe=129 s_atk=76 s_def=73 moves=つるぎのまい,テクスチャー２,みがわり,バトンタッチ happiness=14 hidden_power=いわ/62 pp=5,8,4,8
+ドククラゲ type=みず/どく lv=50 sex=m hp=294 atk=102 def=99 spe=79 s_atk=42 s_def=64 moves=じこあんじ,ものまね,テクスチャー,テクスチャー２ happiness=80 hidden_power=ドラゴン/64 pp=2,5,2,8
+ウツドン type=くさ/どく lv=50 sex=m hp=198 atk=84 def=42 spe=98 s_atk=102 s_def=47 moves=ほえる,テクスチャー,へんしん,つるぎのまい hidden_power=むし/53 pp=9,7,6,8
+
+party 2p: 3
+ダグトリオ type=じめん lv=50 sex=m hp=272 atk=87 def=54 spe=75 s_atk=129 s_def=104 moves=テクスチャー,へんしん,つるぎのまい,テクスチャー２ happiness=72 hidden_power=ドラゴン/63 pp=4,8,10,4
+デリバード type=こおり/ひこう lv=50 sex=m hp=283 atk=83 def=70 spe=113 s_atk=144 s_def=135 moves=スケッチ,うらみ,みがわり,オウムがえし hidden_power=あく/57 pp=1,7,4,1
+ソーナンス type=エスパー lv=50 sex=f hp=255 atk=111 def=130 spe=77 s_atk=96 s_def=147 moves=テクスチャー,のろい,スケッチ,ものまね hidden_power=いわ/34 pp=7,9,1,6
+
+turn 1
+choose: 1p=move1 2p=move1
+2p conversion: 3
+
+turn 2
+choose: 1p=move3 2p=move4
+2p conversion2: いわ
+
+turn 3
+choose: 1p=move4 2p=move1
+replace: 1p=2
+2p conversion: 4
+
+turn 4
+choose: 1p=move3 2p=move4
+1p conversion: 4
+2p conversion2: はがね
+
+turn 5
+choose: 1p=move3 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+
+turn 7
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+
+turn 8
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+1p conversion2: いわ
+2p conversion2: はがね

@@ -1,0 +1,69 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=597 atk=435 def=931 spe=995 s_atk=2 s_def=950 item=けむりだま moves=トリプルキック,にほんばれ,だいもんじ,リフレクター hidden_power=こおり/53
+ライコウ type=でんき lv=100 sex=none hp=921 atk=856 def=1 spe=994 s_atk=3 s_def=992 item=くろいメガネ moves=マグニチュード,サイコウェーブ,やつあたり,かみなり hidden_power=エスパー/46
+
+party 2p: 3
+ピクシー type=ノーマル lv=1 sex=m hp=557 atk=3 def=999 spe=990 s_atk=2 s_def=991 moves=プレゼント,ひかりのかべ,まるくなる,やつあたり hidden_power=どく/67
+ヘルガー type=ほのお/あく lv=50 sex=f hp=348 atk=242 def=2 spe=1 s_atk=234 s_def=669 moves=つるぎのまい,かみなり,やつあたり,だいもんじ happiness=15 hidden_power=はがね/40
+コクーン type=どく/むし lv=50 sex=m hp=385 atk=2 def=998 spe=802 s_atk=993 s_def=591 item=しんぴのしずく moves=プレゼント,マグニチュード,やつあたり,まるくなる happiness=152 hidden_power=じめん/68
+
+turn 1
+choose: 1p=move3 2p=move4
+1p crit: 12/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 14/256 => yes
+1p secondary: 127/256 => no
+2p crit: 123/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 132/256 => yes
+1p crit: 16/256 => yes
+1p damage: 18/39 => 234
+1p triple_kick: 3/3 => 3
+1p crit: 10/256 => yes
+1p damage: 34/39 => 250
+1p crit: 229/256 => no
+1p damage: 1/39 => 217
+2p accuracy: 230/256 => no
+2p crit: 164/256 => no
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move4 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move1
+2p accuracy: 145/256 => yes
+2p crit: 4/256 => yes
+2p present: 92/256 => 40
+2p damage: 1/39 => 217
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 21/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 216/256 => yes
+1p secondary: 148/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 3/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 61/256 => yes
+1p secondary: 25/256 => yes
+2p crit: 18/256 => no
+
+turn 7
+choose: 1p=switch2 2p=move2
+
+turn 8
+choose: 1p=move4 2p=move4
+1p crit: 111/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 77/256 => no
+2p crit: 69/256 => no

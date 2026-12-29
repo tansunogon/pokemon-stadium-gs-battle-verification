@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+テッポウオ type=みず lv=50 sex=m hp=17 atk=85 def=123 spe=127 s_atk=125 s_def=107 item=たべのこし moves=ほろびのうた,バトンタッチ,ねむりごな,ねむる happiness=169 hidden_power=はがね/61
+ドンファン type=じめん lv=15 sex=f hp=101 atk=70 def=56 spe=185 s_atk=60 s_def=69 moves=ちきゅうなげ,まきびし,ふくろだたき,あさのひざし happiness=240 hidden_power=あく/42
+サンダース type=でんき lv=50 sex=m hp=122 atk=61 def=114 spe=127 s_atk=140 s_def=105 item=きのみジュース moves=きしかいせい,ちきゅうなげ,あさのひざし,はらだいこ hidden_power=くさ/37
+
+party 2p: 3
+ラッタ type=ノーマル lv=15 sex=f hp=17 atk=112 def=111 spe=135 s_atk=126 s_def=52 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,アンコール hidden_power=いわ/37
+テッポウオ type=みず lv=50 sex=f hp=137 atk=66 def=74 spe=106 s_atk=97 s_def=134 moves=はねる,でんこうせっか,バトンタッチ,くろいまなざし hidden_power=でんき/49
+マルマイン type=でんき lv=50 sex=none hp=92 atk=54 def=100 spe=103 s_atk=94 s_def=107 item=せんせいのツメ moves=こうそくスピン,こらえる,リフレクター,ねむりごな happiness=248 hidden_power=くさ/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+2p quick_claw: 63/256 => no
+2p accuracy: 191/256 => yes
+2p sleep: 4/19 => 2
+
+turn 6
+choose: 1p=move3 2p=move4
+2p quick_claw: 47/256 => yes
+2p accuracy: 107/256 => yes

@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+コラッタ type=ノーマル lv=50 sex=f hp=225 atk=111 def=97 spe=183 s_atk=113 s_def=44 item=せんせいのツメ moves=ばくれつパンチ,カウンター,たいあたり,まもる hidden_power=ドラゴン/49
+アリゲイツ type=みず lv=50 sex=m hp=142 atk=104 def=47 spe=183 s_atk=87 s_def=41 item=せんせいのツメ moves=でんこうせっか,バトンタッチ,たいあたり,ばくれつパンチ happiness=23 hidden_power=ひこう/41
+ブルー type=ノーマル lv=50 sex=f hp=109 atk=99 def=111 spe=183 s_atk=46 s_def=81 moves=こらえる,ほえる,しんそく,バトンタッチ hidden_power=かくとう/66
+
+party 2p: 3
+リザード type=ほのお lv=50 sex=m hp=103 atk=93 def=64 spe=183 s_atk=103 s_def=65 item=せんせいのツメ moves=こわいかお,ほえる,でんこうせっか,たいあたり happiness=120 hidden_power=ひこう/51
+オオタチ type=ノーマル lv=50 sex=f hp=142 atk=67 def=116 spe=183 s_atk=75 s_def=128 item=おうじゃのしるし moves=あてみなげ,バトンタッチ,みちづれ,こうそくいどう hidden_power=いわ/47
+マルマイン type=でんき lv=50 sex=none hp=247 atk=141 def=71 spe=183 s_atk=111 s_def=90 item=せんせいのツメ moves=カウンター,こわいかお,こらえる,しんそく happiness=20 hidden_power=かくとう/39
+
+turn 1
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 191/256 => no
+1p quick_claw: 17/256 => yes
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 103/256 => yes
+1p secondary: 62/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move4 2p=switch3
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=switch3 2p=move4
+
+turn 5
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=move1 2p=move3
+2p protect: 217/255 => yes
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 128/256 => no
+1p secondary: 79/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move4
+2p crit: 13/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=1
+
+turn 8
+choose: 1p=move4 2p=move2
+1p protect: 209/255 => yes

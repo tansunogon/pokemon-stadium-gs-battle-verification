@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 2
+プテラ type=ひこう/いわ lv=50 sex=m hp=44 atk=101 def=106 spe=119 s_atk=99 s_def=73 moves=みがわり,みちづれ,おいうち,まきびし hidden_power=ドラゴン/34
+ニドリーノ type=どく lv=50 sex=m hp=50 atk=109 def=112 spe=75 s_atk=117 s_def=86 moves=みらいよち,みちづれ,れんぞくパンチ,おいうち hidden_power=ほのお/39
+
+party 2p: 3
+コンパン type=どく/むし lv=50 sex=m hp=16 atk=96 def=80 spe=92 s_atk=131 s_def=49 moves=みらいよち,どくどく,みちづれ,れんぞくパンチ hidden_power=あく/54
+ウパー type=みず/じめん lv=50 sex=f hp=54 atk=64 def=143 spe=140 s_atk=154 s_def=98 item=きあいのハチマキ moves=じばく,みちづれ,れんぞくパンチ,みらいよち hidden_power=くさ/49
+ディグダ type=じめん lv=50 sex=f hp=13 atk=45 def=65 spe=99 s_atk=83 s_def=106 moves=みちづれ,じばく,まきびし,やどりぎのタネ happiness=124 hidden_power=みず/33
+
+turn 1
+choose: 1p=move4 2p=move4
+2p accuracy: 108/256 => yes
+2p crit: 4/256 => yes
+2p damage: 3/39 => 219
+2p multi_hit: 8/8 => 5
+2p crit: 9/256 => yes
+2p damage: 25/39 => 241
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+2p crit: 8/256 => yes
+2p damage: 18/39 => 234
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 10/256 => yes
+2p crit: 239/256 => no
+2p damage: 16/39 => 232
+2p multi_hit: 7/8 => 4
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p crit: 13/256 => yes
+2p damage: 20/39 => 236
+2p crit: 2/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=2
+
+turn 3
+choose: 1p=move3 2p=move3
+1p accuracy: 104/256 => yes
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=215 atk=54 def=102 spe=116 s_atk=138 s_def=71 moves=たいあたり,みがわり,テクスチャー２,バトンタッチ hidden_power=エスパー/42 pp=5,4,8,10
+オムスター type=みず/いわ lv=50 sex=m hp=163 atk=61 def=47 spe=80 s_atk=109 s_def=65 moves=みがわり,テクスチャー２,ほえる,たいあたり happiness=181 hidden_power=ほのお/66 pp=9,6,8,3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=236 atk=115 def=136 spe=91 s_atk=49 s_def=152 moves=アンコール,つるぎのまい,じこあんじ,テクスチャー hidden_power=あく/31 pp=1,6,6,5
+
+party 2p: 3
+イシツブテ type=じめん/いわ lv=50 sex=m hp=122 atk=53 def=62 spe=64 s_atk=128 s_def=45 moves=めざめるパワー,テクスチャー２,みがわり,スケッチ hidden_power=ほのお/70 pp=1,9,7,1
+カブト type=みず/いわ lv=50 sex=m hp=280 atk=104 def=111 spe=78 s_atk=124 s_def=78 moves=オウムがえし,スケッチ,ほえる,みがわり hidden_power=ほのお/57 pp=4,1,4,4
+ソーナンス type=エスパー lv=50 sex=m hp=238 atk=74 def=40 spe=44 s_atk=44 s_def=57 moves=ほえる,かなしばり,スケッチ,たいあたり happiness=95 hidden_power=むし/69 pp=5,8,1,8
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move3 2p=move2
+2p conversion2: ゴースト
+
+turn 3
+choose: 1p=move4 2p=move2
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move3
+1p conversion2: はがね
+
+turn 5
+choose: 1p=move3 2p=move3
+1p force_switch: 3
+
+turn 6
+choose: 1p=move2 2p=move4
+2p crit: 5/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 110/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p force_switch: 1
+
+turn 8
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+2p accuracy: 191/256 => yes

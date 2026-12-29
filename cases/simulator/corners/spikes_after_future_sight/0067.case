@@ -1,0 +1,25 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ドガース type=どく lv=50 sex=m hp=51 atk=134 def=92 spe=44 s_atk=97 s_def=12 item=たべのこし moves=はねる,バトンタッチ,でんこうせっか,きしかいせい hidden_power=エスパー/66
+ピカチュウ type=でんき lv=16 sex=f hp=17 atk=78 def=82 spe=85 s_atk=84 s_def=96 moves=ちきゅうなげ,だましうち,まもる,みらいよち happiness=13 hidden_power=こおり/39
+
+party 2p: 2
+マグマッグ type=ほのお lv=50 sex=f hp=20 atk=127 def=127 spe=155 s_atk=730 s_def=112 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=どく/31
+エーフィ type=エスパー lv=50 sex=m hp=110 atk=113 def=73 spe=97 s_atk=80 s_def=88 item=きせきのみ moves=まもる,バトンタッチ,リフレクター,でんじは hidden_power=どく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move3
+replace: 1p=1

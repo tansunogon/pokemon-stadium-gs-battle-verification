@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+パルシェン type=みず/こおり lv=50 sex=f hp=11 atk=73 def=137 spe=25 s_atk=61 s_def=42 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,いやしのすず,ミラーコート happiness=210 hidden_power=ほのお/46
+バタフリー type=ひこう/むし lv=14 sex=m hp=85 atk=90 def=65 spe=121 s_atk=129 s_def=55 moves=ちきゅうなげ,まきびし,みらいよち,みがわり hidden_power=あく/51
+
+party 2p: 4
+ライコウ type=でんき lv=10 sex=none hp=15 atk=77 def=129 spe=102 s_atk=65 s_def=70 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,ミラーコート happiness=214 hidden_power=でんき/39
+スリープ type=エスパー lv=50 sex=f hp=114 atk=59 def=139 spe=99 s_atk=131 s_def=104 moves=はねる,きしかいせい,いたみわけ,ほえる hidden_power=かくとう/38
+ニャース type=ノーマル lv=50 sex=f hp=82 atk=95 def=81 spe=90 s_atk=138 s_def=119 item=せんせいのツメ moves=ギガドレイン,だいばくはつ,ちきゅうなげ,みちづれ happiness=173 hidden_power=くさ/42
+ドガース type=どく lv=50 sex=m hp=184 atk=82 def=138 spe=137 s_atk=89 s_def=84 item=せんせいのツメ moves=はらだいこ,いたみわけ,ねむりごな,みちづれ hidden_power=あく/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

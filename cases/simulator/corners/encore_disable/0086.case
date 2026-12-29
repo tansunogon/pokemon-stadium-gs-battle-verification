@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=299 atk=138 def=124 spe=113 s_atk=50 s_def=111 moves=ほえる,あばれる,れんぞくぎり,バトンタッチ hidden_power=ひこう/35 pp=2,4,4,1
+マリルリ type=みず lv=50 sex=f hp=171 atk=122 def=48 spe=142 s_atk=58 s_def=149 moves=いかり,へんしん,はかいこうせん,あばれる hidden_power=ゴースト/32 pp=4,4,2,1
+
+party 2p: 2
+ゼニガメ type=みず lv=50 sex=f hp=174 atk=147 def=144 spe=64 s_atk=145 s_def=133 moves=たいあたり,ほえる,あばれる,れんぞくぎり hidden_power=ゴースト/41 pp=4,1,1,2
+サンダー type=でんき/ひこう lv=50 sex=none hp=324 atk=59 def=69 spe=95 s_atk=77 s_def=101 moves=アンコール,ころがる,かなしばり,いかり hidden_power=こおり/69 pp=3,3,1,1
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p force_switch: 1
+
+turn 2
+choose: 1p=move3 2p=move3
+1p crit: 2/256 => yes
+1p accuracy: 243/256 => no
+2p rampage_turns: 2/2 => 3
+2p crit: 47/256 => no
+2p damage: 1/39 => 217
+
+turn 3
+choose: 1p=move3 2p=none
+1p crit: 18/256 => no
+1p accuracy: 210/256 => yes
+1p damage: 32/39 => 248
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+
+turn 4
+choose: 1p=move1 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 1/256 => yes
+2p damage: 6/39 => 222
+1p force_switch: 2
+
+turn 5
+choose: 1p=move2 2p=move3
+1p rampage_turns: 1/2 => 2
+1p crit: 157/256 => no
+1p damage: 12/39 => 228
+2p accuracy: 127/256 => yes
+2p disable_turns: 2/7 => 2
+
+turn 6
+choose: 1p=none 2p=move1
+2p encore_turns: 1/4 => 3
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 13/256 => yes
+2p crit: 18/256 => no
+2p accuracy: 74/256 => yes
+2p damage: 12/39 => 228

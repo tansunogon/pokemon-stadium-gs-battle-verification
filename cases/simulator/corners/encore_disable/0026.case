@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+クロバット type=どく/ひこう lv=50 sex=f hp=205 atk=152 def=46 spe=148 s_atk=126 s_def=129 moves=かなしばり,ものまね,スケッチ,アンコール happiness=8 hidden_power=いわ/48 pp=4,3,1,2
+ゴローン type=じめん/いわ lv=50 sex=f hp=312 atk=135 def=154 spe=75 s_atk=82 s_def=99 moves=ねむる,へんしん,ころがる,たいあたり hidden_power=ドラゴン/35 pp=3,4,4,3
+ヘルガー type=ほのお/あく lv=50 sex=f hp=345 atk=122 def=148 spe=146 s_atk=110 s_def=92 moves=ソーラービーム,うらみ,ほえる,いかり hidden_power=じめん/46 pp=1,4,1,2
+
+party 2p: 2
+バンギラス type=いわ/あく lv=50 sex=f hp=228 atk=74 def=157 spe=103 s_atk=87 s_def=126 moves=アンコール,ほえる,ソーラービーム,みがわり hidden_power=いわ/47 pp=4,1,4,2
+コイル type=でんき/はがね lv=50 sex=none hp=234 atk=114 def=138 spe=145 s_atk=90 s_def=50 moves=がまん,スケッチ,かなしばり,ソーラービーム hidden_power=ゴースト/64 pp=3,1,4,2
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 102/256 => yes
+2p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move4 2p=move1
+2p encore_turns: 2/4 => 4
+
+turn 4
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move3
+
+turn 6
+choose: 1p=move3 2p=none
+both speed_tie: 1/2 => 1p
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236
+
+turn 7
+choose: 1p=none 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 2/256 => yes
+1p damage: 2/39 => 218
+
+turn 8
+choose: 1p=move4 2p=move1
+both speed_tie: 2/2 => 2p
+2p encore_turns: 3/4 => 5

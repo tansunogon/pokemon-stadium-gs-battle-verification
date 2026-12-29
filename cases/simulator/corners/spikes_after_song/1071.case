@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+マグマッグ type=ほのお lv=50 sex=f hp=57 atk=40 def=69 spe=56 s_atk=50 s_def=121 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ふきとばし,くろいまなざし happiness=71 hidden_power=ゴースト/49
+ニドラン♀ type=どく lv=50 sex=f hp=143 atk=96 def=131 spe=99 s_atk=45 s_def=47 moves=はねる,まきつく,がまん,ミラーコート hidden_power=ドラゴン/32
+
+party 2p: 2
+サンドパン type=じめん lv=50 sex=f hp=64 atk=51 def=42 spe=106 s_atk=85 s_def=60 moves=まきびし,ちきゅうなげ,とっしん,ギガドレイン happiness=104 hidden_power=みず/38
+エイパム type=ノーマル lv=50 sex=f hp=34 atk=96 def=118 spe=127 s_atk=99 s_def=65 item=きせきのみ moves=はねる,ふきとばし,じたばた,ねむりごな hidden_power=どく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+2p accuracy: 172/256 => yes
+2p sleep: 13/19 => 3

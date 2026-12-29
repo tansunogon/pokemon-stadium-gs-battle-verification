@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ベロリンガ type=ノーマル lv=50 sex=f hp=33 atk=103 def=121 spe=140 s_atk=69 s_def=96 moves=うずしお,すなあらし,まきびし,みねうち happiness=22 hidden_power=ほのお/50
+
+party 2p: 1
+レディアン type=ひこう/むし lv=50 sex=f hp=28 atk=100 def=121 spe=120 s_atk=101 s_def=68 moves=まきつく,みねうち,すなあらし,みらいよち happiness=58 hidden_power=こおり/36
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move4
+1p accuracy: 104/256 => yes
+1p crit: 7/256 => yes
+1p damage: 39/39 => 255
+1p trap_turns: 4/4 => 6
+
+turn 3
+choose: 1p=move1 2p=move3
+1p accuracy: 227/256 => no
+1p crit: 236/256 => no
+1p damage: 20/39 => 236
+2p future_damage: 9/39 => 225
+2p future_accuracy: 230/256 => no
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 10/256 => yes
+2p damage: 20/39 => 236

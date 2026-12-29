@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ゴマゾウ type=じめん lv=50 sex=f hp=14 atk=56 def=129 spe=118 s_atk=151 s_def=114 item=きあいのハチマキ moves=ほろびのうた,すてみタックル,まもる,やどりぎのタネ hidden_power=じめん/39
+
+party 2p: 1
+ビリリダマ type=でんき lv=50 sex=none hp=25 atk=121 def=103 spe=154 s_atk=94 s_def=113 item=きあいのハチマキ moves=ほろびのうた,じばく,こらえる,すなあらし happiness=140 hidden_power=むし/36
+
+turn 1
+choose: 1p=move4 2p=move2
+2p crit: 244/256 => no
+2p damage: 21/39 => 237
+1p focus_band: 31/256 => no

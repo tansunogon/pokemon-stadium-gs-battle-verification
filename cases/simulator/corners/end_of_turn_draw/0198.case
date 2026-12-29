@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+フリーザー type=こおり/ひこう lv=50 sex=none hp=53 atk=99 def=128 spe=117 s_atk=138 s_def=136 moves=みねうち,ナイトヘッド,みらいよち,すなあらし hidden_power=じめん/48
+
+party 2p: 2
+サワムラー type=かくとう lv=50 sex=m hp=42 atk=110 def=102 spe=73 s_atk=99 s_def=110 moves=うずしお,まきびし,ナイトヘッド,しめつける hidden_power=ドラゴン/35
+クサイハナ type=くさ/どく lv=50 sex=f hp=22 atk=122 def=149 spe=124 s_atk=160 s_def=139 moves=はねる,みらいよち,すなあらし,みねうち hidden_power=ゴースト/39
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 15/256 => yes
+1p damage: 3/39 => 219
+
+turn 2
+choose: 1p=move2 2p=move1
+replace: 2p=2
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 243/256 => no
+1p damage: 13/39 => 229
+
+turn 4
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249
+
+turn 5
+choose: 1p=move4 2p=move4
+2p crit: 27/256 => no
+2p damage: 4/39 => 220
+2p future_damage: 2/39 => 218
+2p future_accuracy: 247/256 => no

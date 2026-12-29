@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マグマラシ type=ほのお lv=50 sex=m hp=86 atk=119 def=64 spe=168 s_atk=65 s_def=102 moves=まきびし,ちきゅうなげ,バトンタッチ,ふくろだたき hidden_power=エスパー/57
+ブラッキー type=あく lv=50 sex=m hp=146 atk=127 def=101 spe=90 s_atk=81 s_def=97 moves=はねる,でんじは,はらだいこ,カウンター hidden_power=でんき/49
+ドガース type=どく lv=50 sex=m hp=120 atk=64 def=94 spe=89 s_atk=76 s_def=113 item=きのみジュース moves=いやしのすず,へんしん,まきつく,のろい hidden_power=ほのお/66
+ゴローン type=じめん/いわ lv=50 sex=m hp=164 atk=57 def=135 spe=134 s_atk=48 s_def=110 item=せんせいのツメ moves=ふきとばし,はらだいこ,ねむる,アンコール hidden_power=はがね/62
+
+party 2p: 4
+マタドガス type=どく lv=50 sex=f hp=57 atk=108 def=138 spe=137 s_atk=98 s_def=48 item=たべのこし moves=ほろびのうた,バトンタッチ,じばく,まもる happiness=248 hidden_power=あく/47
+アーボック type=どく lv=55 sex=f hp=70 atk=83 def=138 spe=195 s_atk=77 s_def=99 moves=ちきゅうなげ,まきびし,こらえる,しんぴのまもり happiness=12 hidden_power=エスパー/41
+バリヤード type=エスパー lv=50 sex=f hp=190 atk=121 def=65 spe=95 s_atk=96 s_def=66 moves=やどりぎのタネ,がまん,おいうち,くろいまなざし hidden_power=くさ/33
+フリーザー type=こおり/ひこう lv=50 sex=none hp=64 atk=128 def=109 spe=111 s_atk=56 s_def=95 item=せんせいのツメ moves=ゆびをふる,いたみわけ,すなあらし,どろぼう hidden_power=ゴースト/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move2
+2p bide_turns: 1/2 => 3
+
+turn 6
+choose: 1p=move1 2p=move3

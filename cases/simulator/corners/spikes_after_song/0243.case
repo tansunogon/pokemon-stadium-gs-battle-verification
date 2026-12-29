@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ロコン type=ほのお lv=50 sex=f hp=18 atk=102 def=129 spe=19 s_atk=41 s_def=71 moves=ほろびのうた,バトンタッチ,まきつく,きしかいせい happiness=41 hidden_power=ゴースト/58
+キングラー type=みず lv=50 sex=m hp=72 atk=115 def=94 spe=91 s_atk=128 s_def=120 moves=はねる,まもる,だいばくはつ,みらいよち happiness=128 hidden_power=いわ/59
+
+party 2p: 2
+ヒマナッツ type=くさ lv=16 sex=m hp=95 atk=51 def=50 spe=147 s_atk=93 s_def=123 moves=まきびし,ちきゅうなげ,こうそくスピン,いたみわけ hidden_power=ドラゴン/64
+ダグトリオ type=じめん lv=50 sex=m hp=32 atk=135 def=41 spe=78 s_atk=65 s_def=115 item=きあいのハチマキ moves=はねる,みがわり,ミラーコート,いやしのすず happiness=207 hidden_power=かくとう/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 11/256 => yes
+1p crit: 103/256 => no
+1p damage: 1/39 => 217
+1p trap_turns: 2/4 => 4

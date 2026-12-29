@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+フォレトス type=むし/はがね lv=5 sex=f hp=12 atk=13 def=8 spe=21 s_atk=14 s_def=22 moves=みがわり,じばく,れいとうビーム,おいうち hidden_power=はがね/32
+ニョロボン type=みず/かくとう lv=5 sex=f hp=24 atk=10 def=5 spe=7 s_atk=7 s_def=5 item=せんせいのツメ moves=みがわり,まきびし,おいうち,どくどく happiness=65 hidden_power=あく/37
+イトマル type=どく/むし lv=5 sex=f hp=20 atk=17 def=8 spe=10 s_atk=22 s_def=20 item=おうじゃのしるし moves=みらいよち,まきびし,みちづれ,おいうち hidden_power=ほのお/39
+
+party 2p: 3
+ゴースト type=どく/ゴースト lv=5 sex=f hp=27 atk=13 def=22 spe=7 s_atk=19 s_def=22 item=きよめのおふだ moves=まきびし,みがわり,じばく,みらいよち happiness=80 hidden_power=むし/46
+カモネギ type=ノーマル/ひこう lv=5 sex=f hp=40 atk=18 def=16 spe=24 s_atk=13 s_def=12 item=きせきのタネ moves=みちづれ,れいとうビーム,たいあたり,やどりぎのタネ hidden_power=かくとう/31
+ヨーギラス type=じめん/いわ lv=5 sex=m hp=27 atk=20 def=5 spe=17 s_atk=22 s_def=16 item=おまもりこばん moves=やどりぎのタネ,みちづれ,みがわり,ソニックブーム hidden_power=ドラゴン/61
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+replace: 1p=2
+2p future_damage: 19/39 => 235
+2p future_accuracy: 212/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+1p quick_claw: 52/256 => yes
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+
+turn 5
+choose: 1p=move2 2p=move2
+1p quick_claw: 62/256 => no
+both speed_tie: 2/2 => 2p
+
+turn 6
+choose: 1p=move3 2p=move3
+1p quick_claw: 37/256 => yes
+1p crit: 155/256 => no
+1p damage: 28/39 => 244
+2p crit: 3/256 => yes
+2p damage: 29/39 => 245
+replace: 1p=3 2p=3
+
+turn 7
+choose: 1p=move3 2p=move2
+
+turn 8
+choose: 1p=move3 2p=move2

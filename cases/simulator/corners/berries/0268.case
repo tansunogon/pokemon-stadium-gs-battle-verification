@@ -1,0 +1,68 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+パラセクト type=くさ/むし lv=50 sex=m hp=66 atk=117 def=61 spe=104 s_atk=131 s_def=142 item=きのみ moves=まきつく,みがわり,こらえる,どろぼう hidden_power=エスパー/57
+ドガース type=どく lv=50 sex=m hp=56 atk=43 def=94 spe=79 s_atk=56 s_def=79 item=きせきのみ moves=まきつく,どろぼう,みだれづき,れんぞくパンチ happiness=46 hidden_power=どく/64
+マグマッグ type=ほのお lv=50 sex=f hp=62 atk=68 def=94 spe=99 s_atk=151 s_def=118 item=きせきのみ moves=どくどく,れんぞくパンチ,ナイトヘッド,まきつく happiness=215 hidden_power=ほのお/42
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=34 atk=76 def=136 spe=55 s_atk=140 s_def=157 item=きあいのハチマキ moves=ナイトヘッド,はらだいこ,バトンタッチ,どろぼう hidden_power=ゴースト/50
+ブビィ type=ほのお lv=50 sex=m hp=12 atk=141 def=109 spe=136 s_atk=146 s_def=50 item=おうごんのみ moves=すなあらし,れんぞくパンチ,やどりぎのタネ,いたみわけ happiness=205 hidden_power=ひこう/57
+
+turn 1
+choose: 1p=switch3 2p=move2
+
+turn 2
+choose: 1p=switch1 2p=move4
+2p crit: 249/256 => no
+2p damage: 9/39 => 225
+2p secondary: 255/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move2
+1p crit: 10/256 => yes
+1p damage: 36/39 => 252
+1p secondary: 256/256 => no
+2p focus_band: 27/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move4
+1p accuracy: 166/256 => yes
+1p crit: 77/256 => no
+1p damage: 12/39 => 228
+2p focus_band: 12/256 => yes
+1p multi_hit: 3/8 => 2
+1p crit: 49/256 => no
+1p damage: 2/39 => 218
+2p focus_band: 22/256 => yes
+2p crit: 90/256 => no
+2p damage: 15/39 => 231
+2p secondary: 240/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 164/256 => yes
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+2p focus_band: 1/256 => yes
+1p trap_turns: 3/4 => 5
+replace: 1p=1
+
+turn 7
+choose: 1p=move4 2p=switch2
+1p crit: 80/256 => no
+1p damage: 16/39 => 232
+1p secondary: 17/256 => yes
+replace: 2p=1
+
+turn 8
+choose: 1p=move4 2p=move2
+1p crit: 116/256 => no
+1p damage: 8/39 => 224
+1p secondary: 256/256 => no
+2p focus_band: 60/256 => no

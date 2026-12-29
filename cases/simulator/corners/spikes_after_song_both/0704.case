@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=17 atk=86 def=89 spe=98 s_atk=104 s_def=62 item=たべのこし moves=まきびし,ナイトヘッド,バトンタッチ,すなあらし hidden_power=じめん/59
+リザード type=ほのお lv=50 sex=f hp=151 atk=74 def=100 spe=83 s_atk=102 s_def=113 moves=はねる,へんしん,じこさいせい,みがわり hidden_power=かくとう/45
+マンキー type=かくとう lv=50 sex=f hp=126 atk=114 def=48 spe=136 s_atk=120 s_def=115 item=きせきのみ moves=ギガドレイン,リフレクター,いやしのすず,なみのり hidden_power=いわ/47
+
+party 2p: 3
+ゴース type=どく/ゴースト lv=50 sex=f hp=57 atk=138 def=109 spe=81 s_atk=126 s_def=44 item=たべのこし moves=ほろびのうた,バトンタッチ,たいあたり,じばく hidden_power=はがね/35
+オコリザル type=かくとう lv=15 sex=f hp=90 atk=45 def=60 spe=147 s_atk=95 s_def=44 moves=ナイトヘッド,まきびし,ほえる,あさのひざし happiness=17 hidden_power=みず/49
+ムチュール type=こおり/エスパー lv=50 sex=f hp=88 atk=53 def=56 spe=81 s_atk=66 s_def=126 item=たべのこし moves=バトンタッチ,しんぴのまもり,とっしん,ねむりごな hidden_power=ゴースト/50
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 14/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 200/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 17/39 => 233

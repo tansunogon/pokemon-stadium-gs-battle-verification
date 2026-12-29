@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+アーボック type=どく lv=50 sex=f hp=83 atk=122 def=78 spe=54 s_atk=116 s_def=98 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,アンコール,カウンター happiness=36 hidden_power=ひこう/46
+ハッサム type=むし/はがね lv=50 sex=f hp=168 atk=47 def=118 spe=106 s_atk=82 s_def=56 moves=はねる,ちきゅうなげ,ふくろだたき,じこさいせい hidden_power=みず/38
+
+party 2p: 2
+ラッキー type=ノーマル lv=75 sex=f hp=97 atk=58 def=55 spe=130 s_atk=109 s_def=95 moves=まきびし,ちきゅうなげ,まきつく,ふきとばし happiness=91 hidden_power=どく/62
+ストライク type=ひこう/むし lv=50 sex=f hp=152 atk=45 def=92 spe=75 s_atk=44 s_def=125 item=たべのこし moves=はねる,でんこうせっか,いやしのすず,ねむりごな happiness=59 hidden_power=ほのお/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1

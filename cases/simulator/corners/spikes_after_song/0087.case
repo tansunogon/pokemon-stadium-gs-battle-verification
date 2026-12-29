@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ゴローン type=じめん/いわ lv=50 sex=f hp=57 atk=86 def=104 spe=27 s_atk=138 s_def=76 moves=ほろびのうた,バトンタッチ,まもる,ゆびをふる hidden_power=ゴースト/42
+ミュウ type=エスパー lv=50 sex=none hp=159 atk=92 def=77 spe=115 s_atk=42 s_def=74 moves=はねる,みらいよち,まもる,じたばた happiness=3 hidden_power=かくとう/41
+トサキント type=みず lv=50 sex=f hp=185 atk=107 def=140 spe=125 s_atk=137 s_def=75 item=きあいのハチマキ moves=じこさいせい,じばく,でんこうせっか,みらいよち hidden_power=エスパー/49
+ウパー type=みず/じめん lv=50 sex=f hp=77 atk=131 def=70 spe=54 s_atk=109 s_def=96 item=きのみジュース moves=のろい,いやしのすず,なみのり,じたばた happiness=244 hidden_power=ゴースト/45
+
+party 2p: 2
+ラプラス type=みず/こおり lv=55 sex=f hp=73 atk=133 def=95 spe=152 s_atk=75 s_def=75 moves=まきびし,ちきゅうなげ,いたみわけ,でんじは hidden_power=ひこう/31
+ツボツボ type=むし/いわ lv=50 sex=f hp=100 atk=85 def=99 spe=123 s_atk=114 s_def=83 item=きのみ moves=はねる,いやしのすず,ほろびのうた,なみのり hidden_power=かくとう/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+1p protect: 223/255 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move2 2p=switch1

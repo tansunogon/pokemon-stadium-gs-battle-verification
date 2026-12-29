@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ドーブル type=ノーマル lv=50 sex=f hp=700 atk=868 def=3 spe=2 s_atk=3 s_def=2 item=もくたん moves=なみのり,トリプルキック,プレゼント,かみなり hidden_power=くさ/48
+スターミー type=みず/エスパー lv=50 sex=none hp=877 atk=2 def=359 spe=690 s_atk=275 s_def=2 item=ラッキーパンチ moves=かみなり,はかいこうせん,れんぞくぎり,つるぎのまい hidden_power=こおり/68
+
+party 2p: 3
+バタフリー type=ひこう/むし lv=1 sex=f hp=692 atk=195 def=701 spe=2 s_atk=994 s_def=998 item=せんせいのツメ moves=ひかりのかべ,ソーラービーム,かみなり,じばく happiness=182 hidden_power=かくとう/32
+ニドラン♂ type=どく lv=1 sex=m hp=630 atk=992 def=995 spe=994 s_atk=990 s_def=995 item=どくけしのみ moves=ソーラービーム,きしかいせい,つるぎのまい,おんがえし hidden_power=くさ/57
+シードラ type=みず lv=100 sex=m hp=403 atk=662 def=812 spe=2 s_atk=829 s_def=2 item=おうじゃのしるし moves=れんぞくぎり,ひかりのかべ,あまごい,ソーラービーム hidden_power=どく/68
+
+turn 1
+choose: 1p=move2 2p=move1
+2p quick_claw: 30/256 => yes
+1p accuracy: 220/256 => yes
+1p crit: 256/256 => no
+1p triple_kick: 2/3 => 2
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+
+turn 2
+choose: 1p=move2 2p=move3
+2p quick_claw: 186/256 => no
+both speed_tie: 2/2 => 2p
+2p crit: 18/256 => no
+2p accuracy: 2/256 => yes
+2p secondary: 48/256 => yes
+2p damage: 39/39 => 255
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+2p quick_claw: 61/256 => no
+1p crit: 6/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 230/256 => no
+2p crit: 109/256 => no
+2p damage: 36/39 => 252
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 150/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 88/256 => yes
+
+turn 5
+choose: 1p=none 2p=none
+2p crit: 180/256 => no
+2p damage: 8/39 => 224

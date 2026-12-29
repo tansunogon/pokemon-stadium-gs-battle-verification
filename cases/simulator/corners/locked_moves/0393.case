@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=251 atk=80 def=96 spe=135 s_atk=89 s_def=65 item=きせきのみ moves=ソーラービーム,ねむりごな,れいとうビーム,あなをほる hidden_power=どく/37
+ゴース type=どく/ゴースト lv=50 sex=m hp=159 atk=93 def=152 spe=109 s_atk=71 s_def=140 item=きせきのみ moves=れいとうビーム,ふみつけ,アンコール,ころがる hidden_power=いわ/61
+ニョロモ type=みず lv=50 sex=f hp=245 atk=137 def=101 spe=120 s_atk=133 s_def=110 moves=ソーラービーム,はなびらのまい,ねむりごな,そらをとぶ hidden_power=ひこう/34
+
+party 2p: 2
+ハクリュー type=ドラゴン lv=50 sex=m hp=155 atk=155 def=91 spe=131 s_atk=119 s_def=91 moves=まもる,そらをとぶ,アンコール,あやしいひかり hidden_power=はがね/64
+モルフォン type=どく/むし lv=50 sex=f hp=300 atk=117 def=53 spe=77 s_atk=100 s_def=96 moves=ほえる,アンコール,でんじは,はなびらのまい happiness=204 hidden_power=ほのお/49
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 12/256 => yes
+1p damage: 34/39 => 250
+1p secondary: 17/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move2 2p=move3
+1p accuracy: 216/256 => no
+
+turn 3
+choose: 1p=switch3 2p=move3
+
+turn 4
+choose: 1p=move1 2p=move3
+1p paralysis: 211/256 => no
+
+turn 5
+choose: 1p=none 2p=move4
+2p rampage_turns: 2/2 => 3
+2p crit: 12/256 => yes
+2p damage: 22/39 => 238
+1p paralysis: 56/256 => yes
+
+turn 6
+choose: 1p=switch2 2p=none
+2p crit: 2/256 => yes
+2p damage: 19/39 => 235
+
+turn 7
+choose: 1p=move3 2p=none
+1p encore_turns: 3/4 => 5
+2p rampage_confuse: 1/2 => 2
+2p crit: 239/256 => no
+2p damage: 14/39 => 230
+
+turn 8
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes

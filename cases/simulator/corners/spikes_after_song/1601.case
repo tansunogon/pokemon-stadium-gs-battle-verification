@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ガルーラ type=ノーマル lv=50 sex=f hp=51 atk=103 def=87 spe=32 s_atk=77 s_def=46 moves=ほろびのうた,バトンタッチ,はかいこうせん,たいあたり hidden_power=じめん/69
+ラフレシア type=くさ/どく lv=50 sex=f hp=84 atk=124 def=54 spe=124 s_atk=128 s_def=70 moves=はねる,ギガドレイン,はらだいこ,じたばた hidden_power=いわ/48
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=177 atk=61 def=138 spe=52 s_atk=131 s_def=94 item=せんせいのツメ moves=ちきゅうなげ,まきびし,こうそくスピン,まもる happiness=53 hidden_power=あく/67
+エンテイ type=ほのお lv=50 sex=none hp=182 atk=45 def=107 spe=40 s_atk=132 s_def=70 item=きあいのハチマキ moves=みがわり,みちづれ,ねむる,のろい happiness=156 hidden_power=あく/54
+
+party 2p: 4
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=94 atk=64 def=115 spe=86 s_atk=96 s_def=102 moves=まきびし,ちきゅうなげ,みねうち,へんしん happiness=123 hidden_power=ほのお/54
+ソーナンス type=エスパー lv=50 sex=m hp=30 atk=138 def=106 spe=111 s_atk=117 s_def=93 item=きのみ moves=はねる,まもる,ほえる,ミラーコート hidden_power=ひこう/56
+ピィ type=ノーマル lv=50 sex=f hp=156 atk=75 def=65 spe=140 s_atk=59 s_def=130 item=きのみジュース moves=あさのひざし,こうそくスピン,みねうち,ほろびのうた hidden_power=じめん/39
+ケンタロス type=ノーマル lv=50 sex=m hp=142 atk=51 def=116 spe=129 s_atk=135 s_def=74 item=きのみ moves=こうそくスピン,でんじは,きしかいせい,やどりぎのタネ hidden_power=いわ/55
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=switch3
+replace: 1p=4
+
+turn 6
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p

@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 2
+レディアン type=ひこう/むし lv=50 sex=m hp=272 atk=130 def=49 spe=116 s_atk=89 s_def=43 item=きあいのハチマキ moves=にどげり,いかり,めざめるパワー,がまん happiness=198 hidden_power=どく/58
+モココ type=でんき lv=50 sex=m hp=116 atk=89 def=96 spe=82 s_atk=135 s_def=114 item=きあいのハチマキ moves=たいあたり,めざめるパワー,こらえる,なみのり happiness=204 hidden_power=ひこう/57
+
+party 2p: 3
+キャタピー type=むし lv=50 sex=f hp=106 atk=118 def=105 spe=160 s_atk=70 s_def=101 item=ひかりのこな moves=たいあたり,がまん,まもる,なみのり happiness=107 hidden_power=こおり/31
+オムナイト type=みず/いわ lv=50 sex=m hp=242 atk=87 def=70 spe=74 s_atk=130 s_def=67 item=ひかりのこな moves=めざめるパワー,ミラーコート,いかり,なみのり hidden_power=こおり/59
+ビードル type=どく/むし lv=50 sex=m hp=119 atk=91 def=114 spe=110 s_atk=158 s_def=124 item=きあいのハチマキ moves=にどげり,じしん,たいあたり,みがわり happiness=225 hidden_power=エスパー/66
+
+turn 1
+choose: 1p=switch2 2p=move2
+2p bide_turns: 2/2 => 4
+
+turn 2
+choose: 1p=move3 2p=move2
+1p protect: 148/255 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 36/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p focus_band: 30/256 => yes
+1p crit: 98/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 50/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 6/256 => yes
+2p damage: 7/39 => 223
+1p focus_band: 31/256 => no
+replace: 1p=1
+
+turn 6
+choose: 1p=move4 2p=move2
+2p bide_turns: 2/2 => 4
+1p bide_turns: 2/2 => 4
+
+turn 7
+choose: 1p=move3 2p=move3
+
+turn 8
+choose: 1p=move2 2p=move3

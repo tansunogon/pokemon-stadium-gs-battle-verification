@@ -1,0 +1,82 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+ピチュー type=でんき lv=50 sex=m hp=145 atk=158 def=68 spe=145 s_atk=104 s_def=148 moves=ミラーコート,おいうち,ばくれつパンチ,みちづれ hidden_power=ほのお/62
+ソーナンス type=エスパー lv=50 sex=m hp=129 atk=131 def=106 spe=145 s_atk=139 s_def=130 item=せんせいのツメ moves=でんじは,あてみなげ,カウンター,しんそく hidden_power=ゴースト/69
+イノムー type=こおり/じめん lv=50 sex=f hp=296 atk=55 def=56 spe=145 s_atk=63 s_def=107 item=せんせいのツメ moves=みちづれ,ばくれつパンチ,ミラーコート,あてみなげ happiness=235 hidden_power=はがね/43
+
+party 2p: 3
+ニドリーノ type=どく lv=50 sex=m hp=292 atk=60 def=108 spe=145 s_atk=50 s_def=106 item=おうじゃのしるし moves=ばくれつパンチ,こうそくいどう,しんそく,こわいかお hidden_power=じめん/68
+ウツドン type=くさ/どく lv=50 sex=m hp=258 atk=120 def=105 spe=145 s_atk=121 s_def=56 item=おうじゃのしるし moves=こわいかお,カウンター,しんそく,あてみなげ happiness=96 hidden_power=かくとう/67
+ゴローン type=じめん/いわ lv=50 sex=f hp=199 atk=73 def=67 spe=145 s_atk=61 s_def=69 item=せんせいのツメ moves=こわいかお,こうそくいどう,でんじは,バトンタッチ hidden_power=でんき/41
+
+turn 1
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+2p crit: 10/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 15/256 => yes
+2p secondary: 255/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=move3 2p=move4
+both speed_tie: 1/2 => 1p
+1p confusion: 1/2 => yes
+2p accuracy: 4/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+1p accuracy: 145/256 => no
+1p secondary: 255/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=move1
+2p crit: 124/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 121/256 => yes
+2p secondary: 8/256 => yes
+2p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 16/256 => yes
+2p damage: 1/39 => 217
+2p kings_rock: 189/256 => no
+1p confusion: 2/2 => no
+1p crit: 12/256 => yes
+1p damage: 20/39 => 236
+
+turn 6
+choose: 1p=move3 2p=move1
+2p crit: 60/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 8/256 => yes
+2p secondary: 85/256 => yes
+1p confusion: 2/2 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+1p quick_claw: 119/256 => no
+2p crit: 21/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 242/256 => no
+2p secondary: 56/256 => yes
+1p confusion: 2/2 => no
+1p crit: 86/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 100/256 => yes
+1p secondary: 16/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 8
+choose: 1p=move2 2p=switch3
+1p crit: 199/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 107/256 => yes
+1p secondary: 111/256 => yes
+1p confuse_turns: 1/4 => 2

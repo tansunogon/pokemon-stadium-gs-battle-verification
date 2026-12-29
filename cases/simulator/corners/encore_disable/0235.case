@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=220 atk=115 def=79 spe=114 s_atk=67 s_def=111 moves=ころがる,バトンタッチ,スケッチ,ものまね happiness=252 hidden_power=あく/39 pp=4,4,1,4
+ニドリーノ type=どく lv=50 sex=m hp=281 atk=49 def=111 spe=91 s_atk=56 s_def=74 item=ふしぎなきのみ moves=オウムがえし,あばれる,はかいこうせん,たいあたり hidden_power=ゴースト/56 pp=2,3,4,2
+キレイハナ type=くさ lv=50 sex=m hp=180 atk=82 def=113 spe=154 s_atk=136 s_def=99 moves=うらみ,オウムがえし,アンコール,ソーラービーム hidden_power=ドラゴン/52 pp=1,2,2,2
+
+party 2p: 2
+ハクリュー type=ドラゴン lv=50 sex=f hp=302 atk=144 def=80 spe=74 s_atk=112 s_def=60 moves=ものまね,がまん,へんしん,たいあたり hidden_power=じめん/41 pp=3,1,4,2
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=333 atk=71 def=105 spe=110 s_atk=105 s_def=159 moves=ほえる,ねごと,へんしん,アンコール hidden_power=かくとう/42 pp=2,2,1,4
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move3
+replace: 1p=3
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 5
+choose: 1p=none 2p=none
+both speed_tie: 1/2 => 1p
+1p crit: 216/256 => no
+1p damage: 12/39 => 228
+2p crit: 190/256 => no
+2p damage: 24/39 => 240
+
+turn 6
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 7
+choose: 1p=none 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 14/256 => yes
+1p damage: 10/39 => 226
+
+turn 8
+choose: 1p=move3 2p=none
+both speed_tie: 2/2 => 2p
+2p crit: 4/256 => yes
+2p damage: 38/39 => 254
+1p encore_turns: 2/4 => 4

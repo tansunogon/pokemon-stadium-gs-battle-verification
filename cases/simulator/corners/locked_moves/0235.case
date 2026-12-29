@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=297 atk=65 def=131 spe=89 s_atk=76 s_def=94 item=おうじゃのしるし moves=まもる,げきりん,あなをほる,アンコール hidden_power=かくとう/56
+バクフーン type=ほのお lv=50 sex=f hp=260 atk=136 def=88 spe=40 s_atk=57 s_def=67 item=きせきのみ moves=ころがる,ロケットずつき,ソーラービーム,げきりん hidden_power=かくとう/37
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=334 atk=70 def=151 spe=102 s_atk=112 s_def=142 item=おうじゃのしるし moves=そらをとぶ,しんぴのまもり,あやしいひかり,ねむりごな hidden_power=ほのお/46
+
+party 2p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=287 atk=102 def=62 spe=58 s_atk=98 s_def=156 moves=はなびらのまい,かなしばり,ソーラービーム,れいとうビーム hidden_power=むし/45
+ゴローン type=じめん/いわ lv=50 sex=m hp=202 atk=151 def=92 spe=87 s_atk=99 s_def=93 item=きせきのみ moves=あなをほる,ソーラービーム,しんぴのまもり,ほえる happiness=184 hidden_power=どく/64
+ベイリーフ type=くさ lv=50 sex=f hp=238 atk=146 def=79 spe=131 s_atk=150 s_def=62 item=おうじゃのしるし moves=れんぞくぎり,ころがる,ねむりごな,あばれる happiness=237 hidden_power=むし/49
+
+turn 1
+choose: 1p=move2 2p=move4
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p kings_rock: 227/256 => no
+2p crit: 6/256 => yes
+2p damage: 32/39 => 248
+2p secondary: 6/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+2p accuracy: 148/256 => no
+1p thaw: 12/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move2
+1p encore_turns: 1/4 => 3
+2p accuracy: 240/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+1p kings_rock: 30/256 => yes
+
+turn 5
+choose: 1p=none 2p=move2
+1p crit: 133/256 => no
+1p damage: 29/39 => 245
+1p kings_rock: 31/256 => no
+2p accuracy: 201/256 => no
+
+turn 6
+choose: 1p=none 2p=switch2
+1p rampage_confuse: 1/2 => 2
+1p crit: 132/256 => no
+1p damage: 32/39 => 248
+1p kings_rock: 31/256 => no
+
+turn 7
+choose: 1p=move4 2p=move2
+1p confusion: 2/2 => no
+
+turn 8
+choose: 1p=move4 2p=none
+1p encore_turns: 4/4 => 6
+2p crit: 14/256 => yes
+2p damage: 37/39 => 253

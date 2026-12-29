@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+ゴルダック type=みず lv=50 sex=f hp=267 atk=65 def=130 spe=111 s_atk=84 s_def=133 moves=ものまね,めざめるパワー,かなしばり,みがわり hidden_power=むし/34 pp=8,4,2,3
+サニーゴ type=みず/いわ lv=50 sex=f hp=241 atk=125 def=109 spe=78 s_atk=79 s_def=136 moves=かなしばり,へんしん,テクスチャー,のろい happiness=52 hidden_power=むし/50 pp=10,8,7,8
+フリーザー type=こおり/ひこう lv=50 sex=none hp=299 atk=110 def=128 spe=53 s_atk=101 s_def=141 moves=たいあたり,バトンタッチ,オウムがえし,じこあんじ happiness=55 hidden_power=くさ/66 pp=7,9,6,1
+
+party 2p: 3
+カメックス type=みず lv=50 sex=m hp=214 atk=115 def=72 spe=80 s_atk=143 s_def=82 moves=つるぎのまい,スケッチ,テクスチャー,かなしばり hidden_power=でんき/55 pp=1,1,3,8
+ニドリーナ type=どく lv=50 sex=f hp=125 atk=98 def=120 spe=120 s_atk=70 s_def=109 moves=ものまね,たいあたり,テクスチャー,うらみ hidden_power=ほのお/59 pp=2,3,1,1
+ニャース type=ノーマル lv=50 sex=f hp=218 atk=131 def=42 spe=51 s_atk=116 s_def=119 moves=オウムがえし,みがわり,テクスチャー２,ほえる happiness=20 hidden_power=こおり/31 pp=8,10,6,1
+
+turn 1
+choose: 1p=move3 2p=move1
+1p accuracy: 30/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p accuracy: 66/256 => yes
+2p accuracy: 150/256 => no
+
+turn 3
+choose: 1p=move4 2p=move3
+2p conversion: 2
+
+turn 4
+choose: 1p=move4 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move2
+1p crit: 176/256 => no
+1p damage: 9/39 => 225
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 240/256 => no
+1p damage: 33/39 => 249
+2p accuracy: 140/256 => yes
+2p disable_turns: 3/7 => 3
+
+turn 7
+choose: 1p=move1 2p=move4
+2p accuracy: 140/256 => yes
+
+turn 8
+choose: 1p=switch3 2p=move4
+2p accuracy: 141/256 => no

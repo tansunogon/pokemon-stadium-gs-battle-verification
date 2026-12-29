@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ライチュウ type=でんき lv=5 sex=f hp=18 atk=139 def=118 spe=120 s_atk=113 s_def=108 moves=ほのおのうず,あくむ,のろい,すなあらし happiness=75 hidden_power=いわ/42
+ピチュー type=でんき lv=50 sex=m hp=30 atk=63 def=49 spe=156 s_atk=143 s_def=60 moves=どくどく,みねうち,ねむりごな,まきびし hidden_power=あく/59
+ポポッコ type=くさ/ひこう lv=5 sex=f hp=14 atk=107 def=122 spe=95 s_atk=133 s_def=95 moves=あくむ,はねる,ねむりごな,どくどく hidden_power=むし/34
+ベイリーフ type=くさ lv=50 sex=m hp=26 atk=74 def=52 spe=145 s_atk=48 s_def=146 moves=どくのこな,あくむ,あさのひざし,みねうち hidden_power=はがね/41
+
+party 2p: 3
+ハリーセン type=みず/どく lv=5 sex=f hp=11 atk=79 def=103 spe=118 s_atk=60 s_def=123 item=たべのこし moves=やどりぎのタネ,まきつく,どくどく,どくのこな hidden_power=ドラゴン/44
+コイル type=でんき/はがね lv=5 sex=none hp=21 atk=150 def=157 spe=93 s_atk=92 s_def=141 moves=みがわり,のろい,どくどく,ねむりごな happiness=67 hidden_power=ゴースト/39
+プテラ type=ひこう/いわ lv=5 sex=m hp=24 atk=56 def=60 spe=72 s_atk=62 s_def=102 item=たべのこし moves=どくどく,あやしいひかり,のろい,みがわり happiness=73 hidden_power=みず/56
+
+turn 1
+choose: 1p=move4 2p=move3
+2p accuracy: 139/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p accuracy: 233/256 => no
+2p crit: 196/256 => no
+2p damage: 34/39 => 250
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 108/256 => yes
+1p accuracy: 34/256 => yes
+1p crit: 1/256 => yes
+1p damage: 4/39 => 220
+1p trap_turns: 2/4 => 4
+
+turn 4
+choose: 1p=move2 2p=move3
+2p accuracy: 217/256 => no
+replace: 1p=4
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 192/256 => no
+2p accuracy: 8/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+2p accuracy: 184/256 => yes
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p trap_turns: 3/4 => 5
+
+turn 7
+choose: 1p=move3 2p=move2
+2p accuracy: 9/256 => yes
+2p crit: 203/256 => no
+2p damage: 5/39 => 221
+
+turn 8
+choose: 1p=move2 2p=switch2

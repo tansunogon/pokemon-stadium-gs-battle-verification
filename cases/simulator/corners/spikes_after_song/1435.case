@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=18 atk=105 def=47 spe=25 s_atk=55 s_def=77 item=きのみジュース moves=ほろびのうた,バトンタッチ,いたみわけ,でんこうせっか hidden_power=エスパー/61
+ライコウ type=でんき lv=50 sex=none hp=137 atk=98 def=83 spe=57 s_atk=84 s_def=109 moves=はねる,まきつく,だましうち,がまん hidden_power=いわ/56
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=173 atk=134 def=98 spe=127 s_atk=137 s_def=58 item=きあいのハチマキ moves=みねうち,まきびし,へんしん,まもる hidden_power=むし/34
+
+party 2p: 3
+マタドガス type=どく lv=16 sex=m hp=125 atk=105 def=105 spe=196 s_atk=91 s_def=140 moves=まきびし,ナイトヘッド,でんじは,じばく hidden_power=エスパー/60
+コクーン type=どく/むし lv=50 sex=m hp=30 atk=106 def=40 spe=127 s_atk=135 s_def=100 item=きせきのみ moves=はねる,がまん,こらえる,あさのひざし happiness=166 hidden_power=くさ/63
+マダツボミ type=くさ/どく lv=50 sex=m hp=167 atk=42 def=55 spe=136 s_atk=130 s_def=103 moves=がまん,どくどく,リフレクター,はらだいこ happiness=206 hidden_power=みず/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move1

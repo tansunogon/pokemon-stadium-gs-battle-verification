@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+モルフォン type=どく/むし lv=50 sex=f hp=60 atk=70 def=60 spe=64 s_atk=123 s_def=135 moves=みらいよち,しめつける,みねうち,はねる happiness=181 hidden_power=ひこう/33
+
+party 2p: 1
+ドガース type=どく lv=50 sex=m hp=18 atk=119 def=143 spe=102 s_atk=134 s_def=75 moves=まきつく,すなあらし,まきびし,みねうち hidden_power=あく/61
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 248/256 => no
+2p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 216/256 => yes
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+2p trap_turns: 1/4 => 3
+1p crit: 9/256 => yes
+1p damage: 11/39 => 227

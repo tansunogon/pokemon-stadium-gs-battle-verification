@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+コラッタ type=ノーマル lv=50 sex=m hp=167 atk=121 def=136 spe=57 s_atk=90 s_def=69 item=やけたきのみ moves=いやしのすず,せいなるほのお,バトンタッチ,ねむる hidden_power=あく/62
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=204 atk=89 def=109 spe=55 s_atk=67 s_def=108 item=はっかのみ moves=トライアタック,キノコのほうし,にほんばれ,ねごと happiness=169 hidden_power=かくとう/34
+リングマ type=ノーマル lv=50 sex=f hp=252 atk=79 def=112 spe=47 s_atk=71 s_def=119 item=はっかのみ moves=ねごと,いやしのすず,ほえる,バトンタッチ hidden_power=どく/50
+リングマ type=ノーマル lv=50 sex=m hp=172 atk=131 def=62 spe=90 s_atk=160 s_def=126 moves=ねむりごな,かえんぐるま,れいとうビーム,いやしのすず happiness=21 hidden_power=じめん/59
+
+party 2p: 4
+ガーディ type=ほのお lv=50 sex=m hp=241 atk=90 def=62 spe=117 s_atk=137 s_def=61 item=はっかのみ moves=せいなるほのお,にほんばれ,ねむりごな,れいとうビーム happiness=184 hidden_power=じめん/36
+モココ type=でんき lv=50 sex=m hp=261 atk=52 def=51 spe=156 s_atk=69 s_def=133 moves=ほえる,にほんばれ,いやしのすず,せいなるほのお hidden_power=くさ/58
+ペルシアン type=ノーマル lv=50 sex=f hp=195 atk=77 def=160 spe=129 s_atk=130 s_def=58 item=やけたきのみ moves=みがわり,かえんぐるま,ねむる,れいとうビーム happiness=128 hidden_power=あく/34
+ニドキング type=どく/じめん lv=50 sex=m hp=282 atk=40 def=124 spe=51 s_atk=50 s_def=102 item=はっかのみ moves=トライアタック,れいとうビーム,せいなるほのお,キノコのほうし happiness=20 hidden_power=でんき/54
+
+turn 1
+choose: 1p=move3 2p=move2
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 9/256 => yes
+2p damage: 8/39 => 224
+2p accuracy: 174/256 => yes
+2p secondary: 127/256 => yes
+1p force_switch: 4
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p secondary: 50/256 => no
+
+turn 4
+choose: 1p=switch3 2p=move2
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 5/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 242/256 => yes
+2p secondary: 163/256 => no
+
+turn 6
+choose: 1p=switch2 2p=move2
+2p crit: 4/256 => yes
+2p damage: 11/39 => 227
+2p secondary: 96/256 => no
+
+turn 7
+choose: 1p=move2 2p=switch2
+1p sleep: 6/19 => 2
+
+turn 8
+choose: 1p=move3 2p=switch3

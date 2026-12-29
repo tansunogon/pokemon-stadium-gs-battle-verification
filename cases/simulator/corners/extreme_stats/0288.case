@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+オオタチ type=ノーマル lv=100 sex=f hp=571 atk=2 def=1 spe=33 s_atk=3 s_def=776 item=ラッキーパンチ moves=はかいこうせん,ころがる,ソーラービーム,やつあたり hidden_power=じめん/42
+ピチュー type=でんき lv=50 sex=m hp=583 atk=635 def=2 spe=999 s_atk=106 s_def=997 item=でんきだま moves=じばく,リフレクター,だいもんじ,おんがえし happiness=200 hidden_power=いわ/64
+ピィ type=ノーマル lv=1 sex=f hp=363 atk=998 def=760 spe=407 s_atk=290 s_def=3 item=ピントレンズ moves=だいもんじ,やつあたり,プレゼント,ひかりのかべ happiness=159 hidden_power=でんき/37
+
+party 2p: 3
+レアコイル type=でんき/はがね lv=100 sex=none hp=982 atk=996 def=789 spe=655 s_atk=998 s_def=216 item=おうじゃのしるし moves=たいあたり,やつあたり,かみなり,なみのり hidden_power=くさ/33
+ポリゴン２ type=ノーマル lv=1 sex=none hp=655 atk=108 def=1 spe=2 s_atk=998 s_def=584 moves=つるぎのまい,きしかいせい,じばく,ころがる hidden_power=むし/61
+ドガース type=どく lv=1 sex=m hp=316 atk=3 def=2 spe=495 s_atk=2 s_def=996 item=じしゃく moves=じばく,にほんばれ,れんぞくぎり,なみのり happiness=127 hidden_power=じめん/54
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+2p kings_rock: 28/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p accuracy: 1/256 => yes
+2p secondary: 30/256 => yes
+2p damage: 12/39 => 228
+1p paralysis: 21/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 10/256 => yes
+2p kings_rock: 31/256 => no
+1p paralysis: 46/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move3
+2p crit: 7/256 => yes
+2p accuracy: 153/256 => yes
+2p secondary: 220/256 => no
+2p damage: 16/39 => 232
+
+turn 5
+choose: 1p=move4 2p=switch2
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+replace: 2p=1
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p accuracy: 148/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 1/39 => 217
+
+turn 7
+choose: 1p=move2 2p=switch3
+1p paralysis: 113/256 => no
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+1p paralysis: 57/256 => yes

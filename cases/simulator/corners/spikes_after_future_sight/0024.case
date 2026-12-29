@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ライコウ type=でんき lv=10 sex=none hp=59 atk=140 def=105 spe=80 s_atk=853 s_def=55 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=ゴースト/66
+マルマイン type=でんき lv=50 sex=none hp=120 atk=58 def=73 spe=92 s_atk=54 s_def=84 item=きせきのみ moves=やどりぎのタネ,ゆびをふる,だいばくはつ,じこさいせい happiness=45 hidden_power=ゴースト/48
+クロバット type=どく/ひこう lv=50 sex=m hp=108 atk=111 def=84 spe=62 s_atk=41 s_def=106 item=きのみジュース moves=おいうち,あやしいひかり,でんじは,リフレクター happiness=197 hidden_power=かくとう/57
+
+party 2p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=11 atk=117 def=111 spe=58 s_atk=136 s_def=31 item=せんせいのツメ moves=はねる,バトンタッチ,とっしん,きしかいせい hidden_power=いわ/63
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=27 atk=122 def=124 spe=116 s_atk=72 s_def=100 moves=ナイトヘッド,じこさいせい,こらえる,ちきゅうなげ hidden_power=はがね/49
+スリーパー type=エスパー lv=50 sex=f hp=146 atk=79 def=121 spe=95 s_atk=77 s_def=42 item=きあいのハチマキ moves=とっしん,まもる,まきびし,じばく happiness=10 hidden_power=こおり/45
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 24/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+2p quick_claw: 10/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+2p quick_claw: 212/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 38/39 => 254
+1p future_accuracy: 66/256 => yes
+replace: 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move2
+2p protect: 126/255 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 5/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 37/256 => yes
+1p metronome: いわくだき
+1p crit: 4/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 57/256 => yes

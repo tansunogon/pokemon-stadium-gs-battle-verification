@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ゴルバット type=どく/ひこう lv=50 sex=m hp=642 atk=128 def=153 spe=109 s_atk=57 s_def=82 moves=バトンタッチ,はらだいこ,ドわすれ,シャドーボール hidden_power=こおり/68
+タッツー type=みず lv=50 sex=m hp=277 atk=51 def=157 spe=88 s_atk=139 s_def=61 moves=はらだいこ,なきごえ,のろい,いやなおと hidden_power=でんき/56
+カイリキー type=かくとう lv=50 sex=m hp=217 atk=129 def=47 spe=49 s_atk=68 s_def=93 moves=バトンタッチ,かげぶんしん,くろいきり,はらだいこ hidden_power=どく/64
+
+party 2p: 2
+メガニウム type=くさ lv=50 sex=m hp=373 atk=114 def=137 spe=145 s_atk=91 s_def=101 moves=たいあたり,バトンタッチ,すなかけ,はらだいこ hidden_power=エスパー/59
+カラカラ type=じめん lv=50 sex=f hp=460 atk=113 def=81 spe=147 s_atk=74 s_def=43 moves=たいあたり,こうそくいどう,ちいさくなる,わたほうし hidden_power=みず/47
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 28/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+replace: 1p=2
+
+turn 3
+choose: 1p=switch3 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 6
+choose: 1p=move3 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+2p accuracy: 89/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move4
+2p accuracy: 50/256 => yes
+
+turn 9
+choose: 1p=move2 2p=move2

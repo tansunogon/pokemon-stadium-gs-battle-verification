@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+キレイハナ type=くさ lv=50 sex=m hp=89 atk=130 def=124 spe=34 s_atk=112 s_def=40 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はらだいこ,じばく hidden_power=どく/61
+ヤドラン type=みず/エスパー lv=50 sex=m hp=192 atk=49 def=132 spe=132 s_atk=118 s_def=132 moves=はねる,じこさいせい,くろいまなざし,いたみわけ hidden_power=ひこう/61
+
+party 2p: 4
+ドードリオ type=ノーマル/ひこう lv=78 sex=f hp=119 atk=126 def=122 spe=118 s_atk=138 s_def=68 moves=まきびし,ナイトヘッド,だましうち,くろいまなざし hidden_power=ドラゴン/42
+ウツボット type=くさ/どく lv=50 sex=f hp=39 atk=104 def=99 spe=73 s_atk=55 s_def=112 item=きせきのみ moves=はねる,しんぴのまもり,ねむる,ちきゅうなげ hidden_power=みず/38
+カメール type=みず lv=50 sex=m hp=108 atk=84 def=54 spe=43 s_atk=111 s_def=94 moves=でんじは,おいうち,あやしいひかり,だいばくはつ hidden_power=いわ/36
+パラス type=くさ/むし lv=50 sex=f hp=197 atk=133 def=108 spe=56 s_atk=140 s_def=70 moves=やどりぎのタネ,ちきゅうなげ,みねうち,リフレクター hidden_power=じめん/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1

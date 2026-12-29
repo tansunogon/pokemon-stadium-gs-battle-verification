@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+リングマ type=ノーマル lv=50 sex=m hp=290 atk=127 def=120 spe=144 s_atk=49 s_def=130 moves=みがわり,テクスチャー２,めざめるパワー,じこあんじ hidden_power=あく/56 pp=2,9,4,3
+オタチ type=ノーマル lv=50 sex=f hp=243 atk=41 def=98 spe=108 s_atk=72 s_def=54 moves=みがわり,スケッチ,じこあんじ,へんしん hidden_power=エスパー/50 pp=6,1,9,6
+
+party 2p: 3
+デンリュウ type=でんき lv=50 sex=f hp=182 atk=110 def=119 spe=48 s_atk=113 s_def=66 moves=めざめるパワー,つるぎのまい,ほえる,ものまね hidden_power=じめん/41 pp=10,3,4,6
+ズバット type=どく/ひこう lv=50 sex=f hp=221 atk=104 def=65 spe=68 s_atk=153 s_def=54 moves=バトンタッチ,みがわり,めざめるパワー,つるぎのまい hidden_power=こおり/38 pp=2,4,9,8
+バクフーン type=ほのお lv=50 sex=m hp=179 atk=132 def=40 spe=43 s_atk=50 s_def=158 moves=めざめるパワー,へんしん,たいあたり,みがわり happiness=204 hidden_power=ひこう/59 pp=6,10,7,5
+
+turn 1
+choose: 1p=move1 2p=move3
+2p force_switch: 2
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move2 2p=switch3
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move4
+
+turn 6
+choose: 1p=move3 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 5/256 => yes
+1p damage: 2/39 => 218
+2p conversion2: ゴースト
+
+turn 7
+choose: 1p=move2 2p=move4
+both speed_tie: 2/2 => 2p
+1p conversion2: ゴースト
+
+turn 8
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221

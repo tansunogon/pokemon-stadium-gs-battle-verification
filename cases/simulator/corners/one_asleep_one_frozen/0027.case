@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+シードラ type=みず lv=50 sex=m hp=173 atk=130 def=124 spe=82 s_atk=112 s_def=94 item=はっかのみ moves=せいなるほのお,みがわり,ねむりごな,バトンタッチ hidden_power=はがね/62
+ゴマゾウ type=じめん lv=50 sex=m hp=251 atk=51 def=96 spe=160 s_atk=59 s_def=127 item=はっかのみ moves=れいとうビーム,キノコのほうし,ねごと,にほんばれ hidden_power=みず/67
+アリゲイツ type=みず lv=50 sex=m hp=262 atk=56 def=155 spe=116 s_atk=71 s_def=82 item=きせきのみ moves=せいなるほのお,ねごと,かえんぐるま,いびき hidden_power=どく/37
+
+party 2p: 4
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=201 atk=133 def=65 spe=62 s_atk=70 s_def=70 moves=かえんぐるま,ねむる,ねごと,バトンタッチ happiness=60 hidden_power=くさ/43
+ヤドキング type=みず/エスパー lv=50 sex=m hp=227 atk=85 def=123 spe=90 s_atk=138 s_def=82 moves=せいなるほのお,トライアタック,みがわり,ふぶき hidden_power=でんき/57
+ワンリキー type=かくとう lv=50 sex=m hp=160 atk=130 def=115 spe=103 s_atk=70 s_def=94 item=きせきのみ moves=かえんぐるま,みがわり,れいとうビーム,ねごと hidden_power=こおり/65
+ゴース type=どく/ゴースト lv=50 sex=f hp=183 atk=58 def=130 spe=147 s_atk=109 s_def=72 item=はっかのみ moves=キノコのほうし,ふぶき,ねごと,いびき hidden_power=どく/33
+
+turn 1
+choose: 1p=switch3 2p=move1
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p secondary: 108/256 => no
+
+turn 2
+choose: 1p=move3 2p=switch4
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p secondary: 145/256 => no
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p crit: 228/256 => no
+2p damage: 28/39 => 244
+2p accuracy: 179/256 => no
+2p secondary: 3/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 150/256 => yes
+2p secondary: 5/256 => yes
+
+turn 5
+choose: 1p=move2 2p=switch1
+1p thaw: 31/256 => no
+
+turn 6
+choose: 1p=switch3 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+1p thaw: 10/256 => yes
+
+turn 8
+choose: 1p=switch3 2p=move2

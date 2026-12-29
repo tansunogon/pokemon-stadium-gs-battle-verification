@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+エレキッド type=でんき lv=50 sex=f hp=130 atk=40 def=118 spe=97 s_atk=132 s_def=130 moves=うらみ,ものまね,テクスチャー２,テクスチャー hidden_power=はがね/42 pp=6,10,5,6
+マグマッグ type=ほのお lv=50 sex=f hp=223 atk=47 def=122 spe=90 s_atk=125 s_def=87 moves=へんしん,じこあんじ,めざめるパワー,ものまね hidden_power=でんき/50 pp=3,5,1,10
+
+party 2p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=255 atk=113 def=131 spe=72 s_atk=103 s_def=94 moves=スケッチ,かなしばり,のろい,ものまね happiness=78 hidden_power=くさ/51 pp=1,6,4,7
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=148 atk=118 def=111 spe=152 s_atk=80 s_def=140 moves=うらみ,スケッチ,へんしん,アンコール happiness=249 hidden_power=むし/42 pp=1,1,8,5
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=275 atk=136 def=69 spe=98 s_atk=89 s_def=116 moves=スケッチ,じこあんじ,めざめるパワー,みがわり happiness=247 hidden_power=みず/49 pp=1,8,6,5
+
+turn 1
+choose: 1p=move2 2p=switch2
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+2p conversion: 2
+
+turn 5
+choose: 1p=move2 2p=move3
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=switch2 2p=move4
+2p conversion: 1
+
+turn 7
+choose: 1p=move4 2p=move4
+2p conversion: 4
+
+turn 8
+choose: 1p=move3 2p=move1
+1p crit: 249/256 => no
+1p damage: 15/39 => 231

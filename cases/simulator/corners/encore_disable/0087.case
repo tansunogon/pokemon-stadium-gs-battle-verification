@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+サンダース type=でんき lv=50 sex=f hp=328 atk=118 def=40 spe=146 s_atk=132 s_def=149 moves=ほえる,みがわり,スケッチ,がまん hidden_power=かくとう/48 pp=3,1,1,1
+ハガネール type=じめん/はがね lv=50 sex=f hp=294 atk=120 def=118 spe=88 s_atk=60 s_def=98 moves=へんしん,スケッチ,たいあたり,オウムがえし hidden_power=ほのお/46 pp=1,1,2,4
+
+party 2p: 2
+モココ type=でんき lv=50 sex=f hp=261 atk=131 def=118 spe=56 s_atk=137 s_def=98 item=ふしぎなきのみ moves=みがわり,オウムがえし,ほえる,バトンタッチ happiness=25 hidden_power=むし/34 pp=3,2,2,2
+カラカラ type=じめん lv=50 sex=f hp=151 atk=113 def=47 spe=121 s_atk=65 s_def=135 moves=かなしばり,スケッチ,たいあたり,ねごと happiness=19 hidden_power=くさ/34 pp=3,1,1,2
+
+turn 1
+choose: 1p=switch2 2p=move3
+2p force_switch: 1
+
+turn 2
+choose: 1p=move1 2p=move2
+1p force_switch: 2
+
+turn 3
+choose: 1p=move3 2p=move2
+
+turn 4
+choose: 1p=switch2 2p=move4
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 4/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 242/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+both speed_tie: 2/2 => 2p
+2p accuracy: 140/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+both speed_tie: 1/2 => 1p
+2p accuracy: 40/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p accuracy: 113/256 => yes
+1p disable_turns: 4/7 => 4

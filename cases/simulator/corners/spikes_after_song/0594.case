@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+エレキッド type=でんき lv=14 sex=f hp=104 atk=137 def=64 spe=69 s_atk=49 s_def=74 moves=まきびし,ナイトヘッド,だましうち,ミラーコート hidden_power=ドラゴン/31
+キュウコン type=ほのお lv=50 sex=f hp=169 atk=108 def=97 spe=53 s_atk=130 s_def=140 moves=はねる,リフレクター,とっしん,ふきとばし hidden_power=エスパー/46
+ギャロップ type=ほのお lv=50 sex=f hp=196 atk=60 def=136 spe=57 s_atk=110 s_def=131 item=きのみ moves=はらだいこ,バトンタッチ,だましうち,リフレクター happiness=94 hidden_power=かくとう/32
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=173 atk=64 def=92 spe=122 s_atk=109 s_def=62 item=せんせいのツメ moves=あさのひざし,しんぴのまもり,ゆびをふる,へんしん hidden_power=むし/41
+
+party 2p: 2
+コイル type=でんき/はがね lv=50 sex=none hp=16 atk=59 def=69 spe=20 s_atk=42 s_def=101 moves=ほろびのうた,バトンタッチ,どくどく,みがわり happiness=38 hidden_power=ほのお/62
+テッポウオ type=みず lv=50 sex=f hp=144 atk=118 def=43 spe=137 s_atk=83 s_def=97 moves=はねる,こらえる,なみのり,ほえる hidden_power=こおり/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move4 2p=move1

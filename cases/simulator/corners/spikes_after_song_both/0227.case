@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ヌオー type=みず/じめん lv=50 sex=m hp=114 atk=47 def=127 spe=70 s_atk=121 s_def=73 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,ふくろだたき,いたみわけ happiness=141 hidden_power=でんき/60
+トランセル type=むし lv=56 sex=m hp=115 atk=128 def=63 spe=196 s_atk=40 s_def=123 moves=ナイトヘッド,まきびし,ほえる,のろい hidden_power=こおり/53
+ピチュー type=でんき lv=50 sex=f hp=138 atk=101 def=120 spe=65 s_atk=125 s_def=59 item=きのみジュース moves=くろいまなざし,みねうち,がまん,リフレクター hidden_power=むし/36
+
+party 2p: 2
+ベトベトン type=どく lv=100 sex=f hp=64 atk=47 def=97 spe=77 s_atk=86 s_def=134 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,だいばくはつ hidden_power=くさ/46
+ビードル type=どく/むし lv=50 sex=f hp=62 atk=115 def=113 spe=108 s_atk=131 s_def=60 moves=はねる,まもる,でんこうせっか,あやしいひかり hidden_power=はがね/42
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 45/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

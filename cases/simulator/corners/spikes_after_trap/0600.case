@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ミルタンク type=ノーマル lv=55 sex=f hp=114 atk=125 def=51 spe=56 s_atk=119 s_def=75 moves=ナイトヘッド,だいばくはつ,どろぼう,すなあらし happiness=231 hidden_power=ほのお/56
+ケーシィ type=エスパー lv=50 sex=f hp=80 atk=1 def=999 spe=115 s_atk=1 s_def=999 item=きあいのハチマキ moves=ナイトヘッド,まきびし,うずしお,はねる happiness=212 hidden_power=かくとう/43
+ゴース type=どく/ゴースト lv=50 sex=f hp=98 atk=136 def=107 spe=50 s_atk=128 s_def=98 item=たべのこし moves=なみのり,リフレクター,あさのひざし,はかいこうせん hidden_power=ゴースト/42
+レディアン type=ひこう/むし lv=50 sex=f hp=125 atk=140 def=115 spe=71 s_atk=104 s_def=132 item=きあいのハチマキ moves=カウンター,じばく,きしかいせい,へんしん hidden_power=じめん/46
+
+party 2p: 4
+ゴース type=どく/ゴースト lv=100 sex=m hp=56 atk=93 def=72 spe=110 s_atk=52 s_def=89 moves=ちきゅうなげ,アンコール,ねむりごな,なみのり happiness=85 hidden_power=ゴースト/66
+ラフレシア type=くさ/どく lv=50 sex=f hp=54 atk=4 def=999 spe=79 s_atk=4 s_def=999 moves=ちきゅうなげ,まきびし,うずしお,はねる happiness=62 hidden_power=ひこう/37
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=173 atk=97 def=95 spe=89 s_atk=77 s_def=118 item=きあいのハチマキ moves=へんしん,あやしいひかり,はかいこうせん,ねむりごな hidden_power=でんき/53
+ラッタ type=ノーマル lv=50 sex=m hp=140 atk=92 def=112 spe=64 s_atk=60 s_def=79 item=たべのこし moves=へんしん,ちきゅうなげ,どろぼう,がまん hidden_power=はがね/54
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p trap_turns: 4/4 => 6
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 39/39 => 255
+2p trap_turns: 3/4 => 5
+replace: 2p=1
+replace: 2p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move3 2p=switch3
+1p accuracy: 47/256 => yes
+1p crit: 220/256 => no
+1p damage: 9/39 => 225
+1p trap_turns: 3/4 => 5

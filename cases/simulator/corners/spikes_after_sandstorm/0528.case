@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウパー type=みず/じめん lv=15 sex=f hp=17 atk=120 def=72 spe=95 s_atk=129 s_def=73 item=せんせいのツメ moves=ちきゅうなげ,ほろびのうた,まきびし,たいあたり happiness=21 hidden_power=こおり/32
+クヌギダマ type=むし lv=50 sex=m hp=109 atk=77 def=95 spe=121 s_atk=138 s_def=70 item=きあいのハチマキ moves=ナイトヘッド,まきびし,はねる hidden_power=あく/69
+ウツドン type=くさ/どく lv=50 sex=m hp=104 atk=50 def=51 spe=104 s_atk=111 s_def=61 item=おうごんのみ moves=いやしのすず,やどりぎのタネ,はらだいこ,のろい hidden_power=はがね/69
+イシツブテ type=じめん/いわ lv=50 sex=f hp=85 atk=43 def=99 spe=41 s_atk=131 s_def=98 item=おうごんのみ moves=たいあたり,まもる,ねむる,ゆびをふる hidden_power=エスパー/49
+
+party 2p: 4
+ピッピ type=ノーマル lv=16 sex=f hp=17 atk=57 def=72 spe=105 s_atk=47 s_def=60 moves=ナイトヘッド,カウンター,みねうち,はかいこうせん happiness=17 hidden_power=あく/31
+リザードン type=ほのお/ひこう lv=100 sex=m hp=58 atk=123 def=55 spe=133 s_atk=114 s_def=91 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=ほのお/62
+ヤドン type=みず/エスパー lv=50 sex=m hp=189 atk=90 def=70 spe=102 s_atk=81 s_def=86 moves=はらだいこ,バトンタッチ,しんぴのまもり,こうそくスピン hidden_power=いわ/56
+ワニノコ type=みず lv=50 sex=f hp=90 atk=57 def=112 spe=40 s_atk=116 s_def=75 item=たべのこし moves=カウンター,みがわり,ふきとばし,はかいこうせん happiness=80 hidden_power=じめん/34
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 5/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move4
+1p accuracy: 1/256 => yes
+replace: 2p=1
+replace: 2p=4
+
+turn 7
+choose: 1p=switch4 2p=switch3
+both switch_order: 1/2 => 1p

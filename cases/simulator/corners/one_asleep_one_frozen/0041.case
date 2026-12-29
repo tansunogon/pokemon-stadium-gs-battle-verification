@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ヤドン type=みず/エスパー lv=50 sex=m hp=251 atk=90 def=131 spe=93 s_atk=71 s_def=109 moves=キノコのほうし,みがわり,れいとうビーム,ねむりごな hidden_power=どく/52
+マルマイン type=でんき lv=50 sex=none hp=217 atk=154 def=139 spe=56 s_atk=47 s_def=134 moves=トライアタック,せいなるほのお,ほえる,ふぶき happiness=183 hidden_power=ゴースト/37
+エレブー type=でんき lv=50 sex=m hp=163 atk=129 def=91 spe=109 s_atk=116 s_def=102 moves=ほえる,いびき,バトンタッチ,いやしのすず happiness=18 hidden_power=ゴースト/52
+パラス type=くさ/むし lv=50 sex=f hp=162 atk=98 def=78 spe=135 s_atk=50 s_def=117 item=きせきのみ moves=トライアタック,バトンタッチ,みがわり,ほえる happiness=158 hidden_power=みず/41
+
+party 2p: 3
+キングラー type=みず lv=50 sex=m hp=199 atk=106 def=156 spe=46 s_atk=63 s_def=138 moves=ねむる,ほえる,いびき,キノコのほうし hidden_power=じめん/67
+キマワリ type=くさ lv=50 sex=m hp=299 atk=136 def=134 spe=134 s_atk=79 s_def=107 moves=いやしのすず,みがわり,ねごと,ふぶき hidden_power=はがね/51
+ダグトリオ type=じめん lv=50 sex=f hp=170 atk=69 def=74 spe=155 s_atk=64 s_def=40 moves=ほえる,トライアタック,ふぶき,かえんぐるま happiness=33 hidden_power=いわ/38
+
+turn 1
+choose: 1p=switch3 2p=move2
+2p force_switch: 4
+
+turn 2
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move4 2p=move4
+2p crit: 2/256 => yes
+2p damage: 11/39 => 227
+2p accuracy: 23/256 => yes
+2p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p crit: 8/256 => yes
+1p damage: 13/39 => 229
+1p secondary: 122/256 => no
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p sleep: 13/19 => 3
+
+turn 7
+choose: 1p=switch2 2p=move3
+2p sleep_talk: ふぶき
+2p crit: 17/256 => yes
+2p damage: 3/39 => 219
+2p accuracy: 83/256 => yes
+2p secondary: 15/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 7/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 243/256 => no
+1p secondary: 105/256 => yes

@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ハピナス type=ノーマル lv=50 sex=f hp=476 atk=98 def=143 spe=56 s_atk=113 s_def=146 moves=いやなおと,かげぶんしん,はらだいこ,いばる happiness=55 hidden_power=じめん/37
+パラセクト type=くさ/むし lv=50 sex=m hp=539 atk=95 def=128 spe=133 s_atk=78 s_def=122 moves=しろいきり,なみのり,わたほうし,はがねのつばさ hidden_power=でんき/66
+ラッキー type=ノーマル lv=50 sex=f hp=228 atk=90 def=78 spe=56 s_atk=64 s_def=45 moves=わたほうし,いやなおと,なきごえ,はらだいこ hidden_power=かくとう/64
+
+party 2p: 2
+グライガー type=じめん/ひこう lv=50 sex=f hp=425 atk=71 def=79 spe=149 s_atk=113 s_def=60 moves=つるぎのまい,あまえる,はがねのつばさ,わたほうし hidden_power=ゴースト/38
+ソーナンス type=エスパー lv=50 sex=f hp=605 atk=127 def=159 spe=142 s_atk=99 s_def=80 moves=とける,じこあんじ,つるぎのまい,たいあたり hidden_power=あく/50
+
+turn 1
+choose: 1p=move2 2p=move4
+2p accuracy: 109/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=move3 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 30/256 => no
+2p damage: 5/39 => 221
+2p accuracy: 181/256 => yes
+1p accuracy: 15/256 => yes
+
+turn 5
+choose: 1p=switch3 2p=move4
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 112/256 => yes
+
+turn 6
+choose: 1p=move4 2p=switch1
+
+turn 7
+choose: 1p=move2 2p=move2
+1p accuracy: 202/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p accuracy: 71/256 => yes
+
+turn 9
+choose: 1p=switch1 2p=move4
+2p accuracy: 81/256 => yes

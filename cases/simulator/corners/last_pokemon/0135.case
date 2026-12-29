@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ガラガラ type=じめん lv=50 sex=f hp=62 atk=135 def=49 spe=153 s_atk=65 s_def=69 moves=みちづれ,じばく,すてみタックル,まきつく hidden_power=ドラゴン/46
+
+party 2p: 1
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=32 atk=126 def=96 spe=150 s_atk=89 s_def=60 moves=じごくぐるま,おいうち,どくどく,みちづれ happiness=214 hidden_power=ゴースト/42
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 179/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 12/256 => yes
+1p damage: 27/39 => 243

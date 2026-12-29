@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ポリゴン２ type=ノーマル lv=50 sex=none hp=18 atk=62 def=106 spe=124 s_atk=49 s_def=125 item=きせきのみ moves=まきびし,ちきゅうなげ,バトンタッチ,みらいよち hidden_power=むし/38
+ジュゴン type=みず/こおり lv=50 sex=m hp=151 atk=79 def=106 spe=119 s_atk=122 s_def=123 moves=はねる,はかいこうせん,ほろびのうた,ねむる happiness=85 hidden_power=エスパー/62
+サンダース type=でんき lv=50 sex=m hp=92 atk=46 def=77 spe=102 s_atk=116 s_def=41 item=きのみジュース moves=こらえる,だいばくはつ,ほろびのうた,だましうち happiness=47 hidden_power=ドラゴン/36
+
+party 2p: 4
+ピクシー type=ノーマル lv=50 sex=f hp=57 atk=98 def=109 spe=53 s_atk=136 s_def=91 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,じたばた,まきつく happiness=130 hidden_power=ドラゴン/49
+ニューラ type=こおり/あく lv=16 sex=f hp=174 atk=93 def=126 spe=141 s_atk=100 s_def=100 moves=ちきゅうなげ,まきびし,ふきとばし,はかいこうせん hidden_power=むし/39
+ニドリーノ type=どく lv=50 sex=m hp=162 atk=96 def=89 spe=110 s_atk=136 s_def=90 moves=みちづれ,みがわり,バトンタッチ,みねうち hidden_power=あく/54
+デリバード type=こおり/ひこう lv=50 sex=f hp=111 atk=109 def=47 spe=128 s_atk=97 s_def=102 item=たべのこし moves=ねむりごな,じこさいせい,ほえる,ふきとばし hidden_power=かくとう/40
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 5/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 202/256 => no
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move2 2p=move3
+replace: 2p=4
+1p crit: 18/256 => no
+1p damage: 2/39 => 218

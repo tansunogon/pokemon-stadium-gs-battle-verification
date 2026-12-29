@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+メノクラゲ type=みず/どく lv=50 sex=f hp=320 atk=74 def=137 spe=83 s_atk=109 s_def=60 moves=ほえる,アンコール,はかいこうせん,ソーラービーム hidden_power=ほのお/33 pp=1,2,1,1
+イシツブテ type=じめん/いわ lv=50 sex=f hp=280 atk=55 def=115 spe=72 s_atk=159 s_def=52 moves=ねごと,たいあたり,スケッチ,オウムがえし hidden_power=こおり/50 pp=4,4,1,3
+
+party 2p: 3
+デルビル type=ほのお/あく lv=50 sex=f hp=236 atk=82 def=152 spe=132 s_atk=68 s_def=160 moves=がまん,みがわり,あばれる,アンコール hidden_power=あく/38 pp=1,2,4,2
+ワンリキー type=かくとう lv=50 sex=f hp=195 atk=75 def=52 spe=138 s_atk=84 s_def=93 moves=アンコール,バトンタッチ,いかり,れんぞくぎり hidden_power=むし/34 pp=3,4,1,4
+リザードン type=ほのお/ひこう lv=50 sex=f hp=265 atk=52 def=90 spe=91 s_atk=159 s_def=131 moves=アンコール,ねごと,バトンタッチ,ソーラービーム hidden_power=じめん/31 pp=1,3,1,4
+
+turn 1
+choose: 1p=move3 2p=move1
+2p bide_turns: 2/2 => 4
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 128/256 => yes
+
+turn 2
+choose: 1p=none 2p=move2
+
+turn 3
+choose: 1p=switch2 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move2
+
+turn 5
+choose: 1p=move4 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=switch1 2p=move3
+2p rampage_turns: 1/2 => 2
+2p crit: 31/256 => no
+2p damage: 13/39 => 229
+
+turn 8
+choose: 1p=move2 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 8/256 => yes
+2p damage: 18/39 => 234
+1p encore_turns: 1/4 => 3

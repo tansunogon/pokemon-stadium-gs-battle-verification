@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=84 atk=147 def=59 spe=118 s_atk=133 s_def=134 item=ひかりのこな moves=テクスチャー２,みらいよち,まもる,はねる happiness=52 hidden_power=どく/57
+ゴマゾウ type=じめん lv=50 sex=f hp=74 atk=158 def=120 spe=158 s_atk=141 s_def=155 item=ひかりのこな moves=そらをとぶ,カウンター,あなをほる,みらいよち hidden_power=でんき/46
+カメックス type=みず lv=50 sex=m hp=79 atk=151 def=99 spe=125 s_atk=98 s_def=79 moves=ほえる,みらいよち,おいうち,はかいこうせん hidden_power=くさ/47
+
+party 2p: 3
+ズバット type=どく/ひこう lv=50 sex=m hp=21 atk=113 def=148 spe=139 s_atk=76 s_def=135 item=ひかりのこな moves=みらいよち,まもる,そらをとぶ,みがわり happiness=128 hidden_power=いわ/57
+ポニータ type=ほのお lv=50 sex=m hp=95 atk=42 def=42 spe=70 s_atk=127 s_def=131 item=きあいのハチマキ moves=はねる,ほえる,みらいよち,テクスチャー２ happiness=13 hidden_power=ほのお/61
+エンテイ type=ほのお lv=50 sex=none hp=95 atk=51 def=59 spe=59 s_atk=73 s_def=83 moves=まもる,みらいよち,おいうち,ミラーコート hidden_power=はがね/57
+
+turn 1
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=switch1 2p=switch1
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=switch2 2p=move4
+2p accuracy: 242/256 => no
+1p future_damage: 13/39 => 229
+1p future_accuracy: 118/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move1
+1p force_switch: 1
+
+turn 8
+choose: 1p=move2 2p=move1
+2p future_damage: 34/39 => 250
+2p future_accuracy: 209/256 => yes

@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ヒマナッツ type=くさ lv=50 sex=m hp=783 atk=573 def=998 spe=1 s_atk=2 s_def=391 item=おまもりこばん moves=リフレクター,ソーラービーム,ころがる,やつあたり happiness=125 hidden_power=どく/61
+ライコウ type=でんき lv=50 sex=none hp=929 atk=992 def=2 spe=849 s_atk=992 s_def=823 item=かたいいし moves=だいもんじ,プレゼント,サイコウェーブ,はかいこうせん hidden_power=かくとう/57
+ストライク type=ひこう/むし lv=50 sex=m hp=436 atk=1 def=994 spe=557 s_atk=2 s_def=998 item=きせきのみ moves=マグニチュード,おんがえし,にほんばれ,サイコウェーブ hidden_power=でんき/66
+
+party 2p: 3
+ネイティオ type=ひこう/エスパー lv=100 sex=m hp=547 atk=999 def=997 spe=3 s_atk=991 s_def=2 moves=なみのり,サイコウェーブ,つるぎのまい,れんぞくぎり hidden_power=かくとう/59
+イシツブテ type=じめん/いわ lv=50 sex=f hp=638 atk=912 def=1 spe=1 s_atk=992 s_def=990 item=おうじゃのしるし moves=まるくなる,サイコウェーブ,ソーラービーム,トリプルキック happiness=175 hidden_power=ドラゴン/34
+ワタッコ type=くさ/ひこう lv=100 sex=m hp=416 atk=2 def=992 spe=583 s_atk=3 s_def=1 item=くろおび moves=つるぎのまい,だいもんじ,ひかりのかべ,れんぞくぎり hidden_power=くさ/56
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 2/256 => yes
+2p accuracy: 71/256 => yes
+2p damage: 10/39 => 226
+
+turn 2
+choose: 1p=none 2p=move3
+1p crit: 111/256 => no
+1p damage: 12/39 => 228
+
+turn 3
+choose: 1p=move3 2p=move2
+2p psywave: 118/150 => 118
+2p accuracy: 43/256 => yes
+1p crit: 13/256 => yes
+1p accuracy: 250/256 => no
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=none 2p=switch3
+1p crit: 44/256 => no
+1p damage: 16/39 => 232
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 38/256 => no
+1p accuracy: 157/256 => yes
+1p damage: 21/39 => 237
+
+turn 7
+choose: 1p=none 2p=switch2
+1p crit: 242/256 => no
+1p accuracy: 124/256 => yes
+1p damage: 1/39 => 217
+replace: 2p=3
+
+turn 8
+choose: 1p=none 2p=move2
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 147/256 => yes
+2p secondary: 25/256 => yes
+1p crit: 3/256 => yes
+1p accuracy: 125/256 => yes
+1p damage: 2/39 => 218

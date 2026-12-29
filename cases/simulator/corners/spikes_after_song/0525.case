@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニョロゾ type=みず lv=50 sex=f hp=62 atk=82 def=111 spe=23 s_atk=95 s_def=84 item=きせきのみ moves=ほろびのうた,バトンタッチ,へんしん,まもる hidden_power=ドラゴン/36
+ハピナス type=ノーマル lv=50 sex=f hp=123 atk=42 def=64 spe=61 s_atk=45 s_def=87 moves=はねる,アンコール,きしかいせい,ねむりごな hidden_power=はがね/59
+アンノーン type=エスパー lv=50 sex=none hp=147 atk=105 def=95 spe=46 s_atk=112 s_def=45 item=きのみ moves=ふくろだたき,ゆびをふる,でんじは,ふきとばし hidden_power=くさ/47
+
+party 2p: 4
+マグマッグ type=ほのお lv=55 sex=f hp=95 atk=136 def=57 spe=61 s_atk=100 s_def=130 moves=まきびし,ちきゅうなげ,ふきとばし,でんじは hidden_power=あく/36
+キマワリ type=くさ lv=50 sex=f hp=23 atk=119 def=128 spe=86 s_atk=102 s_def=90 item=たべのこし moves=はねる,ゆびをふる,ちきゅうなげ,あさのひざし hidden_power=でんき/39
+ピッピ type=ノーマル lv=50 sex=f hp=159 atk=86 def=103 spe=60 s_atk=63 s_def=61 item=たべのこし moves=みがわり,でんじは,きしかいせい,はらだいこ hidden_power=どく/34
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=114 atk=96 def=53 spe=82 s_atk=103 s_def=114 item=おうごんのみ moves=まきびし,あやしいひかり,バトンタッチ,だいばくはつ happiness=220 hidden_power=あく/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+2p metronome: みやぶる
+1p metronome: メガトンキック
+1p crit: 253/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 44/256 => yes
+replace: 2p=3

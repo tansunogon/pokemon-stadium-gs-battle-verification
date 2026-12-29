@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+カメックス type=みず lv=50 sex=f hp=506 atk=154 def=63 spe=70 s_atk=117 s_def=43 moves=サイコキネシス,とける,ちいさくなる,たいあたり hidden_power=かくとう/31
+ガラガラ type=じめん lv=50 sex=f hp=666 atk=117 def=129 spe=68 s_atk=111 s_def=80 moves=あまえる,とける,わたほうし,のろい happiness=119 hidden_power=ゴースト/42
+
+party 2p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=344 atk=133 def=47 spe=42 s_atk=140 s_def=125 moves=こうそくいどう,すなかけ,なみのり,ドわすれ happiness=74 hidden_power=じめん/39
+オオタチ type=ノーマル lv=50 sex=f hp=390 atk=78 def=87 spe=125 s_atk=104 s_def=153 moves=オーロラビーム,はがねのつばさ,なきごえ,いやなおと hidden_power=ゴースト/45
+
+turn 1
+choose: 1p=move3 2p=move2
+2p accuracy: 119/256 => yes
+
+turn 2
+choose: 1p=move1 2p=switch2
+1p crit: 252/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 75/256 => yes
+1p secondary: 14/256 => yes
+
+turn 3
+choose: 1p=move1 2p=switch1
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 149/256 => yes
+1p secondary: 18/256 => yes
+
+turn 4
+choose: 1p=move2 2p=switch2
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 133/256 => yes
+2p secondary: 26/256 => no
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 74/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 91/256 => yes
+2p secondary: 86/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 4/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 76/256 => yes
+2p secondary: 183/256 => no
+1p crit: 224/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 167/256 => yes
+1p secondary: 6/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+2p crit: 10/256 => yes
+2p damage: 8/39 => 224
+2p accuracy: 138/256 => no
+2p secondary: 3/256 => yes
+
+turn 9
+choose: 1p=move2 2p=move1
+2p crit: 14/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 15/256 => yes
+2p secondary: 77/256 => no

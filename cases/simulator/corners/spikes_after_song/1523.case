@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マグマッグ type=ほのお lv=50 sex=m hp=58 atk=74 def=130 spe=29 s_atk=47 s_def=97 item=きのみ moves=ほろびのうた,バトンタッチ,がまん,あやしいひかり happiness=168 hidden_power=みず/66
+スリープ type=エスパー lv=50 sex=m hp=165 atk=90 def=48 spe=134 s_atk=57 s_def=76 moves=はねる,ゆびをふる,こうそくスピン,ほろびのうた happiness=214 hidden_power=ゴースト/57
+ゴースト type=どく/ゴースト lv=50 sex=f hp=162 atk=91 def=119 spe=109 s_atk=51 s_def=104 moves=いたみわけ,ほろびのうた,ふくろだたき,じこさいせい happiness=194 hidden_power=でんき/31
+パウワウ type=みず lv=50 sex=f hp=186 atk=127 def=117 spe=58 s_atk=95 s_def=130 item=おうごんのみ moves=おいうち,まきつく,まきびし,ちきゅうなげ hidden_power=かくとう/47
+
+party 2p: 3
+パラセクト type=くさ/むし lv=55 sex=f hp=118 atk=74 def=93 spe=188 s_atk=64 s_def=114 moves=まきびし,ちきゅうなげ,しんぴのまもり,はらだいこ hidden_power=はがね/42
+パラセクト type=くさ/むし lv=50 sex=f hp=38 atk=73 def=132 spe=43 s_atk=117 s_def=68 moves=はねる,まもる,いやしのすず,とっしん hidden_power=みず/32
+ゴースト type=どく/ゴースト lv=50 sex=m hp=145 atk=56 def=108 spe=140 s_atk=117 s_def=76 item=たべのこし moves=いやしのすず,ゆびをふる,どくどく,こうそくスピン happiness=241 hidden_power=どく/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 128/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+2p protect: 102/255 => yes

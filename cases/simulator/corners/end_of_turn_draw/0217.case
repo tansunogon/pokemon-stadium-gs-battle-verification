@@ -1,0 +1,19 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+キマワリ type=くさ lv=50 sex=f hp=53 atk=148 def=74 spe=125 s_atk=112 s_def=130 moves=まきびし,すなあらし,みねうち,うずしお happiness=186 hidden_power=みず/45
+
+party 2p: 1
+ポリゴン２ type=ノーマル lv=50 sex=none hp=22 atk=113 def=96 spe=109 s_atk=61 s_def=117 moves=ナイトヘッド,しめつける,はねる,みねうち hidden_power=こおり/66
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 92/256 => no
+1p damage: 7/39 => 223
+2p crit: 15/256 => yes
+2p damage: 20/39 => 236

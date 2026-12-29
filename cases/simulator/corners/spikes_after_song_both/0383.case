@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+エンテイ type=ほのお lv=50 sex=none hp=17 atk=56 def=68 spe=30 s_atk=64 s_def=71 item=きのみ moves=ほろびのうた,バトンタッチ,どろぼう,とっしん hidden_power=ひこう/32
+モンジャラ type=くさ lv=16 sex=f hp=162 atk=49 def=71 spe=187 s_atk=40 s_def=121 moves=ナイトヘッド,まきびし,みがわり,ふくろだたき hidden_power=かくとう/31
+マグマッグ type=ほのお lv=50 sex=m hp=145 atk=63 def=97 spe=57 s_atk=108 s_def=44 item=きのみ moves=カウンター,バトンタッチ,ギガドレイン,じたばた hidden_power=どく/61
+
+party 2p: 4
+アーボ type=どく lv=15 sex=f hp=17 atk=131 def=56 spe=131 s_atk=63 s_def=92 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,でんじは hidden_power=かくとう/48
+パラセクト type=くさ/むし lv=50 sex=f hp=63 atk=68 def=108 spe=95 s_atk=104 s_def=70 moves=はねる,どくどく,まもる,はかいこうせん happiness=14 hidden_power=どく/32
+オコリザル type=かくとう lv=50 sex=m hp=157 atk=62 def=44 spe=40 s_atk=119 s_def=50 moves=だましうち,ギガドレイン,ミラーコート,みちづれ happiness=62 hidden_power=エスパー/62
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=119 atk=59 def=71 spe=113 s_atk=76 s_def=69 item=きあいのハチマキ moves=はらだいこ,ふくろだたき,じたばた,たいあたり hidden_power=はがね/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=4
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 116/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 46/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+2p crit: 16/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 242/256 => yes

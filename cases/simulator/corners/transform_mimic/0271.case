@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+ケンタロス type=ノーマル lv=50 sex=m hp=199 atk=89 def=40 spe=53 s_atk=159 s_def=132 moves=スケッチ,ものまね,テクスチャー２,へんしん happiness=181 hidden_power=いわ/45 pp=1,10,7,1
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=206 atk=77 def=149 spe=117 s_atk=143 s_def=83 moves=スケッチ,みがわり,めざめるパワー,オウムがえし happiness=172 hidden_power=ほのお/68 pp=1,2,1,5
+ゴルバット type=どく/ひこう lv=50 sex=f hp=159 atk=121 def=89 spe=86 s_atk=123 s_def=106 moves=うらみ,かなしばり,スケッチ,ものまね hidden_power=エスパー/44 pp=4,1,1,7
+
+party 2p: 2
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=227 atk=151 def=136 spe=158 s_atk=150 s_def=40 moves=じこあんじ,アンコール,へんしん,スケッチ happiness=193 hidden_power=じめん/51 pp=2,5,2,1
+メタモン type=ノーマル lv=50 sex=none hp=283 atk=49 def=95 spe=68 s_atk=125 s_def=46 moves=ものまね,ほえる,バトンタッチ,アンコール happiness=82 hidden_power=じめん/62 pp=8,8,9,1
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=switch3 2p=move4
+
+turn 5
+choose: 1p=switch1 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move2
+1p conversion2: ゴースト
+
+turn 7
+choose: 1p=move3 2p=move3
+
+turn 8
+choose: 1p=move2 2p=move1
+both speed_tie: 1/2 => 1p

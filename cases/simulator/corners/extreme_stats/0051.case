@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+サニーゴ type=みず/いわ lv=1 sex=f hp=725 atk=997 def=995 spe=263 s_atk=995 s_def=230 item=はっかのみ moves=リフレクター,なみのり,マグニチュード,きしかいせい hidden_power=でんき/44
+ポポッコ type=くさ/ひこう lv=100 sex=m hp=910 atk=991 def=261 spe=448 s_atk=994 s_def=2 item=やわらかいすな moves=まるくなる,あまごい,たいあたり,プレゼント hidden_power=あく/51
+ランターン type=みず/でんき lv=1 sex=f hp=695 atk=262 def=998 spe=2 s_atk=994 s_def=1 item=まひなおしのみ moves=れんぞくぎり,リフレクター,やつあたり,おんがえし happiness=146 hidden_power=くさ/50
+
+party 2p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=711 atk=447 def=325 spe=2 s_atk=993 s_def=949 item=やけたきのみ moves=トリプルキック,あまごい,だいもんじ,やつあたり hidden_power=あく/69
+コイル type=でんき/はがね lv=100 sex=none hp=371 atk=625 def=3 spe=996 s_atk=2 s_def=1 item=ぎんのこな moves=めざめるパワー,プレゼント,たいあたり,リフレクター hidden_power=ほのお/59
+カメール type=みず lv=1 sex=m hp=465 atk=998 def=995 spe=993 s_atk=2 s_def=3 moves=リフレクター,はかいこうせん,やつあたり,めざめるパワー hidden_power=どく/69
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+2p accuracy: 172/256 => yes
+2p secondary: 26/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 59/256 => yes
+2p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=switch3 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+2p crit: 5/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 156/256 => yes
+2p secondary: 19/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 212/256 => no
+1p damage: 30/39 => 246
+
+turn 8
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 8/256 => yes
+1p accuracy: 243/256 => no
+2p accuracy: 84/256 => yes
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p triple_kick: 3/3 => 3
+2p crit: 89/256 => no
+2p damage: 11/39 => 227
+2p crit: 36/256 => no
+2p damage: 34/39 => 250

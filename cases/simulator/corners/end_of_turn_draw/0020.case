@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+マンキー type=かくとう lv=50 sex=f hp=11 atk=152 def=106 spe=116 s_atk=94 s_def=150 moves=まきびし,はねる,うずしお,みねうち happiness=177 hidden_power=ひこう/49
+
+party 2p: 1
+キュウコン type=ほのお lv=50 sex=f hp=21 atk=144 def=102 spe=92 s_atk=99 s_def=72 moves=まきつく,みらいよち,みねうち,すなあらし happiness=66 hidden_power=はがね/66
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+2p accuracy: 159/256 => yes
+2p crit: 155/256 => no
+2p damage: 27/39 => 243
+2p trap_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move2 2p=move3
+2p crit: 226/256 => no
+2p damage: 24/39 => 240
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move4
+1p accuracy: 179/256 => no
+1p crit: 5/256 => yes
+1p damage: 16/39 => 232

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+キングドラ type=みず/ドラゴン lv=16 sex=m hp=57 atk=109 def=75 spe=131 s_atk=43 s_def=109 moves=ちきゅうなげ,ギガドレイン,とっしん,ねむる hidden_power=あく/65
+ワンリキー type=かくとう lv=15 sex=m hp=18 atk=60 def=129 spe=66 s_atk=83 s_def=60 moves=ちきゅうなげ,まきびし,だいばくはつ,はねる happiness=45 hidden_power=あく/62
+ププリン type=ノーマル lv=50 sex=m hp=63 atk=52 def=70 spe=87 s_atk=72 s_def=93 item=きあいのハチマキ moves=ほろびのうた,あさのひざし,どろぼう,たいあたり happiness=56 hidden_power=むし/59
+ヒトデマン type=みず lv=50 sex=none hp=70 atk=79 def=50 spe=117 s_atk=111 s_def=62 moves=あやしいひかり,ふきとばし,すなあらし,あさのひざし hidden_power=くさ/55
+
+party 2p: 3
+ソーナンス type=エスパー lv=50 sex=m hp=20 atk=128 def=63 spe=101 s_atk=78 s_def=120 moves=ナイトヘッド,どくどく,みちづれ,みがわり hidden_power=かくとう/64
+コラッタ type=ノーマル lv=16 sex=m hp=16 atk=89 def=69 spe=57 s_atk=101 s_def=63 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,はねる happiness=192 hidden_power=でんき/57
+ゴースト type=どく/ゴースト lv=50 sex=f hp=111 atk=86 def=58 spe=91 s_atk=65 s_def=132 item=たべのこし moves=のろい,いたみわけ,みねうち,おいうち hidden_power=あく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+2p focus_band: 5/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 255/256 => yes
+2p focus_band: 43/256 => no
+replace: 2p=1

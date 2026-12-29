@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+オムスター type=みず/いわ lv=50 sex=m hp=199 atk=44 def=97 spe=153 s_atk=110 s_def=50 moves=まきびし,ちきゅうなげ,じばく,カウンター hidden_power=みず/37
+カイリキー type=かくとう lv=50 sex=m hp=108 atk=42 def=71 spe=75 s_atk=86 s_def=73 item=きせきのみ moves=はねる,みきり,おいうち,アンコール hidden_power=でんき/33
+ヤドラン type=みず/エスパー lv=50 sex=f hp=77 atk=56 def=108 spe=136 s_atk=92 s_def=105 moves=でんじは,たいあたり,ねむる,じこさいせい hidden_power=あく/47
+
+party 2p: 3
+エンテイ type=ほのお lv=50 sex=none hp=51 atk=85 def=95 spe=34 s_atk=60 s_def=89 moves=ほろびのうた,バトンタッチ,ふきとばし,しんぴのまもり happiness=166 hidden_power=じめん/38
+ピカチュウ type=でんき lv=50 sex=f hp=123 atk=72 def=85 spe=110 s_atk=71 s_def=86 moves=はねる,みらいよち,たいあたり,こうそくスピン hidden_power=はがね/42
+ニョロボン type=みず/かくとう lv=50 sex=f hp=131 atk=65 def=40 spe=58 s_atk=140 s_def=84 item=おうごんのみ moves=どくどく,はらだいこ,あやしいひかり,ふくろだたき hidden_power=ドラゴン/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p protect: 33/255 => yes
+replace: 2p=3
+2p future_damage: 25/39 => 241
+
+turn 6
+choose: 1p=move2 2p=move4
+1p protect: 127/255 => yes
+2p crit: 256/256 => no
+2p damage: 10/39 => 226
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+2p confuse_turns: 2/4 => 3
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 1/256 => yes
+2p damage: 7/39 => 223
+2p crit: 147/256 => no

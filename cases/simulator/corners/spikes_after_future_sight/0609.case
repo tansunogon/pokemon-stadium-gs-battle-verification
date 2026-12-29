@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カブト type=みず/いわ lv=50 sex=m hp=114 atk=135 def=59 spe=12 s_atk=105 s_def=32 item=たべのこし moves=はねる,バトンタッチ,ねむる,やどりぎのタネ happiness=215 hidden_power=みず/32
+バリヤード type=エスパー lv=32 sex=m hp=27 atk=96 def=50 spe=117 s_atk=43 s_def=108 moves=ちきゅうなげ,しんぴのまもり,ねむる,きしかいせい happiness=139 hidden_power=ドラゴン/56
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=90 atk=56 def=102 spe=54 s_atk=97 s_def=67 item=きあいのハチマキ moves=ほろびのうた,まもる,どろぼう,なみのり hidden_power=じめん/61
+
+party 2p: 3
+ピッピ type=ノーマル lv=100 sex=f hp=61 atk=57 def=57 spe=158 s_atk=651 s_def=81 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=エスパー/42
+ブースター type=ほのお lv=50 sex=f hp=71 atk=112 def=110 spe=140 s_atk=124 s_def=109 item=きのみ moves=あさのひざし,だいばくはつ,いたみわけ,でんこうせっか happiness=12 hidden_power=いわ/36
+クロバット type=どく/ひこう lv=50 sex=m hp=178 atk=42 def=111 spe=124 s_atk=104 s_def=108 item=きのみジュース moves=あやしいひかり,たいあたり,みねうち,へんしん hidden_power=むし/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 3/39 => 219
+2p future_accuracy: 3/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 5
+choose: 1p=move1 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p focus_band: 14/256 => yes

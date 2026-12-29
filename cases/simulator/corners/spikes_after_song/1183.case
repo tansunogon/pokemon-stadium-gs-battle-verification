@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ダグトリオ type=じめん lv=50 sex=m hp=16 atk=89 def=88 spe=47 s_atk=124 s_def=68 item=きせきのみ moves=ほろびのうた,バトンタッチ,こらえる,でんこうせっか hidden_power=いわ/59
+バルキー type=かくとう lv=50 sex=m hp=165 atk=90 def=57 spe=128 s_atk=41 s_def=68 moves=はねる,じたばた,へんしん,はらだいこ happiness=209 hidden_power=エスパー/57
+コクーン type=どく/むし lv=50 sex=f hp=143 atk=81 def=62 spe=133 s_atk=40 s_def=122 item=おうごんのみ moves=まきつく,まきびし,でんこうせっか,どくどく hidden_power=みず/50
+キマワリ type=くさ lv=50 sex=m hp=127 atk=99 def=122 spe=51 s_atk=58 s_def=59 item=たべのこし moves=ねむる,みちづれ,だいばくはつ,すなあらし hidden_power=どく/59
+
+party 2p: 2
+ドンファン type=じめん lv=14 sex=f hp=96 atk=109 def=138 spe=65 s_atk=70 s_def=84 moves=まきびし,ナイトヘッド,へんしん,ねむる happiness=227 hidden_power=じめん/41
+ウソッキー type=いわ lv=50 sex=m hp=35 atk=43 def=59 spe=107 s_atk=121 s_def=48 item=たべのこし moves=はねる,おいうち,みらいよち,だましうち hidden_power=じめん/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+1p protect: 208/255 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p accuracy: 6/256 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p trap_turns: 4/4 => 6
+2p crit: 9/256 => yes
+2p damage: 3/39 => 219

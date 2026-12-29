@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+クラブ type=みず lv=50 sex=m hp=485 atk=814 def=1 spe=534 s_atk=993 s_def=992 item=きせきのみ moves=つるぎのまい,なみのり,れんぞくぎり,リフレクター happiness=159 hidden_power=あく/69
+ベトベトン type=どく lv=50 sex=f hp=917 atk=995 def=332 spe=3 s_atk=2 s_def=999 item=おまもりこばん moves=なみのり,つるぎのまい,マグニチュード,あまごい hidden_power=じめん/40
+ブースター type=ほのお lv=50 sex=m hp=996 atk=1 def=1 spe=3 s_atk=997 s_def=1 item=きせきのみ moves=れんぞくぎり,きしかいせい,プレゼント,ころがる happiness=152 hidden_power=かくとう/56
+
+party 2p: 3
+ワタッコ type=くさ/ひこう lv=1 sex=m hp=998 atk=990 def=201 spe=380 s_atk=691 s_def=2 item=せんせいのツメ moves=あまごい,じばく,たいあたり,なみのり hidden_power=あく/66
+マンキー type=かくとう lv=100 sex=m hp=318 atk=773 def=954 spe=996 s_atk=998 s_def=3 item=はっかのみ moves=れんぞくぎり,おんがえし,なみのり,あまごい hidden_power=どく/64
+ウインディ type=ほのお lv=100 sex=f hp=646 atk=993 def=1 spe=991 s_atk=301 s_def=2 moves=つるぎのまい,めざめるパワー,たいあたり,なみのり hidden_power=でんき/34
+
+turn 1
+choose: 1p=move2 2p=move3
+2p quick_claw: 78/256 => no
+1p crit: 8/256 => yes
+1p damage: 17/39 => 233
+2p crit: 19/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move4 2p=switch3
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 193/256 => no
+2p damage: 39/39 => 255
+1p crit: 5/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move3
+2p crit: 144/256 => no
+2p damage: 29/39 => 245
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p accuracy: 120/256 => yes
+2p damage: 30/39 => 246
+replace: 1p=2
+
+turn 6
+choose: 1p=move3 2p=move1
+2p crit: 16/256 => yes
+2p accuracy: 22/256 => yes
+2p damage: 35/39 => 251
+1p crit: 17/256 => yes
+1p magnitude: 25/256 => 5
+1p damage: 14/39 => 230
+
+turn 7
+choose: 1p=move4 2p=move3
+2p crit: 27/256 => no
+2p damage: 37/39 => 253
+
+turn 8
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 21/39 => 237

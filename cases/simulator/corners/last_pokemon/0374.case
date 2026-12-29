@@ -1,0 +1,24 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+バタフリー type=ひこう/むし lv=50 sex=m hp=53 atk=96 def=99 spe=75 s_atk=50 s_def=92 moves=ほろびのうた,まきつく,みらいよち,こらえる hidden_power=エスパー/62
+
+party 2p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=15 atk=74 def=49 spe=154 s_atk=61 s_def=159 moves=じばく,どくどく,すてみタックル,とっしん happiness=52 hidden_power=ゴースト/57
+テッポウオ type=みず lv=50 sex=m hp=59 atk=100 def=160 spe=145 s_atk=40 s_def=121 moves=とっしん,だいばくはつ,おいうち,どくどく hidden_power=いわ/53
+
+turn 1
+choose: 1p=move4 2p=move3
+1p protect: 48/255 => yes
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+
+turn 2
+choose: 1p=move1 2p=switch2
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 28/39 => 244

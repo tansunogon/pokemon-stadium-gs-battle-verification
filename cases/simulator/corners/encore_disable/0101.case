@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=50 sex=m hp=187 atk=72 def=68 spe=60 s_atk=156 s_def=106 item=ふしぎなきのみ moves=ほえる,はかいこうせん,いかり,かなしばり hidden_power=じめん/66 pp=2,1,2,3
+ウパー type=みず/じめん lv=50 sex=f hp=255 atk=159 def=78 spe=152 s_atk=129 s_def=139 moves=アンコール,みがわり,はかいこうせん,ソーラービーム happiness=17 hidden_power=エスパー/47 pp=2,3,3,1
+コンパン type=どく/むし lv=50 sex=f hp=233 atk=123 def=75 spe=104 s_atk=77 s_def=106 item=ふしぎなきのみ moves=ねむる,がまん,オウムがえし,みがわり hidden_power=みず/40 pp=2,3,1,1
+
+party 2p: 3
+ハッサム type=むし/はがね lv=50 sex=f hp=231 atk=80 def=49 spe=91 s_atk=47 s_def=146 moves=いかり,はかいこうせん,ほえる,ねむる happiness=21 hidden_power=くさ/42 pp=1,4,1,3
+トランセル type=むし lv=50 sex=m hp=215 atk=82 def=136 spe=102 s_atk=109 s_def=43 moves=たいあたり,ねごと,ものまね,いかり happiness=174 hidden_power=でんき/64 pp=1,1,4,3
+アンノーン type=エスパー lv=50 sex=none hp=191 atk=72 def=129 spe=58 s_atk=53 s_def=105 moves=スケッチ,いかり,へんしん,ころがる happiness=175 hidden_power=エスパー/70 pp=1,4,3,4
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 230/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 14/256 => yes
+1p force_switch: 2
+
+turn 2
+choose: 1p=move3 2p=switch1
+1p crit: 45/256 => no
+1p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move2 2p=move4
+1p crit: 12/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 72/256 => yes
+
+turn 4
+choose: 1p=none 2p=move3
+
+turn 5
+choose: 1p=switch2 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move3
+2p force_switch: 1
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+1p crit: 125/256 => no
+1p damage: 38/39 => 254
+
+turn 8
+choose: 1p=move4 2p=move4
+1p accuracy: 59/256 => yes
+1p disable_turns: 6/7 => 6

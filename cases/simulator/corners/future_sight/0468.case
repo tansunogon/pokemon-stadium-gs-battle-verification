@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+マンキー type=かくとう lv=50 sex=m hp=65 atk=56 def=133 spe=53 s_atk=63 s_def=147 moves=はかいこうせん,ミラーコート,みらいよち,みがわり happiness=56 hidden_power=ひこう/62
+ゴース type=どく/ゴースト lv=50 sex=f hp=72 atk=140 def=46 spe=75 s_atk=154 s_def=63 item=ひかりのこな moves=ミラーコート,まもる,みらいよち,ほえる hidden_power=かくとう/39
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=40 atk=70 def=132 spe=148 s_atk=75 s_def=109 moves=そらをとぶ,みらいよち,はかいこうせん,バトンタッチ hidden_power=ドラゴン/44
+
+party 2p: 3
+クヌギダマ type=むし lv=50 sex=m hp=24 atk=72 def=132 spe=67 s_atk=70 s_def=138 moves=カウンター,みらいよち,みがわり,そらをとぶ happiness=169 hidden_power=じめん/68
+ヒマナッツ type=くさ lv=50 sex=m hp=60 atk=126 def=91 spe=80 s_atk=84 s_def=135 item=きあいのハチマキ moves=ほえる,みらいよち,そらをとぶ,みがわり hidden_power=あく/66
+エレブー type=でんき lv=50 sex=m hp=81 atk=115 def=93 spe=50 s_atk=144 s_def=106 moves=テクスチャー２,みらいよち,そらをとぶ,ミラーコート hidden_power=ひこう/69
+
+turn 1
+choose: 1p=switch2 2p=move3
+
+turn 2
+choose: 1p=switch3 2p=move2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 96/256 => yes
+
+turn 4
+choose: 1p=none 2p=switch3
+2p future_damage: 20/39 => 236
+2p future_accuracy: 219/256 => yes
+
+turn 5
+choose: 1p=move2 2p=switch1
+
+turn 6
+choose: 1p=switch1 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=move1
+1p future_damage: 4/39 => 220
+1p future_accuracy: 209/256 => yes
+replace: 2p=2
+
+turn 8
+choose: 1p=move3 2p=move3
+2p future_damage: 24/39 => 240
+2p future_accuracy: 41/256 => yes

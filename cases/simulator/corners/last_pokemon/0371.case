@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+パラス type=くさ/むし lv=50 sex=f hp=19 atk=154 def=47 spe=129 s_atk=47 s_def=58 moves=ほろびのうた,どくどく,のろい,すなあらし hidden_power=くさ/49
+
+party 2p: 1
+ラプラス type=みず/こおり lv=50 sex=f hp=49 atk=42 def=136 spe=84 s_atk=153 s_def=129 moves=じばく,みがわり,おいうち,じごくぐるま hidden_power=こおり/47
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 10/256 => yes
+2p damage: 18/39 => 234

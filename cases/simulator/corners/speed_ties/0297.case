@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+トゲピー type=ノーマル lv=50 sex=m hp=181 atk=113 def=52 spe=24 s_atk=83 s_def=139 item=せんせいのツメ moves=でんこうせっか,しんそく,こわいかお,たいあたり hidden_power=くさ/46
+コイル type=でんき/はがね lv=50 sex=none hp=218 atk=71 def=116 spe=24 s_atk=152 s_def=72 item=せんせいのツメ moves=あてみなげ,こうそくいどう,まもる,でんじは hidden_power=ドラゴン/34
+ニドリーノ type=どく lv=50 sex=m hp=153 atk=105 def=112 spe=24 s_atk=60 s_def=133 item=せんせいのツメ moves=ミラーコート,しんそく,たいあたり,あてみなげ hidden_power=でんき/31
+
+party 2p: 3
+ライコウ type=でんき lv=50 sex=none hp=124 atk=136 def=87 spe=24 s_atk=68 s_def=131 item=せんせいのツメ moves=まもる,こわいかお,みちづれ,ばくれつパンチ hidden_power=ひこう/49
+ピカチュウ type=でんき lv=50 sex=f hp=226 atk=138 def=120 spe=24 s_atk=74 s_def=68 item=おうじゃのしるし moves=あてみなげ,でんじは,でんこうせっか,たいあたり happiness=165 hidden_power=どく/37
+ナッシー type=くさ/エスパー lv=50 sex=f hp=206 atk=75 def=151 spe=24 s_atk=119 s_def=84 moves=こわいかお,たいあたり,みちづれ,バトンタッチ hidden_power=ドラゴン/49
+
+turn 1
+choose: 1p=move4 2p=move4
+both claw_order: 1/2 => 1p
+1p quick_claw: 24/256 => yes
+1p crit: 251/256 => no
+1p damage: 15/39 => 231
+1p accuracy: 150/256 => yes
+2p crit: 13/256 => yes
+2p damage: 26/39 => 242
+2p accuracy: 56/256 => yes
+2p secondary: 171/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=move1
+2p protect: 98/255 => yes
+
+turn 3
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=move2 2p=move4
+1p crit: 4/256 => yes
+1p damage: 38/39 => 254
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 158/256 => no
+2p damage: 17/39 => 233
+2p accuracy: 149/256 => yes
+2p kings_rock: 14/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move2
+1p paralysis: 253/256 => no
+1p crit: 166/256 => no
+1p damage: 25/39 => 241
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p kings_rock: 1/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+1p quick_claw: 60/256 => yes
+1p paralysis: 63/256 => yes

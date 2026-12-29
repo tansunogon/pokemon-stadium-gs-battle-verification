@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+フォレトス type=むし/はがね lv=50 sex=f hp=38 atk=57 def=123 spe=104 s_atk=40 s_def=147 item=にがいきのみ moves=しんぴのまもり,いばる,まもる,ねむる hidden_power=エスパー/35
+マリル type=みず lv=50 sex=f hp=104 atk=105 def=129 spe=104 s_atk=84 s_def=83 moves=まもる,あやしいひかり,リフレクター,がまん hidden_power=みず/49
+
+party 2p: 2
+タッツー type=みず lv=50 sex=f hp=97 atk=101 def=45 spe=61 s_atk=92 s_def=90 item=きせきのみ moves=あばれる,ちょうおんぱ,ふみつけ,あやしいひかり hidden_power=ほのお/36
+カブトプス type=みず/いわ lv=50 sex=f hp=70 atk=51 def=146 spe=49 s_atk=110 s_def=89 moves=まもる,ふみつけ,のろい,がまん happiness=180 hidden_power=ゴースト/31
+
+turn 1
+choose: 1p=switch2 2p=move3
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+2p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+2p confuse_turns: 1/4 => 2
+
+turn 3
+choose: 1p=move2 2p=move1
+1p confusion: 1/2 => yes
+2p rampage_turns: 1/2 => 2
+2p crit: 9/256 => yes
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move2 2p=none
+1p confuse_turns: 2/4 => 3
+2p rampage_confuse: 1/2 => 2
+2p crit: 98/256 => no
+2p damage: 5/39 => 221
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 10/256 => yes
+2p damage: 10/39 => 226
+
+turn 7
+choose: 1p=move2 2p=none
+1p accuracy: 3/256 => yes
+1p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 8
+choose: 1p=move3 2p=move4
+1p protect: 234/255 => yes
+2p bide_turns: 2/2 => 4

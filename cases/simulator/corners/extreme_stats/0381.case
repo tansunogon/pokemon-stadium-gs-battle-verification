@@ -1,0 +1,75 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+リザードン type=ほのお/ひこう lv=100 sex=f hp=702 atk=999 def=1 spe=999 s_atk=23 s_def=229 item=おうごんのみ moves=れんぞくぎり,めざめるパワー,やつあたり,サイコウェーブ hidden_power=むし/47
+ニドリーナ type=どく lv=1 sex=f hp=755 atk=355 def=1 spe=1 s_atk=805 s_def=2 item=するどいくちばし moves=めざめるパワー,ころがる,まるくなる,にほんばれ happiness=17 hidden_power=どく/39
+
+party 2p: 3
+モココ type=でんき lv=100 sex=m hp=866 atk=3 def=992 spe=283 s_atk=696 s_def=985 moves=たいあたり,めざめるパワー,なみのり,サイコウェーブ hidden_power=はがね/69
+シェルダー type=みず lv=50 sex=m hp=577 atk=992 def=3 spe=745 s_atk=998 s_def=2 moves=マグニチュード,たいあたり,サイコウェーブ,れんぞくぎり hidden_power=みず/63
+バルキー type=かくとう lv=50 sex=m hp=336 atk=992 def=910 spe=992 s_atk=2 s_def=993 item=きせきのタネ moves=リフレクター,だいもんじ,おんがえし,れんぞくぎり hidden_power=ゴースト/50
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 1/256 => yes
+1p damage: 17/39 => 233
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 78/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 5/256 => yes
+1p accuracy: 145/256 => yes
+1p damage: 21/39 => 237
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 231/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+
+turn 4
+choose: 1p=move4 2p=move2
+1p psywave: 106/150 => 106
+1p accuracy: 195/256 => yes
+2p crit: 13/256 => yes
+2p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 234/256 => no
+1p damage: 39/39 => 255
+2p crit: 17/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move2
+2p crit: 2/256 => yes
+2p damage: 15/39 => 231
+1p crit: 10/256 => yes
+1p accuracy: 183/256 => yes
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=none 2p=move1
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 242/256 => yes
+1p crit: 7/256 => yes
+1p accuracy: 8/256 => yes
+1p damage: 4/39 => 220
+
+turn 8
+choose: 1p=none 2p=move4
+2p psywave: 50/150 => 50
+2p accuracy: 100/256 => yes
+1p crit: 18/256 => no
+1p accuracy: 230/256 => no

@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+サンダー type=でんき/ひこう lv=50 sex=none hp=58 atk=113 def=160 spe=79 s_atk=107 s_def=90 moves=みねうち,はねる,うずしお,すなあらし hidden_power=はがね/50
+
+party 2p: 1
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=41 atk=151 def=72 spe=155 s_atk=136 s_def=98 moves=まきびし,ナイトヘッド,すなあらし,みねうち hidden_power=くさ/55
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 157/256 => no
+2p damage: 28/39 => 244
+1p accuracy: 36/256 => yes
+1p crit: 10/256 => yes
+1p damage: 12/39 => 228
+1p trap_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move4 2p=move4
+2p crit: 89/256 => no
+2p damage: 18/39 => 234
+
+turn 3
+choose: 1p=move3 2p=move4
+2p crit: 14/256 => yes
+2p damage: 9/39 => 225
+1p accuracy: 6/256 => yes
+1p crit: 12/256 => yes
+1p damage: 3/39 => 219

@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+マンタイン type=みず/ひこう lv=50 sex=f hp=27 atk=135 def=134 spe=126 s_atk=115 s_def=119 moves=だいばくはつ,みがわり,まきつく,みちづれ hidden_power=はがね/37
+
+party 2p: 1
+フーディン type=エスパー lv=50 sex=f hp=39 atk=121 def=149 spe=61 s_atk=56 s_def=157 moves=おいうち,だいばくはつ,こらえる,みらいよち hidden_power=じめん/35
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 126/256 => yes
+1p crit: 5/256 => yes
+1p damage: 16/39 => 232
+1p trap_turns: 3/4 => 5
+2p crit: 3/256 => yes
+2p damage: 34/39 => 250

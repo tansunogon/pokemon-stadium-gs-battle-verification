@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ヒトカゲ type=ほのお lv=50 sex=m hp=127 atk=81 def=42 spe=191 s_atk=89 s_def=110 moves=まきびし,ちきゅうなげ,ゆびをふる,じばく hidden_power=むし/52
+ウソッキー type=いわ lv=50 sex=m hp=107 atk=101 def=116 spe=131 s_atk=109 s_def=41 item=せんせいのツメ moves=はねる,まもる,いやしのすず,ねむる hidden_power=エスパー/67
+ダグトリオ type=じめん lv=50 sex=f hp=67 atk=69 def=57 spe=89 s_atk=44 s_def=88 item=たべのこし moves=ほろびのうた,いやしのすず,すなあらし,おいうち happiness=99 hidden_power=かくとう/32
+
+party 2p: 3
+チコリータ type=くさ lv=50 sex=m hp=56 atk=62 def=99 spe=25 s_atk=99 s_def=89 moves=ほろびのうた,バトンタッチ,なみのり,まきつく hidden_power=かくとう/70
+オオタチ type=ノーマル lv=50 sex=f hp=116 atk=72 def=113 spe=68 s_atk=115 s_def=119 moves=はねる,みらいよち,ねむりごな,どくどく hidden_power=どく/45
+シードラ type=みず lv=50 sex=m hp=156 atk=106 def=112 spe=72 s_atk=77 s_def=86 item=せんせいのツメ moves=はかいこうせん,でんじは,いやしのすず,まきびし happiness=19 hidden_power=ドラゴン/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 19/256 => yes
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+1p protect: 37/255 => yes
+replace: 2p=3
+2p future_damage: 19/39 => 235
+
+turn 6
+choose: 1p=move2 2p=move2
+1p protect: 123/255 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p protect: 211/255 => no
+
+turn 8
+choose: 1p=move4 2p=move4
+both claw_order: 1/2 => 1p
+1p quick_claw: 38/256 => yes

@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ビードル type=どく/むし lv=50 sex=f hp=58 atk=72 def=59 spe=49 s_atk=103 s_def=106 moves=まきびし,ナイトヘッド,バトンタッチ,でんじは hidden_power=くさ/45
+シードラ type=みず lv=50 sex=m hp=146 atk=93 def=126 spe=108 s_atk=119 s_def=104 moves=はねる,とっしん,ゆびをふる,どろぼう hidden_power=こおり/59
+
+party 2p: 2
+エビワラー type=かくとう lv=50 sex=m hp=57 atk=122 def=124 spe=41 s_atk=78 s_def=54 moves=ほろびのうた,バトンタッチ,アンコール,だましうち hidden_power=エスパー/37
+サイホーン type=じめん/いわ lv=50 sex=m hp=159 atk=45 def=105 spe=166 s_atk=87 s_def=115 moves=ナイトヘッド,まきびし,じたばた,みがわり happiness=30 hidden_power=むし/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

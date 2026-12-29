@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+フーディン type=エスパー lv=50 sex=f hp=43 atk=125 def=52 spe=43 s_atk=158 s_def=84 moves=バトンタッチ,ゆめくい,にどげり,みがわり hidden_power=いわ/39
+ニドリーノ type=どく lv=50 sex=m hp=80 atk=86 def=155 spe=110 s_atk=96 s_def=127 moves=いかりのまえば,いたみわけ,ゆめくい,みがわり happiness=23 hidden_power=でんき/33
+
+party 2p: 2
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=57 atk=113 def=145 spe=122 s_atk=106 s_def=117 moves=がまん,やどりぎのタネ,みがわり,どくどく hidden_power=ゴースト/62
+ユンゲラー type=エスパー lv=50 sex=f hp=44 atk=134 def=158 spe=156 s_atk=73 s_def=91 moves=ゆめくい,カウンター,みがわり,いたみわけ hidden_power=ひこう/47
+
+turn 1
+choose: 1p=move1 2p=move3
+replace: 1p=2
+
+turn 2
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=switch1
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+2p bide_turns: 2/2 => 4
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=switch1 2p=move3
+
+turn 7
+choose: 1p=switch2 2p=move4
+
+turn 8
+choose: 1p=move4 2p=switch2

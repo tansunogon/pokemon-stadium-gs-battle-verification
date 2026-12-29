@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+タッツー type=みず lv=50 sex=m hp=51 atk=43 def=40 spe=55 s_atk=60 s_def=69 moves=ほろびのうた,バトンタッチ,ちきゅうなげ,ふくろだたき hidden_power=でんき/58
+ゴマゾウ type=じめん lv=50 sex=f hp=117 atk=99 def=140 spe=122 s_atk=77 s_def=74 moves=はねる,みらいよち,ほろびのうた,こうそくスピン happiness=53 hidden_power=いわ/35
+ウツドン type=くさ/どく lv=50 sex=f hp=184 atk=65 def=106 spe=103 s_atk=133 s_def=117 item=せんせいのツメ moves=どくどく,でんじは,まきびし,のろい happiness=86 hidden_power=ほのお/44
+ブーバー type=ほのお lv=50 sex=m hp=179 atk=99 def=83 spe=103 s_atk=68 s_def=102 moves=なみのり,へんしん,あやしいひかり,こらえる hidden_power=いわ/64
+
+party 2p: 3
+スリーパー type=エスパー lv=50 sex=m hp=163 atk=80 def=120 spe=123 s_atk=112 s_def=66 moves=まきびし,ナイトヘッド,みねうち,すなあらし happiness=64 hidden_power=はがね/69
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=171 atk=56 def=44 spe=57 s_atk=105 s_def=89 item=たべのこし moves=はねる,みきり,だいばくはつ,まもる happiness=11 hidden_power=ほのお/51
+スターミー type=みず/エスパー lv=50 sex=none hp=80 atk=63 def=58 spe=125 s_atk=94 s_def=43 item=たべのこし moves=まもる,じこさいせい,たいあたり,いやしのすず hidden_power=ドラゴン/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move2
+2p protect: 198/255 => yes
+replace: 1p=4
+1p future_damage: 17/39 => 233
+
+turn 6
+choose: 1p=move1 2p=move2
+2p protect: 122/255 => yes
+1p crit: 256/256 => no
+1p damage: 2/39 => 218
+
+turn 7
+choose: 1p=move1 2p=move4
+2p protect: 41/255 => yes
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+
+turn 8
+choose: 1p=move1 2p=move3
+1p crit: 8/256 => yes
+1p damage: 29/39 => 245
+2p crit: 132/256 => no
+2p damage: 1/39 => 217
+replace: 1p=3 2p=3

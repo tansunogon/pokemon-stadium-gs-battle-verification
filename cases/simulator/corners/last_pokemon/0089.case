@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ニドリーナ type=どく lv=50 sex=f hp=54 atk=42 def=157 spe=76 s_atk=85 s_def=122 moves=とっしん,すなあらし,じばく,だいばくはつ hidden_power=いわ/33
+
+party 2p: 1
+カブトプス type=みず/いわ lv=50 sex=m hp=43 atk=103 def=41 spe=95 s_atk=123 s_def=157 moves=まもる,すなあらし,じばく,みらいよち hidden_power=でんき/42
+
+turn 1
+choose: 1p=move2 2p=move1
+2p protect: 250/255 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231

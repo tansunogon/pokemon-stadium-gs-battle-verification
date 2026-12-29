@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+ネイティオ type=ひこう/エスパー lv=5 sex=f hp=37 atk=13 def=5 spe=23 s_atk=19 s_def=15 item=どくけしのみ moves=じばく,ソニックブーム,やどりぎのタネ,ねむりごな happiness=209 hidden_power=かくとう/38
+アンノーン type=エスパー lv=5 sex=none hp=31 atk=7 def=8 spe=20 s_atk=20 s_def=25 item=やけたきのみ moves=ねむりごな,まきびし,すなあらし,れいとうビーム happiness=78 hidden_power=みず/59
+マグマラシ type=ほのお lv=5 sex=f hp=36 atk=15 def=25 spe=5 s_atk=15 s_def=24 item=りゅうのウロコ moves=おいうち,みちづれ,やどりぎのタネ,れいとうビーム hidden_power=ひこう/33
+
+party 2p: 3
+ガルーラ type=ノーマル lv=5 sex=f hp=14 atk=11 def=15 spe=17 s_atk=10 s_def=25 item=ふしぎなきのみ moves=みがわり,まきびし,みらいよち,たいあたり hidden_power=でんき/70
+レアコイル type=でんき/はがね lv=5 sex=none hp=20 atk=19 def=16 spe=10 s_atk=6 s_def=9 item=しんぴのしずく moves=どくどく,まきびし,ねむりごな,やどりぎのタネ happiness=203 hidden_power=ひこう/31
+プクリン type=ノーマル lv=5 sex=f hp=26 atk=18 def=7 spe=15 s_atk=12 s_def=17 item=きあいのハチマキ moves=おいうち,みがわり,ねむりごな,りゅうのいかり hidden_power=ゴースト/63
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 35/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p crit: 18/256 => no
+1p damage: 21/39 => 237
+replace: 1p=2 2p=3
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 97/256 => no
+1p damage: 30/39 => 246
+1p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+2p thaw: 3/256 => yes
+
+turn 5
+choose: 1p=switch3 2p=move1
+2p crit: 189/256 => no
+2p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 18/256 => yes
+2p sleep: 1/19 => 1
+
+turn 7
+choose: 1p=move1 2p=move3
+2p accuracy: 234/256 => no
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+replace: 2p=2
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 67/256 => yes

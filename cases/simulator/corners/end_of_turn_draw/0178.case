@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=50 sex=m hp=35 atk=112 def=133 spe=144 s_atk=94 s_def=101 moves=みねうち,まきつく,うずしお,すなあらし happiness=224 hidden_power=いわ/62
+スリープ type=エスパー lv=50 sex=m hp=43 atk=104 def=159 spe=83 s_atk=65 s_def=67 moves=ナイトヘッド,みねうち,みらいよち,まきびし hidden_power=でんき/64
+
+party 2p: 1
+クヌギダマ type=むし lv=50 sex=f hp=19 atk=130 def=105 spe=75 s_atk=75 s_def=126 moves=しめつける,うずしお,みねうち,みらいよち hidden_power=かくとう/48
+
+turn 1
+choose: 1p=move4 2p=move3
+2p crit: 9/256 => yes
+2p damage: 30/39 => 246
+replace: 1p=2
+
+turn 2
+choose: 1p=move4 2p=move2
+2p accuracy: 179/256 => no
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+
+turn 3
+choose: 1p=move3 2p=move4
+
+turn 4
+choose: 1p=move4 2p=move2
+2p accuracy: 129/256 => yes
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p trap_turns: 1/4 => 3
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 9/256 => yes
+2p damage: 7/39 => 223
+1p future_damage: 3/39 => 219
+1p future_accuracy: 229/256 => yes
+2p future_damage: 17/39 => 233
+2p future_accuracy: 58/256 => yes

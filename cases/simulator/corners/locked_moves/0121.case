@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+ディグダ type=じめん lv=50 sex=m hp=221 atk=151 def=67 spe=59 s_atk=105 s_def=108 item=おうじゃのしるし moves=ソーラービーム,アンコール,れいとうビーム,ロケットずつき hidden_power=はがね/59
+カポエラー type=かくとう lv=50 sex=m hp=345 atk=126 def=108 spe=150 s_atk=50 s_def=132 moves=まもる,かなしばり,でんじは,げきりん happiness=31 hidden_power=いわ/59
+
+party 2p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=240 atk=76 def=119 spe=148 s_atk=84 s_def=101 item=きせきのみ moves=かなしばり,げきりん,はかいこうせん,れいとうビーム happiness=227 hidden_power=エスパー/39
+クラブ type=みず lv=50 sex=f hp=304 atk=131 def=66 spe=155 s_atk=109 s_def=84 moves=かなしばり,あなをほる,アンコール,はかいこうせん hidden_power=かくとう/36
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
+2p secondary: 8/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+2p rampage_turns: 1/2 => 2
+2p crit: 163/256 => no
+2p damage: 21/39 => 237
+1p thaw: 106/256 => no
+
+turn 3
+choose: 1p=move4 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 235/256 => no
+2p damage: 34/39 => 250
+1p thaw: 6/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 225/256 => no
+2p damage: 21/39 => 237
+2p secondary: 26/256 => no
+
+turn 5
+choose: 1p=none 2p=move2
+2p rampage_turns: 1/2 => 2
+2p crit: 189/256 => no
+2p damage: 13/39 => 229
+1p crit: 14/256 => yes
+1p damage: 13/39 => 229
+1p kings_rock: 30/256 => yes
+
+turn 6
+choose: 1p=move4 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 3/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=switch2
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 140/256 => yes
+2p disable_turns: 7/7 => 7
+1p accuracy: 10/256 => yes
+1p disable_turns: 3/7 => 3

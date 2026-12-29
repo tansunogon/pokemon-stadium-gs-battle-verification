@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+ポリゴン type=ノーマル lv=50 sex=none hp=48 atk=70 def=61 spe=126 s_atk=124 s_def=85 moves=はねる,みらいよち,うずしお,すなあらし hidden_power=あく/39
+ギャラドス type=みず/ひこう lv=50 sex=f hp=16 atk=145 def=105 spe=139 s_atk=151 s_def=78 moves=うずしお,まきびし,みねうち,すなあらし hidden_power=こおり/41
+
+party 2p: 1
+ソーナンス type=エスパー lv=50 sex=f hp=56 atk=107 def=87 spe=136 s_atk=133 s_def=125 moves=うずしお,みらいよち,まきつく,しめつける hidden_power=いわ/41
+
+turn 1
+choose: 1p=move1 2p=move4
+2p accuracy: 204/256 => no
+2p crit: 18/256 => no
+2p damage: 11/39 => 227
+
+turn 2
+choose: 1p=move4 2p=move3
+2p accuracy: 216/256 => yes
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p trap_turns: 1/4 => 3
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 250/256 => no
+2p crit: 3/256 => yes
+2p damage: 23/39 => 239
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 48/256 => yes
+2p crit: 13/256 => yes
+2p damage: 15/39 => 231
+replace: 1p=2
+
+turn 5
+choose: 1p=move4 2p=move3
+2p accuracy: 214/256 => yes
+2p crit: 11/256 => yes
+2p damage: 33/39 => 249
+2p trap_turns: 1/4 => 3
+1p future_damage: 8/39 => 224
+1p future_accuracy: 97/256 => yes

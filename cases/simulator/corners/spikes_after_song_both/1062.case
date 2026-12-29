@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニョロモ type=みず lv=15 sex=f hp=58 atk=132 def=66 spe=95 s_atk=120 s_def=127 item=きのみ moves=まきびし,ちきゅうなげ,バトンタッチ,とっしん happiness=78 hidden_power=むし/48
+オムナイト type=みず/いわ lv=50 sex=f hp=167 atk=44 def=56 spe=129 s_atk=105 s_def=88 moves=はねる,ほろびのうた,あさのひざし,みちづれ happiness=202 hidden_power=じめん/31
+ムウマ type=ゴースト lv=50 sex=f hp=112 atk=105 def=44 spe=115 s_atk=79 s_def=81 item=せんせいのツメ moves=あやしいひかり,まきびし,みねうち,ギガドレイン happiness=84 hidden_power=ひこう/31
+
+party 2p: 4
+ジュゴン type=みず/こおり lv=50 sex=f hp=16 atk=71 def=97 spe=88 s_atk=89 s_def=104 item=おうごんのみ moves=ほろびのうた,バトンタッチ,きしかいせい,どくどく hidden_power=むし/39
+マグマッグ type=ほのお lv=50 sex=m hp=97 atk=73 def=120 spe=135 s_atk=112 s_def=100 moves=ちきゅうなげ,まきびし,みねうち,じばく happiness=110 hidden_power=あく/56
+ランターン type=みず/でんき lv=50 sex=f hp=89 atk=80 def=107 spe=138 s_atk=118 s_def=106 item=きあいのハチマキ moves=なみのり,みがわり,バトンタッチ,ねむりごな hidden_power=ほのお/43
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=119 atk=87 def=118 spe=58 s_atk=85 s_def=129 item=きあいのハチマキ moves=どろぼう,ギガドレイン,とっしん,のろい happiness=97 hidden_power=エスパー/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 9/256 => yes
+2p damage: 1/39 => 217
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+1p quick_claw: 60/256 => yes
+1p crit: 217/256 => no
+1p damage: 7/39 => 223
+2p accuracy: 1/256 => yes
+2p sleep: 12/19 => 3

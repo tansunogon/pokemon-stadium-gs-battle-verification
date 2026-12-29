@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=54 atk=44 def=151 spe=104 s_atk=125 s_def=102 moves=どくどく,じごくぐるま,ほろびのうた,まきつく hidden_power=こおり/48
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=44 atk=122 def=55 spe=151 s_atk=48 s_def=117 moves=おいうち,すてみタックル,まもる,すなあらし happiness=232 hidden_power=ゴースト/51
+
+party 2p: 1
+スピアー type=どく/むし lv=50 sex=f hp=49 atk=42 def=152 spe=81 s_atk=115 s_def=68 moves=みがわり,じばく,みちづれ,すなあらし happiness=90 hidden_power=ひこう/32
+
+turn 1
+choose: 1p=move4 2p=move4
+1p accuracy: 162/256 => yes
+1p crit: 10/256 => yes
+1p damage: 12/39 => 228
+1p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move4 2p=move1
+1p accuracy: 9/256 => yes
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+
+turn 3
+choose: 1p=move3 2p=move3
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 87/256 => no
+2p damage: 3/39 => 219

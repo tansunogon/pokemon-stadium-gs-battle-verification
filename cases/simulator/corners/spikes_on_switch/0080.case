@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ビードル type=どく/むし lv=100 sex=f hp=57 atk=64 def=68 spe=115 s_atk=118 s_def=105 moves=ちきゅうなげ,ギガドレイン,じこさいせい,はかいこうせん hidden_power=じめん/32
+モルフォン type=どく/むし lv=15 sex=f hp=18 atk=78 def=42 spe=42 s_atk=139 s_def=123 moves=ちきゅうなげ,まきびし,おいうち happiness=5 hidden_power=ひこう/43
+
+party 2p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=101 atk=108 def=115 spe=89 s_atk=61 s_def=68 item=きあいのハチマキ moves=ナイトヘッド,はかいこうせん,ミラーコート,ほえる hidden_power=いわ/36
+イトマル type=どく/むし lv=14 sex=f hp=19 atk=45 def=126 spe=101 s_atk=92 s_def=100 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=かくとう/35
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=switch1
+1p crit: 256/256 => no
+1p damage: 1/39 => 217
+2p focus_band: 4/256 => yes
+replace: 2p=2

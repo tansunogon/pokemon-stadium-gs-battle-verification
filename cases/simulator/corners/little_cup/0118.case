@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+エンテイ type=ほのお lv=5 sex=none hp=36 atk=7 def=10 spe=14 s_atk=15 s_def=14 item=メタルコート moves=おいうち,やどりぎのタネ,どくどく,みらいよち happiness=51 hidden_power=ひこう/60
+ロコン type=ほのお lv=5 sex=f hp=11 atk=13 def=17 spe=20 s_atk=12 s_def=7 item=きよめのおふだ moves=まきびし,ソニックブーム,おいうち,ねむりごな hidden_power=エスパー/44
+リザード type=ほのお lv=5 sex=f hp=21 atk=7 def=19 spe=21 s_atk=24 s_def=21 item=にがいきのみ moves=ねむりごな,どくどく,たいあたり,みがわり happiness=37 hidden_power=いわ/31
+
+party 2p: 3
+ヤドキング type=みず/エスパー lv=5 sex=m hp=12 atk=12 def=23 spe=21 s_atk=15 s_def=5 item=きのみ moves=たいあたり,おいうち,みらいよち,れいとうビーム hidden_power=ひこう/62
+ウツボット type=くさ/どく lv=5 sex=m hp=35 atk=24 def=20 spe=11 s_atk=21 s_def=19 item=かたいいし moves=みちづれ,じばく,おいうち,りゅうのいかり happiness=229 hidden_power=ドラゴン/69
+イトマル type=どく/むし lv=5 sex=f hp=36 atk=10 def=18 spe=13 s_atk=13 s_def=9 item=でんきだま moves=みちづれ,まきびし,じばく,たいあたり hidden_power=ドラゴン/47
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 9/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move3 2p=switch3
+1p accuracy: 224/256 => no
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 97/256 => yes
+2p crit: 11/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 110/256 => yes
+1p future_damage: 24/39 => 240
+1p future_accuracy: 197/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move4
+1p accuracy: 115/256 => yes
+2p crit: 217/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 242/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 31/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+1p accuracy: 3/256 => yes
+2p crit: 6/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 129/256 => yes
+replace: 2p=2
+1p future_damage: 9/39 => 225
+1p future_accuracy: 229/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+1p accuracy: 16/256 => yes
+2p crit: 86/256 => no
+2p damage: 4/39 => 220

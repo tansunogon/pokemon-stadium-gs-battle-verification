@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+サイドン type=じめん/いわ lv=50 sex=m hp=111 atk=83 def=149 spe=58 s_atk=68 s_def=53 item=おうじゃのしるし moves=みがわり,リフレクター,ねむる,しんぴのまもり happiness=154 hidden_power=ドラゴン/52
+オムスター type=みず/いわ lv=50 sex=m hp=96 atk=94 def=155 spe=62 s_atk=143 s_def=91 item=きせきのみ moves=あばれる,でんじは,がまん,ふみつけ happiness=121 hidden_power=はがね/61
+
+party 2p: 2
+リングマ type=ノーマル lv=50 sex=m hp=113 atk=73 def=74 spe=41 s_atk=68 s_def=103 moves=メロメロ,ちょうおんぱ,リフレクター,あやしいひかり hidden_power=じめん/61
+ブースター type=ほのお lv=50 sex=m hp=94 atk=56 def=120 spe=134 s_atk=132 s_def=104 item=おうじゃのしるし moves=のろい,バトンタッチ,あやしいひかり,ばくれつパンチ hidden_power=じめん/50
+
+turn 1
+choose: 1p=move4 2p=move3
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 46/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move3
+
+turn 5
+choose: 1p=move1 2p=move3
+1p rampage_turns: 1/2 => 2
+1p crit: 134/256 => no
+1p damage: 38/39 => 254
+
+turn 6
+choose: 1p=none 2p=move3
+1p rampage_confuse: 2/2 => 3
+1p crit: 2/256 => yes
+1p damage: 7/39 => 223
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move4
+2p crit: 117/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 122/256 => yes
+2p secondary: 238/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 25/256 => no
+1p damage: 21/39 => 237
+
+turn 8
+choose: 1p=none 2p=move3
+1p confusion: 1/2 => yes

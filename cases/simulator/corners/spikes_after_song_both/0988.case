@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+エイパム type=ノーマル lv=15 sex=f hp=108 atk=108 def=40 spe=142 s_atk=80 s_def=42 moves=まきびし,ナイトヘッド,バトンタッチ,アンコール hidden_power=ドラゴン/49
+ゴルダック type=みず lv=50 sex=f hp=196 atk=79 def=72 spe=94 s_atk=74 s_def=71 moves=はねる,リフレクター,でんこうせっか,だましうち hidden_power=じめん/40
+ニョロモ type=みず lv=50 sex=f hp=149 atk=89 def=60 spe=120 s_atk=65 s_def=117 item=きせきのみ moves=やどりぎのタネ,だましうち,こらえる,だいばくはつ hidden_power=じめん/40
+
+party 2p: 2
+ウパー type=みず/じめん lv=50 sex=f hp=18 atk=114 def=135 spe=55 s_atk=112 s_def=99 item=きのみ moves=ほろびのうた,バトンタッチ,ちきゅうなげ,じたばた happiness=174 hidden_power=こおり/41
+レアコイル type=でんき/はがね lv=100 sex=none hp=115 atk=54 def=94 spe=143 s_atk=102 s_def=128 moves=ちきゅうなげ,まきびし,はらだいこ,あさのひざし hidden_power=ゴースト/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move4 2p=move4
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p accuracy: 229/256 => yes

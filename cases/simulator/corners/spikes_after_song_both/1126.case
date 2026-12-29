@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+イワーク type=じめん/いわ lv=16 sex=f hp=62 atk=127 def=103 spe=104 s_atk=128 s_def=57 item=きのみ moves=まきびし,ナイトヘッド,バトンタッチ,ミラーコート hidden_power=でんき/36
+アズマオウ type=みず lv=50 sex=f hp=82 atk=110 def=40 spe=72 s_atk=109 s_def=67 moves=はねる,やどりぎのタネ,すなあらし,あやしいひかり happiness=171 hidden_power=いわ/46
+マルマイン type=でんき lv=50 sex=none hp=118 atk=134 def=88 spe=82 s_atk=84 s_def=98 item=きせきのみ moves=まもる,アンコール,まきびし,こらえる hidden_power=かくとう/54
+
+party 2p: 3
+カラカラ type=じめん lv=50 sex=f hp=17 atk=49 def=67 spe=21 s_atk=61 s_def=126 item=おうごんのみ moves=ほろびのうた,バトンタッチ,ねむる,みがわり hidden_power=ゴースト/31
+アンノーン type=エスパー lv=55 sex=none hp=116 atk=125 def=109 spe=144 s_atk=40 s_def=139 moves=ナイトヘッド,まきびし,おいうち,だいばくはつ happiness=124 hidden_power=エスパー/61
+キュウコン type=ほのお lv=50 sex=f hp=123 atk=57 def=63 spe=67 s_atk=66 s_def=102 item=たべのこし moves=リフレクター,こうそくスピン,まきびし,しんぴのまもり hidden_power=みず/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+1p protect: 182/255 => yes
+
+turn 6
+choose: 1p=move4 2p=move2
+1p protect: 176/255 => no
+2p crit: 13/256 => yes
+2p damage: 7/39 => 223

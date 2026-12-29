@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+コクーン type=どく/むし lv=50 sex=f hp=59 atk=86 def=144 spe=41 s_atk=71 s_def=115 moves=どくどく,じばく,こらえる,みらいよち hidden_power=ドラゴン/35
+
+party 2p: 1
+ムチュール type=こおり/エスパー lv=50 sex=f hp=19 atk=152 def=146 spe=82 s_atk=106 s_def=160 moves=だいばくはつ,のろい,じばく,まもる happiness=197 hidden_power=エスパー/65
+
+turn 1
+choose: 1p=move2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 31/39 => 247

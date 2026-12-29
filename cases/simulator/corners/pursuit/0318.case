@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 4
+コクーン type=どく/むし lv=50 sex=f hp=32 atk=51 def=123 spe=64 s_atk=79 s_def=133 item=きあいのハチマキ moves=やどりぎのタネ,みらいよち,おいうち,でんじは hidden_power=どく/42
+ポニータ type=ほのお lv=50 sex=m hp=80 atk=48 def=51 spe=77 s_atk=48 s_def=105 moves=どくどく,こらえる,カウンター,おいうち happiness=80 hidden_power=どく/66
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=70 atk=160 def=70 spe=59 s_atk=128 s_def=83 moves=あやしいひかり,こらえる,みちづれ,おいうち happiness=253 hidden_power=どく/44
+マリル type=みず lv=50 sex=f hp=35 atk=159 def=92 spe=125 s_atk=65 s_def=41 item=せんせいのツメ moves=おいうち,バトンタッチ,メロメロ,みらいよち happiness=215 hidden_power=でんき/32
+
+party 2p: 3
+パウワウ type=みず lv=50 sex=m hp=80 atk=143 def=102 spe=91 s_atk=82 s_def=109 item=せんせいのツメ moves=みらいよち,メロメロ,あやしいひかり,おいうち hidden_power=じめん/52
+ポニータ type=ほのお lv=50 sex=m hp=85 atk=84 def=136 spe=80 s_atk=132 s_def=137 item=きあいのハチマキ moves=おいうち,バトンタッチ,まきびし,メロメロ hidden_power=ゴースト/56
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=52 atk=145 def=60 spe=71 s_atk=150 s_def=66 item=せんせいのツメ moves=みらいよち,バトンタッチ,どくどく,おいうち hidden_power=みず/61
+
+turn 1
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=switch2 2p=move2
+replace: 2p=3
+
+turn 3
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=move4 2p=switch1
+1p crit: 3/256 => yes
+1p damage: 6/39 => 222
+
+turn 5
+choose: 1p=move4 2p=switch2
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 9/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=4
+
+turn 7
+choose: 1p=switch1 2p=move3
+
+turn 8
+choose: 1p=switch4 2p=switch3
+both switch_order: 1/2 => 1p

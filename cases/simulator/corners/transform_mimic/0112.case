@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+ジュゴン type=みず/こおり lv=50 sex=f hp=187 atk=152 def=106 spe=89 s_atk=73 s_def=47 moves=ほえる,じこあんじ,めざめるパワー,うらみ hidden_power=むし/31 pp=9,9,1,7
+メノクラゲ type=みず/どく lv=50 sex=m hp=135 atk=59 def=126 spe=142 s_atk=151 s_def=133 moves=バトンタッチ,めざめるパワー,ほえる,みがわり hidden_power=エスパー/65 pp=1,3,1,7
+
+party 2p: 3
+サニーゴ type=みず/いわ lv=50 sex=f hp=280 atk=150 def=54 spe=146 s_atk=89 s_def=80 moves=オウムがえし,ものまね,みがわり,のろい hidden_power=あく/38 pp=2,5,2,3
+デンリュウ type=でんき lv=50 sex=m hp=136 atk=119 def=78 spe=116 s_atk=69 s_def=117 moves=うらみ,スケッチ,テクスチャー,かなしばり hidden_power=こおり/57 pp=10,1,6,2
+ビリリダマ type=でんき lv=50 sex=none hp=236 atk=152 def=145 spe=91 s_atk=70 s_def=141 moves=じこあんじ,オウムがえし,バトンタッチ,ほえる happiness=24 hidden_power=ひこう/40 pp=1,5,3,6
+
+turn 1
+choose: 1p=move1 2p=move4
+1p force_switch: 3
+
+turn 2
+choose: 1p=move1 2p=move3
+replace: 2p=1
+1p force_switch: 3
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move3
+replace: 2p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+2p spite: 3/4 => 4
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move3
+1p force_switch: 3
+
+turn 8
+choose: 1p=move1 2p=move2
+1p force_switch: 1

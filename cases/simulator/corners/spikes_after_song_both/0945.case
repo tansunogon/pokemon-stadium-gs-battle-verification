@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カポエラー type=かくとう lv=50 sex=m hp=51 atk=61 def=134 spe=38 s_atk=93 s_def=50 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,だいばくはつ,ちきゅうなげ happiness=39 hidden_power=ほのお/54
+イワーク type=じめん/いわ lv=14 sex=f hp=149 atk=96 def=59 spe=124 s_atk=89 s_def=127 moves=ちきゅうなげ,まきびし,たいあたり,なみのり happiness=217 hidden_power=こおり/50
+コイキング type=みず lv=50 sex=f hp=180 atk=138 def=88 spe=111 s_atk=139 s_def=90 item=きのみジュース moves=おいうち,たいあたり,ねむりごな,へんしん hidden_power=かくとう/31
+
+party 2p: 3
+ヤドキング type=みず/エスパー lv=50 sex=m hp=16 atk=54 def=132 spe=95 s_atk=44 s_def=125 item=きせきのみ moves=まきびし,ナイトヘッド,バトンタッチ,みちづれ happiness=237 hidden_power=かくとう/66
+クヌギダマ type=むし lv=50 sex=m hp=76 atk=116 def=116 spe=71 s_atk=95 s_def=92 moves=はねる,だいばくはつ,やどりぎのタネ,いやしのすず hidden_power=はがね/64
+ゴローン type=じめん/いわ lv=50 sex=f hp=127 atk=55 def=60 spe=56 s_atk=66 s_def=123 item=きのみ moves=あやしいひかり,はかいこうせん,どくどく,のろい hidden_power=じめん/37
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 126/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 60/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move2
+1p quick_claw: 2/256 => yes
+replace: 1p=3
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 116/256 => yes
+
+turn 6
+choose: 1p=move1 2p=none
+1p crit: 16/256 => yes
+1p damage: 38/39 => 254

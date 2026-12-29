@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+パウワウ type=みず lv=100 sex=f hp=62 atk=95 def=88 spe=53 s_atk=48 s_def=128 item=たべのこし moves=ナイトヘッド,やどりぎのタネ,はかいこうせん,みがわり happiness=51 hidden_power=でんき/38
+コラッタ type=ノーマル lv=15 sex=f hp=51 atk=102 def=117 spe=60 s_atk=87 s_def=60 moves=ちきゅうなげ,まきびし,はねる hidden_power=ドラゴン/42
+フシギバナ type=くさ/どく lv=50 sex=f hp=93 atk=102 def=109 spe=58 s_atk=92 s_def=50 item=おうごんのみ moves=じたばた,ほろびのうた,バトンタッチ,はかいこうせん hidden_power=いわ/46
+
+party 2p: 3
+ポニータ type=ほのお lv=55 sex=f hp=101 atk=138 def=129 spe=132 s_atk=88 s_def=115 moves=ナイトヘッド,あやしいひかり,ゆびをふる,ギガドレイン hidden_power=くさ/31
+ムチュール type=こおり/エスパー lv=50 sex=f hp=17 atk=78 def=75 spe=122 s_atk=44 s_def=131 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=でんき/62
+ニョロゾ type=みず lv=50 sex=f hp=97 atk=48 def=110 spe=129 s_atk=116 s_def=129 item=きのみ moves=でんじは,すなあらし,じばく,まきつく happiness=141 hidden_power=くさ/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 231/256 => no
+2p damage: 16/39 => 232

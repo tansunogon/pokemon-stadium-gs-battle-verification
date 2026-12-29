@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+スターミー type=みず/エスパー lv=50 sex=none hp=30 atk=108 def=124 spe=56 s_atk=148 s_def=94 item=たべのこし moves=のろい,はらだいこ,はねる,うずしお hidden_power=ひこう/39
+エレブー type=でんき lv=5 sex=m hp=18 atk=101 def=105 spe=130 s_atk=109 s_def=135 moves=まきつく,どくどく,すなあらし,あやしいひかり hidden_power=あく/34
+オオタチ type=ノーマル lv=5 sex=m hp=20 atk=110 def=142 spe=99 s_atk=75 s_def=65 moves=はらだいこ,ねむりごな,あさのひざし,のろい hidden_power=かくとう/69
+ポリゴン type=ノーマル lv=5 sex=none hp=19 atk=70 def=105 spe=66 s_atk=130 s_def=139 moves=ほのおのうず,みねうち,はらだいこ,ねむりごな happiness=23 hidden_power=どく/48
+
+party 2p: 4
+エンテイ type=ほのお lv=50 sex=none hp=23 atk=66 def=59 spe=79 s_atk=50 s_def=57 moves=まきびし,うずしお,みねうち,はねる hidden_power=どく/35
+サイドン type=じめん/いわ lv=50 sex=m hp=27 atk=51 def=48 spe=160 s_atk=65 s_def=116 moves=ねむりごな,のろい,あくむ,まきびし hidden_power=かくとう/66
+パルシェン type=みず/こおり lv=50 sex=m hp=29 atk=143 def=155 spe=100 s_atk=125 s_def=88 moves=ねむりごな,うずしお,どくのこな,はねる happiness=59 hidden_power=あく/51
+ランターン type=みず/でんき lv=5 sex=f hp=12 atk=116 def=154 spe=77 s_atk=148 s_def=94 item=たべのこし moves=まきつく,はねる,あやしいひかり,ほのおのうず hidden_power=はがね/32
+
+turn 1
+choose: 1p=move4 2p=move1
+1p accuracy: 96/256 => yes
+1p crit: 17/256 => yes
+1p damage: 9/39 => 225
+replace: 2p=3
+
+turn 2
+choose: 1p=move4 2p=move1
+2p accuracy: 192/256 => no
+1p accuracy: 39/256 => yes
+1p crit: 48/256 => no
+1p damage: 24/39 => 240
+1p trap_turns: 4/4 => 6
+
+turn 3
+choose: 1p=move3 2p=move3
+2p accuracy: 183/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+2p accuracy: 137/256 => yes
+2p crit: 3/256 => yes
+2p damage: 18/39 => 234
+2p trap_turns: 2/4 => 4
+replace: 1p=2
+
+turn 5
+choose: 1p=move1 2p=move2
+1p accuracy: 125/256 => yes
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+1p trap_turns: 2/4 => 4
+2p accuracy: 86/256 => yes
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move3 2p=move1
+2p accuracy: 9/256 => yes
+2p sleep: 10/19 => 2
+
+turn 7
+choose: 1p=move3 2p=move3
+2p accuracy: 55/256 => yes
+replace: 1p=4
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 150/256 => yes
+1p accuracy: 127/256 => yes
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p trap_turns: 2/4 => 4

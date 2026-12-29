@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニドリーノ type=どく lv=15 sex=m hp=57 atk=88 def=78 spe=192 s_atk=98 s_def=79 moves=まきびし,ナイトヘッド,バトンタッチ,だましうち hidden_power=じめん/59
+ジュゴン type=みず/こおり lv=50 sex=f hp=94 atk=125 def=90 spe=43 s_atk=96 s_def=75 moves=はねる,ほえる,くろいまなざし,じこさいせい hidden_power=かくとう/44
+エーフィ type=エスパー lv=50 sex=m hp=72 atk=90 def=70 spe=72 s_atk=123 s_def=76 item=きあいのハチマキ moves=ゆびをふる,ミラーコート,くろいまなざし,ギガドレイン hidden_power=ひこう/61
+ヤドキング type=みず/エスパー lv=50 sex=m hp=93 atk=132 def=54 spe=57 s_atk=96 s_def=103 moves=でんこうせっか,ねむりごな,きしかいせい,みねうち hidden_power=でんき/67
+
+party 2p: 3
+ブビィ type=ほのお lv=50 sex=f hp=17 atk=40 def=133 spe=70 s_atk=58 s_def=130 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,どくどく,ほえる hidden_power=むし/31
+レアコイル type=でんき/はがね lv=50 sex=none hp=190 atk=119 def=135 spe=194 s_atk=138 s_def=40 moves=ナイトヘッド,まきびし,こらえる,いやしのすず hidden_power=かくとう/47
+マンタイン type=みず/ひこう lv=50 sex=m hp=197 atk=94 def=106 spe=131 s_atk=139 s_def=116 item=たべのこし moves=アンコール,こうそくスピン,カウンター,やどりぎのタネ hidden_power=じめん/63
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 145/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 60/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+2p quick_claw: 89/256 => no
+replace: 1p=4
+2p accuracy: 123/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move2
+2p quick_claw: 60/256 => yes
+replace: 2p=3
+1p crit: 80/256 => no
+1p damage: 19/39 => 235

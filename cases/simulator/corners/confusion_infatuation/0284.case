@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+ラッキー type=ノーマル lv=50 sex=f hp=115 atk=137 def=77 spe=116 s_atk=139 s_def=96 item=おうじゃのしるし moves=いばる,あばれる,ばくれつパンチ,みがわり happiness=61 hidden_power=あく/37
+エビワラー type=かくとう lv=50 sex=m hp=69 atk=154 def=96 spe=89 s_atk=150 s_def=130 item=おうじゃのしるし moves=でんじは,メロメロ,ねむる,ふみつけ happiness=110 hidden_power=どく/59
+エアームド type=ひこう/はがね lv=50 sex=m hp=72 atk=77 def=128 spe=72 s_atk=80 s_def=105 item=にがいきのみ moves=ふみつけ,あやしいひかり,みがわり,いばる hidden_power=いわ/64
+
+party 2p: 3
+ププリン type=ノーマル lv=50 sex=f hp=35 atk=137 def=85 spe=50 s_atk=142 s_def=149 item=きせきのみ moves=みがわり,ふみつけ,のろい,いばる happiness=88 hidden_power=ほのお/44
+ヌオー type=みず/じめん lv=50 sex=m hp=96 atk=139 def=85 spe=140 s_atk=139 s_def=126 item=にがいきのみ moves=でんじは,いばる,あばれる,ねむる happiness=64 hidden_power=ドラゴン/61
+ヒトデマン type=みず lv=50 sex=none hp=36 atk=117 def=71 spe=71 s_atk=148 s_def=52 moves=ふみつけ,みがわり,でんじは,ちょうおんぱ happiness=93 hidden_power=こおり/40
+
+turn 1
+choose: 1p=move2 2p=switch3
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=1
+
+turn 2
+choose: 1p=none 2p=move3
+1p rampage_confuse: 1/2 => 2
+1p crit: 113/256 => no
+1p damage: 16/39 => 232
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move4
+
+turn 4
+choose: 1p=move2 2p=move2
+2p accuracy: 201/256 => yes
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+1p confusion: 2/2 => no
+1p paralysis: 138/256 => no
+
+turn 6
+choose: 1p=move1 2p=move2
+2p accuracy: 12/256 => yes
+
+turn 7
+choose: 1p=switch1 2p=move1
+
+turn 8
+choose: 1p=move2 2p=move4
+1p paralysis: 214/256 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 44/256 => no
+1p damage: 23/39 => 239
+1p kings_rock: 42/256 => no

@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=62 atk=54 def=118 spe=145 s_atk=79 s_def=62 moves=じばく,まもる,とっしん,すてみタックル happiness=236 hidden_power=ほのお/70
+
+party 2p: 1
+ガルーラ type=ノーマル lv=50 sex=f hp=16 atk=58 def=102 spe=141 s_atk=40 s_def=154 item=きあいのハチマキ moves=のろい,まきつく,すてみタックル,まもる happiness=193 hidden_power=ゴースト/54
+
+turn 1
+choose: 1p=move3 2p=move2
+1p crit: 247/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 40/256 => yes
+2p focus_band: 22/256 => yes
+2p accuracy: 198/256 => yes
+2p crit: 116/256 => no
+2p damage: 33/39 => 249
+2p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move4 2p=move4
+2p protect: 186/255 => yes
+1p crit: 18/256 => no
+1p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 211/256 => no
+1p damage: 22/39 => 238
+2p focus_band: 63/256 => no

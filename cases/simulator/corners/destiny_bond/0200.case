@@ -1,0 +1,76 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+ガーディ type=ほのお lv=50 sex=m hp=39 atk=61 def=60 spe=84 s_atk=66 s_def=65 item=きあいのハチマキ moves=みがわり,まきびし,れんぞくパンチ,みちづれ hidden_power=ほのお/65
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=30 atk=107 def=132 spe=54 s_atk=125 s_def=153 moves=みちづれ,じばく,れんぞくパンチ,やどりぎのタネ hidden_power=でんき/56
+パウワウ type=みず lv=50 sex=m hp=54 atk=85 def=113 spe=86 s_atk=153 s_def=76 item=せんせいのツメ moves=やどりぎのタネ,みちづれ,まきびし,どくどく hidden_power=エスパー/64
+
+party 2p: 2
+サナギラス type=じめん/いわ lv=50 sex=f hp=14 atk=102 def=76 spe=151 s_atk=89 s_def=119 item=せんせいのツメ moves=どくどく,まきびし,みちづれ,みらいよち hidden_power=ほのお/34
+マグマラシ type=ほのお lv=50 sex=m hp=49 atk=50 def=85 spe=93 s_atk=76 s_def=92 item=せんせいのツメ moves=れんぞくパンチ,みちづれ,どくどく,おいうち happiness=30 hidden_power=くさ/55
+
+turn 1
+choose: 1p=move3 2p=move3
+2p quick_claw: 38/256 => yes
+1p accuracy: 44/256 => yes
+1p crit: 43/256 => no
+1p damage: 38/39 => 254
+1p multi_hit: 5/8 => 3
+1p crit: 13/256 => yes
+1p damage: 38/39 => 254
+1p crit: 152/256 => no
+1p damage: 27/39 => 243
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p accuracy: 177/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p quick_claw: 72/256 => no
+1p crit: 242/256 => no
+1p damage: 1/39 => 217
+replace: 1p=1 2p=2
+
+turn 4
+choose: 1p=move3 2p=move4
+2p quick_claw: 49/256 => yes
+2p crit: 244/256 => no
+2p damage: 31/39 => 247
+1p accuracy: 74/256 => yes
+1p crit: 13/256 => yes
+1p damage: 19/39 => 235
+1p multi_hit: 7/8 => 4
+1p crit: 241/256 => no
+1p damage: 13/39 => 229
+1p crit: 63/256 => no
+1p damage: 30/39 => 246
+1p crit: 7/256 => yes
+1p damage: 36/39 => 252
+
+turn 5
+choose: 1p=move2 2p=move3
+2p quick_claw: 60/256 => yes
+2p accuracy: 81/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move1
+2p accuracy: 217/256 => no
+2p crit: 246/256 => no
+2p damage: 37/39 => 253
+
+turn 7
+choose: 1p=move4 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 46/256 => yes
+1p accuracy: 160/256 => yes
+2p accuracy: 117/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 169/256 => no
+2p quick_claw: 7/256 => yes
+2p accuracy: 217/256 => no

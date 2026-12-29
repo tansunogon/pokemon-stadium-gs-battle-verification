@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニドリーナ type=どく lv=50 sex=f hp=56 atk=126 def=121 spe=43 s_atk=72 s_def=99 moves=ほろびのうた,バトンタッチ,みがわり,だいばくはつ hidden_power=ゴースト/49
+ラプラス type=みず/こおり lv=50 sex=m hp=151 atk=66 def=46 spe=46 s_atk=109 s_def=139 moves=はねる,いやしのすず,ほえる,ふくろだたき happiness=126 hidden_power=あく/59
+カイリキー type=かくとう lv=50 sex=f hp=105 atk=50 def=116 spe=128 s_atk=72 s_def=61 moves=みねうち,ちきゅうなげ,ギガドレイン,リフレクター hidden_power=いわ/49
+
+party 2p: 3
+マルマイン type=でんき lv=50 sex=none hp=174 atk=65 def=44 spe=123 s_atk=44 s_def=89 moves=まきびし,ちきゅうなげ,おいうち,はかいこうせん hidden_power=あく/46
+ニョロボン type=みず/かくとう lv=50 sex=f hp=26 atk=118 def=92 spe=112 s_atk=137 s_def=102 item=おうごんのみ moves=はねる,だましうち,のろい,へんしん hidden_power=ほのお/44
+コイキング type=みず lv=50 sex=m hp=140 atk=66 def=70 spe=139 s_atk=76 s_def=64 item=たべのこし moves=だましうち,ねむりごな,おいうち,でんじは hidden_power=あく/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 238/256 => no
+2p damage: 26/39 => 242
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move2
+1p crit: 150/256 => no
+1p damage: 21/39 => 237
+replace: 2p=3

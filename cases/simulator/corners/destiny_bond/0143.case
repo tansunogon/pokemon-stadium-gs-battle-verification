@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=55 atk=91 def=113 spe=115 s_atk=43 s_def=111 item=きあいのハチマキ moves=まきびし,みちづれ,れんぞくパンチ,じばく happiness=234 hidden_power=ひこう/56
+メリープ type=でんき lv=50 sex=m hp=31 atk=77 def=160 spe=55 s_atk=133 s_def=97 item=せんせいのツメ moves=やどりぎのタネ,みちづれ,はかいこうせん,みらいよち hidden_power=くさ/56
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=53 atk=145 def=108 spe=96 s_atk=103 s_def=102 item=せんせいのツメ moves=みちづれ,れんぞくパンチ,おいうち,じばく hidden_power=ひこう/64
+
+party 2p: 3
+アズマオウ type=みず lv=50 sex=m hp=12 atk=71 def=50 spe=120 s_atk=66 s_def=149 moves=れんぞくパンチ,やどりぎのタネ,みちづれ,みがわり happiness=21 hidden_power=ほのお/67
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=55 atk=117 def=159 spe=134 s_atk=77 s_def=75 item=せんせいのツメ moves=みちづれ,やどりぎのタネ,まきびし,おいうち happiness=108 hidden_power=みず/54
+ヒメグマ type=ノーマル lv=50 sex=m hp=54 atk=117 def=48 spe=96 s_atk=122 s_def=101 item=きあいのハチマキ moves=おいうち,みちづれ,まきびし,みがわり happiness=70 hidden_power=でんき/61
+
+turn 1
+choose: 1p=switch3 2p=move1
+2p accuracy: 83/256 => yes
+2p crit: 142/256 => no
+2p damage: 29/39 => 245
+2p multi_hit: 8/8 => 5
+2p crit: 30/256 => no
+2p damage: 6/39 => 222
+2p crit: 13/256 => yes
+2p damage: 17/39 => 233
+2p crit: 172/256 => no
+2p damage: 34/39 => 250
+2p crit: 11/256 => yes
+2p damage: 3/39 => 219
+
+turn 2
+choose: 1p=move1 2p=switch3
+
+turn 3
+choose: 1p=move2 2p=move3
+1p quick_claw: 182/256 => no
+both speed_tie: 1/2 => 1p
+1p accuracy: 37/256 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p multi_hit: 2/8 => 2
+1p crit: 166/256 => no
+1p damage: 26/39 => 242
+2p focus_band: 30/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+1p quick_claw: 60/256 => yes
+1p crit: 239/256 => no
+1p damage: 37/39 => 253
+2p focus_band: 240/256 => no
+replace: 1p=1 2p=2
+
+turn 5
+choose: 1p=move2 2p=move2
+2p quick_claw: 32/256 => yes
+2p accuracy: 230/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+2p quick_claw: 23/256 => yes
+2p accuracy: 138/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move2
+2p accuracy: 208/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+both claw_order: 2/2 => 2p
+2p quick_claw: 40/256 => yes

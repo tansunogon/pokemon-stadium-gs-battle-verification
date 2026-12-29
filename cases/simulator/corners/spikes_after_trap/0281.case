@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+サンド type=じめん lv=15 sex=f hp=15 atk=85 def=76 spe=88 s_atk=77 s_def=104 item=せんせいのツメ moves=ちきゅうなげ,みねうち,はかいこうせん,こうそくスピン hidden_power=でんき/49
+ストライク type=ひこう/むし lv=50 sex=f hp=55 atk=2 def=999 spe=116 s_atk=2 s_def=999 item=きあいのハチマキ moves=ナイトヘッド,まきびし,まきつく,はねる happiness=107 hidden_power=ドラゴン/41
+フォレトス type=むし/はがね lv=50 sex=f hp=158 atk=123 def=81 spe=111 s_atk=131 s_def=105 moves=リフレクター,はらだいこ,だましうち,みがわり happiness=14 hidden_power=じめん/38
+ヒトデマン type=みず lv=50 sex=none hp=97 atk=86 def=64 spe=43 s_atk=83 s_def=59 item=きせきのみ moves=あやしいひかり,あさのひざし,みちづれ,じたばた hidden_power=ドラゴン/39
+
+party 2p: 3
+ポリゴン２ type=ノーマル lv=14 sex=none hp=17 atk=78 def=87 spe=128 s_atk=135 s_def=70 moves=ナイトヘッド,しんぴのまもり,じこさいせい,リフレクター happiness=104 hidden_power=あく/45
+モルフォン type=どく/むし lv=50 sex=f hp=54 atk=2 def=999 spe=90 s_atk=2 s_def=999 moves=ナイトヘッド,まきびし,はねる happiness=246 hidden_power=でんき/44
+ナッシー type=くさ/エスパー lv=50 sex=f hp=61 atk=68 def=124 spe=114 s_atk=75 s_def=40 item=せんせいのツメ moves=ねむる,まきつく,ねむりごな,やどりぎのタネ happiness=105 hidden_power=くさ/44
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 170/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+1p trap_turns: 3/4 => 5
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move4
+2p quick_claw: 27/256 => yes
+2p accuracy: 229/256 => yes
+replace: 1p=1
+replace: 1p=4
+
+turn 7
+choose: 1p=switch3 2p=move3
+2p accuracy: 32/256 => yes
+2p sleep: 5/19 => 2

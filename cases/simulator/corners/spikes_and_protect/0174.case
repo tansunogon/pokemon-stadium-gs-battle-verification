@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 2
+ズバット type=どく/ひこう lv=15 sex=m hp=86 atk=45 def=67 spe=72 s_atk=123 s_def=117 moves=まきびし,ちきゅうなげ,まもる,あやしいひかり happiness=18 hidden_power=いわ/66
+ラフレシア type=くさ/どく lv=50 sex=m hp=181 atk=54 def=108 spe=101 s_atk=62 s_def=49 item=きのみ moves=はねる,まもる,じたばた,みねうち happiness=148 hidden_power=みず/66
+
+party 2p: 4
+カビゴン type=ノーマル lv=50 sex=f hp=16 atk=91 def=49 spe=40 s_atk=69 s_def=45 moves=ほろびのうた,バトンタッチ,はかいこうせん,すなあらし happiness=122 hidden_power=むし/39
+マタドガス type=どく lv=50 sex=m hp=135 atk=135 def=87 spe=124 s_atk=127 s_def=58 moves=はねる,みらいよち,ふくろだたき,みがわり happiness=58 hidden_power=かくとう/65
+ペルシアン type=ノーマル lv=50 sex=f hp=73 atk=140 def=107 spe=69 s_atk=113 s_def=131 item=せんせいのツメ moves=ほえる,どろぼう,すなあらし,ほろびのうた hidden_power=みず/39
+バタフリー type=ひこう/むし lv=50 sex=m hp=184 atk=134 def=125 spe=81 s_atk=93 s_def=137 item=たべのこし moves=でんじは,がまん,アンコール,みらいよち hidden_power=でんき/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+1p protect: 220/255 => yes
+replace: 2p=3
+2p future_damage: 23/39 => 239
+
+turn 6
+choose: 1p=move2 2p=move4
+1p protect: 128/255 => no
+
+turn 7
+choose: 1p=move3 2p=move2
+2p quick_claw: 239/256 => no
+2p crit: 3/256 => yes
+2p damage: 8/39 => 224
+2p secondary: 135/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+2p quick_claw: 255/256 => no

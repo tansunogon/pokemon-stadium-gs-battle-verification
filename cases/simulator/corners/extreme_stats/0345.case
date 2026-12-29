@@ -1,0 +1,75 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+タッツー type=みず lv=100 sex=f hp=763 atk=1 def=998 spe=611 s_atk=1 s_def=995 moves=はかいこうせん,れんぞくぎり,あまごい,トリプルキック hidden_power=いわ/49
+エンテイ type=ほのお lv=100 sex=none hp=507 atk=1 def=999 spe=669 s_atk=996 s_def=990 moves=まるくなる,ころがる,トリプルキック,れんぞくぎり hidden_power=エスパー/41
+グライガー type=じめん/ひこう lv=100 sex=f hp=683 atk=991 def=993 spe=3 s_atk=3 s_def=3 item=ぎんのこな moves=ひかりのかべ,おんがえし,マグニチュード,にほんばれ hidden_power=むし/40
+
+party 2p: 3
+カブトプス type=みず/いわ lv=100 sex=f hp=946 atk=307 def=1 spe=2 s_atk=614 s_def=535 item=きあいのハチマキ moves=なみのり,まるくなる,リフレクター,おんがえし happiness=34 hidden_power=いわ/31
+レディアン type=ひこう/むし lv=1 sex=m hp=389 atk=673 def=997 spe=305 s_atk=101 s_def=196 item=きあいのハチマキ moves=じばく,きしかいせい,まるくなる,サイコウェーブ hidden_power=どく/70
+キマワリ type=くさ lv=1 sex=m hp=646 atk=526 def=365 spe=997 s_atk=2 s_def=738 item=もくたん moves=かみなり,やつあたり,サイコウェーブ,ソーラービーム hidden_power=ゴースト/51
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 219/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 106/256 => yes
+
+turn 2
+choose: 1p=none 2p=move4
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+
+turn 3
+choose: 1p=move4 2p=move3
+1p accuracy: 136/256 => yes
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p triple_kick: 2/3 => 2
+1p crit: 233/256 => no
+1p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move2 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 243/256 => no
+2p crit: 1/256 => yes
+2p damage: 1/39 => 217
+
+turn 5
+choose: 1p=move4 2p=move1
+1p accuracy: 48/256 => yes
+1p crit: 16/256 => yes
+1p damage: 21/39 => 237
+1p triple_kick: 2/3 => 2
+1p crit: 10/256 => yes
+1p damage: 38/39 => 254
+2p crit: 102/256 => no
+2p damage: 25/39 => 241
+
+turn 6
+choose: 1p=move3 2p=move4
+2p crit: 158/256 => no
+2p damage: 33/39 => 249
+
+turn 7
+choose: 1p=move4 2p=move4
+1p accuracy: 41/256 => yes
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+1p triple_kick: 2/3 => 2
+1p crit: 77/256 => no
+1p damage: 35/39 => 251
+2p crit: 152/256 => no
+2p damage: 22/39 => 238
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 229/256 => yes
+2p crit: 54/256 => no
+2p damage: 4/39 => 220

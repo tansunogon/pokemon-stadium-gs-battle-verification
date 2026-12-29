@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+グランブル type=ノーマル lv=50 sex=f hp=353 atk=69 def=134 spe=42 s_atk=124 s_def=158 moves=なきごえ,こうそくいどう,ドわすれ,なみのり hidden_power=かくとう/36
+マリルリ type=みず lv=50 sex=f hp=383 atk=129 def=62 spe=105 s_atk=65 s_def=103 moves=ちいさくなる,はらだいこ,あまえる,くろいきり happiness=207 hidden_power=ほのお/37
+
+party 2p: 2
+ランターン type=みず/でんき lv=50 sex=f hp=515 atk=54 def=83 spe=56 s_atk=80 s_def=103 moves=いばる,じこあんじ,オーロラビーム,げんしのちから happiness=188 hidden_power=でんき/39
+ガラガラ type=じめん lv=50 sex=f hp=492 atk=65 def=141 spe=46 s_atk=108 s_def=74 moves=なみのり,くろいきり,つるぎのまい,あまえる hidden_power=ほのお/35
+
+turn 1
+choose: 1p=move2 2p=move1
+2p accuracy: 20/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+2p secondary: 24/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move4
+both speed_tie: 1/2 => 1p
+1p confusion: 1/2 => yes
+2p crit: 192/256 => no
+2p damage: 13/39 => 229
+2p secondary: 122/256 => no
+
+turn 4
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+1p confusion: 1/2 => yes
+2p crit: 6/256 => yes
+2p damage: 37/39 => 253
+2p secondary: 115/256 => no
+
+turn 5
+choose: 1p=move2 2p=switch2
+
+turn 6
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 14/39 => 230
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 159/256 => no
+2p damage: 24/39 => 240
+
+turn 8
+choose: 1p=switch2 2p=move3
+
+turn 9
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p

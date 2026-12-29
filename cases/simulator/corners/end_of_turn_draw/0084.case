@@ -1,0 +1,24 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=31 atk=160 def=127 spe=99 s_atk=75 s_def=74 moves=まきびし,しめつける,まきつく,みねうち hidden_power=みず/43
+
+party 2p: 1
+ピクシー type=ノーマル lv=50 sex=f hp=15 atk=139 def=65 spe=146 s_atk=67 s_def=93 moves=ナイトヘッド,すなあらし,みねうち,はねる hidden_power=ゴースト/47
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 7/256 => yes
+1p damage: 11/39 => 227
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 3/256 => yes
+2p damage: 7/39 => 223
+
+turn 3
+choose: 1p=move4 2p=move2
+1p crit: 131/256 => no
+1p damage: 15/39 => 231

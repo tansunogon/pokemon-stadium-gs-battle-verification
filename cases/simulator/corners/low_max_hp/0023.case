@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+アーボ type=どく lv=50 sex=f hp=25 atk=87 def=138 spe=113 s_atk=117 s_def=52 moves=はねる,あさのひざし,ねむりごな,あやしいひかり happiness=116 hidden_power=くさ/37
+マンタイン type=みず/ひこう lv=50 sex=m hp=11 atk=57 def=57 spe=158 s_atk=101 s_def=156 moves=みねうち,じこさいせい,にほんばれ,うずしお hidden_power=こおり/53
+
+party 2p: 2
+ニョロボン type=みず/かくとう lv=5 sex=f hp=13 atk=79 def=99 spe=122 s_atk=124 s_def=119 moves=いたみわけ,すなあらし,はねる,ねむりごな hidden_power=でんき/35
+ニドラン♂ type=どく lv=5 sex=m hp=37 atk=148 def=101 spe=155 s_atk=113 s_def=63 moves=はらだいこ,すなあらし,みがわり,あやしいひかり happiness=207 hidden_power=でんき/53
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move4
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move4 2p=move2
+1p confusion: 1/2 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move3
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 1/256 => yes
+1p damage: 12/39 => 228

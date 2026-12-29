@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=764 atk=996 def=276 spe=999 s_atk=991 s_def=524 item=きあいのハチマキ moves=だいもんじ,ころがる,トリプルキック,れんぞくぎり hidden_power=ゴースト/40
+ウツドン type=くさ/どく lv=1 sex=m hp=301 atk=993 def=682 spe=993 s_atk=187 s_def=87 item=きあいのハチマキ moves=ひかりのかべ,やつあたり,マグニチュード,だいもんじ happiness=73 hidden_power=いわ/57
+デリバード type=こおり/ひこう lv=1 sex=f hp=573 atk=881 def=2 spe=993 s_atk=998 s_def=995 item=おうごんのみ moves=にほんばれ,めざめるパワー,つるぎのまい,たいあたり happiness=140 hidden_power=ドラゴン/47
+
+party 2p: 3
+クサイハナ type=くさ/どく lv=1 sex=m hp=805 atk=3 def=994 spe=2 s_atk=982 s_def=3 item=ぎんのこな moves=れんぞくぎり,ひかりのかべ,なみのり,じばく hidden_power=むし/64
+エビワラー type=かくとう lv=100 sex=m hp=506 atk=2 def=636 spe=498 s_atk=994 s_def=382 moves=じばく,はかいこうせん,やつあたり,なみのり hidden_power=かくとう/61
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=404 atk=991 def=126 spe=554 s_atk=1 s_def=50 moves=にほんばれ,ひかりのかべ,なみのり,ソーラービーム happiness=26 hidden_power=むし/61
+
+turn 1
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p accuracy: 225/256 => yes
+1p damage: 1/39 => 217
+
+turn 2
+choose: 1p=move4 2p=switch3
+1p crit: 13/256 => yes
+1p accuracy: 250/256 => no
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 12/256 => yes
+1p accuracy: 93/256 => yes
+1p damage: 17/39 => 233
+2p crit: 87/256 => no
+2p damage: 10/39 => 226
+
+turn 4
+choose: 1p=move4 2p=move1
+1p crit: 101/256 => no
+1p accuracy: 10/256 => yes
+1p damage: 22/39 => 238
+
+turn 5
+choose: 1p=move2 2p=switch2
+1p crit: 18/256 => no
+1p accuracy: 24/256 => yes
+1p damage: 1/39 => 217
+
+turn 6
+choose: 1p=none 2p=move3
+1p crit: 17/256 => yes
+1p accuracy: 48/256 => yes
+1p damage: 34/39 => 250
+2p crit: 13/256 => yes
+
+turn 7
+choose: 1p=none 2p=move1
+1p crit: 4/256 => yes
+1p accuracy: 148/256 => yes
+1p damage: 29/39 => 245
+2p crit: 158/256 => no
+2p damage: 22/39 => 238
+replace: 2p=1
+
+turn 8
+choose: 1p=none 2p=switch3
+1p crit: 128/256 => no
+1p accuracy: 215/256 => yes
+1p damage: 13/39 => 229
+replace: 2p=1

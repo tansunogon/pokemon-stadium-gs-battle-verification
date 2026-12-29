@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ギャロップ type=ほのお lv=50 sex=f hp=175 atk=57 def=99 spe=90 s_atk=146 s_def=63 item=はっかのみ moves=ふぶき,かえんぐるま,いやしのすず,キノコのほうし hidden_power=むし/42
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=243 atk=79 def=138 spe=53 s_atk=111 s_def=84 moves=ねごと,ほえる,トライアタック,れいとうビーム happiness=42 hidden_power=ドラゴン/59
+テッポウオ type=みず lv=50 sex=m hp=151 atk=80 def=106 spe=42 s_atk=69 s_def=153 moves=いやしのすず,キノコのほうし,ねごと,トライアタック hidden_power=でんき/53
+プクリン type=ノーマル lv=50 sex=f hp=180 atk=60 def=104 spe=115 s_atk=145 s_def=83 moves=ほえる,ふぶき,ねむりごな,キノコのほうし happiness=251 hidden_power=こおり/48
+
+party 2p: 3
+バンギラス type=いわ/あく lv=50 sex=f hp=288 atk=72 def=153 spe=83 s_atk=115 s_def=51 item=はっかのみ moves=ねごと,いやしのすず,かえんぐるま,ほえる hidden_power=かくとう/39
+ニドラン♀ type=どく lv=50 sex=f hp=201 atk=49 def=90 spe=130 s_atk=116 s_def=45 item=やけたきのみ moves=ねむりごな,かえんぐるま,みがわり,れいとうビーム happiness=164 hidden_power=ひこう/51
+トゲピー type=ノーマル lv=50 sex=m hp=239 atk=127 def=87 spe=112 s_atk=77 s_def=43 item=やけたきのみ moves=みがわり,トライアタック,バトンタッチ,ねむりごな hidden_power=ひこう/54
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 99/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 101/256 => yes
+1p secondary: 4/256 => yes
+
+turn 2
+choose: 1p=move4 2p=switch3
+1p sleep: 19/19 => 3
+
+turn 3
+choose: 1p=move3 2p=switch2
+
+turn 4
+choose: 1p=switch2 2p=move3
+
+turn 5
+choose: 1p=move3 2p=move1
+2p accuracy: 192/256 => no
+1p crit: 2/256 => yes
+1p damage: 30/39 => 246
+1p secondary: 18/256 => yes
+1p tri_attack: こおり
+
+turn 6
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p
+2p thaw: 175/256 => no
+
+turn 7
+choose: 1p=move2 2p=switch2
+
+turn 8
+choose: 1p=switch2 2p=move1
+2p accuracy: 112/256 => yes
+2p sleep: 15/19 => 3

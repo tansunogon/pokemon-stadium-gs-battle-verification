@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=95 sex=m hp=69 atk=125 def=50 spe=129 s_atk=135 s_def=62 moves=まきびし,ナイトヘッド,すなあらし,だいばくはつ hidden_power=あく/45
+スターミー type=みず/エスパー lv=50 sex=none hp=177 atk=104 def=64 spe=109 s_atk=45 s_def=130 item=きのみ moves=はねる,こらえる,ちきゅうなげ,はかいこうせん hidden_power=あく/57
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=106 atk=59 def=137 spe=93 s_atk=58 s_def=64 item=きせきのみ moves=どろぼう,みらいよち,へんしん,やどりぎのタネ happiness=247 hidden_power=エスパー/31
+
+party 2p: 3
+ゼニガメ type=みず lv=50 sex=m hp=108 atk=130 def=122 spe=12 s_atk=80 s_def=100 moves=ほろびのうた,バトンタッチ,だいばくはつ,じこさいせい hidden_power=はがね/52
+スリープ type=エスパー lv=50 sex=f hp=74 atk=80 def=75 spe=95 s_atk=59 s_def=106 moves=はねる,みらいよち,ふくろだたき,じこさいせい hidden_power=はがね/34
+ゴーリキー type=かくとう lv=50 sex=m hp=147 atk=139 def=46 spe=112 s_atk=99 s_def=56 item=たべのこし moves=ちきゅうなげ,とっしん,だいばくはつ,まきびし happiness=46 hidden_power=ひこう/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p protect: 65/255 => yes
+replace: 2p=3
+2p future_damage: 24/39 => 240
+2p future_accuracy: 73/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move2
+1p protect: 196/255 => no
+2p crit: 256/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 1/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 37/39 => 253
+2p accuracy: 216/256 => yes
+replace: 1p=3
+
+turn 8
+choose: 1p=move4 2p=move1
+1p accuracy: 111/256 => yes

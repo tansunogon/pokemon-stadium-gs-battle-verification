@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+オーダイル type=みず lv=50 sex=m hp=549 atk=2 def=1 spe=994 s_atk=2 s_def=3 item=くろいメガネ moves=めざめるパワー,だいもんじ,はかいこうせん,トリプルキック hidden_power=ゴースト/51
+セレビィ type=くさ/エスパー lv=50 sex=none hp=477 atk=998 def=999 spe=996 s_atk=1 s_def=990 moves=ころがる,ソーラービーム,はかいこうせん,プレゼント happiness=200 hidden_power=はがね/61
+レディアン type=ひこう/むし lv=50 sex=m hp=983 atk=1 def=996 spe=994 s_atk=774 s_def=997 item=やけたきのみ moves=たいあたり,だいもんじ,つるぎのまい,リフレクター hidden_power=ほのお/59
+
+party 2p: 3
+クサイハナ type=くさ/どく lv=1 sex=m hp=482 atk=990 def=1 spe=1 s_atk=505 s_def=509 item=きせきのみ moves=まるくなる,はかいこうせん,リフレクター,ころがる hidden_power=ゴースト/61
+サンダース type=でんき lv=50 sex=m hp=570 atk=995 def=1 spe=3 s_atk=3 s_def=229 item=きあいのハチマキ moves=つるぎのまい,かみなり,プレゼント,リフレクター hidden_power=ほのお/52
+ヌオー type=みず/じめん lv=1 sex=m hp=994 atk=1 def=997 spe=1 s_atk=122 s_def=458 item=おうごんのみ moves=たいあたり,めざめるパワー,きしかいせい,つるぎのまい hidden_power=いわ/61
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 7/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 49/256 => yes
+
+turn 2
+choose: 1p=none 2p=move2
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 119/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=none
+1p accuracy: 230/256 => no
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 2/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move4 2p=move3
+1p accuracy: 75/256 => yes
+1p crit: 9/256 => yes
+1p present: 59/256 => 40
+1p damage: 20/39 => 236
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move2
+1p accuracy: 15/256 => yes
+1p crit: 17/256 => yes
+1p present: 62/256 => 40
+1p damage: 14/39 => 230
+2p crit: 7/256 => yes
+2p damage: 30/39 => 246
+
+turn 7
+choose: 1p=switch3 2p=move1
+2p crit: 115/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 118/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3

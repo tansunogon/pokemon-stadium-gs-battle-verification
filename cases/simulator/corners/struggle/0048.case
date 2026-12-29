@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+ディグダ type=じめん lv=50 sex=f hp=65 atk=139 def=72 spe=153 s_atk=102 s_def=99 moves=バトンタッチ,おいうち,こらえる,たいあたり hidden_power=じめん/34 pp=0,1,2,2
+ペルシアン type=ノーマル lv=50 sex=f hp=81 atk=55 def=141 spe=64 s_atk=147 s_def=62 moves=かなしばり,ねごと,ものまね,おいうち hidden_power=くさ/42 pp=1,2,0,1
+
+party 2p: 2
+ニョロゾ type=みず lv=50 sex=f hp=95 atk=71 def=135 spe=126 s_atk=93 s_def=50 item=ふしぎなきのみ moves=がまん,アンコール,たいあたり,ねむる happiness=60 hidden_power=でんき/36 pp=1,0,1,1
+ゴルダック type=みず lv=50 sex=f hp=135 atk=49 def=56 spe=127 s_atk=95 s_def=41 moves=こらえる,みちづれ,バトンタッチ,アンコール happiness=246 hidden_power=エスパー/31 pp=0,1,2,2
+
+turn 1
+choose: 1p=move3 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move4
+1p protect: 21/255 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 89/256 => no
+1p damage: 7/39 => 223
+replace: 2p=1
+
+turn 4
+choose: 1p=move4 2p=move2
+1p crit: 9/256 => yes
+1p damage: 32/39 => 248
+1p accuracy: 147/256 => yes
+2p encore_turns: 4/4 => 6
+
+turn 5
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 223/256 => yes
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 103/256 => yes
+
+turn 6
+choose: 1p=struggle 2p=move4
+1p crit: 18/256 => no
+1p damage: 8/39 => 224
+
+turn 7
+choose: 1p=struggle 2p=switch2
+1p crit: 6/256 => yes
+1p damage: 27/39 => 243
+replace: 2p=1
+
+turn 8
+choose: 1p=struggle 2p=move1
+1p crit: 223/256 => no
+1p damage: 20/39 => 236

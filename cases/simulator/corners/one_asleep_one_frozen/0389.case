@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ピカチュウ type=でんき lv=50 sex=m hp=182 atk=94 def=146 spe=69 s_atk=153 s_def=57 moves=いびき,キノコのほうし,れいとうビーム,にほんばれ hidden_power=いわ/60
+パラセクト type=くさ/むし lv=50 sex=m hp=156 atk=158 def=77 spe=41 s_atk=50 s_def=52 item=はっかのみ moves=バトンタッチ,ねむりごな,いびき,にほんばれ hidden_power=でんき/61
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=196 atk=156 def=99 spe=74 s_atk=119 s_def=85 item=やけたきのみ moves=にほんばれ,かえんぐるま,いやしのすず,ほえる happiness=92 hidden_power=かくとう/47
+
+party 2p: 4
+ウツドン type=くさ/どく lv=50 sex=f hp=250 atk=94 def=85 spe=65 s_atk=59 s_def=115 item=やけたきのみ moves=れいとうビーム,みがわり,トライアタック,いやしのすず hidden_power=どく/47
+スピアー type=どく/むし lv=50 sex=m hp=211 atk=143 def=141 spe=45 s_atk=94 s_def=41 item=はっかのみ moves=いびき,ほえる,ねむりごな,みがわり hidden_power=ひこう/62
+ニョロボン type=みず/かくとう lv=50 sex=f hp=192 atk=70 def=71 spe=82 s_atk=115 s_def=126 moves=ねごと,トライアタック,バトンタッチ,れいとうビーム hidden_power=じめん/37
+スリーパー type=エスパー lv=50 sex=m hp=183 atk=65 def=102 spe=148 s_atk=53 s_def=90 moves=ねごと,ふぶき,にほんばれ,バトンタッチ hidden_power=ゴースト/69
+
+turn 1
+choose: 1p=move3 2p=switch4
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+1p secondary: 21/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move4
+2p thaw: 22/256 => yes
+
+turn 3
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=switch1 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p sleep: 14/19 => 3
+
+turn 6
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=switch2
+replace: 1p=3
+
+turn 8
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p

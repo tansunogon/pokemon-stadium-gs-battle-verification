@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=959 atk=998 def=784 spe=1 s_atk=1 s_def=2 item=きあいのハチマキ moves=ひかりのかべ,めざめるパワー,あまごい,やつあたり hidden_power=いわ/36
+プクリン type=ノーマル lv=50 sex=f hp=327 atk=733 def=3 spe=231 s_atk=995 s_def=257 item=おうじゃのしるし moves=だいもんじ,めざめるパワー,じばく,ソーラービーム hidden_power=くさ/36
+
+party 2p: 2
+ギャラドス type=みず/ひこう lv=1 sex=f hp=326 atk=991 def=999 spe=1 s_atk=2 s_def=127 item=けむりだま moves=ころがる,ひかりのかべ,リフレクター,あまごい happiness=211 hidden_power=どく/34
+ヨルノズク type=ノーマル/ひこう lv=1 sex=f hp=956 atk=3 def=992 spe=2 s_atk=513 s_def=899 item=せんせいのツメ moves=サイコウェーブ,にほんばれ,ころがる,めざめるパワー hidden_power=はがね/44
+
+turn 1
+choose: 1p=switch2 2p=move1
+2p crit: 85/256 => no
+2p accuracy: 30/256 => yes
+2p damage: 32/39 => 248
+
+turn 2
+choose: 1p=switch1 2p=none
+2p crit: 17/256 => yes
+2p accuracy: 229/256 => yes
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move1 2p=none
+both speed_tie: 1/2 => 1p
+2p crit: 16/256 => yes
+2p accuracy: 251/256 => no
+
+turn 4
+choose: 1p=switch2 2p=move2
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 1/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 11/256 => yes
+1p secondary: 26/256 => no
+replace: 2p=2
+
+turn 6
+choose: 1p=switch1 2p=move4
+2p crit: 18/256 => no
+2p damage: 11/39 => 227
+
+turn 7
+choose: 1p=move3 2p=move4
+2p quick_claw: 60/256 => yes
+2p crit: 88/256 => no
+2p damage: 1/39 => 217
+
+turn 8
+choose: 1p=switch2 2p=move2

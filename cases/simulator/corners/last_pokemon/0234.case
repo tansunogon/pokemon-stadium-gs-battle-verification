@@ -1,0 +1,21 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ヤドキング type=みず/エスパー lv=50 sex=f hp=33 atk=85 def=51 spe=156 s_atk=102 s_def=84 moves=だいばくはつ,すてみタックル,じごくぐるま,みらいよち hidden_power=みず/50
+
+party 2p: 2
+ヒメグマ type=ノーマル lv=50 sex=f hp=19 atk=85 def=108 spe=132 s_atk=43 s_def=148 moves=すなあらし,じごくぐるま,だいばくはつ,みらいよち happiness=233 hidden_power=じめん/31
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=67 atk=88 def=78 spe=101 s_atk=108 s_def=84 item=きあいのハチマキ moves=まきつく,のろい,じばく,どくどく hidden_power=あく/41
+
+turn 1
+choose: 1p=move4 2p=move2
+2p crit: 114/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 46/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 4/256 => yes
+1p damage: 15/39 => 231

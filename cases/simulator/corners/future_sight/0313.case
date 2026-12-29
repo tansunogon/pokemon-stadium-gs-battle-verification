@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+ブルー type=ノーマル lv=50 sex=f hp=32 atk=65 def=80 spe=130 s_atk=134 s_def=46 item=ひかりのこな moves=ミラーコート,みらいよち,こらえる,バトンタッチ hidden_power=くさ/49
+カビゴン type=ノーマル lv=50 sex=m hp=32 atk=141 def=157 spe=77 s_atk=103 s_def=98 item=ひかりのこな moves=はねる,みらいよち,みがわり,ミラーコート hidden_power=かくとう/59
+スターミー type=みず/エスパー lv=50 sex=none hp=28 atk=128 def=90 spe=58 s_atk=132 s_def=109 item=きあいのハチマキ moves=ほえる,おいうち,カウンター,みらいよち hidden_power=こおり/36
+
+party 2p: 3
+キマワリ type=くさ lv=50 sex=m hp=55 atk=71 def=125 spe=71 s_atk=157 s_def=101 moves=みがわり,はかいこうせん,こらえる,みらいよち hidden_power=みず/57
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=94 atk=47 def=63 spe=131 s_atk=47 s_def=65 moves=あなをほる,みらいよち,ミラーコート,ほえる hidden_power=くさ/67
+ニドラン♀ type=どく lv=50 sex=f hp=58 atk=75 def=48 spe=153 s_atk=46 s_def=83 moves=ほえる,まもる,みらいよち,そらをとぶ hidden_power=はがね/62
+
+turn 1
+choose: 1p=move4 2p=move1
+replace: 1p=2
+
+turn 2
+choose: 1p=move4 2p=move4
+
+turn 3
+choose: 1p=move3 2p=switch2
+
+turn 4
+choose: 1p=move4 2p=move1
+2p future_damage: 23/39 => 239
+2p future_accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move3 2p=none
+2p crit: 1/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 235/256 => yes
+
+turn 6
+choose: 1p=move4 2p=switch3
+
+turn 7
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=move1 2p=switch3
+1p force_switch: 1

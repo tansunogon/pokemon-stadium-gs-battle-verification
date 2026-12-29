@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ツボツボ type=むし/いわ lv=55 sex=m hp=57 atk=51 def=77 spe=101 s_atk=104 s_def=68 item=たべのこし moves=ナイトヘッド,あさのひざし,いたみわけ,ふきとばし happiness=74 hidden_power=ゴースト/63
+ニドリーノ type=どく lv=50 sex=m hp=58 atk=140 def=96 spe=57 s_atk=47 s_def=82 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,みらいよち hidden_power=ドラゴン/44
+ディグダ type=じめん lv=50 sex=m hp=92 atk=73 def=111 spe=70 s_atk=65 s_def=110 item=たべのこし moves=リフレクター,どくどく,アンコール,じたばた hidden_power=エスパー/70
+ゴーリキー type=かくとう lv=50 sex=f hp=88 atk=114 def=57 spe=77 s_atk=72 s_def=63 moves=なみのり,じたばた,ねむる,カウンター hidden_power=ほのお/42
+
+party 2p: 3
+ニドリーナ type=どく lv=50 sex=f hp=62 atk=100 def=70 spe=72 s_atk=68 s_def=135 moves=ちきゅうなげ,あさのひざし,まきつく,じばく happiness=247 hidden_power=いわ/47
+ピカチュウ type=でんき lv=50 sex=m hp=81 atk=58 def=40 spe=78 s_atk=56 s_def=103 moves=ちきゅうなげ,まきびし,はねる hidden_power=ほのお/56
+パウワウ type=みず lv=50 sex=m hp=180 atk=91 def=91 spe=70 s_atk=99 s_def=98 item=きあいのハチマキ moves=どくどく,リフレクター,はかいこうせん,ほろびのうた hidden_power=あく/54
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=switch1
+replace: 2p=2
+
+turn 6
+choose: 1p=switch4 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 27/39 => 243
+replace: 2p=3

@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ヤドラン type=みず/エスパー lv=50 sex=f hp=153 atk=89 def=89 spe=145 s_atk=127 s_def=92 moves=まきびし,ちきゅうなげ,はらだいこ,へんしん hidden_power=かくとう/42
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=27 atk=134 def=115 spe=98 s_atk=131 s_def=123 moves=はねる,なみのり,みちづれ,まきつく hidden_power=くさ/31
+スイクン type=みず lv=50 sex=none hp=95 atk=61 def=75 spe=95 s_atk=131 s_def=102 item=たべのこし moves=ほろびのうた,がまん,くろいまなざし,リフレクター hidden_power=ひこう/42
+
+party 2p: 2
+ラッタ type=ノーマル lv=50 sex=f hp=52 atk=40 def=60 spe=45 s_atk=65 s_def=117 item=たべのこし moves=ほろびのうた,バトンタッチ,みねうち,あやしいひかり hidden_power=みず/44
+ポニータ type=ほのお lv=50 sex=f hp=103 atk=41 def=79 spe=61 s_atk=60 s_def=132 moves=はねる,なみのり,はかいこうせん,きしかいせい happiness=74 hidden_power=みず/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245

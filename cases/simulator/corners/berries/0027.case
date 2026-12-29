@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+ヤドラン type=みず/エスパー lv=50 sex=f hp=56 atk=111 def=80 spe=92 s_atk=108 s_def=59 item=きのみジュース moves=やどりぎのタネ,まきびし,はらだいこ,こらえる hidden_power=でんき/44
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=67 atk=108 def=41 spe=99 s_atk=136 s_def=77 item=きのみ moves=ナイトヘッド,どくどく,やどりぎのタネ,まきつく hidden_power=ひこう/46
+スリーパー type=エスパー lv=50 sex=f hp=50 atk=66 def=120 spe=137 s_atk=71 s_def=111 item=きあいのハチマキ moves=みだれづき,こらえる,バトンタッチ,れんぞくパンチ hidden_power=ひこう/33
+
+party 2p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=34 atk=105 def=68 spe=82 s_atk=64 s_def=60 item=おうごんのみ moves=どろぼう,ナイトヘッド,みねうち,バトンタッチ hidden_power=でんき/64
+キマワリ type=くさ lv=50 sex=f hp=51 atk=100 def=114 spe=132 s_atk=125 s_def=78 item=きせきのみ moves=はらだいこ,みだれづき,みねうち,れんぞくパンチ hidden_power=いわ/37
+サイホーン type=じめん/いわ lv=50 sex=f hp=53 atk=59 def=132 spe=127 s_atk=155 s_def=102 item=きせきのみ moves=どろぼう,どくどく,みがわり,すなあらし happiness=84 hidden_power=はがね/39
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 13/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 45/256 => yes
+replace: 1p=3
+
+turn 2
+choose: 1p=switch2 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move4
+2p accuracy: 218/256 => no
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+1p accuracy: 217/256 => no
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 2/256 => yes
+2p damage: 11/39 => 227
+1p accuracy: 216/256 => yes
+1p crit: 4/256 => yes
+1p damage: 7/39 => 223
+1p trap_turns: 3/4 => 5
+
+turn 6
+choose: 1p=switch3 2p=move1
+
+turn 7
+choose: 1p=move4 2p=switch3
+1p accuracy: 217/256 => no
+1p crit: 11/256 => yes
+1p damage: 30/39 => 246
+
+turn 8
+choose: 1p=move3 2p=switch2
+replace: 2p=3

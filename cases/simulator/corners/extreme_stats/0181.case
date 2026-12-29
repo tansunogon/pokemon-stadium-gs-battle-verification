@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=906 atk=452 def=994 spe=994 s_atk=997 s_def=408 moves=ひかりのかべ,マグニチュード,あまごい,やつあたり happiness=199 hidden_power=いわ/44
+イノムー type=こおり/じめん lv=1 sex=f hp=326 atk=997 def=122 spe=752 s_atk=1 s_def=2 item=とけないこおり moves=はかいこうせん,かみなり,なみのり,めざめるパワー hidden_power=あく/41
+ルージュラ type=こおり/エスパー lv=1 sex=f hp=709 atk=1 def=996 spe=514 s_atk=1 s_def=362 moves=つるぎのまい,あまごい,やつあたり,かみなり hidden_power=じめん/44
+
+party 2p: 3
+ナッシー type=くさ/エスパー lv=50 sex=f hp=585 atk=990 def=1 spe=123 s_atk=2 s_def=2 item=とけないこおり moves=たいあたり,ころがる,ひかりのかべ,あまごい hidden_power=かくとう/39
+ヘルガー type=ほのお/あく lv=100 sex=m hp=955 atk=2 def=935 spe=1 s_atk=110 s_def=915 moves=おんがえし,まるくなる,つるぎのまい,なみのり hidden_power=いわ/66
+ライコウ type=でんき lv=50 sex=none hp=479 atk=342 def=992 spe=190 s_atk=105 s_def=1 item=はかいのいでんし moves=ソーラービーム,トリプルキック,あまごい,おんがえし happiness=161 hidden_power=ひこう/51
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 174/256 => no
+1p damage: 39/39 => 255
+replace: 2p=3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p confuse_turns: 2/4 => 3
+2p confusion: 2/2 => no
+2p accuracy: 144/256 => yes
+2p crit: 10/256 => yes
+2p damage: 30/39 => 246
+2p triple_kick: 2/3 => 2
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 3/256 => yes
+1p magnitude: 160/256 => 7
+1p damage: 31/39 => 247
+2p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move2 2p=move3
+1p crit: 5/256 => yes
+1p magnitude: 52/256 => 6
+1p damage: 26/39 => 242
+
+turn 5
+choose: 1p=move1 2p=switch2
+
+turn 6
+choose: 1p=move1 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move1
+1p crit: 4/256 => yes
+1p magnitude: 112/256 => 7
+1p damage: 18/39 => 234
+2p crit: 15/256 => yes
+2p damage: 17/39 => 233
+
+turn 8
+choose: 1p=switch3 2p=move1
+2p crit: 18/256 => no
+2p damage: 34/39 => 250

@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+デルビル type=ほのお/あく lv=50 sex=m hp=115 atk=115 def=131 spe=56 s_atk=124 s_def=112 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,ゆびをふる,じたばた hidden_power=ほのお/65
+ビリリダマ type=でんき lv=50 sex=none hp=176 atk=121 def=88 spe=172 s_atk=128 s_def=139 moves=ちきゅうなげ,まきびし,だいばくはつ,じこさいせい hidden_power=ドラゴン/35
+パラス type=くさ/むし lv=50 sex=f hp=148 atk=76 def=54 spe=123 s_atk=41 s_def=97 item=せんせいのツメ moves=じこさいせい,くろいまなざし,はかいこうせん,なみのり hidden_power=かくとう/44
+
+party 2p: 3
+ニョロボン type=みず/かくとう lv=100 sex=f hp=57 atk=76 def=84 spe=169 s_atk=48 s_def=86 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,ギガドレイン hidden_power=じめん/35
+フリーザー type=こおり/ひこう lv=50 sex=none hp=64 atk=86 def=71 spe=63 s_atk=113 s_def=102 moves=はねる,ちきゅうなげ,あさのひざし,あやしいひかり hidden_power=エスパー/31
+ピチュー type=でんき lv=50 sex=f hp=153 atk=68 def=88 spe=65 s_atk=66 s_def=70 moves=たいあたり,こらえる,いやしのすず,ミラーコート happiness=89 hidden_power=むし/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move4
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+1p quick_claw: 51/256 => yes
+1p crit: 234/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 184/256 => yes
+2p crit: 13/256 => yes
+2p damage: 11/39 => 227
+2p accuracy: 243/256 => no

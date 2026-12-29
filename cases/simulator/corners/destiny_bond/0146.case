@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+テッポウオ type=みず lv=50 sex=m hp=46 atk=62 def=56 spe=152 s_atk=160 s_def=85 item=きあいのハチマキ moves=れんぞくパンチ,みちづれ,まきびし,はかいこうせん happiness=150 hidden_power=みず/59
+トゲピー type=ノーマル lv=50 sex=f hp=55 atk=47 def=88 spe=75 s_atk=82 s_def=141 item=きあいのハチマキ moves=みがわり,みちづれ,みらいよち,どくどく happiness=48 hidden_power=ゴースト/37
+サンドパン type=じめん lv=50 sex=f hp=59 atk=130 def=130 spe=93 s_atk=83 s_def=95 item=せんせいのツメ moves=やどりぎのタネ,みちづれ,まきびし,どくどく happiness=108 hidden_power=みず/37
+
+party 2p: 3
+ギャラドス type=みず/ひこう lv=50 sex=f hp=52 atk=41 def=99 spe=101 s_atk=148 s_def=51 moves=じばく,みがわり,まきびし,みちづれ hidden_power=はがね/31
+カメックス type=みず lv=50 sex=m hp=13 atk=128 def=154 spe=92 s_atk=63 s_def=129 item=きあいのハチマキ moves=みがわり,おいうち,みらいよち,みちづれ happiness=190 hidden_power=くさ/54
+プテラ type=ひこう/いわ lv=50 sex=m hp=36 atk=118 def=101 spe=111 s_atk=116 s_def=96 item=せんせいのツメ moves=みらいよち,れんぞくパンチ,みちづれ,はかいこうせん happiness=41 hidden_power=でんき/33
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 3/256 => yes
+2p damage: 32/39 => 248
+1p focus_band: 226/256 => no
+replace: 1p=3 2p=3
+
+turn 2
+choose: 1p=move3 2p=move3
+both claw_order: 2/2 => 2p
+2p quick_claw: 9/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move4
+both claw_order: 1/2 => 1p
+1p quick_claw: 60/256 => yes
+2p crit: 3/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 112/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move4 2p=none
+2p quick_claw: 60/256 => yes
+1p accuracy: 217/256 => no
+
+turn 5
+choose: 1p=move2 2p=move4
+2p quick_claw: 61/256 => no
+2p crit: 17/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 249/256 => no
+
+turn 6
+choose: 1p=move4 2p=switch2
+1p accuracy: 216/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move2
+2p crit: 5/256 => yes
+2p damage: 15/39 => 231

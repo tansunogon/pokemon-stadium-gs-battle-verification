@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+ジュゴン type=みず/こおり lv=50 sex=f hp=63 atk=65 def=147 spe=147 s_atk=152 s_def=79 item=おうごんのみ moves=どろぼう,はらだいこ,れんぞくパンチ,すなあらし hidden_power=みず/38
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=63 atk=114 def=53 spe=93 s_atk=86 s_def=47 item=きあいのハチマキ moves=ナイトヘッド,れんぞくパンチ,まきつく,こらえる hidden_power=でんき/32
+ウリムー type=こおり/じめん lv=50 sex=f hp=20 atk=111 def=135 spe=145 s_atk=52 s_def=119 item=きあいのハチマキ moves=れんぞくパンチ,みだれづき,こらえる,みねうち hidden_power=どく/44
+
+party 2p: 3
+ベトベター type=どく lv=50 sex=f hp=25 atk=145 def=141 spe=65 s_atk=63 s_def=132 item=きあいのハチマキ moves=みがわり,どろぼう,いたみわけ,はらだいこ hidden_power=ひこう/41
+パルシェン type=みず/こおり lv=50 sex=f hp=67 atk=120 def=51 spe=90 s_atk=103 s_def=51 item=きのみ moves=まきびし,みがわり,ナイトヘッド,まきつく happiness=246 hidden_power=くさ/46
+ピチュー type=でんき lv=50 sex=f hp=58 atk=59 def=104 spe=79 s_atk=62 s_def=158 item=きせきのみ moves=やどりぎのタネ,はらだいこ,みだれづき,どろぼう happiness=104 hidden_power=ゴースト/40
+
+turn 1
+choose: 1p=switch3 2p=move4
+
+turn 2
+choose: 1p=move4 2p=move3
+1p crit: 147/256 => no
+1p damage: 6/39 => 222
+
+turn 3
+choose: 1p=move1 2p=switch3
+1p accuracy: 18/256 => yes
+1p crit: 45/256 => no
+1p damage: 28/39 => 244
+1p multi_hit: 7/8 => 4
+1p crit: 11/256 => yes
+1p damage: 15/39 => 231
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p crit: 215/256 => no
+1p damage: 5/39 => 221
+
+turn 4
+choose: 1p=move4 2p=switch2
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 5/256 => yes
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p multi_hit: 3/8 => 2
+1p crit: 7/256 => yes
+1p damage: 1/39 => 217
+replace: 2p=3
+
+turn 6
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=switch3 2p=move2
+2p crit: 29/256 => no
+2p damage: 2/39 => 218
+2p secondary: 172/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+1p accuracy: 188/256 => yes
+1p crit: 18/256 => no
+1p damage: 1/39 => 217
+1p multi_hit: 5/8 => 3
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+2p focus_band: 172/256 => no
+replace: 2p=3

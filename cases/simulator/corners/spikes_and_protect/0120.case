@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+キマワリ type=くさ lv=10 sex=m hp=142 atk=139 def=79 spe=181 s_atk=95 s_def=128 moves=まきびし,ナイトヘッド,ゆびをふる,ミラーコート hidden_power=あく/64
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=82 atk=99 def=113 spe=87 s_atk=131 s_def=69 item=きせきのみ moves=はねる,みきり,なみのり,ふくろだたき happiness=168 hidden_power=はがね/48
+カポエラー type=かくとう lv=50 sex=m hp=83 atk=67 def=58 spe=139 s_atk=67 s_def=97 item=たべのこし moves=しんぴのまもり,いたみわけ,のろい,たいあたり hidden_power=くさ/55
+
+party 2p: 4
+バリヤード type=エスパー lv=50 sex=f hp=11 atk=122 def=117 spe=60 s_atk=104 s_def=43 moves=ほろびのうた,バトンタッチ,ふきとばし,まもる happiness=41 hidden_power=ドラゴン/41
+ケーシィ type=エスパー lv=50 sex=m hp=195 atk=87 def=79 spe=87 s_atk=102 s_def=62 moves=はねる,みらいよち,へんしん,ねむりごな happiness=60 hidden_power=むし/38
+ウソッキー type=いわ lv=50 sex=m hp=151 atk=62 def=134 spe=102 s_atk=130 s_def=90 item=きあいのハチマキ moves=ちきゅうなげ,あやしいひかり,のろい,とっしん hidden_power=ドラゴン/53
+エンテイ type=ほのお lv=50 sex=none hp=153 atk=137 def=110 spe=117 s_atk=65 s_def=64 item=きのみ moves=でんじは,こうそくスピン,みらいよち,ほえる hidden_power=じめん/45
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 2/2 => 2p
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+1p protect: 182/255 => yes
+replace: 2p=4
+2p future_damage: 13/39 => 229
+
+turn 6
+choose: 1p=move2 2p=move4
+1p protect: 127/255 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+1p crit: 34/256 => no
+1p damage: 20/39 => 236
+replace: 2p=3
+
+turn 8
+choose: 1p=move3 2p=move3
+1p crit: 4/256 => yes
+1p damage: 27/39 => 243
+2p focus_band: 213/256 => no

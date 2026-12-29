@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+スリープ type=エスパー lv=50 sex=f hp=35 atk=86 def=73 spe=44 s_atk=88 s_def=112 moves=やどりぎのタネ,だいばくはつ,のろい,まきつく happiness=154 hidden_power=かくとう/47
+
+party 2p: 1
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=44 atk=47 def=154 spe=124 s_atk=143 s_def=59 moves=じばく,みがわり,みらいよち,まきつく happiness=166 hidden_power=でんき/36
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 229/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 12/256 => yes
+2p damage: 11/39 => 227

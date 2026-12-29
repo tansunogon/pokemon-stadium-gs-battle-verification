@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+クロバット type=どく/ひこう lv=50 sex=m hp=262 atk=107 def=128 spe=102 s_atk=136 s_def=123 item=きせきのみ moves=あやしいひかり,でんじは,ころがる,ロケットずつき hidden_power=くさ/56
+カイロス type=むし lv=50 sex=f hp=312 atk=83 def=102 spe=78 s_atk=139 s_def=80 item=きせきのみ moves=まもる,でんじは,あばれる,げきりん happiness=178 hidden_power=でんき/32
+
+party 2p: 2
+マルマイン type=でんき lv=50 sex=none hp=156 atk=41 def=57 spe=46 s_atk=150 s_def=41 moves=あなをほる,ころがる,あやしいひかり,れいとうビーム happiness=222 hidden_power=でんき/68
+サワムラー type=かくとう lv=50 sex=m hp=322 atk=63 def=53 spe=97 s_atk=118 s_def=90 moves=でんじは,れんぞくぎり,れいとうビーム,げきりん happiness=189 hidden_power=むし/67
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 228/256 => no
+1p accuracy: 70/256 => yes
+1p damage: 20/39 => 236
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=none 2p=move4
+1p crit: 5/256 => yes
+1p accuracy: 1/256 => yes
+1p damage: 5/39 => 221
+2p crit: 6/256 => yes
+2p damage: 12/39 => 228
+2p secondary: 216/256 => no
+
+turn 3
+choose: 1p=none 2p=move3
+1p crit: 155/256 => no
+1p accuracy: 230/256 => no
+2p confuse_turns: 4/4 => 5
+
+turn 4
+choose: 1p=move2 2p=move1
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=none
+1p confusion: 1/2 => yes
+2p crit: 9/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+1p confusion: 2/2 => no
+2p paralysis: 108/256 => no
+2p crit: 5/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 89/256 => no
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move1
+1p rampage_turns: 1/2 => 2
+1p crit: 9/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2
+
+turn 8
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 18/256 => no
+1p damage: 27/39 => 243

@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 3
+ヤドン type=みず/エスパー lv=50 sex=f hp=43 atk=143 def=158 spe=143 s_atk=77 s_def=151 item=おうじゃのしるし moves=にどげり,カウンター,みがわり,どくどく hidden_power=ドラゴン/42
+クロバット type=どく/ひこう lv=50 sex=f hp=78 atk=99 def=121 spe=128 s_atk=50 s_def=94 moves=みがわり,いかりのまえば,カウンター,ギガドレイン happiness=93 hidden_power=かくとう/33
+シャワーズ type=みず lv=50 sex=m hp=117 atk=90 def=52 spe=74 s_atk=85 s_def=121 item=おうじゃのしるし moves=とっしん,トリプルキック,みがわり,にどげり happiness=58 hidden_power=いわ/67
+
+party 2p: 3
+ウインディ type=ほのお lv=50 sex=m hp=102 atk=101 def=139 spe=44 s_atk=147 s_def=83 item=おうじゃのしるし moves=ダブルニードル,とっしん,みがわり,じばく hidden_power=エスパー/59
+ジュゴン type=みず/こおり lv=50 sex=m hp=41 atk=54 def=154 spe=93 s_atk=117 s_def=130 item=おうじゃのしるし moves=みがわり,はかいこうせん,がまん,いたみわけ hidden_power=エスパー/51
+シャワーズ type=みず lv=50 sex=m hp=87 atk=107 def=103 spe=70 s_atk=122 s_def=65 item=おうじゃのしるし moves=いかりのまえば,ギガドレイン,みがわり,みだれづき hidden_power=でんき/69
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 41/256 => no
+1p damage: 18/39 => 234
+1p crit: 187/256 => no
+1p damage: 15/39 => 231
+1p kings_rock: 29/256 => yes
+
+turn 2
+choose: 1p=switch3 2p=move4
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+replace: 1p=2 2p=3
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 177/256 => yes
+2p accuracy: 22/256 => yes
+2p crit: 7/256 => yes
+2p damage: 16/39 => 232
+2p multi_hit: 3/8 => 2
+2p crit: 127/256 => no
+2p damage: 13/39 => 229
+2p kings_rock: 23/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+
+turn 5
+choose: 1p=move2 2p=move4
+1p accuracy: 11/256 => yes
+2p accuracy: 217/256 => no
+2p crit: 70/256 => no
+2p damage: 29/39 => 245
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 230/256 => no
+
+turn 7
+choose: 1p=move1 2p=move3
+
+turn 8
+choose: 1p=move2 2p=move2
+1p accuracy: 180/256 => yes
+2p crit: 5/256 => yes
+2p damage: 13/39 => 229

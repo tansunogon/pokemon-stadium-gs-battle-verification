@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=55 atk=124 def=143 spe=145 s_atk=122 s_def=127 item=にがいきのみ moves=ちょうおんぱ,あやしいひかり,メロメロ,がまん hidden_power=でんき/49
+ウインディ type=ほのお lv=50 sex=f hp=41 atk=100 def=114 spe=106 s_atk=104 s_def=151 moves=でんじは,みがわり,ねむる,あやしいひかり hidden_power=ほのお/36
+
+party 2p: 2
+メタモン type=ノーマル lv=50 sex=none hp=78 atk=53 def=54 spe=147 s_atk=51 s_def=51 item=おうじゃのしるし moves=しんぴのまもり,のろい,でんじは,ばくれつパンチ hidden_power=はがね/47
+ニドラン♀ type=どく lv=50 sex=f hp=80 atk=77 def=43 spe=130 s_atk=48 s_def=136 item=おうじゃのしるし moves=ばくれつパンチ,でんじは,リフレクター,みがわり hidden_power=ほのお/51
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 8/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 112/256 => yes
+2p secondary: 255/256 => yes
+2p confuse_turns: 1/4 => 2
+1p bide_turns: 1/2 => 3
+
+turn 2
+choose: 1p=move3 2p=move3
+1p paralysis: 151/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+1p paralysis: 46/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+1p paralysis: 224/256 => no
+
+turn 5
+choose: 1p=move3 2p=move3
+1p paralysis: 117/256 => no
+
+turn 6
+choose: 1p=move1 2p=move1
+1p paralysis: 64/256 => no
+1p accuracy: 239/256 => no
+
+turn 7
+choose: 1p=move3 2p=move4
+2p crit: 162/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 210/256 => no
+2p secondary: 255/256 => yes
+1p paralysis: 63/256 => yes
+
+turn 8
+choose: 1p=switch2 2p=move2

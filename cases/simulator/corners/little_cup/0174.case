@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+サナギラス type=じめん/いわ lv=5 sex=m hp=24 atk=19 def=12 spe=12 s_atk=18 s_def=19 item=まひなおしのみ moves=どくどく,れいとうビーム,ねむりごな,じばく happiness=95 hidden_power=ひこう/66
+ヒトデマン type=みず lv=5 sex=none hp=24 atk=19 def=14 spe=15 s_atk=21 s_def=5 moves=おいうち,ソニックブーム,れいとうビーム,みがわり happiness=183 hidden_power=いわ/38
+ピジョン type=ノーマル/ひこう lv=5 sex=m hp=22 atk=24 def=21 spe=25 s_atk=23 s_def=9 item=とけないこおり moves=ねむりごな,ソニックブーム,みがわり,おいうち hidden_power=かくとう/67
+
+party 2p: 3
+ビリリダマ type=でんき lv=5 sex=none hp=21 atk=5 def=24 spe=18 s_atk=9 s_def=22 item=にがいきのみ moves=りゅうのいかり,ソニックブーム,みがわり,ねむりごな hidden_power=あく/40
+ナッシー type=くさ/エスパー lv=5 sex=m hp=40 atk=12 def=24 spe=14 s_atk=14 s_def=11 item=じしゃく moves=みらいよち,すなあらし,れいとうビーム,じばく happiness=177 hidden_power=でんき/63
+ホーホー type=ノーマル/ひこう lv=5 sex=f hp=29 atk=17 def=18 spe=20 s_atk=12 s_def=23 item=でんきだま moves=すなあらし,れいとうビーム,おいうち,りゅうのいかり happiness=35 hidden_power=あく/48
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 131/256 => no
+1p damage: 12/39 => 228
+replace: 1p=3 2p=3
+
+turn 2
+choose: 1p=move4 2p=move2
+1p crit: 225/256 => no
+1p damage: 27/39 => 243
+2p crit: 138/256 => no
+2p damage: 20/39 => 236
+2p secondary: 121/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=move3
+2p crit: 6/256 => yes
+2p damage: 31/39 => 247
+
+turn 4
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 20/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+1p accuracy: 206/256 => yes
+2p thaw: 81/256 => no
+
+turn 6
+choose: 1p=move4 2p=move2
+2p thaw: 1/256 => yes
+
+turn 7
+choose: 1p=move4 2p=switch2
+
+turn 8
+choose: 1p=move4 2p=move1

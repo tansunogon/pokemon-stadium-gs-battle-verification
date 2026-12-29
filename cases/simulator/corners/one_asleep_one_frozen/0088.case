@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+シードラ type=みず lv=50 sex=f hp=250 atk=120 def=112 spe=78 s_atk=133 s_def=153 item=やけたきのみ moves=バトンタッチ,ふぶき,ほえる,トライアタック hidden_power=あく/39
+ランターン type=みず/でんき lv=50 sex=m hp=177 atk=158 def=55 spe=44 s_atk=84 s_def=80 item=はっかのみ moves=ねむる,いびき,れいとうビーム,ねごと hidden_power=ドラゴン/64
+カメール type=みず lv=50 sex=m hp=178 atk=153 def=155 spe=75 s_atk=98 s_def=112 moves=キノコのほうし,にほんばれ,みがわり,ねむりごな hidden_power=ほのお/52
+ブーバー type=ほのお lv=50 sex=f hp=269 atk=96 def=84 spe=70 s_atk=126 s_def=64 moves=ねごと,キノコのほうし,れいとうビーム,トライアタック hidden_power=みず/41
+
+party 2p: 3
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=184 atk=80 def=60 spe=86 s_atk=116 s_def=111 moves=いびき,ねごと,ねむりごな,キノコのほうし hidden_power=かくとう/69
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=159 atk=147 def=87 spe=131 s_atk=147 s_def=56 item=やけたきのみ moves=ほえる,みがわり,にほんばれ,せいなるほのお hidden_power=あく/52
+ガルーラ type=ノーマル lv=50 sex=f hp=237 atk=66 def=141 spe=124 s_atk=54 s_def=157 moves=ほえる,みがわり,ねむりごな,トライアタック hidden_power=でんき/56
+
+turn 1
+choose: 1p=switch4 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=switch4 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 108/256 => yes
+2p sleep: 3/19 => 2
+1p sleep_talk: トライアタック
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p secondary: 52/256 => no
+
+turn 5
+choose: 1p=switch3 2p=move3
+2p accuracy: 252/256 => no
+
+turn 6
+choose: 1p=switch1 2p=move4
+
+turn 7
+choose: 1p=switch3 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 8
+choose: 1p=switch2 2p=move3

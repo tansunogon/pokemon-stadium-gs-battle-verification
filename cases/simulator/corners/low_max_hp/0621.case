@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+ストライク type=ひこう/むし lv=50 sex=f hp=33 atk=100 def=63 spe=72 s_atk=82 s_def=137 item=たべのこし moves=すなあらし,どくのこな,あやしいひかり,はらだいこ hidden_power=ゴースト/35
+マリルリ type=みず lv=50 sex=m hp=13 atk=72 def=41 spe=124 s_atk=89 s_def=73 moves=すなあらし,みがわり,まきつく,みねうち hidden_power=ほのお/62
+ベトベトン type=どく lv=50 sex=m hp=31 atk=136 def=115 spe=132 s_atk=141 s_def=115 item=たべのこし moves=にほんばれ,のろい,みがわり,すなあらし hidden_power=ゴースト/70
+
+party 2p: 4
+ハリーセン type=みず/どく lv=5 sex=f hp=29 atk=78 def=109 spe=137 s_atk=59 s_def=108 moves=ねむりごな,あくむ,はらだいこ,じこさいせい hidden_power=ゴースト/40
+フシギダネ type=くさ/どく lv=50 sex=f hp=13 atk=133 def=121 spe=67 s_atk=83 s_def=142 moves=ねむりごな,はねる,ほのおのうず,はらだいこ hidden_power=じめん/40
+メガニウム type=くさ lv=5 sex=m hp=28 atk=100 def=54 spe=47 s_atk=116 s_def=111 item=たべのこし moves=どくどく,はねる,どくのこな,いたみわけ hidden_power=ほのお/42
+ケンタロス type=ノーマル lv=50 sex=m hp=30 atk=141 def=158 spe=71 s_atk=88 s_def=150 moves=みねうち,うずしお,のろい,どくのこな hidden_power=ドラゴン/51
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move4 2p=move3
+
+turn 3
+choose: 1p=switch2 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move2
+1p crit: 222/256 => no
+1p damage: 2/39 => 218
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+1p accuracy: 216/256 => yes
+1p crit: 101/256 => no
+1p damage: 34/39 => 250
+1p trap_turns: 4/4 => 6
+
+turn 6
+choose: 1p=move3 2p=move2
+1p accuracy: 164/256 => yes
+1p crit: 76/256 => no
+1p damage: 30/39 => 246
+
+turn 7
+choose: 1p=move3 2p=move3
+1p accuracy: 186/256 => yes
+1p crit: 93/256 => no
+1p damage: 3/39 => 219
+replace: 2p=2
+
+turn 8
+choose: 1p=move3 2p=move1
+1p accuracy: 216/256 => yes
+1p crit: 3/256 => yes
+1p damage: 8/39 => 224
+1p trap_turns: 2/4 => 4
+2p accuracy: 187/256 => yes
+2p sleep: 8/19 => 2

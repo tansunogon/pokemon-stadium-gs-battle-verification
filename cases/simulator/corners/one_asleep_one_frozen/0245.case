@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+カメール type=みず lv=50 sex=m hp=182 atk=108 def=68 spe=148 s_atk=81 s_def=142 item=やけたきのみ moves=ねむりごな,キノコのほうし,ふぶき,いやしのすず hidden_power=エスパー/44
+サンド type=じめん lv=50 sex=f hp=253 atk=119 def=64 spe=133 s_atk=41 s_def=103 item=きせきのみ moves=にほんばれ,いやしのすず,かえんぐるま,キノコのほうし happiness=218 hidden_power=かくとう/32
+ブビィ type=ほのお lv=50 sex=f hp=300 atk=70 def=69 spe=56 s_atk=123 s_def=63 moves=にほんばれ,ねむりごな,ほえる,キノコのほうし happiness=178 hidden_power=エスパー/39
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=196 atk=116 def=135 spe=86 s_atk=84 s_def=47 item=やけたきのみ moves=いびき,れいとうビーム,かえんぐるま,にほんばれ happiness=136 hidden_power=エスパー/62
+
+party 2p: 4
+ニョロゾ type=みず lv=50 sex=m hp=202 atk=42 def=47 spe=72 s_atk=153 s_def=146 item=やけたきのみ moves=キノコのほうし,ねごと,トライアタック,バトンタッチ happiness=114 hidden_power=いわ/57
+タマタマ type=くさ/エスパー lv=50 sex=m hp=263 atk=144 def=91 spe=136 s_atk=70 s_def=69 item=はっかのみ moves=ねむりごな,トライアタック,ほえる,ふぶき hidden_power=ひこう/63
+ソーナンス type=エスパー lv=50 sex=m hp=283 atk=59 def=84 spe=104 s_atk=89 s_def=72 item=はっかのみ moves=ふぶき,かえんぐるま,みがわり,キノコのほうし hidden_power=むし/67
+スリープ type=エスパー lv=50 sex=m hp=268 atk=86 def=70 spe=47 s_atk=50 s_def=74 moves=にほんばれ,れいとうビーム,ほえる,キノコのほうし happiness=69 hidden_power=むし/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 123/256 => yes
+1p sleep: 16/19 => 3
+
+turn 2
+choose: 1p=move1 2p=switch2
+1p accuracy: 19/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p accuracy: 11/256 => yes
+2p force_switch: 2
+
+turn 4
+choose: 1p=move4 2p=move4
+2p crit: 205/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 21/256 => yes
+2p secondary: 184/256 => no
+
+turn 5
+choose: 1p=move3 2p=move1
+2p accuracy: 50/256 => yes
+2p sleep: 15/19 => 3
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p secondary: 184/256 => no
+
+turn 6
+choose: 1p=switch4 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+1p secondary: 22/256 => yes
+
+turn 8
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p

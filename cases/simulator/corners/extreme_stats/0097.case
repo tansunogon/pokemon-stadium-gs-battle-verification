@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ドククラゲ type=みず/どく lv=50 sex=m hp=535 atk=245 def=998 spe=566 s_atk=346 s_def=998 moves=きしかいせい,まるくなる,なみのり,はかいこうせん hidden_power=エスパー/54
+グライガー type=じめん/ひこう lv=50 sex=m hp=984 atk=3 def=2 spe=1 s_atk=3 s_def=998 moves=じばく,あまごい,リフレクター,マグニチュード hidden_power=こおり/51
+
+party 2p: 2
+グライガー type=じめん/ひこう lv=1 sex=m hp=393 atk=999 def=724 spe=272 s_atk=1 s_def=992 item=ふといホネ moves=ソーラービーム,おんがえし,はかいこうせん,プレゼント hidden_power=はがね/61
+ミニリュウ type=ドラゴン lv=100 sex=f hp=718 atk=202 def=995 spe=1 s_atk=996 s_def=1 item=きあいのハチマキ moves=にほんばれ,かみなり,ころがる,あまごい happiness=107 hidden_power=みず/46
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 14/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 173/256 => yes
+
+turn 2
+choose: 1p=move3 2p=none
+1p crit: 4/256 => yes
+1p damage: 7/39 => 223
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p crit: 58/256 => no
+2p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move3 2p=move4
+2p accuracy: 143/256 => yes
+2p crit: 5/256 => yes
+2p present: 208/256 => heal
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+replace: 1p=1
+
+turn 6
+choose: 1p=move3 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+2p focus_band: 93/256 => no
+replace: 2p=1
+
+turn 8
+choose: 1p=move3 2p=move1
+1p crit: 149/256 => no
+1p damage: 35/39 => 251

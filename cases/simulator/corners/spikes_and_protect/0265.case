@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+グランブル type=ノーマル lv=50 sex=m hp=16 atk=132 def=111 spe=46 s_atk=48 s_def=92 moves=ほろびのうた,バトンタッチ,でんこうせっか,まきびし hidden_power=ゴースト/54
+キュウコン type=ほのお lv=50 sex=m hp=155 atk=83 def=45 spe=86 s_atk=57 s_def=73 moves=はねる,みらいよち,ねむりごな,ふきとばし happiness=224 hidden_power=いわ/56
+ユンゲラー type=エスパー lv=50 sex=f hp=72 atk=59 def=118 spe=81 s_atk=107 s_def=105 item=きせきのみ moves=はかいこうせん,ゆびをふる,とっしん,まきつく happiness=182 hidden_power=みず/47
+ププリン type=ノーマル lv=50 sex=f hp=66 atk=132 def=123 spe=126 s_atk=130 s_def=57 item=きせきのみ moves=でんじは,ねむりごな,なみのり,でんこうせっか happiness=159 hidden_power=ひこう/46
+
+party 2p: 3
+バリヤード type=エスパー lv=15 sex=f hp=76 atk=101 def=78 spe=124 s_atk=75 s_def=105 moves=まきびし,ちきゅうなげ,あやしいひかり,みらいよち happiness=24 hidden_power=はがね/38
+ワニノコ type=みず lv=50 sex=m hp=166 atk=135 def=84 spe=135 s_atk=111 s_def=121 item=せんせいのツメ moves=はねる,まもる,ギガドレイン,きしかいせい happiness=59 hidden_power=じめん/51
+サナギラス type=じめん/いわ lv=50 sex=f hp=162 atk=109 def=69 spe=41 s_atk=138 s_def=130 item=きのみジュース moves=みねうち,いたみわけ,ほえる,ミラーコート hidden_power=エスパー/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move2
+2p protect: 240/255 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move3 2p=move2
+2p protect: 200/255 => no
+1p crit: 256/256 => no
+1p damage: 32/39 => 248
+
+turn 7
+choose: 1p=move3 2p=move3
+2p quick_claw: 19/256 => yes
+2p crit: 11/256 => yes
+2p damage: 32/39 => 248
+replace: 1p=3
+
+turn 8
+choose: 1p=move2 2p=move3
+2p quick_claw: 60/256 => yes
+2p crit: 8/256 => yes
+2p damage: 1/39 => 217
+1p metronome: こころのめ

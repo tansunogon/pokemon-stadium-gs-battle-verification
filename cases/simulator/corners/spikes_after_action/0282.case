@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ピカチュウ type=でんき lv=55 sex=f hp=57 atk=70 def=106 spe=126 s_atk=63 s_def=56 moves=ちきゅうなげ,くろいまなざし,なみのり,だいばくはつ hidden_power=かくとう/50
+ブビィ type=ほのお lv=16 sex=f hp=114 atk=99 def=110 spe=86 s_atk=58 s_def=136 moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=ゴースト/37
+
+party 2p: 2
+イノムー type=こおり/じめん lv=55 sex=f hp=56 atk=103 def=129 spe=139 s_atk=68 s_def=58 moves=ちきゅうなげ,きしかいせい,やどりぎのタネ,じこさいせい hidden_power=ひこう/40
+ニョロゾ type=みず lv=100 sex=f hp=17 atk=80 def=47 spe=110 s_atk=93 s_def=95 moves=ちきゅうなげ,まきびし,だいばくはつ,はねる hidden_power=ほのお/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 18/39 => 234
+replace: 1p=1 2p=1

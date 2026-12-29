@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+グランブル type=ノーマル lv=50 sex=f hp=12 atk=87 def=107 spe=81 s_atk=114 s_def=122 moves=じごくぐるま,じばく,だいばくはつ,やどりぎのタネ happiness=41 hidden_power=かくとう/32
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=36 atk=134 def=108 spe=66 s_atk=156 s_def=109 moves=まもる,だいばくはつ,のろい,すなあらし happiness=193 hidden_power=ゴースト/36
+
+party 2p: 1
+アーボ type=どく lv=50 sex=f hp=33 atk=133 def=58 spe=79 s_atk=62 s_def=85 moves=だいばくはつ,じばく,おいうち,すてみタックル happiness=224 hidden_power=ドラゴン/42
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 5/256 => yes
+1p damage: 31/39 => 247

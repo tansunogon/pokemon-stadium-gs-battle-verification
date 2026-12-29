@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ハガネール type=じめん/はがね lv=50 sex=m hp=209 atk=138 def=145 spe=160 s_atk=83 s_def=101 item=やけたきのみ moves=ほえる,かえんぐるま,せいなるほのお,キノコのほうし hidden_power=でんき/60
+キングラー type=みず lv=50 sex=m hp=205 atk=85 def=130 spe=48 s_atk=155 s_def=43 item=はっかのみ moves=ねむる,ふぶき,いやしのすず,ねむりごな hidden_power=じめん/64
+ウツドン type=くさ/どく lv=50 sex=m hp=217 atk=158 def=141 spe=73 s_atk=115 s_def=63 moves=ねむりごな,キノコのほうし,トライアタック,れいとうビーム happiness=137 hidden_power=ゴースト/60
+
+party 2p: 4
+ソーナンス type=エスパー lv=50 sex=m hp=254 atk=104 def=112 spe=105 s_atk=103 s_def=139 item=きせきのみ moves=にほんばれ,ねむりごな,ふぶき,ねごと happiness=131 hidden_power=ひこう/59
+テッポウオ type=みず lv=50 sex=f hp=242 atk=115 def=51 spe=109 s_atk=78 s_def=134 moves=ねむる,ねごと,いびき,かえんぐるま hidden_power=むし/40
+クヌギダマ type=むし lv=50 sex=m hp=253 atk=95 def=71 spe=55 s_atk=64 s_def=58 item=やけたきのみ moves=みがわり,トライアタック,ねむる,ねむりごな hidden_power=ゴースト/55
+サワムラー type=かくとう lv=50 sex=m hp=293 atk=124 def=42 spe=45 s_atk=102 s_def=61 item=やけたきのみ moves=トライアタック,ねむる,にほんばれ,バトンタッチ hidden_power=ひこう/64
+
+turn 1
+choose: 1p=switch3 2p=move2
+2p accuracy: 191/256 => yes
+2p sleep: 3/19 => 2
+
+turn 2
+choose: 1p=move2 2p=switch2
+
+turn 3
+choose: 1p=switch2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+2p secondary: 61/256 => yes
+
+turn 4
+choose: 1p=move2 2p=switch1
+1p crit: 51/256 => no
+1p damage: 5/39 => 221
+1p accuracy: 179/256 => no
+1p secondary: 16/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move4
+
+turn 6
+choose: 1p=switch3 2p=move2
+2p accuracy: 68/256 => yes
+
+turn 7
+choose: 1p=move2 2p=switch3
+
+turn 8
+choose: 1p=move2 2p=switch1
+1p sleep: 6/19 => 2

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニューラ type=こおり/あく lv=16 sex=f hp=60 atk=116 def=52 spe=48 s_atk=49 s_def=139 item=きあいのハチマキ moves=ちきゅうなげ,いやしのすず,すなあらし,ねむりごな hidden_power=むし/41
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=18 atk=103 def=100 spe=100 s_atk=83 s_def=43 moves=ちきゅうなげ,まきびし,おいうち hidden_power=どく/31
+ギャロップ type=ほのお lv=50 sex=f hp=97 atk=86 def=51 spe=124 s_atk=100 s_def=66 moves=でんこうせっか,カウンター,ゆびをふる,こらえる hidden_power=ひこう/34
+
+party 2p: 3
+マグカルゴ type=ほのお/いわ lv=55 sex=f hp=18 atk=83 def=97 spe=93 s_atk=57 s_def=95 moves=ナイトヘッド,おいうち,がまん,しんぴのまもり hidden_power=エスパー/47
+フシギソウ type=くさ/どく lv=15 sex=f hp=58 atk=138 def=70 spe=108 s_atk=75 s_def=122 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,バトンタッチ hidden_power=いわ/32
+ロコン type=ほのお lv=50 sex=f hp=97 atk=121 def=123 spe=48 s_atk=96 s_def=128 item=たべのこし moves=はかいこうせん,きしかいせい,ゆびをふる,バトンタッチ hidden_power=エスパー/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=2
+
+turn 6
+choose: 1p=move3 2p=switch3
+1p crit: 151/256 => no
+1p damage: 18/39 => 234
+2p focus_band: 30/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 156/256 => no
+1p damage: 12/39 => 228
+replace: 1p=1
+replace: 1p=3

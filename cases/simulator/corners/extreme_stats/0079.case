@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+シードラ type=みず lv=50 sex=m hp=439 atk=648 def=655 spe=3 s_atk=997 s_def=781 item=ぎんのこな moves=ひかりのかべ,マグニチュード,たいあたり,れんぞくぎり hidden_power=でんき/70
+スピアー type=どく/むし lv=100 sex=m hp=873 atk=3 def=3 spe=995 s_atk=782 s_def=1 item=おまもりこばん moves=なみのり,じばく,めざめるパワー,はかいこうせん hidden_power=じめん/56
+ハガネール type=じめん/はがね lv=100 sex=f hp=304 atk=488 def=993 spe=727 s_atk=1 s_def=221 item=ふといホネ moves=あまごい,じばく,だいもんじ,かみなり hidden_power=でんき/45
+
+party 2p: 3
+カブトプス type=みず/いわ lv=1 sex=m hp=621 atk=2 def=525 spe=996 s_atk=2 s_def=228 item=けむりだま moves=れんぞくぎり,トリプルキック,ソーラービーム,おんがえし hidden_power=あく/42
+ハクリュー type=ドラゴン lv=50 sex=m hp=570 atk=1 def=2 spe=258 s_atk=1 s_def=3 item=まひなおしのみ moves=めざめるパワー,れんぞくぎり,なみのり,おんがえし hidden_power=むし/65
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=748 atk=435 def=994 spe=713 s_atk=562 s_def=998 item=せんせいのツメ moves=じばく,だいもんじ,きしかいせい,トリプルキック hidden_power=くさ/41
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 13/256 => yes
+1p magnitude: 111/256 => 7
+1p damage: 1/39 => 217
+
+turn 2
+choose: 1p=move1 2p=none
+2p crit: 110/256 => no
+2p damage: 14/39 => 230
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 246/256 => no
+2p damage: 39/39 => 255
+1p crit: 1/256 => yes
+1p magnitude: 21/256 => 5
+1p damage: 23/39 => 239
+
+turn 4
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p accuracy: 233/256 => yes
+2p damage: 17/39 => 233
+1p crit: 194/256 => no
+1p accuracy: 139/256 => yes
+1p damage: 24/39 => 240
+
+turn 5
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p accuracy: 243/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+2p crit: 14/256 => yes
+2p damage: 14/39 => 230
+1p crit: 11/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 150/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move4
+2p crit: 143/256 => no
+2p damage: 13/39 => 229
+1p crit: 190/256 => no
+1p accuracy: 242/256 => yes
+1p damage: 27/39 => 243
+
+turn 8
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p accuracy: 36/256 => yes
+2p damage: 12/39 => 228
+1p crit: 12/256 => yes
+1p magnitude: 137/256 => 7
+1p damage: 14/39 => 230

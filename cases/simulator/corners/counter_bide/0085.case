@@ -1,0 +1,86 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 3
+サンダー type=でんき/ひこう lv=50 sex=none hp=265 atk=81 def=104 spe=144 s_atk=91 s_def=53 item=きあいのハチマキ moves=じしん,めざめるパワー,ちきゅうなげ,のろい happiness=122 hidden_power=くさ/63
+キャタピー type=むし lv=50 sex=f hp=210 atk=72 def=86 spe=149 s_atk=80 s_def=69 item=ひかりのこな moves=みがわり,ちきゅうなげ,みらいよち,こらえる happiness=19 hidden_power=みず/47
+カブト type=みず/いわ lv=50 sex=m hp=163 atk=123 def=92 spe=147 s_atk=99 s_def=81 item=きあいのハチマキ moves=まもる,ふくろだたき,たいあたり,おいうち hidden_power=かくとう/68
+
+party 2p: 3
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=100 atk=103 def=105 spe=52 s_atk=125 s_def=118 item=ひかりのこな moves=ちきゅうなげ,ふくろだたき,のろい,にどげり hidden_power=みず/40
+コダック type=みず lv=50 sex=m hp=233 atk=78 def=122 spe=155 s_atk=78 s_def=92 item=ひかりのこな moves=なみのり,ちきゅうなげ,めざめるパワー,にどげり hidden_power=くさ/67
+カメール type=みず lv=50 sex=m hp=197 atk=79 def=122 spe=157 s_atk=143 s_def=148 moves=みがわり,めざめるパワー,こらえる,カウンター happiness=2 hidden_power=いわ/49
+
+turn 1
+choose: 1p=move2 2p=move4
+1p crit: 185/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 107/256 => yes
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+2p crit: 8/256 => yes
+2p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 108/256 => no
+1p accuracy: 235/256 => yes
+1p secondary: 50/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 86/256 => yes
+1p secondary: 66/256 => no
+2p crit: 131/256 => no
+2p damage: 36/39 => 252
+2p crit: 61/256 => no
+2p damage: 38/39 => 254
+
+turn 4
+choose: 1p=switch3 2p=move4
+2p crit: 243/256 => no
+2p damage: 21/39 => 237
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move2 2p=move3
+1p accuracy: 38/256 => yes
+1p crit: 208/256 => no
+1p damage: 39/39 => 255
+1p crit: 12/256 => yes
+1p damage: 35/39 => 251
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 103/256 => no
+1p damage: 3/39 => 219
+1p accuracy: 201/256 => yes
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+1p focus_band: 66/256 => no
+replace: 1p=1
+
+turn 7
+choose: 1p=move1 2p=move3
+1p crit: 14/256 => yes
+1p accuracy: 236/256 => no
+1p secondary: 185/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+1p crit: 16/256 => yes
+1p accuracy: 169/256 => yes
+1p secondary: 140/256 => no
+2p crit: 5/256 => yes
+2p damage: 29/39 => 245
+2p crit: 8/256 => yes
+2p damage: 19/39 => 235
+2p crit: 200/256 => no
+2p damage: 10/39 => 226

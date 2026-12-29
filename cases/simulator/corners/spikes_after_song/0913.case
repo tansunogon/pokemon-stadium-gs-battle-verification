@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+サナギラス type=じめん/いわ lv=50 sex=f hp=16 atk=130 def=72 spe=33 s_atk=84 s_def=129 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,みがわり,みねうち hidden_power=あく/41
+リザード type=ほのお lv=50 sex=m hp=155 atk=114 def=125 spe=133 s_atk=115 s_def=49 moves=はねる,まきびし,じたばた,カウンター hidden_power=ゴースト/52
+エーフィ type=エスパー lv=50 sex=m hp=185 atk=53 def=118 spe=40 s_atk=89 s_def=47 moves=まきつく,のろい,ほえる,へんしん happiness=155 hidden_power=みず/54
+
+party 2p: 3
+サイホーン type=じめん/いわ lv=14 sex=f hp=183 atk=82 def=78 spe=125 s_atk=56 s_def=77 moves=まきびし,ちきゅうなげ,どくどく,リフレクター hidden_power=でんき/42
+ズバット type=どく/ひこう lv=50 sex=m hp=15 atk=60 def=137 spe=49 s_atk=59 s_def=88 moves=はねる,はかいこうせん,こらえる,のろい hidden_power=くさ/66
+サンダー type=でんき/ひこう lv=50 sex=none hp=176 atk=48 def=102 spe=66 s_atk=72 s_def=72 item=せんせいのツメ moves=まきつく,みがわり,ふきとばし,どろぼう hidden_power=あく/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=switch3
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+2p quick_claw: 118/256 => no
+2p crit: 195/256 => no
+2p damage: 38/39 => 254
+2p secondary: 252/256 => yes

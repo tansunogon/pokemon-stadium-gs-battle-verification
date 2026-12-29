@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+アリゲイツ type=みず lv=50 sex=f hp=274 atk=72 def=69 spe=121 s_atk=101 s_def=152 item=きせきのみ moves=せいなるほのお,ねごと,かえんぐるま,にほんばれ happiness=47 hidden_power=ひこう/34
+パラス type=くさ/むし lv=50 sex=m hp=197 atk=42 def=40 spe=51 s_atk=137 s_def=145 item=きせきのみ moves=いやしのすず,ねむりごな,キノコのほうし,いびき happiness=132 hidden_power=かくとう/55
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=156 atk=89 def=91 spe=141 s_atk=149 s_def=106 item=はっかのみ moves=ねむりごな,れいとうビーム,バトンタッチ,にほんばれ happiness=244 hidden_power=エスパー/32
+
+party 2p: 4
+レアコイル type=でんき/はがね lv=50 sex=none hp=191 atk=66 def=73 spe=71 s_atk=104 s_def=72 item=きせきのみ moves=せいなるほのお,ねむる,ふぶき,ねむりごな hidden_power=みず/49
+ユンゲラー type=エスパー lv=50 sex=m hp=292 atk=117 def=135 spe=40 s_atk=86 s_def=146 moves=せいなるほのお,ねむる,ねむりごな,かえんぐるま hidden_power=ゴースト/34
+ピチュー type=でんき lv=50 sex=m hp=158 atk=144 def=156 spe=83 s_atk=47 s_def=41 moves=みがわり,ねむる,かえんぐるま,ねむりごな happiness=18 hidden_power=ゴースト/64
+イシツブテ type=じめん/いわ lv=50 sex=m hp=203 atk=114 def=73 spe=150 s_atk=145 s_def=95 item=きせきのみ moves=れいとうビーム,キノコのほうし,ねむる,かえんぐるま happiness=207 hidden_power=こおり/51
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=switch3 2p=move2
+
+turn 3
+choose: 1p=move1 2p=switch3
+1p accuracy: 232/256 => no
+
+turn 4
+choose: 1p=move3 2p=move2
+replace: 1p=2
+
+turn 5
+choose: 1p=move3 2p=move4
+2p accuracy: 191/256 => yes
+2p sleep: 19/19 => 3
+1p sleep: 4/19 => 2
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 191/256 => yes
+
+turn 7
+choose: 1p=move4 2p=switch2
+1p crit: 240/256 => no
+1p damage: 20/39 => 236
+1p secondary: 77/256 => no
+
+turn 8
+choose: 1p=switch3 2p=move4
+2p crit: 10/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 214/256 => no

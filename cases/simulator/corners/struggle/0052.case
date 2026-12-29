@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+ゴルダック type=みず lv=50 sex=f hp=60 atk=150 def=150 spe=82 s_atk=117 s_def=142 item=ふしぎなきのみ moves=カウンター,ねごと,へんしん,うらみ hidden_power=くさ/41 pp=2,1,1,2
+マグマラシ type=ほのお lv=50 sex=m hp=151 atk=79 def=140 spe=120 s_atk=153 s_def=143 item=ふしぎなきのみ moves=ものまね,へんしん,アンコール,バトンタッチ hidden_power=みず/32 pp=0,0,1,2
+サニーゴ type=みず/いわ lv=50 sex=m hp=168 atk=82 def=125 spe=74 s_atk=147 s_def=80 moves=みちづれ,たいあたり,みがわり,こらえる hidden_power=はがね/51 pp=0,2,1,1
+
+party 2p: 3
+フシギダネ type=くさ/どく lv=50 sex=m hp=197 atk=50 def=135 spe=77 s_atk=129 s_def=144 item=ふしぎなきのみ moves=まもる,がまん,みがわり,のろい hidden_power=でんき/51 pp=1,2,2,2
+ベロリンガ type=ノーマル lv=50 sex=f hp=90 atk=103 def=157 spe=147 s_atk=55 s_def=51 item=ふしぎなきのみ moves=がまん,ねごと,へんしん,バトンタッチ hidden_power=どく/49 pp=1,1,1,0
+ヒトカゲ type=ほのお lv=50 sex=f hp=172 atk=156 def=50 spe=76 s_atk=51 s_def=140 moves=おいうち,みがわり,アンコール,のろい happiness=114 hidden_power=ゴースト/34 pp=1,2,1,2
+
+turn 1
+choose: 1p=move3 2p=move1
+2p protect: 231/255 => yes
+
+turn 2
+choose: 1p=switch3 2p=move4
+
+turn 3
+choose: 1p=move4 2p=move1
+1p protect: 99/255 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+1p accuracy: 128/256 => yes
+2p bide_turns: 2/2 => 4
+
+turn 6
+choose: 1p=move2 2p=move3
+1p crit: 189/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 242/256 => yes
+
+turn 7
+choose: 1p=struggle 2p=move3
+1p crit: 12/256 => yes
+1p damage: 29/39 => 245
+
+turn 8
+choose: 1p=struggle 2p=move3
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241

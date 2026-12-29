@@ -1,0 +1,24 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+フーディン type=エスパー lv=50 sex=f hp=48 atk=139 def=73 spe=67 s_atk=43 s_def=58 item=きあいのハチマキ moves=みちづれ,れんぞくパンチ,じばく,どくどく hidden_power=くさ/31
+ウリムー type=こおり/じめん lv=50 sex=m hp=38 atk=55 def=73 spe=42 s_atk=151 s_def=95 moves=どくどく,やどりぎのタネ,みちづれ,みがわり hidden_power=くさ/55
+メノクラゲ type=みず/どく lv=50 sex=m hp=50 atk=54 def=51 spe=102 s_atk=45 s_def=71 item=きあいのハチマキ moves=みがわり,みちづれ,はかいこうせん,じばく hidden_power=こおり/64
+
+party 2p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=19 atk=60 def=48 spe=40 s_atk=85 s_def=106 item=せんせいのツメ moves=みちづれ,どくどく,じばく,おいうち happiness=35 hidden_power=ひこう/69
+シードラ type=みず lv=50 sex=m hp=53 atk=93 def=80 spe=139 s_atk=92 s_def=102 moves=れんぞくパンチ,どくどく,おいうち,みちづれ hidden_power=ゴースト/52
+
+turn 1
+choose: 1p=move3 2p=move1
+2p quick_claw: 61/256 => no
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+replace: 1p=3 2p=2
+
+turn 2
+choose: 1p=move4 2p=move4
+1p crit: 16/256 => yes
+1p damage: 3/39 => 219

@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=50 sex=f hp=16 atk=119 def=78 spe=127 s_atk=135 s_def=91 item=きあいのハチマキ moves=みらいよち,れんぞくパンチ,みちづれ,はかいこうせん hidden_power=ひこう/39
+ニョロボン type=みず/かくとう lv=50 sex=m hp=48 atk=84 def=104 spe=124 s_atk=56 s_def=48 moves=まきびし,みちづれ,れんぞくパンチ,じばく happiness=22 hidden_power=あく/62
+
+party 2p: 2
+ニドキング type=どく/じめん lv=50 sex=m hp=22 atk=71 def=60 spe=106 s_atk=146 s_def=97 item=せんせいのツメ moves=みちづれ,はかいこうせん,れんぞくパンチ,まきびし hidden_power=どく/39
+ニャース type=ノーマル lv=50 sex=f hp=58 atk=126 def=97 spe=60 s_atk=68 s_def=82 item=きあいのハチマキ moves=みちづれ,れんぞくパンチ,みらいよち,みがわり hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move2 2p=move4
+2p quick_claw: 60/256 => yes
+1p accuracy: 217/256 => no
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move3 2p=move2
+2p quick_claw: 16/256 => yes
+2p crit: 18/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 104/256 => yes
+1p focus_band: 31/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=none
+2p quick_claw: 31/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p quick_claw: 181/256 => no
+
+turn 5
+choose: 1p=move4 2p=move4
+2p quick_claw: 170/256 => no
+1p crit: 17/256 => yes
+1p damage: 10/39 => 226

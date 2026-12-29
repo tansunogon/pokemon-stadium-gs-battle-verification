@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+サワムラー type=かくとう lv=50 sex=m hp=39 atk=114 def=119 spe=129 s_atk=154 s_def=40 item=きせきのみ moves=しんぴのまもり,でんじは,ねむる,みがわり hidden_power=むし/50
+タマタマ type=くさ/エスパー lv=50 sex=m hp=61 atk=101 def=114 spe=75 s_atk=145 s_def=132 item=きせきのみ moves=リフレクター,ばくれつパンチ,あやしいひかり,ねむる hidden_power=ドラゴン/54
+フシギバナ type=くさ/どく lv=50 sex=m hp=75 atk=113 def=107 spe=51 s_atk=77 s_def=98 item=にがいきのみ moves=のろい,がまん,ねむる,いばる hidden_power=あく/44
+
+party 2p: 3
+キュウコン type=ほのお lv=50 sex=m hp=62 atk=127 def=102 spe=109 s_atk=57 s_def=127 item=きせきのみ moves=がまん,のろい,ばくれつパンチ,バトンタッチ happiness=254 hidden_power=みず/59
+ブビィ type=ほのお lv=50 sex=m hp=95 atk=87 def=92 spe=116 s_atk=78 s_def=62 item=にがいきのみ moves=でんじは,ふみつけ,のろい,バトンタッチ hidden_power=かくとう/62
+ギャロップ type=ほのお lv=50 sex=f hp=84 atk=102 def=69 spe=53 s_atk=44 s_def=51 item=にがいきのみ moves=ばくれつパンチ,でんじは,のろい,バトンタッチ hidden_power=ドラゴン/43
+
+turn 1
+choose: 1p=move3 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 180/256 => no
+2p damage: 4/39 => 220
+2p secondary: 236/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+2p paralysis: 256/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+2p paralysis: 33/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+2p paralysis: 190/256 => no
+
+turn 6
+choose: 1p=move1 2p=move2
+2p paralysis: 64/256 => no
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+
+turn 7
+choose: 1p=move1 2p=move1
+2p paralysis: 40/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+2p paralysis: 17/256 => yes

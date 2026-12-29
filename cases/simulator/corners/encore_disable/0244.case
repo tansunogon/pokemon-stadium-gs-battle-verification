@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+ニューラ type=こおり/あく lv=50 sex=m hp=203 atk=76 def=142 spe=100 s_atk=112 s_def=90 moves=アンコール,ねごと,ほえる,れんぞくぎり hidden_power=かくとう/52 pp=3,4,2,1
+コダック type=みず lv=50 sex=f hp=316 atk=76 def=90 spe=70 s_atk=121 s_def=104 moves=ねむる,あばれる,はかいこうせん,へんしん hidden_power=ひこう/38 pp=2,4,3,1
+キマワリ type=くさ lv=50 sex=f hp=240 atk=71 def=44 spe=57 s_atk=60 s_def=136 item=ふしぎなきのみ moves=たいあたり,みがわり,アンコール,ねむる hidden_power=むし/37 pp=1,4,3,2
+
+party 2p: 2
+ジュゴン type=みず/こおり lv=50 sex=m hp=281 atk=112 def=112 spe=68 s_atk=54 s_def=64 item=ふしぎなきのみ moves=あばれる,オウムがえし,かなしばり,ねごと hidden_power=エスパー/70 pp=3,3,4,3
+ゼニガメ type=みず lv=50 sex=m hp=253 atk=101 def=75 spe=101 s_atk=135 s_def=68 moves=たいあたり,ねむる,ものまね,うらみ hidden_power=かくとう/62 pp=3,1,4,3
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+2p accuracy: 141/256 => no
+
+turn 3
+choose: 1p=move1 2p=move4
+1p encore_turns: 1/4 => 3
+2p accuracy: 141/256 => no
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 218/256 => yes
+1p damage: 11/39 => 227
+2p accuracy: 138/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move4
+2p accuracy: 190/256 => no
+1p force_switch: 2
+
+turn 6
+choose: 1p=move1 2p=move4
+1p encore_turns: 1/4 => 3
+
+turn 7
+choose: 1p=move3 2p=move4
+1p force_switch: 1
+
+turn 8
+choose: 1p=move2 2p=switch2

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=m hp=29 atk=138 def=107 spe=124 s_atk=61 s_def=157 moves=バトンタッチ,メロメロ,でんじは,まもる hidden_power=あく/68
+デリバード type=こおり/ひこう lv=50 sex=f hp=50 atk=127 def=113 spe=108 s_atk=43 s_def=83 item=きせきのみ moves=みがわり,ふみつけ,がまん,のろい hidden_power=ドラゴン/36
+
+party 2p: 2
+ピカチュウ type=でんき lv=50 sex=f hp=35 atk=141 def=120 spe=92 s_atk=151 s_def=95 item=おうじゃのしるし moves=しんぴのまもり,のろい,あばれる,メロメロ happiness=103 hidden_power=ほのお/35
+パラセクト type=くさ/むし lv=50 sex=m hp=103 atk=139 def=90 spe=44 s_atk=91 s_def=49 item=にがいきのみ moves=のろい,がまん,メロメロ,ちょうおんぱ hidden_power=でんき/59
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move1
+2p paralysis: 188/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+2p paralysis: 56/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+1p protect: 246/255 => yes
+2p paralysis: 79/256 => no
+
+turn 5
+choose: 1p=move4 2p=move4
+1p protect: 128/255 => no
+2p paralysis: 63/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+1p protect: 219/255 => yes
+2p paralysis: 256/256 => no
+
+turn 7
+choose: 1p=switch2 2p=move1
+2p paralysis: 38/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move4
+2p paralysis: 8/256 => yes

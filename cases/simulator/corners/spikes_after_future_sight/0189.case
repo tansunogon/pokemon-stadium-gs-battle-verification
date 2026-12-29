@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウリムー type=こおり/じめん lv=50 sex=f hp=51 atk=98 def=48 spe=39 s_atk=121 s_def=29 item=たべのこし moves=はねる,バトンタッチ,みねうち,みらいよち hidden_power=じめん/42
+スピアー type=どく/むし lv=14 sex=f hp=27 atk=74 def=88 spe=110 s_atk=47 s_def=47 moves=ちきゅうなげ,バトンタッチ,じばく,ほろびのうた hidden_power=どく/46
+グライガー type=じめん/ひこう lv=50 sex=m hp=85 atk=68 def=61 spe=88 s_atk=49 s_def=107 item=きのみジュース moves=しんぴのまもり,みらいよち,ギガドレイン,ゆびをふる hidden_power=ひこう/63
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=195 atk=130 def=65 spe=56 s_atk=71 s_def=102 item=せんせいのツメ moves=ほろびのうた,みがわり,まもる,しんぴのまもり happiness=28 hidden_power=むし/43
+
+party 2p: 3
+ドククラゲ type=みず/どく lv=50 sex=m hp=17 atk=55 def=71 spe=168 s_atk=678 s_def=70 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=いわ/61
+トゲピー type=ノーマル lv=50 sex=m hp=166 atk=82 def=123 spe=42 s_atk=103 s_def=81 moves=ほろびのうた,カウンター,ゆびをふる,みがわり happiness=201 hidden_power=どく/67
+スリーパー type=エスパー lv=50 sex=f hp=199 atk=40 def=98 spe=41 s_atk=86 s_def=73 item=きのみ moves=すなあらし,あやしいひかり,くろいまなざし,ほえる happiness=178 hidden_power=みず/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 15/39 => 231
+2p future_accuracy: 203/256 => yes
+replace: 1p=1
+replace: 1p=4
+
+turn 5
+choose: 1p=move2 2p=move2
+1p quick_claw: 16/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move3
+1p quick_claw: 236/256 => no

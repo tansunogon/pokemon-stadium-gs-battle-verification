@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ベイリーフ type=くさ lv=50 sex=m hp=314 atk=3 def=990 spe=779 s_atk=839 s_def=2 item=ふしぎなきのみ moves=にほんばれ,かみなり,だいもんじ,まるくなる hidden_power=こおり/39
+ギャラドス type=みず/ひこう lv=50 sex=f hp=516 atk=3 def=998 spe=767 s_atk=3 s_def=2 item=せんせいのツメ moves=ころがる,かみなり,マグニチュード,きしかいせい hidden_power=くさ/32
+
+party 2p: 2
+ハクリュー type=ドラゴン lv=100 sex=f hp=502 atk=3 def=652 spe=974 s_atk=996 s_def=991 moves=にほんばれ,やつあたり,あまごい,だいもんじ hidden_power=みず/43
+オタチ type=ノーマル lv=100 sex=m hp=964 atk=1 def=993 spe=2 s_atk=3 s_def=892 item=きあいのハチマキ moves=トリプルキック,マグニチュード,きしかいせい,かみなり hidden_power=むし/70
+
+turn 1
+choose: 1p=switch2 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move3
+1p quick_claw: 47/256 => yes
+1p crit: 18/256 => no
+1p accuracy: 26/256 => yes
+1p damage: 24/39 => 240
+
+turn 3
+choose: 1p=none 2p=move1
+1p quick_claw: 154/256 => no
+1p crit: 3/256 => yes
+1p accuracy: 70/256 => yes
+1p damage: 39/39 => 255
+
+turn 4
+choose: 1p=none 2p=move3
+1p quick_claw: 251/256 => no
+1p crit: 2/256 => yes
+1p accuracy: 214/256 => yes
+1p damage: 1/39 => 217
+
+turn 5
+choose: 1p=none 2p=move4
+1p quick_claw: 52/256 => yes
+1p crit: 18/256 => no
+1p accuracy: 127/256 => yes
+1p damage: 18/39 => 234
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 216/256 => yes
+2p secondary: 5/256 => yes
+
+turn 6
+choose: 1p=none 2p=move1
+1p quick_claw: 157/256 => no
+1p crit: 15/256 => yes
+1p accuracy: 244/256 => no
+
+turn 7
+choose: 1p=move3 2p=move1
+1p quick_claw: 88/256 => no
+1p crit: 47/256 => no
+1p magnitude: 38/256 => 5
+1p damage: 32/39 => 248
+
+turn 8
+choose: 1p=move3 2p=move1
+1p quick_claw: 10/256 => yes
+1p crit: 74/256 => no
+1p magnitude: 141/256 => 7
+1p damage: 28/39 => 244

@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+セレビィ type=くさ/エスパー lv=50 sex=none hp=237 atk=136 def=128 spe=156 s_atk=118 s_def=121 moves=バトンタッチ,みがわり,れいとうビーム,ねむる hidden_power=エスパー/58
+アズマオウ type=みず lv=50 sex=f hp=194 atk=69 def=137 spe=68 s_atk=136 s_def=158 item=はっかのみ moves=れいとうビーム,キノコのほうし,せいなるほのお,ねむりごな happiness=36 hidden_power=こおり/46
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=226 atk=47 def=127 spe=141 s_atk=111 s_def=157 moves=かえんぐるま,ふぶき,みがわり,ねむる hidden_power=じめん/59
+
+party 2p: 3
+ガルーラ type=ノーマル lv=50 sex=f hp=170 atk=133 def=103 spe=54 s_atk=45 s_def=105 moves=れいとうビーム,にほんばれ,ねむる,いやしのすず hidden_power=いわ/31
+オオタチ type=ノーマル lv=50 sex=m hp=257 atk=93 def=131 spe=152 s_atk=59 s_def=69 item=はっかのみ moves=ねごと,れいとうビーム,みがわり,いやしのすず happiness=6 hidden_power=かくとう/52
+ブビィ type=ほのお lv=50 sex=m hp=223 atk=100 def=92 spe=70 s_atk=57 s_def=62 item=はっかのみ moves=ほえる,トライアタック,キノコのほうし,ねむりごな happiness=47 hidden_power=ドラゴン/49
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 14/39 => 230
+2p secondary: 1/256 => yes
+
+turn 2
+choose: 1p=move2 2p=switch2
+1p thaw: 197/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+1p thaw: 156/256 => no
+
+turn 4
+choose: 1p=switch2 2p=move4
+
+turn 5
+choose: 1p=move3 2p=switch3
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 45/256 => yes
+1p secondary: 12/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+2p accuracy: 191/256 => yes
+2p sleep: 10/19 => 2
+1p accuracy: 190/256 => yes
+1p sleep: 16/19 => 3
+
+turn 7
+choose: 1p=switch1 2p=move1
+2p force_switch: 2
+
+turn 8
+choose: 1p=move4 2p=move1
+1p accuracy: 192/256 => no
+2p force_switch: 1
+1p thaw: 25/256 => yes

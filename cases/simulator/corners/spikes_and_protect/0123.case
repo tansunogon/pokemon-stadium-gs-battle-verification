@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=57 atk=61 def=97 spe=49 s_atk=127 s_def=129 moves=ほろびのうた,バトンタッチ,やどりぎのタネ,ゆびをふる hidden_power=くさ/51
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=156 atk=121 def=115 spe=80 s_atk=63 s_def=87 moves=はねる,みらいよち,こらえる,おいうち hidden_power=あく/51
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=72 atk=97 def=59 spe=46 s_atk=67 s_def=66 item=たべのこし moves=ほえる,しんぴのまもり,じばく,たいあたり happiness=108 hidden_power=かくとう/46
+バンギラス type=いわ/あく lv=50 sex=f hp=111 atk=118 def=81 spe=96 s_atk=45 s_def=123 item=きのみジュース moves=おいうち,ほろびのうた,みらいよち,カウンター hidden_power=こおり/41
+
+party 2p: 4
+ピッピ type=ノーマル lv=50 sex=f hp=64 atk=97 def=108 spe=158 s_atk=67 s_def=110 moves=まきびし,ちきゅうなげ,すなあらし,ギガドレイン happiness=185 hidden_power=ドラゴン/41
+パラス type=くさ/むし lv=50 sex=f hp=196 atk=127 def=102 spe=102 s_atk=137 s_def=126 item=たべのこし moves=はねる,まもる,あさのひざし,こうそくスピン hidden_power=エスパー/44
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=112 atk=47 def=79 spe=73 s_atk=104 s_def=61 moves=あやしいひかり,きしかいせい,まきびし,はかいこうせん happiness=20 hidden_power=ゴースト/38
+マタドガス type=どく lv=50 sex=m hp=104 atk=113 def=79 spe=99 s_atk=60 s_def=78 moves=あさのひざし,ねむりごな,はかいこうせん,たいあたり happiness=102 hidden_power=はがね/65
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move2
+2p protect: 89/255 => yes
+replace: 1p=4
+1p future_damage: 5/39 => 221
+
+turn 6
+choose: 1p=move1 2p=move2
+2p protect: 113/255 => yes
+1p crit: 256/256 => no
+1p damage: 30/39 => 246
+
+turn 7
+choose: 1p=move4 2p=switch1
+
+turn 8
+choose: 1p=move2 2p=move3

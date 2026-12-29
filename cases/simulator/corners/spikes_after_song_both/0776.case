@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+バリヤード type=エスパー lv=55 sex=f hp=30 atk=99 def=129 spe=76 s_atk=121 s_def=118 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,のろい happiness=241 hidden_power=どく/32
+ユンゲラー type=エスパー lv=50 sex=m hp=159 atk=84 def=140 spe=104 s_atk=84 s_def=109 moves=はねる,きしかいせい,じこさいせい,でんこうせっか happiness=73 hidden_power=いわ/68
+ニドラン♂ type=どく lv=50 sex=m hp=152 atk=67 def=45 spe=93 s_atk=129 s_def=87 item=たべのこし moves=ギガドレイン,いたみわけ,でんじは,どろぼう hidden_power=ほのお/46
+
+party 2p: 3
+ゴーリキー type=かくとう lv=50 sex=m hp=56 atk=128 def=51 spe=21 s_atk=102 s_def=99 moves=ほろびのうた,バトンタッチ,カウンター,みねうち hidden_power=みず/39
+サンド type=じめん lv=27 sex=m hp=102 atk=113 def=70 spe=136 s_atk=112 s_def=49 moves=ナイトヘッド,まきびし,みちづれ,バトンタッチ hidden_power=あく/62
+オクタン type=みず lv=50 sex=m hp=127 atk=127 def=62 spe=58 s_atk=76 s_def=60 item=たべのこし moves=たいあたり,リフレクター,だいばくはつ,まきつく hidden_power=じめん/58
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move4 2p=move1
+1p crit: 194/256 => no
+1p damage: 2/39 => 218
+1p secondary: 90/256 => yes
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p accuracy: 70/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 222/256 => no
+2p damage: 12/39 => 228

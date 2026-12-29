@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+マリル type=みず lv=50 sex=f hp=56 atk=44 def=72 spe=49 s_atk=137 s_def=65 item=きのみジュース moves=ほろびのうた,バトンタッチ,みちづれ,みねうち hidden_power=はがね/36
+ヒノアラシ type=ほのお lv=55 sex=m hp=192 atk=43 def=55 spe=85 s_atk=46 s_def=117 moves=ナイトヘッド,まきびし,ミラーコート,いやしのすず happiness=214 hidden_power=ほのお/66
+メノクラゲ type=みず/どく lv=50 sex=f hp=98 atk=54 def=63 spe=99 s_atk=133 s_def=48 item=きせきのみ moves=こらえる,でんこうせっか,だましうち,ちきゅうなげ happiness=181 hidden_power=いわ/34
+
+party 2p: 4
+ゴースト type=どく/ゴースト lv=55 sex=m hp=59 atk=72 def=117 spe=65 s_atk=75 s_def=79 item=きせきのみ moves=まきびし,ナイトヘッド,バトンタッチ,おいうち happiness=151 hidden_power=ほのお/57
+ランターン type=みず/でんき lv=50 sex=m hp=91 atk=94 def=108 spe=57 s_atk=108 s_def=80 moves=はねる,ほえる,どくどく,いたみわけ happiness=17 hidden_power=エスパー/59
+ウツドン type=くさ/どく lv=50 sex=m hp=185 atk=125 def=122 spe=101 s_atk=136 s_def=110 item=せんせいのツメ moves=アンコール,ほえる,しんぴのまもり,バトンタッチ hidden_power=ゴースト/57
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=137 atk=107 def=86 spe=118 s_atk=96 s_def=115 moves=どくどく,みねうち,こらえる,でんじは happiness=221 hidden_power=あく/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+2p quick_claw: 197/256 => no
+replace: 2p=4
+
+turn 6
+choose: 1p=move1 2p=move2
+1p protect: 112/255 => yes
+2p crit: 15/256 => yes
+2p damage: 2/39 => 218

@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+コイキング type=みず lv=50 sex=f hp=257 atk=77 def=106 spe=76 s_atk=80 s_def=93 moves=あまごい,あさのひざし,あなをほる,だいもんじ happiness=61 hidden_power=ほのお/41
+ニドリーナ type=どく lv=50 sex=f hp=211 atk=90 def=91 spe=47 s_atk=63 s_def=77 item=たべのこし moves=つきのひかり,なみのり,みがわり,あまごい hidden_power=エスパー/42
+ドンファン type=じめん lv=50 sex=f hp=186 atk=116 def=132 spe=114 s_atk=134 s_def=100 item=たべのこし moves=まもる,にほんばれ,だいもんじ,すなあらし happiness=113 hidden_power=エスパー/49
+
+party 2p: 3
+ニョロゾ type=みず lv=50 sex=f hp=197 atk=84 def=89 spe=44 s_atk=95 s_def=61 item=たべのこし moves=あまごい,かみなり,まもる,みがわり hidden_power=あく/37
+ゴースト type=どく/ゴースト lv=50 sex=m hp=116 atk=56 def=69 spe=106 s_atk=107 s_def=145 item=たべのこし moves=にほんばれ,まもる,みがわり,はねる hidden_power=いわ/59
+シードラ type=みず lv=50 sex=f hp=147 atk=156 def=120 spe=81 s_atk=97 s_def=135 moves=そらをとぶ,あさのひざし,なみのり,あまごい happiness=222 hidden_power=でんき/50
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move4 2p=move4
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 206/256 => yes
+1p secondary: 16/256 => yes
+
+turn 3
+choose: 1p=switch3 2p=move3
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 231/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 205/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 16/39 => 232
+1p accuracy: 41/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+replace: 2p=3
+
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 57/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 86/256 => yes
+1p secondary: 17/256 => yes
+
+turn 8
+choose: 1p=move3 2p=switch2
+1p crit: 5/256 => yes
+1p damage: 19/39 => 235
+1p accuracy: 186/256 => yes
+1p secondary: 18/256 => yes
+
+turn 9
+choose: 1p=move2 2p=move2
+2p protect: 14/255 => yes
+
+turn 10
+choose: 1p=move4 2p=move2
+2p protect: 192/255 => no
+replace: 2p=3

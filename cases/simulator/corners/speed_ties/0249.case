@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=136 atk=65 def=160 spe=114 s_atk=94 s_def=57 moves=カウンター,あてみなげ,でんじは,でんこうせっか hidden_power=あく/65
+グライガー type=じめん/ひこう lv=50 sex=f hp=140 atk=108 def=97 spe=114 s_atk=51 s_def=56 item=おうじゃのしるし moves=みちづれ,まもる,こうそくいどう,しんそく hidden_power=でんき/41
+
+party 2p: 2
+エイパム type=ノーマル lv=50 sex=m hp=145 atk=102 def=46 spe=114 s_atk=65 s_def=61 item=せんせいのツメ moves=こわいかお,ほえる,バトンタッチ,ミラーコート hidden_power=ひこう/51
+バクフーン type=ほのお lv=50 sex=m hp=154 atk=70 def=56 spe=114 s_atk=91 s_def=48 item=せんせいのツメ moves=しんそく,バトンタッチ,こわいかお,たいあたり hidden_power=でんき/38
+
+turn 1
+choose: 1p=switch2 2p=move2
+2p force_switch: 1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=switch1 2p=move3
+2p accuracy: 230/256 => no
+
+turn 4
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move3 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move1
+1p protect: 22/255 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+
+turn 8
+choose: 1p=move1 2p=move4

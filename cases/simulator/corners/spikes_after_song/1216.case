@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニドラン♀ type=どく lv=50 sex=f hp=117 atk=115 def=51 spe=95 s_atk=127 s_def=91 moves=まきびし,ナイトヘッド,たいあたり,だましうち hidden_power=むし/46
+ベトベトン type=どく lv=50 sex=f hp=40 atk=125 def=67 spe=40 s_atk=136 s_def=93 item=きせきのみ moves=はねる,ねむりごな,どろぼう,バトンタッチ hidden_power=どく/39
+ラフレシア type=くさ/どく lv=50 sex=f hp=130 atk=114 def=74 spe=136 s_atk=115 s_def=111 item=たべのこし moves=ギガドレイン,ふきとばし,どくどく,こらえる hidden_power=あく/34
+ガーディ type=ほのお lv=50 sex=m hp=61 atk=97 def=136 spe=42 s_atk=124 s_def=57 moves=みらいよち,でんじは,ふくろだたき,あさのひざし happiness=205 hidden_power=くさ/55
+
+party 2p: 4
+ヒマナッツ type=くさ lv=50 sex=f hp=57 atk=108 def=108 spe=13 s_atk=126 s_def=60 moves=ほろびのうた,バトンタッチ,みらいよち,たいあたり hidden_power=どく/47
+ニョロボン type=みず/かくとう lv=50 sex=m hp=63 atk=59 def=138 spe=138 s_atk=91 s_def=122 moves=はねる,やどりぎのタネ,ちきゅうなげ,まきつく hidden_power=はがね/52
+ピカチュウ type=でんき lv=50 sex=m hp=107 atk=127 def=43 spe=130 s_atk=100 s_def=83 item=きのみ moves=だいばくはつ,しんぴのまもり,リフレクター,じばく hidden_power=どく/62
+ペルシアン type=ノーマル lv=50 sex=m hp=106 atk=95 def=60 spe=75 s_atk=100 s_def=133 item=たべのこし moves=みがわり,でんこうせっか,ねむりごな,リフレクター happiness=143 hidden_power=じめん/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+replace: 1p=3 2p=4

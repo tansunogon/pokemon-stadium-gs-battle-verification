@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オムスター type=みず/いわ lv=50 sex=m hp=11 atk=43 def=100 spe=75 s_atk=115 s_def=70 item=きのみ moves=まきびし,ちきゅうなげ,バトンタッチ,ふくろだたき hidden_power=ゴースト/52
+ゴルダック type=みず lv=50 sex=f hp=95 atk=126 def=81 spe=106 s_atk=67 s_def=44 moves=はねる,あさのひざし,ゆびをふる,きしかいせい hidden_power=ドラゴン/36
+アリアドス type=どく/むし lv=50 sex=m hp=194 atk=123 def=76 spe=82 s_atk=68 s_def=81 item=せんせいのツメ moves=なみのり,ギガドレイン,のろい,くろいまなざし hidden_power=かくとう/67
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=f hp=57 atk=51 def=41 spe=40 s_atk=57 s_def=41 item=たべのこし moves=ほろびのうた,バトンタッチ,ちきゅうなげ,へんしん hidden_power=あく/37
+ウリムー type=こおり/じめん lv=10 sex=m hp=135 atk=56 def=74 spe=136 s_atk=110 s_def=133 moves=ちきゅうなげ,まきびし,ほろびのうた,だましうち happiness=21 hidden_power=くさ/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

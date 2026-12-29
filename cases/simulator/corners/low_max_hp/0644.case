@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ギャラドス type=みず/ひこう lv=50 sex=m hp=36 atk=115 def=135 spe=116 s_atk=104 s_def=131 item=たべのこし moves=やどりぎのタネ,みねうち,にほんばれ,まきびし happiness=13 hidden_power=ひこう/62
+オムスター type=みず/いわ lv=50 sex=m hp=27 atk=153 def=139 spe=149 s_atk=107 s_def=93 moves=みねうち,まきびし,あやしいひかり,やどりぎのタネ happiness=164 hidden_power=ひこう/56
+ムウマ type=ゴースト lv=50 sex=m hp=32 atk=94 def=110 spe=154 s_atk=52 s_def=100 moves=まきつく,あさのひざし,どくのこな,いたみわけ hidden_power=いわ/63
+ハリーセン type=みず/どく lv=50 sex=f hp=28 atk=100 def=56 spe=92 s_atk=101 s_def=68 item=たべのこし moves=まきびし,にほんばれ,はらだいこ,どくどく hidden_power=でんき/41
+
+party 2p: 2
+コラッタ type=ノーマル lv=50 sex=m hp=16 atk=53 def=40 spe=118 s_atk=89 s_def=83 moves=あくむ,まきびし,やどりぎのタネ,すなあらし hidden_power=じめん/52
+デルビル type=ほのお/あく lv=5 sex=f hp=30 atk=45 def=160 spe=42 s_atk=137 s_def=121 moves=あくむ,あさのひざし,うずしお,いたみわけ hidden_power=ドラゴン/37
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=switch1
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+
+turn 4
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 17/39 => 233
+
+turn 5
+choose: 1p=move1 2p=move4
+1p accuracy: 71/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 7/256 => yes
+1p damage: 5/39 => 221
+
+turn 7
+choose: 1p=move4 2p=move3
+2p accuracy: 201/256 => no
+2p crit: 244/256 => no
+
+turn 8
+choose: 1p=move1 2p=move4
+1p accuracy: 152/256 => yes

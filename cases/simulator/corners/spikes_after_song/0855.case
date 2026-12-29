@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ハッサム type=むし/はがね lv=50 sex=m hp=18 atk=105 def=93 spe=40 s_atk=45 s_def=109 item=おうごんのみ moves=ほろびのうた,バトンタッチ,おいうち,まきびし hidden_power=はがね/58
+ニョロゾ type=みず lv=50 sex=f hp=164 atk=68 def=58 spe=91 s_atk=111 s_def=106 moves=はねる,ギガドレイン,みがわり,くろいまなざし hidden_power=ゴースト/34
+ギャラドス type=みず/ひこう lv=50 sex=f hp=130 atk=120 def=133 spe=115 s_atk=59 s_def=48 moves=ミラーコート,まきつく,きしかいせい,いやしのすず hidden_power=ひこう/31
+
+party 2p: 3
+ウツドン type=くさ/どく lv=16 sex=f hp=93 atk=102 def=62 spe=74 s_atk=111 s_def=46 moves=まきびし,ナイトヘッド,ちきゅうなげ,やどりぎのタネ hidden_power=ひこう/32
+レディアン type=ひこう/むし lv=50 sex=f hp=102 atk=125 def=115 spe=110 s_atk=64 s_def=56 item=おうごんのみ moves=はねる,じたばた,たいあたり,みらいよち hidden_power=あく/34
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=171 atk=104 def=56 spe=86 s_atk=116 s_def=114 item=きせきのみ moves=ミラーコート,アンコール,はらだいこ,いやしのすず hidden_power=はがね/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 239/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 133/256 => yes
+replace: 1p=3

@@ -1,0 +1,78 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+サンダース type=でんき lv=50 sex=m hp=19 atk=112 def=64 spe=135 s_atk=41 s_def=138 item=きせきのみ moves=みねうち,はらだいこ,いたみわけ,こらえる hidden_power=むし/56
+サイドン type=じめん/いわ lv=50 sex=m hp=56 atk=83 def=148 spe=112 s_atk=83 s_def=74 item=きせきのみ moves=すなあらし,れんぞくパンチ,みがわり,みねうち happiness=236 hidden_power=むし/61
+ブーバー type=ほのお lv=50 sex=m hp=67 atk=120 def=156 spe=147 s_atk=63 s_def=153 item=きのみジュース moves=まきつく,みねうち,バトンタッチ,はらだいこ happiness=128 hidden_power=むし/69
+
+party 2p: 3
+キングラー type=みず lv=50 sex=f hp=36 atk=53 def=82 spe=89 s_atk=46 s_def=135 item=きせきのみ moves=みがわり,すなあらし,どくどく,みだれづき hidden_power=いわ/40
+ビリリダマ type=でんき lv=50 sex=none hp=43 atk=74 def=95 spe=43 s_atk=65 s_def=79 item=きせきのみ moves=やどりぎのタネ,バトンタッチ,どくどく,みだれづき happiness=75 hidden_power=ゴースト/66
+スイクン type=みず lv=50 sex=none hp=32 atk=152 def=97 spe=111 s_atk=59 s_def=52 item=きのみ moves=どくどく,まきつく,みがわり,みだれづき hidden_power=ゴースト/49
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 13/256 => yes
+1p damage: 31/39 => 247
+
+turn 2
+choose: 1p=switch3 2p=move4
+2p accuracy: 216/256 => yes
+2p crit: 128/256 => no
+2p damage: 12/39 => 228
+2p multi_hit: 4/8 => 3
+2p crit: 61/256 => no
+2p damage: 21/39 => 237
+2p crit: 57/256 => no
+2p damage: 22/39 => 238
+
+turn 3
+choose: 1p=switch1 2p=move4
+2p accuracy: 216/256 => yes
+2p crit: 198/256 => no
+2p damage: 18/39 => 234
+2p multi_hit: 8/8 => 5
+2p crit: 197/256 => no
+2p damage: 24/39 => 240
+2p crit: 130/256 => no
+2p damage: 32/39 => 248
+2p crit: 129/256 => no
+2p damage: 33/39 => 249
+replace: 1p=2
+
+turn 4
+choose: 1p=switch3 2p=move3
+2p accuracy: 210/256 => yes
+
+turn 5
+choose: 1p=switch2 2p=move1
+
+turn 6
+choose: 1p=switch3 2p=move4
+2p accuracy: 216/256 => yes
+2p crit: 2/256 => yes
+2p damage: 23/39 => 239
+2p multi_hit: 7/8 => 4
+2p crit: 2/256 => yes
+2p damage: 28/39 => 244
+2p crit: 11/256 => yes
+2p damage: 36/39 => 252
+2p crit: 202/256 => no
+2p damage: 4/39 => 220
+
+turn 7
+choose: 1p=switch2 2p=move2
+replace: 2p=3
+
+turn 8
+choose: 1p=move3 2p=move4
+2p accuracy: 29/256 => yes
+2p crit: 1/256 => yes
+2p damage: 20/39 => 236
+2p multi_hit: 6/8 => 3
+2p crit: 5/256 => yes
+2p damage: 38/39 => 254
+2p crit: 18/256 => no
+2p damage: 37/39 => 253

@@ -1,0 +1,23 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ヘルガー type=ほのお/あく lv=50 sex=m hp=49 atk=108 def=125 spe=156 s_atk=151 s_def=72 item=きあいのハチマキ moves=だいばくはつ,みらいよち,どくどく,まもる hidden_power=いわ/64
+サンドパン type=じめん lv=50 sex=f hp=69 atk=112 def=135 spe=115 s_atk=112 s_def=75 item=きあいのハチマキ moves=みちづれ,まきつく,とっしん,ほろびのうた hidden_power=でんき/48
+
+party 2p: 1
+エーフィ type=エスパー lv=50 sex=m hp=52 atk=130 def=148 spe=126 s_atk=78 s_def=108 item=きあいのハチマキ moves=みちづれ,すなあらし,やどりぎのタネ,とっしん hidden_power=でんき/50
+
+turn 1
+choose: 1p=move3 2p=move4
+1p accuracy: 63/256 => yes
+2p crit: 84/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 216/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 162/256 => no
+1p damage: 32/39 => 248
+2p focus_band: 179/256 => no

@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+カポエラー type=かくとう lv=50 sex=m hp=38 atk=73 def=78 spe=65 s_atk=152 s_def=60 item=きあいのハチマキ moves=すてみタックル,ほろびのうた,まきつく,じばく hidden_power=かくとう/56
+
+party 2p: 2
+ゴマゾウ type=じめん lv=50 sex=m hp=49 atk=45 def=52 spe=79 s_atk=158 s_def=81 item=きあいのハチマキ moves=とっしん,みがわり,じばく,じごくぐるま hidden_power=ほのお/53
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=33 atk=88 def=106 spe=122 s_atk=58 s_def=90 item=きあいのハチマキ moves=こらえる,のろい,どくどく,とっしん hidden_power=くさ/49
+
+turn 1
+choose: 1p=move4 2p=move3
+2p crit: 12/256 => yes
+2p damage: 31/39 => 247
+1p focus_band: 10/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move2 2p=move1
+2p protect: 19/255 => yes
+
+turn 3
+choose: 1p=move4 2p=move1
+2p protect: 145/255 => no
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+2p focus_band: 69/256 => no

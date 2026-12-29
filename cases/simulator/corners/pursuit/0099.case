@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 3
+ルギア type=ひこう/エスパー lv=50 sex=none hp=23 atk=57 def=158 spe=154 s_atk=64 s_def=57 moves=バトンタッチ,こらえる,みがわり,おいうち hidden_power=ひこう/38
+ベトベター type=どく lv=50 sex=f hp=36 atk=96 def=43 spe=153 s_atk=118 s_def=119 moves=おいうち,のろい,カウンター,みがわり happiness=179 hidden_power=ひこう/47
+バリヤード type=エスパー lv=50 sex=m hp=20 atk=117 def=102 spe=156 s_atk=68 s_def=97 moves=カウンター,やどりぎのタネ,おいうち,みがわり happiness=100 hidden_power=むし/62
+
+party 2p: 3
+ロコン type=ほのお lv=50 sex=f hp=74 atk=72 def=125 spe=53 s_atk=108 s_def=92 moves=おいうち,カウンター,メロメロ,こらえる happiness=202 hidden_power=いわ/33
+ドンファン type=じめん lv=50 sex=f hp=23 atk=95 def=79 spe=52 s_atk=57 s_def=153 item=おうじゃのしるし moves=みちづれ,おいうち,やどりぎのタネ,メロメロ hidden_power=ひこう/37
+ゴーリキー type=かくとう lv=50 sex=f hp=29 atk=148 def=145 spe=106 s_atk=126 s_def=74 item=おうじゃのしるし moves=みちづれ,どくどく,バトンタッチ,おいうち happiness=135 hidden_power=でんき/32
+
+turn 1
+choose: 1p=move2 2p=move2
+1p protect: 47/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+replace: 1p=3
+2p crit: 18/256 => no
+2p damage: 17/39 => 233
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move4
+2p protect: 38/255 => yes
+1p crit: 5/256 => yes
+1p damage: 10/39 => 226
+
+turn 4
+choose: 1p=move4 2p=switch3
+
+turn 5
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=switch2 2p=move2
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move1

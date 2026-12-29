@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+ドンファン type=じめん lv=50 sex=f hp=40 atk=143 def=151 spe=98 s_atk=53 s_def=72 moves=にほんばれ,うずしお,やどりぎのタネ,みねうち hidden_power=みず/32
+ラフレシア type=くさ/どく lv=50 sex=f hp=22 atk=78 def=108 spe=105 s_atk=47 s_def=93 item=たべのこし moves=はねる,あくむ,ねむりごな,まきびし happiness=206 hidden_power=ドラゴン/45
+
+party 2p: 2
+ウツドン type=くさ/どく lv=50 sex=f hp=27 atk=43 def=47 spe=105 s_atk=114 s_def=87 moves=すなあらし,どくどく,はねる,みねうち hidden_power=はがね/32
+ナッシー type=くさ/エスパー lv=5 sex=f hp=18 atk=47 def=140 spe=43 s_atk=97 s_def=51 moves=いたみわけ,はらだいこ,のろい,にほんばれ happiness=110 hidden_power=かくとう/42
+
+turn 1
+choose: 1p=move2 2p=move3
+1p accuracy: 123/256 => yes
+1p crit: 15/256 => yes
+1p damage: 34/39 => 250
+1p trap_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move2 2p=move3
+1p accuracy: 99/256 => yes
+1p crit: 119/256 => no
+1p damage: 32/39 => 248
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 25/256 => no
+2p damage: 17/39 => 233
+
+turn 4
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+1p accuracy: 136/256 => yes
+1p crit: 2/256 => yes
+1p damage: 37/39 => 253
+
+turn 5
+choose: 1p=move4 2p=move4
+2p crit: 76/256 => no
+2p damage: 32/39 => 248
+1p crit: 151/256 => no
+1p damage: 7/39 => 223
+replace: 2p=2
+
+turn 6
+choose: 1p=switch2 2p=move1
+
+turn 7
+choose: 1p=move2 2p=move4
+
+turn 8
+choose: 1p=move4 2p=move4

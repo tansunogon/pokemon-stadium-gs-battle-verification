@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニドラン♀ type=どく lv=50 sex=f hp=57 atk=60 def=108 spe=22 s_atk=48 s_def=128 moves=ほろびのうた,バトンタッチ,でんこうせっか,でんじは hidden_power=でんき/39
+レディバ type=ひこう/むし lv=50 sex=m hp=67 atk=47 def=101 spe=111 s_atk=133 s_def=137 moves=はねる,じたばた,くろいまなざし,きしかいせい hidden_power=むし/51
+リングマ type=ノーマル lv=50 sex=m hp=64 atk=50 def=117 spe=44 s_atk=80 s_def=120 item=せんせいのツメ moves=いたみわけ,はらだいこ,ちきゅうなげ,のろい happiness=238 hidden_power=ゴースト/51
+イーブイ type=ノーマル lv=50 sex=m hp=173 atk=100 def=63 spe=65 s_atk=98 s_def=134 item=せんせいのツメ moves=リフレクター,どくどく,こらえる,みちづれ hidden_power=ひこう/37
+
+party 2p: 3
+マグマッグ type=ほのお lv=50 sex=f hp=191 atk=72 def=95 spe=103 s_atk=79 s_def=103 moves=まきびし,ナイトヘッド,でんこうせっか,ほえる happiness=86 hidden_power=いわ/41
+ニドラン♀ type=どく lv=50 sex=f hp=38 atk=139 def=106 spe=132 s_atk=70 s_def=131 item=たべのこし moves=はねる,こうそくスピン,でんじは,ちきゅうなげ happiness=11 hidden_power=エスパー/44
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=71 atk=139 def=92 spe=126 s_atk=52 s_def=79 item=きあいのハチマキ moves=アンコール,リフレクター,カウンター,じこさいせい hidden_power=ひこう/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 1p=4
+
+turn 6
+choose: 1p=move3 2p=move4
+1p protect: 72/255 => yes

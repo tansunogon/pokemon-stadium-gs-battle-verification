@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=50 sex=f hp=258 atk=91 def=59 spe=158 s_atk=133 s_def=135 item=きせきのみ moves=いびき,ふぶき,ねむりごな,バトンタッチ happiness=76 hidden_power=はがね/44
+フシギダネ type=くさ/どく lv=50 sex=m hp=272 atk=41 def=48 spe=67 s_atk=126 s_def=150 moves=ほえる,ねごと,にほんばれ,ねむりごな hidden_power=エスパー/54
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=254 atk=148 def=115 spe=119 s_atk=150 s_def=139 item=やけたきのみ moves=キノコのほうし,バトンタッチ,ねごと,いやしのすず happiness=4 hidden_power=あく/36
+
+party 2p: 4
+ビリリダマ type=でんき lv=50 sex=none hp=291 atk=65 def=140 spe=56 s_atk=58 s_def=118 moves=キノコのほうし,ねごと,せいなるほのお,バトンタッチ happiness=246 hidden_power=ほのお/60
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=222 atk=40 def=146 spe=49 s_atk=109 s_def=121 item=はっかのみ moves=ねむる,ねごと,キノコのほうし,かえんぐるま happiness=196 hidden_power=ゴースト/64
+マリルリ type=みず lv=50 sex=f hp=244 atk=118 def=73 spe=122 s_atk=52 s_def=72 moves=いびき,ねごと,ふぶき,ねむりごな hidden_power=あく/37
+ニドリーノ type=どく lv=50 sex=m hp=262 atk=152 def=103 spe=78 s_atk=123 s_def=75 item=やけたきのみ moves=いびき,にほんばれ,バトンタッチ,ねむる hidden_power=ゴースト/51
+
+turn 1
+choose: 1p=move3 2p=move2
+1p accuracy: 191/256 => yes
+1p sleep: 2/19 => 2
+2p sleep_talk: せいなるほのお
+2p crit: 16/256 => yes
+2p damage: 13/39 => 229
+2p accuracy: 236/256 => yes
+2p secondary: 94/256 => yes
+
+turn 2
+choose: 1p=switch3 2p=move3
+
+turn 3
+choose: 1p=switch2 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=switch1 2p=move1
+2p crit: 18/256 => no
+2p damage: 33/39 => 249
+2p secondary: 173/256 => no
+
+turn 5
+choose: 1p=switch3 2p=switch1
+both switch_order: 2/2 => 2p
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 11/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 242/256 => yes
+2p secondary: 128/256 => no
+
+turn 7
+choose: 1p=move2 2p=move4
+replace: 1p=1
+replace: 2p=2
+
+turn 8
+choose: 1p=switch2 2p=move4
+2p crit: 63/256 => no
+2p damage: 13/39 => 229
+2p secondary: 234/256 => no

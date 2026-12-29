@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=114 atk=73 def=42 spe=92 s_atk=120 s_def=154 item=おうじゃのしるし moves=ねむる,のろい,メロメロ,あやしいひかり hidden_power=はがね/37
+ゴーリキー type=かくとう lv=50 sex=m hp=37 atk=50 def=110 spe=140 s_atk=144 s_def=127 item=にがいきのみ moves=ふみつけ,あやしいひかり,まもる,ばくれつパンチ hidden_power=ひこう/62
+キレイハナ type=くさ lv=50 sex=f hp=45 atk=62 def=145 spe=154 s_atk=154 s_def=65 item=おうじゃのしるし moves=しんぴのまもり,ばくれつパンチ,ねむる,ちょうおんぱ hidden_power=ゴースト/47
+
+party 2p: 3
+エビワラー type=かくとう lv=50 sex=m hp=23 atk=53 def=97 spe=123 s_atk=40 s_def=143 item=おうじゃのしるし moves=みがわり,あばれる,バトンタッチ,しんぴのまもり hidden_power=あく/37
+フォレトス type=むし/はがね lv=50 sex=m hp=56 atk=54 def=102 spe=105 s_atk=79 s_def=87 moves=ちょうおんぱ,あばれる,メロメロ,のろい hidden_power=こおり/52
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=111 atk=71 def=61 spe=143 s_atk=41 s_def=46 moves=でんじは,いばる,リフレクター,ちょうおんぱ hidden_power=エスパー/45
+
+turn 1
+choose: 1p=move1 2p=move2
+2p rampage_turns: 1/2 => 2
+2p crit: 2/256 => yes
+2p damage: 34/39 => 250
+2p kings_rock: 11/256 => yes
+
+turn 2
+choose: 1p=move4 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+1p crit: 151/256 => no
+1p damage: 10/39 => 226
+1p secondary: 77/256 => no
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 101/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 25/256 => yes
+1p secondary: 131/256 => yes
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+1p crit: 11/256 => yes
+1p damage: 13/39 => 229
+1p accuracy: 128/256 => no
+1p secondary: 107/256 => yes
+2p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=switch3 2p=move4
+
+turn 7
+choose: 1p=move4 2p=move4
+1p accuracy: 107/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
+replace: 2p=3
+
+turn 8
+choose: 1p=switch2 2p=move4
+2p accuracy: 141/256 => no

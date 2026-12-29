@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+クサイハナ type=くさ/どく lv=50 sex=f hp=54 atk=66 def=107 spe=122 s_atk=99 s_def=99 moves=うずしお,みらいよち,はねる,まきつく hidden_power=かくとう/31
+
+party 2p: 1
+ガラガラ type=じめん lv=50 sex=f hp=59 atk=150 def=149 spe=130 s_atk=126 s_def=125 moves=まきびし,うずしお,すなあらし,みらいよち happiness=86 hidden_power=いわ/35
+
+turn 1
+choose: 1p=move4 2p=move3
+1p accuracy: 193/256 => yes
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p trap_turns: 1/4 => 3
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move3
+1p accuracy: 179/256 => no
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+
+turn 4
+choose: 1p=move1 2p=move2
+2p accuracy: 45/256 => yes
+2p crit: 239/256 => no
+2p damage: 29/39 => 245
+2p trap_turns: 2/4 => 4
+1p accuracy: 73/256 => yes
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+1p trap_turns: 4/4 => 6
+
+turn 5
+choose: 1p=move2 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move2
+2p accuracy: 214/256 => no
+2p crit: 228/256 => no
+2p damage: 12/39 => 228
+
+turn 7
+choose: 1p=move2 2p=move1
+1p future_damage: 10/39 => 226
+1p future_accuracy: 203/256 => yes
+2p future_damage: 39/39 => 255
+2p future_accuracy: 119/256 => yes

@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+パラス type=くさ/むし lv=14 sex=m hp=54 atk=106 def=137 spe=95 s_atk=96 s_def=80 moves=ちきゅうなげ,のろい,じばく,はらだいこ hidden_power=こおり/54
+ムチュール type=こおり/エスパー lv=15 sex=f hp=17 atk=53 def=85 spe=57 s_atk=133 s_def=110 moves=ナイトヘッド,まきびし,なみのり,はねる hidden_power=いわ/37
+フシギダネ type=くさ/どく lv=50 sex=m hp=129 atk=58 def=76 spe=106 s_atk=89 s_def=96 item=きせきのみ moves=がまん,とっしん,じたばた,あさのひざし happiness=140 hidden_power=くさ/68
+
+party 2p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=39 atk=44 def=69 spe=75 s_atk=54 s_def=47 item=せんせいのツメ moves=ナイトヘッド,あやしいひかり,カウンター,ふくろだたき hidden_power=こおり/66
+サンダー type=でんき/ひこう lv=15 sex=none hp=17 atk=108 def=126 spe=115 s_atk=120 s_def=86 moves=ナイトヘッド,まきびし,たいあたり,はねる happiness=118 hidden_power=かくとう/54
+カメックス type=みず lv=50 sex=m hp=152 atk=79 def=48 spe=111 s_atk=64 s_def=125 moves=まきつく,たいあたり,やどりぎのタネ,バトンタッチ hidden_power=はがね/52
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 133/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p crit: 256/256 => no
+2p damage: 37/39 => 253
+2p accuracy: 1/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 228/256 => no
+1p damage: 35/39 => 251
+1p accuracy: 50/256 => yes
+replace: 2p=1
+
+turn 7
+choose: 1p=move4 2p=move2
+2p quick_claw: 60/256 => yes
+2p confuse_turns: 4/4 => 5

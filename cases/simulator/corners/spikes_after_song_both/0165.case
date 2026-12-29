@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カブト type=みず/いわ lv=50 sex=m hp=114 atk=82 def=99 spe=35 s_atk=79 s_def=113 moves=ほろびのうた,バトンタッチ,じばく,みがわり hidden_power=あく/51
+ゴルダック type=みず lv=14 sex=m hp=182 atk=57 def=45 spe=124 s_atk=87 s_def=105 moves=ちきゅうなげ,まきびし,ミラーコート,ほえる hidden_power=ドラゴン/68
+ギャロップ type=ほのお lv=50 sex=m hp=74 atk=110 def=139 spe=111 s_atk=46 s_def=42 moves=いやしのすず,ミラーコート,ゆびをふる,じたばた hidden_power=むし/63
+
+party 2p: 2
+アーボ type=どく lv=100 sex=m hp=16 atk=82 def=101 spe=87 s_atk=136 s_def=114 moves=まきびし,ナイトヘッド,バトンタッチ,じたばた hidden_power=ゴースト/59
+ワニノコ type=みず lv=50 sex=m hp=181 atk=131 def=74 spe=129 s_atk=111 s_def=66 moves=はねる,しんぴのまもり,でんこうせっか,アンコール hidden_power=どく/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

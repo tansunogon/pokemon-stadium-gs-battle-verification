@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+サンド type=じめん lv=50 sex=f hp=317 atk=93 def=115 spe=87 s_atk=54 s_def=81 item=きせきのみ moves=れいとうビーム,ころがる,ロケットずつき,はなびらのまい happiness=60 hidden_power=いわ/47
+カブトプス type=みず/いわ lv=50 sex=m hp=178 atk=73 def=58 spe=100 s_atk=89 s_def=88 moves=れいとうビーム,げきりん,アンコール,でんじは hidden_power=ほのお/50
+
+party 2p: 2
+ソーナンス type=エスパー lv=50 sex=f hp=163 atk=147 def=117 spe=75 s_atk=49 s_def=74 item=おうじゃのしるし moves=あやしいひかり,あばれる,あなをほる,ロケットずつき hidden_power=みず/46
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=284 atk=45 def=70 spe=151 s_atk=76 s_def=66 moves=あばれる,はなびらのまい,れんぞくぎり,そらをとぶ happiness=13 hidden_power=エスパー/65
+
+turn 1
+choose: 1p=move3 2p=move4
+
+turn 2
+choose: 1p=none 2p=none
+1p crit: 136/256 => no
+1p damage: 22/39 => 238
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p kings_rock: 16/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 22/256 => no
+1p accuracy: 81/256 => yes
+1p damage: 9/39 => 225
+
+turn 4
+choose: 1p=none 2p=none
+1p crit: 17/256 => yes
+2p crit: 11/256 => yes
+2p damage: 21/39 => 237
+2p kings_rock: 30/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p accuracy: 208/256 => yes
+1p damage: 38/39 => 254
+
+turn 6
+choose: 1p=none 2p=none
+1p crit: 4/256 => yes
+2p crit: 4/256 => yes
+2p damage: 12/39 => 228
+2p kings_rock: 110/256 => no
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 118/256 => no
+1p damage: 19/39 => 235
+1p secondary: 25/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 4/256 => yes
+1p accuracy: 62/256 => yes
+1p damage: 34/39 => 250
+2p thaw: 10/256 => yes

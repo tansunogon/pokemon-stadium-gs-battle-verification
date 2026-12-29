@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ルギア type=ひこう/エスパー lv=50 sex=none hp=132 atk=72 def=74 spe=165 s_atk=133 s_def=109 moves=まきびし,ちきゅうなげ,すなあらし,まもる hidden_power=ほのお/52
+バリヤード type=エスパー lv=50 sex=f hp=33 atk=73 def=130 spe=76 s_atk=99 s_def=86 item=せんせいのツメ moves=はねる,はかいこうせん,いやしのすず,きしかいせい happiness=115 hidden_power=むし/37
+
+party 2p: 4
+アズマオウ type=みず lv=50 sex=f hp=51 atk=71 def=51 spe=52 s_atk=52 s_def=90 moves=ほろびのうた,バトンタッチ,やどりぎのタネ,じこさいせい hidden_power=むし/36
+ウツボット type=くさ/どく lv=50 sex=f hp=194 atk=47 def=134 spe=115 s_atk=138 s_def=138 moves=はねる,なみのり,ちきゅうなげ,ほろびのうた hidden_power=どく/45
+ププリン type=ノーマル lv=50 sex=f hp=130 atk=71 def=74 spe=42 s_atk=82 s_def=42 item=きせきのみ moves=じばく,ねむる,ほろびのうた,おいうち hidden_power=ドラゴン/40
+ベトベター type=どく lv=50 sex=f hp=71 atk=58 def=102 spe=76 s_atk=64 s_def=122 item=せんせいのツメ moves=なみのり,ねむる,こらえる,リフレクター hidden_power=かくとう/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+replace: 2p=1
+
+turn 5
+choose: 1p=move4 2p=move3
+1p quick_claw: 61/256 => no
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+1p quick_claw: 60/256 => yes
+2p crit: 15/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=1 2p=4

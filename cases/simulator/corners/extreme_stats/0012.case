@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+カビゴン type=ノーマル lv=1 sex=m hp=629 atk=604 def=990 spe=770 s_atk=992 s_def=795 item=くろいメガネ moves=まるくなる,トリプルキック,ひかりのかべ,きしかいせい hidden_power=ひこう/59
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=771 atk=126 def=134 spe=2 s_atk=991 s_def=998 item=のろいのおふだ moves=たいあたり,マグニチュード,れんぞくぎり,やつあたり happiness=231 hidden_power=はがね/31
+
+party 2p: 2
+ピジョット type=ノーマル/ひこう lv=100 sex=m hp=467 atk=996 def=824 spe=847 s_atk=283 s_def=990 item=もくたん moves=まるくなる,きしかいせい,にほんばれ,なみのり hidden_power=はがね/67
+スリープ type=エスパー lv=1 sex=f hp=777 atk=648 def=2 spe=3 s_atk=3 s_def=324 item=にがいきのみ moves=れんぞくぎり,じばく,なみのり,たいあたり happiness=202 hidden_power=ひこう/37
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move3 2p=move2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 76/256 => yes
+1p crit: 17/256 => yes
+1p damage: 28/39 => 244
+1p triple_kick: 1/3 => 1
+2p crit: 7/256 => yes
+2p accuracy: 166/256 => yes
+2p damage: 1/39 => 217
+
+turn 5
+choose: 1p=move2 2p=move2
+1p accuracy: 3/256 => yes
+1p crit: 5/256 => yes
+1p damage: 16/39 => 232
+1p triple_kick: 2/3 => 2
+1p crit: 7/256 => yes
+1p damage: 28/39 => 244
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+replace: 2p=1
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=switch2 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move3
+1p crit: 18/256 => no
+1p damage: 1/39 => 217

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 2
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=128 atk=109 def=155 spe=69 s_atk=140 s_def=76 item=たべのこし moves=ソーラービーム,あさのひざし,みがわり,すなあらし happiness=32 hidden_power=ひこう/60
+クラブ type=みず lv=50 sex=f hp=232 atk=150 def=128 spe=69 s_atk=58 s_def=87 item=たべのこし moves=つきのひかり,すなあらし,あなをほる,ソーラービーム hidden_power=ドラゴン/42
+
+party 2p: 2
+コンパン type=どく/むし lv=50 sex=f hp=234 atk=49 def=63 spe=114 s_atk=141 s_def=42 moves=あさのひざし,にほんばれ,はねる,ソーラービーム happiness=217 hidden_power=ゴースト/46
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=138 atk=115 def=73 spe=107 s_atk=145 s_def=64 item=たべのこし moves=なみのり,かみなり,こうごうせい,にほんばれ hidden_power=じめん/57
+
+turn 1
+choose: 1p=switch2 2p=move1
+
+turn 2
+choose: 1p=switch1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=switch2 2p=move3
+
+turn 9
+choose: 1p=move4 2p=switch2
+
+turn 10
+choose: 1p=none 2p=move1
+2p crit: 18/256 => no
+2p damage: 5/39 => 221
+1p crit: 10/256 => yes
+1p damage: 32/39 => 248

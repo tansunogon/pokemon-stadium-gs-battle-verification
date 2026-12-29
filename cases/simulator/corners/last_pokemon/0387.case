@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+マグマラシ type=ほのお lv=50 sex=m hp=64 atk=113 def=52 spe=75 s_atk=104 s_def=138 moves=みちづれ,だいばくはつ,すなあらし,やどりぎのタネ hidden_power=いわ/52
+
+party 2p: 1
+ゴルダック type=みず lv=50 sex=f hp=40 atk=87 def=82 spe=80 s_atk=111 s_def=150 moves=まきつく,だいばくはつ,じばく,すなあらし happiness=102 hidden_power=じめん/31
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 7/256 => yes
+2p damage: 5/39 => 221

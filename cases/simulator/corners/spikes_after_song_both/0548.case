@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ハピナス type=ノーマル lv=16 sex=f hp=18 atk=132 def=51 spe=79 s_atk=126 s_def=105 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,やどりぎのタネ hidden_power=むし/49
+グライガー type=じめん/ひこう lv=50 sex=f hp=134 atk=42 def=42 spe=40 s_atk=135 s_def=81 moves=はねる,ふくろだたき,ゆびをふる,はらだいこ hidden_power=くさ/49
+タマタマ type=くさ/エスパー lv=50 sex=f hp=76 atk=95 def=65 spe=69 s_atk=116 s_def=87 item=きあいのハチマキ moves=ほえる,ちきゅうなげ,ねむりごな,まきびし hidden_power=エスパー/46
+
+party 2p: 4
+バリヤード type=エスパー lv=50 sex=m hp=17 atk=65 def=101 spe=50 s_atk=82 s_def=102 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,いやしのすず,とっしん hidden_power=かくとう/66
+ベロリンガ type=ノーマル lv=15 sex=f hp=163 atk=82 def=63 spe=117 s_atk=77 s_def=43 moves=ちきゅうなげ,まきびし,みがわり,ねむる hidden_power=くさ/39
+ゴマゾウ type=じめん lv=50 sex=m hp=154 atk=96 def=42 spe=44 s_atk=111 s_def=79 item=おうごんのみ moves=やどりぎのタネ,くろいまなざし,カウンター,まもる happiness=134 hidden_power=ゴースト/66
+セレビィ type=くさ/エスパー lv=50 sex=none hp=88 atk=48 def=87 spe=64 s_atk=69 s_def=122 item=おうごんのみ moves=はかいこうせん,リフレクター,くろいまなざし,なみのり hidden_power=どく/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move1
+2p accuracy: 111/256 => yes

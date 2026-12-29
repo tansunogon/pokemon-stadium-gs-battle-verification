@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+マグマラシ type=ほのお lv=10 sex=m hp=57 atk=127 def=80 spe=123 s_atk=85 s_def=43 moves=ちきゅうなげ,へんしん,だましうち,みちづれ hidden_power=くさ/32
+キャタピー type=むし lv=29 sex=f hp=16 atk=50 def=103 spe=89 s_atk=126 s_def=71 item=きあいのハチマキ moves=ナイトヘッド,まきびし,なみのり,はねる happiness=227 hidden_power=ドラゴン/49
+イワーク type=じめん/いわ lv=50 sex=m hp=106 atk=99 def=82 spe=134 s_atk=129 s_def=134 item=せんせいのツメ moves=のろい,こうそくスピン,やどりぎのタネ,まもる happiness=135 hidden_power=ほのお/66
+
+party 2p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=11 atk=121 def=49 spe=111 s_atk=83 s_def=110 item=きあいのハチマキ moves=ちきゅうなげ,みちづれ,のろい,じこさいせい happiness=226 hidden_power=ほのお/68
+クロバット type=どく/ひこう lv=15 sex=m hp=33 atk=135 def=140 spe=59 s_atk=126 s_def=45 moves=ちきゅうなげ,まきびし,たいあたり,はねる happiness=74 hidden_power=エスパー/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 28/39 => 244
+replace: 2p=1

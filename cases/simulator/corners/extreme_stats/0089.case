@@ -1,0 +1,77 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ミュウツー type=エスパー lv=100 sex=none hp=569 atk=3 def=865 spe=971 s_atk=3 s_def=3 item=とけないこおり moves=にほんばれ,やつあたり,れんぞくぎり,ころがる happiness=207 hidden_power=いわ/33
+ムウマ type=ゴースト lv=50 sex=f hp=998 atk=3 def=2 spe=1 s_atk=552 s_def=13 item=せんせいのツメ moves=プレゼント,まるくなる,ころがる,かみなり happiness=169 hidden_power=はがね/36
+ダグトリオ type=じめん lv=1 sex=m hp=303 atk=1 def=995 spe=995 s_atk=996 s_def=1 item=しんぴのしずく moves=めざめるパワー,ひかりのかべ,だいもんじ,かみなり happiness=166 hidden_power=いわ/60
+
+party 2p: 3
+サンダース type=でんき lv=50 sex=m hp=966 atk=997 def=3 spe=683 s_atk=386 s_def=997 item=きせきのタネ moves=トリプルキック,だいもんじ,れんぞくぎり,めざめるパワー hidden_power=じめん/57
+パウワウ type=みず lv=100 sex=f hp=620 atk=992 def=995 spe=993 s_atk=2 s_def=2 moves=リフレクター,やつあたり,なみのり,だいもんじ hidden_power=むし/47
+ライチュウ type=でんき lv=100 sex=f hp=384 atk=990 def=3 spe=1 s_atk=999 s_def=992 item=まがったスプーン moves=なみのり,おんがえし,ひかりのかべ,たいあたり hidden_power=こおり/37
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 32/256 => no
+2p damage: 34/39 => 250
+2p accuracy: 62/256 => yes
+2p secondary: 26/256 => no
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+1p quick_claw: 16/256 => yes
+1p accuracy: 229/256 => yes
+1p crit: 207/256 => no
+1p present: 74/256 => 40
+1p damage: 1/39 => 217
+2p crit: 7/256 => yes
+2p damage: 21/39 => 237
+
+turn 3
+choose: 1p=switch3 2p=move3
+2p crit: 145/256 => no
+2p accuracy: 242/256 => yes
+2p damage: 23/39 => 239
+
+turn 4
+choose: 1p=move3 2p=move4
+1p crit: 45/256 => no
+1p damage: 22/39 => 238
+1p accuracy: 216/256 => yes
+1p secondary: 7/256 => yes
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 94/256 => yes
+1p secondary: 2/256 => yes
+2p accuracy: 124/256 => yes
+2p crit: 29/256 => no
+2p damage: 34/39 => 250
+2p triple_kick: 1/3 => 1
+
+turn 6
+choose: 1p=switch2 2p=move1
+2p accuracy: 116/256 => yes
+2p crit: 17/256 => yes
+
+turn 7
+choose: 1p=move3 2p=switch3
+1p crit: 7/256 => yes
+1p accuracy: 36/256 => yes
+1p damage: 27/39 => 243
+
+turn 8
+choose: 1p=none 2p=move2
+1p quick_claw: 182/256 => no
+both speed_tie: 1/2 => 1p
+1p crit: 172/256 => no
+1p accuracy: 182/256 => yes
+1p damage: 27/39 => 243
+2p crit: 46/256 => no

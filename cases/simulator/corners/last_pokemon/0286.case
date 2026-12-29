@@ -1,0 +1,24 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ドガース type=どく lv=50 sex=f hp=62 atk=152 def=149 spe=134 s_atk=74 s_def=111 moves=みちづれ,みらいよち,ほろびのうた,じばく hidden_power=むし/39
+
+party 2p: 1
+デリバード type=こおり/ひこう lv=50 sex=f hp=43 atk=130 def=111 spe=70 s_atk=95 s_def=73 moves=こらえる,ほろびのうた,みちづれ,おいうち hidden_power=こおり/38
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 13/256 => yes
+2p damage: 30/39 => 246
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+
+turn 3
+choose: 1p=move4 2p=move4
+1p crit: 8/256 => yes
+1p damage: 7/39 => 223

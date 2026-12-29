@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ウツドン type=くさ/どく lv=50 sex=f hp=524 atk=130 def=149 spe=72 s_atk=108 s_def=132 moves=じこあんじ,とける,ちいさくなる,のろい happiness=110 hidden_power=エスパー/39
+オドシシ type=ノーマル lv=50 sex=f hp=499 atk=93 def=137 spe=66 s_atk=93 s_def=100 moves=あまいかおり,ドわすれ,いばる,はがねのつばさ happiness=235 hidden_power=エスパー/32
+ミュウ type=エスパー lv=50 sex=none hp=201 atk=92 def=92 spe=45 s_atk=105 s_def=100 moves=すなかけ,げんしのちから,はがねのつばさ,じこあんじ happiness=205 hidden_power=ゴースト/31
+
+party 2p: 3
+ブースター type=ほのお lv=50 sex=m hp=500 atk=105 def=156 spe=124 s_atk=78 s_def=135 moves=なきごえ,いやなおと,はらだいこ,こうそくいどう hidden_power=ひこう/41
+パルシェン type=みず/こおり lv=50 sex=m hp=540 atk=80 def=149 spe=106 s_atk=95 s_def=140 moves=バトンタッチ,なきごえ,つるぎのまい,ドわすれ hidden_power=いわ/53
+エーフィ type=エスパー lv=50 sex=m hp=222 atk=80 def=44 spe=116 s_atk=149 s_def=78 moves=しろいきり,いやなおと,オーロラビーム,つるぎのまい hidden_power=じめん/55
+
+turn 1
+choose: 1p=switch3 2p=move3
+
+turn 2
+choose: 1p=move4 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 150/256 => yes
+1p crit: 111/256 => no
+1p damage: 20/39 => 236
+1p secondary: 19/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+2p accuracy: 189/256 => yes
+1p crit: 3/256 => yes
+1p damage: 21/39 => 237
+1p secondary: 3/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 237/256 => no
+1p damage: 4/39 => 220
+1p secondary: 81/256 => no
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move2
+2p accuracy: 217/256 => no
+
+turn 7
+choose: 1p=switch1 2p=move1
+
+turn 8
+choose: 1p=move2 2p=move4
+
+turn 9
+choose: 1p=move4 2p=move2
+2p accuracy: 133/256 => yes

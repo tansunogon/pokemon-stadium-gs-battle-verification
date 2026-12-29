@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+スリーパー type=エスパー lv=50 sex=m hp=172 atk=101 def=138 spe=151 s_atk=69 s_def=99 moves=かえんぐるま,ねむりごな,ねむる,にほんばれ happiness=159 hidden_power=ひこう/62
+ベトベター type=どく lv=50 sex=m hp=238 atk=86 def=123 spe=89 s_atk=136 s_def=75 item=きせきのみ moves=キノコのほうし,いびき,かえんぐるま,バトンタッチ hidden_power=ひこう/70
+ウツドン type=くさ/どく lv=50 sex=f hp=236 atk=92 def=104 spe=95 s_atk=46 s_def=107 item=きせきのみ moves=みがわり,いやしのすず,れいとうビーム,ねむる hidden_power=みず/41
+ギャラドス type=みず/ひこう lv=50 sex=f hp=196 atk=143 def=96 spe=98 s_atk=108 s_def=84 moves=かえんぐるま,みがわり,バトンタッチ,キノコのほうし hidden_power=はがね/33
+
+party 2p: 3
+パウワウ type=みず lv=50 sex=m hp=247 atk=120 def=69 spe=142 s_atk=92 s_def=67 item=やけたきのみ moves=ねむる,ほえる,みがわり,バトンタッチ hidden_power=はがね/62
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=227 atk=84 def=61 spe=158 s_atk=129 s_def=142 item=はっかのみ moves=かえんぐるま,ねむる,みがわり,いやしのすず happiness=122 hidden_power=ゴースト/58
+ニドラン♂ type=どく lv=50 sex=m hp=224 atk=116 def=118 spe=108 s_atk=143 s_def=50 moves=ほえる,せいなるほのお,ねむる,いやしのすず hidden_power=ほのお/42
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move3 2p=move3
+
+turn 3
+choose: 1p=move2 2p=switch3
+1p accuracy: 95/256 => yes
+1p sleep: 7/19 => 2
+
+turn 4
+choose: 1p=move2 2p=move3
+1p accuracy: 191/256 => yes
+
+turn 5
+choose: 1p=switch4 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 6
+choose: 1p=move4 2p=switch3
+
+turn 7
+choose: 1p=switch2 2p=move4
+
+turn 8
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p

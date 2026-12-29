@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ミルタンク type=ノーマル lv=50 sex=f hp=202 atk=118 def=119 spe=77 s_atk=136 s_def=142 moves=バトンタッチ,いびき,みがわり,ねごと hidden_power=こおり/62
+ドガース type=どく lv=50 sex=f hp=230 atk=109 def=83 spe=127 s_atk=52 s_def=74 item=はっかのみ moves=れいとうビーム,いびき,ほえる,キノコのほうし hidden_power=エスパー/32
+トゲピー type=ノーマル lv=50 sex=m hp=195 atk=152 def=149 spe=94 s_atk=40 s_def=91 moves=いびき,ほえる,ねむる,れいとうビーム hidden_power=いわ/56
+ポッポ type=ノーマル/ひこう lv=50 sex=m hp=298 atk=160 def=94 spe=43 s_atk=61 s_def=153 item=きせきのみ moves=いびき,にほんばれ,ねむりごな,れいとうビーム hidden_power=でんき/53
+
+party 2p: 4
+ガーディ type=ほのお lv=50 sex=m hp=295 atk=122 def=107 spe=62 s_atk=158 s_def=149 item=きせきのみ moves=ねむりごな,にほんばれ,いやしのすず,バトンタッチ hidden_power=ほのお/44
+ポニータ type=ほのお lv=50 sex=f hp=250 atk=152 def=67 spe=65 s_atk=108 s_def=69 moves=ねむる,いびき,ほえる,キノコのほうし hidden_power=むし/46
+カイロス type=むし lv=50 sex=m hp=204 atk=104 def=42 spe=72 s_atk=146 s_def=73 item=はっかのみ moves=キノコのほうし,せいなるほのお,ほえる,いびき happiness=19 hidden_power=いわ/59
+ガーディ type=ほのお lv=50 sex=m hp=193 atk=137 def=78 spe=52 s_atk=119 s_def=43 item=やけたきのみ moves=トライアタック,ねむりごな,ほえる,バトンタッチ hidden_power=はがね/61
+
+turn 1
+choose: 1p=move1 2p=switch4
+replace: 1p=3
+
+turn 2
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+1p secondary: 65/256 => yes
+
+turn 4
+choose: 1p=move4 2p=switch3
+1p sleep: 1/19 => 1
+
+turn 5
+choose: 1p=move4 2p=switch4
+1p sleep: 11/19 => 3
+
+turn 6
+choose: 1p=switch1 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+1p crit: 112/256 => no
+1p damage: 8/39 => 224
+1p secondary: 76/256 => yes
+
+turn 8
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ヒノアラシ type=ほのお lv=50 sex=f hp=52 atk=123 def=139 spe=35 s_atk=47 s_def=133 moves=ほろびのうた,バトンタッチ,ほえる,ゆびをふる happiness=221 hidden_power=どく/46
+クラブ type=みず lv=50 sex=f hp=160 atk=128 def=89 spe=63 s_atk=52 s_def=55 moves=はねる,みらいよち,ふきとばし,まもる happiness=220 hidden_power=いわ/37
+ソーナンス type=エスパー lv=50 sex=f hp=98 atk=69 def=138 spe=117 s_atk=111 s_def=67 item=せんせいのツメ moves=おいうち,どくどく,こらえる,まきつく happiness=132 hidden_power=かくとう/45
+
+party 2p: 2
+ディグダ type=じめん lv=50 sex=m hp=171 atk=90 def=83 spe=139 s_atk=101 s_def=104 moves=まきびし,ちきゅうなげ,まもる,いたみわけ hidden_power=みず/59
+ヤドキング type=みず/エスパー lv=50 sex=f hp=69 atk=82 def=115 spe=90 s_atk=113 s_def=59 item=きあいのハチマキ moves=はねる,みきり,みちづれ,じたばた hidden_power=あく/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+2p protect: 12/255 => yes
+replace: 1p=3
+1p future_damage: 30/39 => 246
+
+turn 6
+choose: 1p=move4 2p=move2
+2p protect: 126/255 => yes
+1p crit: 256/256 => no
+1p damage: 9/39 => 225
+
+turn 7
+choose: 1p=move1 2p=move4
+1p quick_claw: 61/256 => no
+1p crit: 40/256 => no
+1p damage: 35/39 => 251
+
+turn 8
+choose: 1p=move3 2p=move4
+1p protect: 67/255 => yes

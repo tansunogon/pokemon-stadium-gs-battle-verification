@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キングドラ type=みず/ドラゴン lv=10 sex=m hp=16 atk=139 def=43 spe=88 s_atk=680 s_def=133 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=いわ/62
+モンジャラ type=くさ lv=50 sex=m hp=119 atk=118 def=49 spe=94 s_atk=44 s_def=135 moves=リフレクター,たいあたり,じこさいせい,ほえる hidden_power=ほのお/55
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=176 atk=53 def=114 spe=108 s_atk=118 s_def=88 item=たべのこし moves=たいあたり,ミラーコート,でんじは,こうそくスピン happiness=251 hidden_power=どく/46
+
+party 2p: 3
+ヒメグマ type=ノーマル lv=50 sex=f hp=11 atk=53 def=54 spe=36 s_atk=129 s_def=10 item=きせきのみ moves=はねる,バトンタッチ,ねむる,はらだいこ hidden_power=はがね/35
+デリバード type=こおり/ひこう lv=14 sex=m hp=18 atk=56 def=72 spe=75 s_atk=59 s_def=94 moves=ちきゅうなげ,いたみわけ,まきつく,たいあたり happiness=14 hidden_power=でんき/70
+グライガー type=じめん/ひこう lv=50 sex=m hp=92 atk=128 def=136 spe=121 s_atk=84 s_def=54 item=たべのこし moves=とっしん,しんぴのまもり,はかいこうせん,ほえる hidden_power=はがね/65
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 18/39 => 234
+1p future_accuracy: 194/256 => yes
+replace: 2p=1
+replace: 1p=2 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+2p force_switch: 3
+
+turn 6
+choose: 1p=switch2 2p=move1
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+2p accuracy: 206/256 => yes

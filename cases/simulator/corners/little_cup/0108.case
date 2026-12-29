@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+ニョロトノ type=みず lv=5 sex=m hp=21 atk=15 def=8 spe=10 s_atk=13 s_def=16 item=きあいのハチマキ moves=すなあらし,みらいよち,やどりぎのタネ,おいうち hidden_power=じめん/52
+ニドラン♂ type=どく lv=5 sex=m hp=27 atk=18 def=5 spe=20 s_atk=7 s_def=6 item=りゅうのウロコ moves=おいうち,まきびし,たいあたり,みちづれ hidden_power=みず/59
+カモネギ type=ノーマル/ひこう lv=5 sex=m hp=14 atk=20 def=25 spe=24 s_atk=25 s_def=23 item=ふといホネ moves=どくどく,ソニックブーム,みらいよち,やどりぎのタネ hidden_power=むし/67
+
+party 2p: 3
+エレブー type=でんき lv=5 sex=m hp=24 atk=21 def=21 spe=12 s_atk=14 s_def=19 item=せんせいのツメ moves=みちづれ,おいうち,じばく,ねむりごな happiness=94 hidden_power=ドラゴン/65
+キリンリキ type=ノーマル/エスパー lv=5 sex=m hp=13 atk=18 def=16 spe=10 s_atk=24 s_def=12 moves=りゅうのいかり,れいとうビーム,たいあたり,みがわり happiness=11 hidden_power=ゴースト/61
+ビリリダマ type=でんき lv=5 sex=none hp=15 atk=21 def=6 spe=20 s_atk=11 s_def=7 item=はかいのいでんし moves=みちづれ,ねむりごな,みがわり,おいうち happiness=182 hidden_power=ゴースト/44
+
+turn 1
+choose: 1p=move4 2p=move3
+2p quick_claw: 199/256 => no
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+1p focus_band: 30/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 3
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+
+turn 4
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+replace: 2p=3
+1p future_damage: 12/39 => 228
+1p future_accuracy: 72/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p confuse_turns: 1/4 => 2
+2p confusion: 2/2 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 167/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 166/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+both speed_tie: 2/2 => 2p
+2p crit: 4/256 => yes
+2p damage: 38/39 => 254
+1p crit: 139/256 => no
+1p damage: 21/39 => 237

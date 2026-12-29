@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=50 sex=m hp=57 atk=42 def=84 spe=24 s_atk=94 s_def=40 moves=ほろびのうた,バトンタッチ,だいばくはつ,ねむる hidden_power=でんき/69
+ハガネール type=じめん/はがね lv=50 sex=m hp=74 atk=119 def=126 spe=97 s_atk=124 s_def=62 moves=はねる,まきつく,こらえる,ふきとばし hidden_power=じめん/51
+マリル type=みず lv=50 sex=f hp=64 atk=108 def=129 spe=59 s_atk=67 s_def=134 item=きのみ moves=ゆびをふる,どくどく,アンコール,はらだいこ hidden_power=はがね/37
+
+party 2p: 4
+サイホーン type=じめん/いわ lv=50 sex=f hp=136 atk=139 def=122 spe=194 s_atk=114 s_def=113 moves=まきびし,ナイトヘッド,しんぴのまもり,なみのり hidden_power=あく/47
+ストライク type=ひこう/むし lv=50 sex=f hp=17 atk=134 def=117 spe=112 s_atk=70 s_def=88 moves=はねる,ほろびのうた,みちづれ,ねむる happiness=149 hidden_power=ほのお/49
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=112 atk=89 def=118 spe=47 s_atk=98 s_def=121 item=たべのこし moves=みがわり,はらだいこ,しんぴのまもり,ミラーコート hidden_power=ゴースト/39
+イノムー type=こおり/じめん lv=50 sex=m hp=116 atk=100 def=134 spe=119 s_atk=85 s_def=129 item=きのみジュース moves=じばく,じこさいせい,きしかいせい,たいあたり hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=switch3

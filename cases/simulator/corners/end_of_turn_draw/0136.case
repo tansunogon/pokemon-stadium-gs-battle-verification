@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+キレイハナ type=くさ lv=50 sex=f hp=16 atk=115 def=90 spe=122 s_atk=72 s_def=124 moves=まきびし,すなあらし,みねうち,みらいよち hidden_power=いわ/37
+
+party 2p: 1
+キュウコン type=ほのお lv=50 sex=m hp=44 atk=113 def=70 spe=150 s_atk=139 s_def=151 moves=うずしお,すなあらし,みらいよち,しめつける hidden_power=むし/68
+
+turn 1
+choose: 1p=move4 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move2
+1p future_damage: 15/39 => 231
+1p future_accuracy: 145/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move3
+
+turn 6
+choose: 1p=move2 2p=move1
+2p accuracy: 179/256 => no
+2p crit: 2/256 => yes
+2p damage: 24/39 => 240
+1p future_damage: 5/39 => 221
+1p future_accuracy: 64/256 => yes
+2p future_damage: 20/39 => 236
+2p future_accuracy: 229/256 => yes

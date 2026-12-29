@@ -1,0 +1,20 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=34 atk=88 def=89 spe=56 s_atk=148 s_def=102 moves=だいばくはつ,じばく,おいうち,やどりぎのタネ happiness=61 hidden_power=あく/40
+コラッタ type=ノーマル lv=50 sex=f hp=25 atk=132 def=117 spe=88 s_atk=154 s_def=136 moves=だいばくはつ,のろい,みちづれ,とっしん hidden_power=いわ/31
+
+party 2p: 1
+ノコッチ type=ノーマル lv=50 sex=f hp=27 atk=64 def=157 spe=120 s_atk=74 s_def=112 moves=とっしん,すてみタックル,みちづれ,じばく hidden_power=あく/35
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 155/256 => no
+1p damage: 38/39 => 254
+
+turn 2
+choose: 1p=switch2 2p=move2
+2p crit: 10/256 => yes
+2p damage: 31/39 => 247

@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=244 atk=131 def=71 spe=158 s_atk=154 s_def=134 moves=かえんぐるま,みがわり,キノコのほうし,れいとうビーム happiness=113 hidden_power=ゴースト/70
+ヒトカゲ type=ほのお lv=50 sex=m hp=193 atk=120 def=49 spe=69 s_atk=120 s_def=52 item=やけたきのみ moves=せいなるほのお,いびき,ねごと,かえんぐるま hidden_power=かくとう/54
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=175 atk=120 def=98 spe=73 s_atk=71 s_def=74 moves=ほえる,バトンタッチ,れいとうビーム,ねごと hidden_power=みず/68
+
+party 2p: 4
+イワーク type=じめん/いわ lv=50 sex=f hp=187 atk=149 def=103 spe=128 s_atk=86 s_def=68 item=やけたきのみ moves=バトンタッチ,キノコのほうし,ふぶき,ねむりごな hidden_power=くさ/36
+カポエラー type=かくとう lv=50 sex=m hp=259 atk=45 def=106 spe=94 s_atk=57 s_def=78 moves=にほんばれ,ねむる,ねごと,かえんぐるま happiness=87 hidden_power=じめん/52
+サンドパン type=じめん lv=50 sex=f hp=238 atk=141 def=159 spe=76 s_atk=61 s_def=140 item=きせきのみ moves=トライアタック,ほえる,キノコのほうし,ねごと hidden_power=いわ/38
+デンリュウ type=でんき lv=50 sex=f hp=235 atk=132 def=125 spe=40 s_atk=111 s_def=51 moves=バトンタッチ,にほんばれ,ほえる,ねむる happiness=98 hidden_power=じめん/47
+
+turn 1
+choose: 1p=move1 2p=switch4
+1p crit: 196/256 => no
+1p damage: 12/39 => 228
+1p secondary: 99/256 => no
+
+turn 2
+choose: 1p=move4 2p=switch1
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 1/256 => yes
+replace: 2p=4
+
+turn 3
+choose: 1p=move3 2p=switch2
+1p sleep: 14/19 => 3
+
+turn 4
+choose: 1p=switch2 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=switch1 2p=move4
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=switch3 2p=switch4
+both switch_order: 2/2 => 2p
+
+turn 8
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p

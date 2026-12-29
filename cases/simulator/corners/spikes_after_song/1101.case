@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ドククラゲ type=みず/どく lv=50 sex=m hp=54 atk=86 def=99 spe=12 s_atk=102 s_def=57 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,ギガドレイン,へんしん hidden_power=でんき/59
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=136 atk=90 def=85 spe=88 s_atk=104 s_def=87 moves=はねる,すなあらし,じこさいせい,とっしん hidden_power=ひこう/42
+リングマ type=ノーマル lv=50 sex=m hp=119 atk=54 def=108 spe=107 s_atk=53 s_def=103 item=たべのこし moves=がまん,はかいこうせん,じばく,みらいよち hidden_power=こおり/59
+
+party 2p: 4
+ブーバー type=ほのお lv=53 sex=f hp=93 atk=106 def=87 spe=73 s_atk=53 s_def=69 moves=まきびし,ナイトヘッド,のろい,はらだいこ hidden_power=でんき/43
+リザード type=ほのお lv=50 sex=m hp=36 atk=90 def=130 spe=122 s_atk=72 s_def=138 item=きせきのみ moves=はねる,でんじは,くろいまなざし,ゆびをふる hidden_power=はがね/41
+カビゴン type=ノーマル lv=50 sex=m hp=118 atk=116 def=63 spe=87 s_atk=69 s_def=61 moves=どろぼう,とっしん,こうそくスピン,まもる happiness=85 hidden_power=かくとう/56
+ヒメグマ type=ノーマル lv=50 sex=m hp=101 atk=100 def=71 spe=106 s_atk=43 s_def=94 moves=まきつく,アンコール,みらいよち,やどりぎのタネ hidden_power=こおり/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 29/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 140/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p quick_claw: 48/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move4
+2p metronome: みらいよち
+1p crit: 163/256 => no
+1p damage: 16/39 => 232

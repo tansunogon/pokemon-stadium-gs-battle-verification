@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+マリルリ type=みず lv=50 sex=f hp=268 atk=142 def=46 spe=123 s_atk=141 s_def=104 moves=まきびし,リフレクター,なみのり,あやしいひかり hidden_power=はがね/47
+ガラガラ type=じめん lv=50 sex=m hp=170 atk=156 def=142 spe=144 s_atk=63 s_def=144 moves=あやしいひかり,ほえる,どくどく,リフレクター hidden_power=ひこう/54
+ヒトデマン type=みず lv=50 sex=none hp=293 atk=96 def=79 spe=97 s_atk=100 s_def=103 moves=ひかりのかべ,どくどく,なみのり,あやしいひかり hidden_power=でんき/62
+
+party 2p: 3
+モルフォン type=どく/むし lv=50 sex=f hp=296 atk=106 def=123 spe=41 s_atk=52 s_def=154 moves=リフレクター,しんぴのまもり,あやしいひかり,まきびし hidden_power=どく/48
+ヒノアラシ type=ほのお lv=50 sex=m hp=254 atk=70 def=51 spe=141 s_atk=55 s_def=137 moves=ひかりのかべ,まきびし,どくどく,たいあたり happiness=86 hidden_power=はがね/31
+メガニウム type=くさ lv=50 sex=m hp=161 atk=88 def=138 spe=57 s_atk=131 s_def=59 moves=あやしいひかり,どくどく,しんぴのまもり,ほえる happiness=15 hidden_power=ゴースト/60
+
+turn 1
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=move3 2p=move2
+1p accuracy: 42/256 => yes
+
+turn 3
+choose: 1p=move1 2p=switch1
+1p confuse_turns: 3/4 => 4
+
+turn 4
+choose: 1p=move3 2p=switch3
+1p accuracy: 2/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move4
+2p force_switch: 3
+
+turn 6
+choose: 1p=move4 2p=move4
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move4 2p=switch1
+1p confuse_turns: 4/4 => 5
+
+turn 9
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 10
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p

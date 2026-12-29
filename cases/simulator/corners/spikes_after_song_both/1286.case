@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+スリーパー type=エスパー lv=10 sex=m hp=125 atk=70 def=74 spe=161 s_atk=92 s_def=66 item=きのみジュース moves=まきびし,ちきゅうなげ,バトンタッチ,おいうち hidden_power=ゴースト/52
+バタフリー type=ひこう/むし lv=50 sex=m hp=178 atk=59 def=77 spe=114 s_atk=65 s_def=108 moves=はねる,ゆびをふる,ふくろだたき,あさのひざし happiness=124 hidden_power=むし/53
+
+party 2p: 4
+スイクン type=みず lv=50 sex=none hp=11 atk=116 def=113 spe=27 s_atk=70 s_def=137 item=おうごんのみ moves=ほろびのうた,バトンタッチ,アンコール,あやしいひかり hidden_power=くさ/44
+イワーク type=じめん/いわ lv=100 sex=m hp=68 atk=85 def=64 spe=182 s_atk=43 s_def=126 moves=ナイトヘッド,まきびし,こらえる,へんしん hidden_power=こおり/61
+オムナイト type=みず/いわ lv=50 sex=m hp=112 atk=132 def=82 spe=95 s_atk=138 s_def=136 moves=しんぴのまもり,おいうち,はかいこうせん,みちづれ hidden_power=でんき/51
+カイリキー type=かくとう lv=50 sex=m hp=79 atk=69 def=61 spe=107 s_atk=103 s_def=140 moves=じたばた,ほえる,まきつく,やどりぎのタネ hidden_power=いわ/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 5
+choose: 1p=move2 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move4
+1p crit: 11/256 => yes
+1p damage: 7/39 => 223
+2p accuracy: 230/256 => no

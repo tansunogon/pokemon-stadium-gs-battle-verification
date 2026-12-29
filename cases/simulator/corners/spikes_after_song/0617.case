@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニドキング type=どく/じめん lv=50 sex=m hp=102 atk=100 def=109 spe=25 s_atk=59 s_def=49 moves=ほろびのうた,バトンタッチ,あやしいひかり,ゆびをふる happiness=169 hidden_power=こおり/52
+ニョロゾ type=みず lv=50 sex=f hp=125 atk=137 def=139 spe=112 s_atk=113 s_def=139 moves=はねる,こらえる,みらいよち,どろぼう hidden_power=くさ/36
+ダグトリオ type=じめん lv=50 sex=m hp=184 atk=81 def=122 spe=62 s_atk=99 s_def=116 item=きせきのみ moves=すなあらし,ミラーコート,いやしのすず,ほえる happiness=52 hidden_power=ゴースト/60
+ニョロボン type=みず/かくとう lv=50 sex=f hp=147 atk=104 def=132 spe=60 s_atk=81 s_def=136 item=きせきのみ moves=ふくろだたき,ちきゅうなげ,はらだいこ,しんぴのまもり happiness=4 hidden_power=こおり/38
+
+party 2p: 2
+スイクン type=みず lv=100 sex=none hp=190 atk=54 def=135 spe=80 s_atk=127 s_def=87 moves=まきびし,ナイトヘッド,じばく,たいあたり hidden_power=ひこう/55
+キングラー type=みず lv=50 sex=f hp=156 atk=103 def=76 spe=91 s_atk=130 s_def=91 item=たべのこし moves=はねる,バトンタッチ,カウンター,でんこうせっか happiness=22 hidden_power=じめん/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+1p force_switch: 1

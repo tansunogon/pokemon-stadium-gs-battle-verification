@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ソーナンス type=エスパー lv=50 sex=m hp=44 atk=114 def=153 spe=83 s_atk=155 s_def=95 moves=まきつく,すなあらし,ナイトヘッド,みらいよち hidden_power=でんき/59
+
+party 2p: 1
+イワーク type=じめん/いわ lv=50 sex=m hp=34 atk=118 def=121 spe=158 s_atk=77 s_def=129 moves=うずしお,みらいよち,まきびし,しめつける hidden_power=ゴースト/52
+
+turn 1
+choose: 1p=move1 2p=move4
+2p accuracy: 191/256 => yes
+2p crit: 92/256 => no
+2p damage: 12/39 => 228
+2p trap_turns: 1/4 => 3
+1p accuracy: 216/256 => yes
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+1p trap_turns: 4/4 => 6
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 82/256 => yes
+2p crit: 44/256 => no
+2p damage: 29/39 => 245
+1p accuracy: 110/256 => yes
+1p crit: 10/256 => yes
+1p damage: 16/39 => 232
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move4 2p=move4
+2p accuracy: 201/256 => no
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+1p future_damage: 22/39 => 238
+1p future_accuracy: 134/256 => yes
+2p future_damage: 7/39 => 223
+2p future_accuracy: 179/256 => yes

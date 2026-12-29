@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カイロス type=むし lv=50 sex=m hp=70 atk=122 def=122 spe=52 s_atk=43 s_def=70 item=たべのこし moves=ほろびのうた,バトンタッチ,ふくろだたき,でんじは hidden_power=ほのお/62
+ミニリュウ type=ドラゴン lv=100 sex=f hp=66 atk=85 def=62 spe=199 s_atk=125 s_def=127 moves=ナイトヘッド,まきびし,とっしん,いたみわけ happiness=44 hidden_power=くさ/35
+スイクン type=みず lv=50 sex=none hp=167 atk=45 def=42 spe=118 s_atk=84 s_def=83 item=せんせいのツメ moves=アンコール,なみのり,ほえる,みらいよち happiness=54 hidden_power=ドラゴン/54
+
+party 2p: 2
+オーダイル type=みず lv=61 sex=m hp=101 atk=63 def=78 spe=64 s_atk=81 s_def=118 item=おうごんのみ moves=まきびし,ちきゅうなげ,バトンタッチ,カウンター happiness=186 hidden_power=くさ/34
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=177 atk=90 def=104 spe=91 s_atk=86 s_def=69 moves=はねる,ゆびをふる,ねむる,へんしん hidden_power=むし/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

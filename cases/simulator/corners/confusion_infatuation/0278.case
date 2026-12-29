@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+ハガネール type=じめん/はがね lv=50 sex=f hp=37 atk=45 def=81 spe=130 s_atk=138 s_def=42 moves=メロメロ,ふみつけ,でんじは,がまん happiness=188 hidden_power=こおり/36
+ハガネール type=じめん/はがね lv=50 sex=m hp=52 atk=113 def=106 spe=67 s_atk=160 s_def=149 moves=がまん,あやしいひかり,あばれる,ちょうおんぱ hidden_power=どく/59
+
+party 2p: 3
+バタフリー type=ひこう/むし lv=50 sex=m hp=51 atk=87 def=143 spe=52 s_atk=156 s_def=73 item=きせきのみ moves=あばれる,がまん,ばくれつパンチ,しんぴのまもり happiness=187 hidden_power=じめん/58
+ゴルダック type=みず lv=50 sex=f hp=46 atk=50 def=135 spe=101 s_atk=73 s_def=149 item=おうじゃのしるし moves=しんぴのまもり,ねむる,ばくれつパンチ,でんじは happiness=199 hidden_power=エスパー/38
+グランブル type=ノーマル lv=50 sex=f hp=110 atk=119 def=45 spe=107 s_atk=91 s_def=137 moves=あばれる,しんぴのまもり,みがわり,まもる happiness=7 hidden_power=ほのお/46
+
+turn 1
+choose: 1p=move1 2p=move1
+2p attract: 1/2 => yes
+
+turn 2
+choose: 1p=move3 2p=move3
+2p attract: 1/2 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+2p attract: 2/2 => no
+2p paralysis: 4/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move2
+2p paralysis: 1/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+1p secondary: 241/256 => no
+
+turn 7
+choose: 1p=move3 2p=move2
+2p paralysis: 62/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p paralysis: 8/256 => yes

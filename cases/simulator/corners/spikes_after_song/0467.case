@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ポリゴン２ type=ノーマル lv=50 sex=none hp=11 atk=82 def=93 spe=21 s_atk=119 s_def=74 item=きせきのみ moves=ほろびのうた,バトンタッチ,カウンター,どろぼう hidden_power=でんき/44
+ニドラン♂ type=どく lv=50 sex=m hp=103 atk=41 def=120 spe=91 s_atk=101 s_def=83 moves=はねる,いやしのすず,なみのり,ほろびのうた hidden_power=どく/44
+ラプラス type=みず/こおり lv=50 sex=f hp=143 atk=47 def=69 spe=58 s_atk=116 s_def=90 moves=ちきゅうなげ,こらえる,ほえる,まきびし hidden_power=あく/41
+ヤドキング type=みず/エスパー lv=50 sex=f hp=150 atk=132 def=73 spe=118 s_atk=53 s_def=62 item=きのみジュース moves=じばく,だましうち,あやしいひかり,じたばた hidden_power=でんき/44
+
+party 2p: 3
+ストライク type=ひこう/むし lv=10 sex=f hp=168 atk=60 def=45 spe=167 s_atk=102 s_def=89 moves=まきびし,ちきゅうなげ,とっしん,だいばくはつ happiness=211 hidden_power=ほのお/42
+ツボツボ type=むし/いわ lv=50 sex=f hp=40 atk=96 def=129 spe=59 s_atk=91 s_def=63 item=おうごんのみ moves=はねる,ねむる,だましうち,でんこうせっか hidden_power=かくとう/43
+カイリキー type=かくとう lv=50 sex=m hp=156 atk=51 def=43 spe=40 s_atk=105 s_def=112 item=おうごんのみ moves=だいばくはつ,じこさいせい,はらだいこ,でんじは happiness=120 hidden_power=くさ/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 2/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=4
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 3/256 => yes
+1p damage: 38/39 => 254
+replace: 2p=1

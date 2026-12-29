@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+オクタン type=みず lv=50 sex=m hp=39 atk=110 def=98 spe=81 s_atk=101 s_def=116 moves=しめつける,みねうち,すなあらし,まきびし happiness=7 hidden_power=ドラゴン/56
+
+party 2p: 1
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=35 atk=137 def=66 spe=91 s_atk=76 s_def=65 moves=ナイトヘッド,すなあらし,しめつける,うずしお hidden_power=いわ/41
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 101/256 => yes
+1p crit: 35/256 => no
+1p damage: 16/39 => 232
+1p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move3 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+2p accuracy: 1/256 => yes
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+2p trap_turns: 1/4 => 3
+1p crit: 3/256 => yes
+1p damage: 2/39 => 218

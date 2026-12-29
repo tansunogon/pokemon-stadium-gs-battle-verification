@@ -1,0 +1,21 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+サンダー type=でんき/ひこう lv=50 sex=none hp=29 atk=154 def=63 spe=74 s_atk=133 s_def=79 moves=のろい,どくどく,ほろびのうた,みらいよち happiness=250 hidden_power=みず/62
+
+party 2p: 2
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=52 atk=52 def=46 spe=46 s_atk=93 s_def=140 moves=おいうち,とっしん,だいばくはつ,のろい happiness=205 hidden_power=どく/37
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=61 atk=95 def=140 spe=40 s_atk=65 s_def=155 item=きあいのハチマキ moves=だいばくはつ,じばく,じごくぐるま,すてみタックル happiness=29 hidden_power=ゴースト/34
+
+turn 1
+choose: 1p=move3 2p=move4
+
+turn 2
+choose: 1p=move1 2p=switch2
+
+turn 3
+choose: 1p=move1 2p=move1
+2p crit: 16/256 => yes
+2p damage: 28/39 => 244

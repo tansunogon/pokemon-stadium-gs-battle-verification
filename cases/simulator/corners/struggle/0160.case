@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+ノコッチ type=ノーマル lv=50 sex=f hp=150 atk=153 def=83 spe=90 s_atk=40 s_def=77 moves=カウンター,ものまね,ねむる,うらみ hidden_power=むし/32 pp=1,1,2,0
+ピチュー type=でんき lv=50 sex=f hp=108 atk=156 def=115 spe=126 s_atk=76 s_def=59 moves=みちづれ,おいうち,カウンター,ものまね hidden_power=でんき/36 pp=0,1,1,0
+
+party 2p: 2
+プクリン type=ノーマル lv=50 sex=f hp=151 atk=141 def=146 spe=73 s_atk=49 s_def=55 moves=ねごと,みちづれ,かなしばり,うらみ happiness=247 hidden_power=でんき/49 pp=0,1,2,2
+グランブル type=ノーマル lv=50 sex=f hp=134 atk=80 def=57 spe=111 s_atk=87 s_def=72 moves=たいあたり,がまん,カウンター,へんしん hidden_power=みず/58 pp=0,0,0,1
+
+turn 1
+choose: 1p=move2 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move3 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move4
+
+turn 5
+choose: 1p=struggle 2p=move3
+both speed_tie: 2/2 => 2p
+1p crit: 18/256 => no
+1p damage: 20/39 => 236
+
+turn 6
+choose: 1p=struggle 2p=move1
+1p crit: 237/256 => no
+1p damage: 4/39 => 220
+
+turn 7
+choose: 1p=struggle 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 5/256 => yes
+1p damage: 34/39 => 250
+replace: 2p=1
+
+turn 8
+choose: 1p=struggle 2p=move2
+1p crit: 5/256 => yes
+1p damage: 9/39 => 225

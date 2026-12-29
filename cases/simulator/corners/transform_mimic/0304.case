@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=294 atk=146 def=97 spe=53 s_atk=145 s_def=100 moves=テクスチャー２,みがわり,めざめるパワー,たいあたり happiness=142 hidden_power=こおり/37 pp=10,8,4,9
+スピアー type=どく/むし lv=50 sex=f hp=248 atk=72 def=50 spe=154 s_atk=145 s_def=121 moves=スケッチ,オウムがえし,ほえる,バトンタッチ hidden_power=むし/32 pp=1,1,2,3
+
+party 2p: 3
+オコリザル type=かくとう lv=50 sex=m hp=194 atk=84 def=63 spe=136 s_atk=118 s_def=80 moves=うらみ,オウムがえし,たいあたり,バトンタッチ hidden_power=エスパー/52 pp=1,6,7,7
+サンドパン type=じめん lv=50 sex=f hp=205 atk=50 def=80 spe=44 s_atk=58 s_def=55 moves=たいあたり,じこあんじ,へんしん,のろい hidden_power=みず/31 pp=3,1,10,7
+カイロス type=むし lv=50 sex=f hp=128 atk=141 def=45 spe=86 s_atk=53 s_def=91 moves=たいあたり,めざめるパワー,へんしん,バトンタッチ happiness=125 hidden_power=ひこう/32 pp=5,1,5,4
+
+turn 1
+choose: 1p=move2 2p=move3
+2p crit: 15/256 => yes
+2p damage: 30/39 => 246
+2p accuracy: 181/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move4
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=switch1
+1p force_switch: 2
+
+turn 4
+choose: 1p=move2 2p=move4
+
+turn 5
+choose: 1p=move3 2p=move3
+1p force_switch: 3
+
+turn 6
+choose: 1p=move4 2p=move4
+replace: 1p=1
+replace: 2p=2
+
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 7/256 => yes
+1p damage: 39/39 => 255
+
+turn 8
+choose: 1p=move1 2p=move4
+1p conversion2: はがね

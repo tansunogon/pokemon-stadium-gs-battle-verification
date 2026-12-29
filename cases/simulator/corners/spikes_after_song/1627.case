@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ノコッチ type=ノーマル lv=50 sex=m hp=69 atk=51 def=96 spe=26 s_atk=40 s_def=88 item=きせきのみ moves=ほろびのうた,バトンタッチ,はらだいこ,へんしん happiness=161 hidden_power=ドラゴン/51
+ベロリンガ type=ノーマル lv=50 sex=f hp=154 atk=134 def=40 spe=91 s_atk=139 s_def=138 moves=はねる,アンコール,きしかいせい,ミラーコート hidden_power=こおり/39
+
+party 2p: 3
+カラカラ type=じめん lv=61 sex=f hp=163 atk=133 def=58 spe=135 s_atk=91 s_def=73 moves=まきびし,ちきゅうなげ,いたみわけ,こうそくスピン happiness=153 hidden_power=かくとう/37
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=111 atk=80 def=41 spe=123 s_atk=44 s_def=66 item=おうごんのみ moves=はねる,はかいこうせん,じこさいせい,じたばた happiness=86 hidden_power=あく/62
+ブースター type=ほのお lv=50 sex=m hp=62 atk=129 def=62 spe=125 s_atk=133 s_def=70 item=きあいのハチマキ moves=くろいまなざし,じこさいせい,ゆびをふる,こうそくスピン hidden_power=ほのお/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 178/256 => no
+2p damage: 35/39 => 251
+2p accuracy: 57/256 => yes

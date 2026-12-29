@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 2
+コイキング type=みず lv=50 sex=m hp=173 atk=48 def=138 spe=160 s_atk=69 s_def=85 item=たべのこし moves=なみのり,あさのひざし,だいもんじ,すなあらし hidden_power=はがね/67
+デルビル type=ほのお/あく lv=50 sex=f hp=201 atk=106 def=125 spe=90 s_atk=91 s_def=74 moves=あなをほる,かみなり,つきのひかり,みがわり hidden_power=じめん/42
+
+party 2p: 2
+ケンタロス type=ノーマル lv=50 sex=m hp=180 atk=70 def=147 spe=106 s_atk=140 s_def=77 moves=かみなり,あさのひざし,すなあらし,こうごうせい hidden_power=いわ/36
+サンダー type=でんき/ひこう lv=50 sex=none hp=240 atk=128 def=84 spe=146 s_atk=120 s_def=143 item=たべのこし moves=かみなり,だいもんじ,つきのひかり,にほんばれ happiness=223 hidden_power=ゴースト/34
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 8/256 => yes
+1p damage: 6/39 => 222
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 94/256 => yes
+1p secondary: 26/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 15/256 => yes
+1p secondary: 24/256 => yes
+2p crit: 18/256 => no
+2p accuracy: 233/256 => no
+2p secondary: 58/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 82/256 => yes
+1p secondary: 242/256 => no
+
+turn 6
+choose: 1p=move2 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move4
+1p crit: 96/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 238/256 => no
+1p secondary: 3/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 106/256 => no
+1p damage: 29/39 => 245
+replace: 2p=2
+
+turn 9
+choose: 1p=switch2 2p=move1
+2p crit: 12/256 => yes
+2p accuracy: 66/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 31/39 => 247
+replace: 1p=1
+
+turn 10
+choose: 1p=move3 2p=move3
+1p crit: 10/256 => yes
+1p damage: 37/39 => 253
+1p accuracy: 119/256 => yes
+1p secondary: 25/256 => yes

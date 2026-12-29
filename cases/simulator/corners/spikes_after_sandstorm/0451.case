@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+オクタン type=みず lv=10 sex=f hp=51 atk=92 def=40 spe=54 s_atk=87 s_def=93 item=たべのこし moves=ちきゅうなげ,リフレクター,みちづれ,こうそくスピン happiness=191 hidden_power=エスパー/44
+スリープ type=エスパー lv=55 sex=f hp=62 atk=109 def=130 spe=136 s_atk=131 s_def=109 moves=ナイトヘッド,まきびし,すなあらし,はねる happiness=244 hidden_power=ほのお/39
+イシツブテ type=じめん/いわ lv=50 sex=f hp=178 atk=87 def=116 spe=116 s_atk=78 s_def=94 item=たべのこし moves=まもる,ゆびをふる,へんしん,あさのひざし hidden_power=エスパー/47
+ニドキング type=どく/じめん lv=50 sex=m hp=182 atk=78 def=88 spe=70 s_atk=71 s_def=49 item=きせきのみ moves=とっしん,はらだいこ,すなあらし,はかいこうせん hidden_power=あく/65
+
+party 2p: 3
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=11 atk=126 def=113 spe=79 s_atk=97 s_def=72 item=たべのこし moves=ちきゅうなげ,あさのひざし,みちづれ,しんぴのまもり hidden_power=エスパー/42
+ニドリーナ type=どく lv=55 sex=f hp=62 atk=105 def=59 spe=48 s_atk=64 s_def=132 moves=ナイトヘッド,まきびし,はねる hidden_power=かくとう/32
+プリン type=ノーマル lv=50 sex=m hp=195 atk=60 def=82 spe=104 s_atk=81 s_def=118 item=きのみ moves=すなあらし,はらだいこ,たいあたり,だましうち hidden_power=あく/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p protect: 229/255 => yes
+
+turn 7
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231

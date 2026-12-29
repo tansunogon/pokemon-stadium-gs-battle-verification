@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ゼニガメ type=みず lv=50 sex=m hp=253 atk=59 def=99 spe=68 s_atk=137 s_def=124 moves=かえんぐるま,バトンタッチ,にほんばれ,ねむる hidden_power=かくとう/62
+リザードン type=ほのお/ひこう lv=50 sex=m hp=269 atk=89 def=140 spe=150 s_atk=155 s_def=145 moves=ほえる,ねむる,みがわり,にほんばれ hidden_power=じめん/58
+イシツブテ type=じめん/いわ lv=50 sex=f hp=252 atk=55 def=85 spe=44 s_atk=147 s_def=113 item=はっかのみ moves=ねむる,トライアタック,ねむりごな,みがわり happiness=56 hidden_power=こおり/33
+ポニータ type=ほのお lv=50 sex=m hp=277 atk=117 def=121 spe=86 s_atk=105 s_def=40 item=きせきのみ moves=ほえる,トライアタック,バトンタッチ,ふぶき hidden_power=いわ/57
+
+party 2p: 3
+ギャラドス type=みず/ひこう lv=50 sex=f hp=189 atk=83 def=151 spe=96 s_atk=121 s_def=56 item=はっかのみ moves=ふぶき,ねむりごな,バトンタッチ,いやしのすず happiness=80 hidden_power=じめん/36
+ズバット type=どく/ひこう lv=50 sex=m hp=268 atk=71 def=71 spe=78 s_atk=56 s_def=65 item=やけたきのみ moves=ふぶき,ねむる,トライアタック,いやしのすず hidden_power=あく/57
+タッツー type=みず lv=50 sex=f hp=218 atk=85 def=130 spe=88 s_atk=50 s_def=62 item=はっかのみ moves=いやしのすず,トライアタック,にほんばれ,ねごと happiness=207 hidden_power=いわ/39
+
+turn 1
+choose: 1p=move2 2p=move3
+replace: 2p=2
+replace: 1p=3
+
+turn 2
+choose: 1p=move4 2p=switch1
+
+turn 3
+choose: 1p=move2 2p=switch3
+1p crit: 248/256 => no
+1p damage: 36/39 => 252
+1p secondary: 45/256 => yes
+1p tri_attack: まひ
+
+turn 4
+choose: 1p=move4 2p=switch2
+
+turn 5
+choose: 1p=move1 2p=switch3
+
+turn 6
+choose: 1p=move3 2p=switch2
+1p accuracy: 26/256 => yes
+1p sleep: 7/19 => 2
+
+turn 7
+choose: 1p=move4 2p=move3
+
+turn 8
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p

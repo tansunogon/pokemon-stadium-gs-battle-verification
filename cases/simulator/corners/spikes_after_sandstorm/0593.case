@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+コクーン type=どく/むし lv=55 sex=f hp=11 atk=70 def=131 spe=68 s_atk=119 s_def=127 moves=ちきゅうなげ,へんしん,じばく,たいあたり hidden_power=みず/46
+キリンリキ type=ノーマル/エスパー lv=10 sex=f hp=141 atk=43 def=94 spe=104 s_atk=59 s_def=92 moves=ちきゅうなげ,まきびし,すなあらし,はねる happiness=67 hidden_power=エスパー/35
+ピジョット type=ノーマル/ひこう lv=50 sex=m hp=189 atk=104 def=61 spe=55 s_atk=89 s_def=63 moves=だましうち,おいうち,ほろびのうた,だいばくはつ hidden_power=はがね/64
+ヒトカゲ type=ほのお lv=50 sex=m hp=177 atk=112 def=95 spe=62 s_atk=62 s_def=121 item=せんせいのツメ moves=みらいよち,ほろびのうた,だいばくはつ,じばく happiness=169 hidden_power=ひこう/49
+
+party 2p: 3
+ケンタロス type=ノーマル lv=10 sex=m hp=56 atk=57 def=88 spe=45 s_atk=106 s_def=40 moves=ちきゅうなげ,なみのり,いたみわけ,のろい hidden_power=どく/34
+モンジャラ type=くさ lv=100 sex=m hp=11 atk=133 def=48 spe=126 s_atk=60 s_def=137 moves=ちきゅうなげ,まきびし,はねる hidden_power=むし/62
+ソーナンス type=エスパー lv=50 sex=m hp=191 atk=77 def=121 spe=101 s_atk=117 s_def=52 item=せんせいのツメ moves=くろいまなざし,まきびし,みがわり,ふきとばし hidden_power=みず/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move2
+2p quick_claw: 45/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move2
+2p quick_claw: 85/256 => no
+replace: 1p=1
+replace: 1p=4

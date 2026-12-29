@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+エレキッド type=でんき lv=50 sex=f hp=51 atk=119 def=115 spe=13 s_atk=100 s_def=42 item=おうごんのみ moves=ほろびのうた,バトンタッチ,じたばた,じばく hidden_power=ほのお/48
+ニドリーノ type=どく lv=50 sex=m hp=150 atk=42 def=41 spe=82 s_atk=71 s_def=121 moves=はねる,のろい,ねむる,だましうち happiness=222 hidden_power=あく/52
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=85 atk=127 def=84 spe=91 s_atk=59 s_def=95 item=たべのこし moves=こらえる,ほろびのうた,まもる,がまん happiness=87 hidden_power=ゴースト/49
+オタチ type=ノーマル lv=50 sex=f hp=188 atk=113 def=134 spe=80 s_atk=129 s_def=70 item=きのみ moves=みねうち,ふきとばし,まきびし,どくどく hidden_power=はがね/35
+
+party 2p: 4
+サワムラー type=かくとう lv=50 sex=m hp=128 atk=93 def=52 spe=199 s_atk=72 s_def=88 moves=まきびし,ちきゅうなげ,すなあらし,じこさいせい hidden_power=でんき/64
+フシギソウ type=くさ/どく lv=50 sex=m hp=126 atk=136 def=44 spe=102 s_atk=72 s_def=53 item=きのみ moves=はねる,とっしん,バトンタッチ,リフレクター happiness=72 hidden_power=あく/67
+ニドラン♂ type=どく lv=50 sex=m hp=187 atk=88 def=138 spe=59 s_atk=44 s_def=97 item=きあいのハチマキ moves=なみのり,みらいよち,リフレクター,とっしん hidden_power=むし/38
+セレビィ type=くさ/エスパー lv=50 sex=none hp=150 atk=129 def=131 spe=124 s_atk=50 s_def=106 item=きせきのみ moves=しんぴのまもり,アンコール,どくどく,みねうち hidden_power=じめん/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move1
+
+turn 6
+choose: 1p=switch1 2p=move3
+replace: 2p=1

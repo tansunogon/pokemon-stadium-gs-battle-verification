@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ハリーセン type=みず/どく lv=50 sex=f hp=51 atk=85 def=144 spe=87 s_atk=120 s_def=126 moves=まきびし,すなあらし,みねうち,みらいよち happiness=163 hidden_power=かくとう/41
+
+party 2p: 1
+ロコン type=ほのお lv=50 sex=f hp=53 atk=128 def=103 spe=80 s_atk=159 s_def=136 moves=うずしお,すなあらし,はねる,みねうち happiness=95 hidden_power=どく/51
+
+turn 1
+choose: 1p=move4 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move1
+2p accuracy: 4/256 => yes
+2p crit: 39/256 => no
+2p damage: 4/39 => 220
+2p trap_turns: 4/4 => 6
+
+turn 3
+choose: 1p=move4 2p=move4
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+1p future_damage: 10/39 => 226
+1p future_accuracy: 229/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move4
+1p crit: 31/256 => no
+1p damage: 39/39 => 255
+2p crit: 9/256 => yes
+2p damage: 24/39 => 240

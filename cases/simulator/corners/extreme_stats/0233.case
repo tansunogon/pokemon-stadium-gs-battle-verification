@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+カブト type=みず/いわ lv=50 sex=m hp=433 atk=700 def=2 spe=789 s_atk=780 s_def=998 moves=じばく,マグニチュード,あまごい,プレゼント happiness=45 hidden_power=どく/37
+カブト type=みず/いわ lv=1 sex=m hp=904 atk=1 def=431 spe=991 s_atk=489 s_def=753 item=みずたまリボン moves=にほんばれ,おんがえし,たいあたり,まるくなる hidden_power=ほのお/64
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=1 sex=none hp=984 atk=3 def=236 spe=2 s_atk=718 s_def=3 item=きのみ moves=ひかりのかべ,おんがえし,たいあたり,プレゼント hidden_power=じめん/32
+ミュウツー type=エスパー lv=100 sex=none hp=877 atk=864 def=995 spe=2 s_atk=1 s_def=1 item=みずたまリボン moves=おんがえし,きしかいせい,マグニチュード,ひかりのかべ hidden_power=こおり/42
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 17/256 => yes
+1p magnitude: 252/256 => 10
+1p damage: 34/39 => 250
+2p crit: 198/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 8/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 164/256 => no
+2p damage: 33/39 => 249
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p magnitude: 162/256 => 7
+1p damage: 2/39 => 218
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p accuracy: 39/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 17/256 => yes
+1p magnitude: 220/256 => 9
+1p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move2 2p=move4
+1p crit: 3/256 => yes
+1p magnitude: 78/256 => 6
+1p damage: 34/39 => 250
+2p accuracy: 81/256 => yes
+2p crit: 6/256 => yes
+2p present: 104/256 => 80
+2p damage: 20/39 => 236
+
+turn 6
+choose: 1p=move4 2p=move2
+1p accuracy: 68/256 => yes
+1p crit: 203/256 => no
+1p present: 174/256 => 80
+1p damage: 39/39 => 255
+2p crit: 18/256 => no
+2p damage: 7/39 => 223
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 207/256 => no
+1p damage: 39/39 => 255
+replace: 1p=2 2p=2
+
+turn 8
+choose: 1p=move4 2p=move3
+2p crit: 66/256 => no
+2p magnitude: 197/256 => 8
+2p damage: 21/39 => 237

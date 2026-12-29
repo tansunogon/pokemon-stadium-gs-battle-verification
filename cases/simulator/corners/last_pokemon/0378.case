@@ -1,0 +1,25 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+キュウコン type=ほのお lv=50 sex=m hp=39 atk=46 def=61 spe=88 s_atk=123 s_def=93 item=きあいのハチマキ moves=ほろびのうた,じばく,じごくぐるま,やどりぎのタネ hidden_power=くさ/64
+
+party 2p: 1
+ラフレシア type=くさ/どく lv=50 sex=f hp=68 atk=154 def=92 spe=74 s_atk=112 s_def=135 moves=こらえる,ほろびのうた,おいうち,だいばくはつ hidden_power=どく/42
+
+turn 1
+choose: 1p=move3 2p=move1
+2p protect: 108/255 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 54/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 80/256 => no
+1p damage: 23/39 => 239
+1p accuracy: 173/256 => yes
+2p crit: 8/256 => yes
+2p damage: 29/39 => 245
+1p focus_band: 82/256 => no

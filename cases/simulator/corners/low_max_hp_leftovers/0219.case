@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 2
+ピッピ type=ノーマル lv=10 sex=m hp=18 atk=29 def=12 spe=16 s_atk=26 s_def=59 item=たべのこし moves=みねうち,はねる,まもる,みがわり hidden_power=むし/69
+バリヤード type=エスパー lv=5 sex=m hp=16 atk=20 def=46 spe=9 s_atk=18 s_def=48 item=たべのこし moves=すなあらし,まもる,みねうち,いたみわけ hidden_power=かくとう/57
+
+party 2p: 2
+ニョロボン type=みず/かくとう lv=10 sex=f hp=13 atk=21 def=20 spe=41 s_atk=59 s_def=49 item=たべのこし moves=みねうち,はねる,いたみわけ,すなあらし hidden_power=エスパー/44
+バタフリー type=ひこう/むし lv=5 sex=m hp=18 atk=19 def=12 spe=57 s_atk=56 s_def=5 item=たべのこし moves=やどりぎのタネ,みねうち,はねる,みがわり happiness=229 hidden_power=あく/58
+
+turn 1
+choose: 1p=move3 2p=move2
+1p protect: 163/255 => yes
+
+turn 2
+choose: 1p=switch2 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move4
+1p protect: 74/255 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+
+turn 5
+choose: 1p=switch1 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=move4
+1p protect: 1/255 => yes
+
+turn 8
+choose: 1p=switch2 2p=move2

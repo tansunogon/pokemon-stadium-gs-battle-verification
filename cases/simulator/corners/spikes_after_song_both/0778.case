@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+カラカラ type=じめん lv=14 sex=f hp=116 atk=45 def=128 spe=117 s_atk=64 s_def=95 item=おうごんのみ moves=まきびし,ちきゅうなげ,バトンタッチ,いやしのすず hidden_power=いわ/39
+ストライク type=ひこう/むし lv=50 sex=m hp=138 atk=76 def=68 spe=65 s_atk=83 s_def=71 moves=はねる,がまん,ねむる,まもる happiness=129 hidden_power=こおり/64
+ドククラゲ type=みず/どく lv=50 sex=f hp=186 atk=41 def=127 spe=119 s_atk=117 s_def=130 item=たべのこし moves=カウンター,たいあたり,すなあらし,くろいまなざし hidden_power=むし/33
+サンドパン type=じめん lv=50 sex=m hp=156 atk=51 def=63 spe=48 s_atk=73 s_def=140 item=たべのこし moves=あさのひざし,でんじは,だましうち,ふくろだたき hidden_power=かくとう/68
+
+party 2p: 2
+コイル type=でんき/はがね lv=50 sex=none hp=16 atk=98 def=71 spe=115 s_atk=62 s_def=45 item=おうごんのみ moves=ほろびのうた,バトンタッチ,ほえる,まもる happiness=70 hidden_power=みず/60
+カイリュー type=ひこう/ドラゴン lv=100 sex=f hp=72 atk=75 def=54 spe=184 s_atk=59 s_def=118 moves=ちきゅうなげ,まきびし,すなあらし,だましうち hidden_power=でんき/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

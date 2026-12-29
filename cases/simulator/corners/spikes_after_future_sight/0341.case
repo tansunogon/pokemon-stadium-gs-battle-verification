@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ライコウ type=でんき lv=50 sex=none hp=16 atk=82 def=55 spe=14 s_atk=56 s_def=15 item=きせきのみ moves=はねる,バトンタッチ,じこさいせい,あさのひざし happiness=246 hidden_power=エスパー/69
+ネイティオ type=ひこう/エスパー lv=14 sex=f hp=17 atk=93 def=45 spe=140 s_atk=111 s_def=131 moves=ナイトヘッド,みちづれ,あさのひざし,おいうち hidden_power=ほのお/33
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=159 atk=131 def=112 spe=79 s_atk=130 s_def=69 item=きのみジュース moves=じばく,まきびし,まもる,のろい hidden_power=エスパー/34
+ヤドキング type=みず/エスパー lv=50 sex=f hp=115 atk=51 def=75 spe=45 s_atk=125 s_def=70 item=きのみ moves=とっしん,どくどく,いやしのすず,のろい hidden_power=くさ/39
+
+party 2p: 2
+ウインディ type=ほのお lv=14 sex=f hp=16 atk=93 def=108 spe=169 s_atk=329 s_def=132 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=68 hidden_power=いわ/42
+オドシシ type=ノーマル lv=50 sex=f hp=132 atk=107 def=77 spe=59 s_atk=127 s_def=70 item=きのみジュース moves=はかいこうせん,きしかいせい,たいあたり,おいうち happiness=192 hidden_power=いわ/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move3
+2p future_damage: 35/39 => 251
+2p future_accuracy: 229/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+replace: 2p=2
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 194/256 => no
+2p damage: 7/39 => 223
+2p accuracy: 92/256 => yes

@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ミルタンク type=ノーマル lv=50 sex=f hp=13 atk=157 def=124 spe=89 s_atk=93 s_def=59 moves=のろい,やどりぎのタネ,こらえる,じごくぐるま hidden_power=どく/51
+
+party 2p: 1
+ポリゴン２ type=ノーマル lv=50 sex=none hp=46 atk=135 def=146 spe=115 s_atk=107 s_def=132 moves=じばく,ほろびのうた,こらえる,すてみタックル hidden_power=いわ/52
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234

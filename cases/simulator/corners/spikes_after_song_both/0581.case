@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オタチ type=ノーマル lv=50 sex=f hp=62 atk=83 def=66 spe=27 s_atk=138 s_def=92 item=きのみジュース moves=ほろびのうた,バトンタッチ,あやしいひかり,はらだいこ hidden_power=くさ/39
+モココ type=でんき lv=50 sex=f hp=173 atk=71 def=46 spe=102 s_atk=65 s_def=44 moves=ナイトヘッド,まきびし,へんしん,いやしのすず hidden_power=いわ/48
+キングラー type=みず lv=50 sex=m hp=189 atk=107 def=87 spe=139 s_atk=80 s_def=46 moves=あやしいひかり,きしかいせい,こらえる,すなあらし hidden_power=くさ/61
+
+party 2p: 4
+コクーン type=どく/むし lv=55 sex=m hp=57 atk=138 def=76 spe=36 s_atk=72 s_def=83 item=せんせいのツメ moves=まきびし,ちきゅうなげ,バトンタッチ,じばく hidden_power=みず/67
+レディアン type=ひこう/むし lv=50 sex=m hp=115 atk=124 def=100 spe=46 s_atk=97 s_def=54 moves=はねる,たいあたり,まもる,じたばた hidden_power=あく/64
+エアームド type=ひこう/はがね lv=50 sex=f hp=92 atk=92 def=90 spe=47 s_atk=46 s_def=140 moves=でんじは,みねうち,だましうち,ミラーコート hidden_power=はがね/42
+ラフレシア type=くさ/どく lv=50 sex=m hp=199 atk=80 def=40 spe=94 s_atk=133 s_def=69 moves=バトンタッチ,どろぼう,アンコール,あやしいひかり happiness=77 hidden_power=ひこう/54
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 107/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 215/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 54/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p quick_claw: 199/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes

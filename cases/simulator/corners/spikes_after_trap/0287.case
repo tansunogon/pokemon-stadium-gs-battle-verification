@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+モンジャラ type=くさ lv=50 sex=f hp=59 atk=58 def=90 spe=110 s_atk=45 s_def=116 item=せんせいのツメ moves=ちきゅうなげ,アンコール,じばく,がまん hidden_power=ほのお/44
+ウインディ type=ほのお lv=100 sex=f hp=108 atk=2 def=999 spe=43 s_atk=2 s_def=999 moves=ちきゅうなげ,まきびし,ほのおのうず,はねる hidden_power=どく/38
+アズマオウ type=みず lv=50 sex=m hp=74 atk=78 def=82 spe=83 s_atk=125 s_def=113 item=きせきのみ moves=みねうち,おいうち,たいあたり,とっしん happiness=230 hidden_power=ひこう/62
+ブラッキー type=あく lv=50 sex=m hp=186 atk=77 def=69 spe=47 s_atk=61 s_def=138 moves=じばく,とっしん,ちきゅうなげ,どくどく hidden_power=エスパー/51
+
+party 2p: 4
+ラッキー type=ノーマル lv=50 sex=f hp=51 atk=82 def=111 spe=94 s_atk=137 s_def=123 moves=ちきゅうなげ,こらえる,ゆびをふる,でんこうせっか happiness=85 hidden_power=エスパー/51
+ナゾノクサ type=くさ/どく lv=100 sex=m hp=107 atk=5 def=999 spe=86 s_atk=5 s_def=999 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,ほのおのうず,はねる hidden_power=どく/68
+ケーシィ type=エスパー lv=50 sex=f hp=101 atk=40 def=119 spe=87 s_atk=117 s_def=99 moves=みねうち,ギガドレイン,やどりぎのタネ,ほろびのうた hidden_power=でんき/47
+スイクン type=みず lv=50 sex=none hp=158 atk=90 def=124 spe=55 s_atk=116 s_def=91 moves=はかいこうせん,バトンタッチ,でんじは,くろいまなざし happiness=159 hidden_power=どく/44
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 158/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p trap_turns: 3/4 => 5
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+1p trap_turns: 3/4 => 5
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 19/256 => yes
+replace: 1p=1
+
+turn 7
+choose: 1p=switch4 2p=move1
+2p crit: 16/256 => yes
+2p damage: 11/39 => 227

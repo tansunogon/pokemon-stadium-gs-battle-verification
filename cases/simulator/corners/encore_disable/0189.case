@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+オムスター type=みず/いわ lv=50 sex=m hp=226 atk=102 def=95 spe=62 s_atk=54 s_def=85 item=ふしぎなきのみ moves=たいあたり,みがわり,アンコール,ころがる hidden_power=むし/37 pp=2,4,1,4
+ベトベトン type=どく lv=50 sex=m hp=249 atk=115 def=81 spe=97 s_atk=75 s_def=56 moves=あばれる,ねごと,ほえる,れんぞくぎり hidden_power=でんき/62 pp=4,1,4,1
+サンド type=じめん lv=50 sex=f hp=163 atk=124 def=50 spe=125 s_atk=107 s_def=144 item=ふしぎなきのみ moves=たいあたり,スケッチ,みがわり,あばれる hidden_power=エスパー/49 pp=4,1,3,2
+
+party 2p: 3
+フリーザー type=こおり/ひこう lv=50 sex=none hp=184 atk=52 def=65 spe=148 s_atk=119 s_def=53 moves=アンコール,うらみ,みがわり,がまん hidden_power=ドラゴン/62 pp=3,2,2,2
+ウツボット type=くさ/どく lv=50 sex=m hp=203 atk=151 def=48 spe=102 s_atk=106 s_def=93 item=ふしぎなきのみ moves=オウムがえし,れんぞくぎり,ほえる,かなしばり happiness=186 hidden_power=ほのお/59 pp=4,2,3,3
+ヘルガー type=ほのお/あく lv=50 sex=m hp=325 atk=134 def=133 spe=138 s_atk=68 s_def=113 item=ふしぎなきのみ moves=たいあたり,ねごと,アンコール,いかり happiness=96 hidden_power=むし/62 pp=1,2,4,3
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p encore_turns: 1/4 => 3
+
+turn 3
+choose: 1p=move4 2p=move3
+
+turn 4
+choose: 1p=move3 2p=move4
+2p bide_turns: 1/2 => 3
+
+turn 5
+choose: 1p=move4 2p=move1
+1p crit: 18/256 => no
+1p accuracy: 177/256 => yes
+1p damage: 23/39 => 239
+
+turn 6
+choose: 1p=none 2p=move2
+1p crit: 45/256 => no
+1p accuracy: 134/256 => yes
+1p damage: 23/39 => 239
+replace: 2p=3
+
+turn 7
+choose: 1p=none 2p=move2
+1p crit: 36/256 => no
+1p accuracy: 158/256 => yes
+1p damage: 7/39 => 223
+
+turn 8
+choose: 1p=none 2p=move1
+2p crit: 27/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 26/256 => yes
+1p crit: 7/256 => yes
+1p accuracy: 132/256 => yes
+1p damage: 33/39 => 249
+replace: 2p=2

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=55 sex=m hp=129 atk=72 def=118 spe=86 s_atk=97 s_def=136 moves=まきびし,ちきゅうなげ,こらえる,みちづれ hidden_power=ひこう/53
+コイル type=でんき/はがね lv=50 sex=none hp=147 atk=83 def=110 spe=44 s_atk=50 s_def=99 item=きのみ moves=はねる,まもる,アンコール,まきびし hidden_power=あく/51
+デンリュウ type=でんき lv=50 sex=f hp=93 atk=90 def=128 spe=77 s_atk=122 s_def=112 item=たべのこし moves=いたみわけ,ほろびのうた,みちづれ,あさのひざし hidden_power=くさ/32
+
+party 2p: 3
+カイロス type=むし lv=50 sex=f hp=62 atk=80 def=75 spe=46 s_atk=110 s_def=44 moves=ほろびのうた,バトンタッチ,だましうち,でんこうせっか happiness=241 hidden_power=ほのお/48
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=167 atk=63 def=85 spe=73 s_atk=53 s_def=46 moves=はねる,みらいよち,やどりぎのタネ,でんこうせっか happiness=92 hidden_power=かくとう/63
+アリゲイツ type=みず lv=50 sex=m hp=180 atk=89 def=79 spe=137 s_atk=42 s_def=107 item=きのみ moves=でんじは,こうそくスピン,まきびし,でんこうせっか hidden_power=エスパー/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p protect: 222/255 => yes
+replace: 2p=3
+2p future_damage: 30/39 => 246
+
+turn 6
+choose: 1p=move2 2p=move1
+1p protect: 127/255 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p protect: 20/255 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p paralysis: 63/256 => yes

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+オーダイル type=みず lv=50 sex=m hp=20 atk=126 def=93 spe=97 s_atk=133 s_def=81 moves=どくどく,じばく,おいうち,みちづれ hidden_power=かくとう/52
+アーボック type=どく lv=50 sex=m hp=12 atk=74 def=137 spe=134 s_atk=56 s_def=140 item=せんせいのツメ moves=じばく,どくどく,れんぞくパンチ,みちづれ hidden_power=かくとう/70
+サンダース type=でんき lv=50 sex=m hp=42 atk=115 def=68 spe=49 s_atk=106 s_def=137 item=せんせいのツメ moves=みちづれ,みらいよち,はかいこうせん,どくどく hidden_power=こおり/39
+
+party 2p: 2
+ガラガラ type=じめん lv=50 sex=f hp=23 atk=99 def=73 spe=133 s_atk=100 s_def=146 item=せんせいのツメ moves=おいうち,はかいこうせん,まきびし,みちづれ hidden_power=はがね/47
+サンダース type=でんき lv=50 sex=m hp=21 atk=129 def=94 spe=131 s_atk=128 s_def=68 moves=じばく,みちづれ,れんぞくパンチ,おいうち hidden_power=かくとう/47
+
+turn 1
+choose: 1p=move4 2p=move2
+2p quick_claw: 145/256 => no
+2p crit: 9/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 57/256 => yes
+replace: 1p=3
+
+turn 2
+choose: 1p=move4 2p=none
+both claw_order: 2/2 => 2p
+2p quick_claw: 151/256 => no
+1p quick_claw: 37/256 => yes
+1p accuracy: 168/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 12/256 => yes
+1p accuracy: 216/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move1
+2p crit: 3/256 => yes
+2p damage: 33/39 => 249
+
+turn 5
+choose: 1p=move1 2p=move4
+both claw_order: 2/2 => 2p
+2p quick_claw: 51/256 => yes
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227

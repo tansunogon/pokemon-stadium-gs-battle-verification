@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+アーボ type=どく lv=100 sex=f hp=796 atk=211 def=997 spe=3 s_atk=991 s_def=999 item=ピンクのリボン moves=にほんばれ,なみのり,かみなり,マグニチュード hidden_power=じめん/36
+イワーク type=じめん/いわ lv=50 sex=m hp=916 atk=991 def=3 spe=998 s_atk=2 s_def=2 item=きのみ moves=かみなり,あまごい,プレゼント,たいあたり happiness=162 hidden_power=エスパー/69
+
+party 2p: 2
+デリバード type=こおり/ひこう lv=50 sex=m hp=568 atk=995 def=1 spe=1 s_atk=994 s_def=3 item=するどいくちばし moves=ひかりのかべ,なみのり,やつあたり,きしかいせい happiness=90 hidden_power=ひこう/63
+ムウマ type=ゴースト lv=100 sex=f hp=561 atk=2 def=3 spe=3 s_atk=994 s_def=608 item=まがったスプーン moves=おんがえし,ソーラービーム,はかいこうせん,ひかりのかべ hidden_power=いわ/48
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+
+turn 2
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p magnitude: 93/256 => 7
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 18/39 => 234
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 13/256 => yes
+1p accuracy: 30/256 => yes
+1p secondary: 90/256 => no
+1p damage: 39/39 => 255
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move3
+both speed_tie: 2/2 => 2p
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+2p accuracy: 230/256 => no
+1p crit: 14/256 => yes
+1p accuracy: 61/256 => yes
+1p secondary: 206/256 => no
+1p damage: 34/39 => 250
+
+turn 6
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 60/256 => no
+1p magnitude: 177/256 => 8
+1p damage: 35/39 => 251

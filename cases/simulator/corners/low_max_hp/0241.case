@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+モルフォン type=どく/むし lv=5 sex=f hp=24 atk=115 def=44 spe=104 s_atk=154 s_def=45 moves=どくのこな,ねむりごな,あやしいひかり,のろい hidden_power=どく/46
+ブラッキー type=あく lv=5 sex=m hp=16 atk=88 def=124 spe=83 s_atk=57 s_def=147 item=たべのこし moves=うずしお,あさのひざし,まきびし,じこさいせい hidden_power=じめん/55
+タマタマ type=くさ/エスパー lv=50 sex=m hp=32 atk=115 def=142 spe=101 s_atk=136 s_def=106 item=たべのこし moves=はねる,あやしいひかり,あさのひざし,にほんばれ happiness=238 hidden_power=くさ/61
+ゴルダック type=みず lv=50 sex=m hp=14 atk=61 def=75 spe=71 s_atk=85 s_def=73 moves=どくどく,あさのひざし,あくむ,あやしいひかり hidden_power=むし/59
+
+party 2p: 4
+ニャース type=ノーマル lv=50 sex=f hp=22 atk=130 def=48 spe=148 s_atk=153 s_def=82 item=たべのこし moves=にほんばれ,あさのひざし,すなあらし,みねうち hidden_power=みず/42
+サンド type=じめん lv=5 sex=m hp=21 atk=141 def=73 spe=57 s_atk=44 s_def=69 moves=いたみわけ,ほのおのうず,すなあらし,みねうち happiness=236 hidden_power=むし/69
+マリル type=みず lv=5 sex=f hp=40 atk=156 def=138 spe=157 s_atk=148 s_def=94 moves=やどりぎのタネ,ねむりごな,あさのひざし,にほんばれ hidden_power=いわ/46
+ワンリキー type=かくとう lv=5 sex=f hp=28 atk=157 def=156 spe=113 s_atk=83 s_def=67 moves=まきびし,うずしお,はらだいこ,どくどく hidden_power=エスパー/34
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+1p accuracy: 191/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+2p crit: 6/256 => yes
+2p damage: 25/39 => 241
+1p confuse_turns: 3/4 => 4
+
+turn 3
+choose: 1p=move3 2p=move1
+2p confusion: 2/2 => no
+
+turn 4
+choose: 1p=move3 2p=move4
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 192/256 => no
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=switch3
+
+turn 7
+choose: 1p=move3 2p=move1
+2p accuracy: 248/256 => no
+
+turn 8
+choose: 1p=move2 2p=move4

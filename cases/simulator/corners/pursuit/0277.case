@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 4
+ゴースト type=どく/ゴースト lv=50 sex=m hp=36 atk=148 def=123 spe=122 s_atk=141 s_def=141 moves=のろい,みらいよち,メロメロ,おいうち happiness=161 hidden_power=こおり/53
+パウワウ type=みず lv=50 sex=m hp=71 atk=55 def=58 spe=130 s_atk=109 s_def=147 item=きあいのハチマキ moves=みらいよち,でんじは,おいうち,メロメロ hidden_power=はがね/67
+ハガネール type=じめん/はがね lv=50 sex=f hp=69 atk=70 def=59 spe=61 s_atk=62 s_def=122 item=きあいのハチマキ moves=おいうち,まきびし,みがわり,やどりぎのタネ hidden_power=こおり/50
+ポッポ type=ノーマル/ひこう lv=50 sex=m hp=36 atk=59 def=86 spe=95 s_atk=136 s_def=73 item=せんせいのツメ moves=みちづれ,おいうち,まきびし,カウンター happiness=237 hidden_power=ひこう/67
+
+party 2p: 4
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=43 atk=136 def=68 spe=41 s_atk=160 s_def=68 item=せんせいのツメ moves=おいうち,でんじは,やどりぎのタネ,どくどく hidden_power=でんき/34
+アズマオウ type=みず lv=50 sex=f hp=31 atk=59 def=46 spe=61 s_atk=130 s_def=151 moves=おいうち,のろい,あやしいひかり,やどりぎのタネ hidden_power=はがね/44
+ゼニガメ type=みず lv=50 sex=m hp=59 atk=70 def=105 spe=56 s_atk=89 s_def=104 item=きあいのハチマキ moves=おいうち,バトンタッチ,みちづれ,メロメロ hidden_power=あく/47
+ニョロボン type=みず/かくとう lv=50 sex=m hp=23 atk=149 def=137 spe=160 s_atk=82 s_def=50 moves=のろい,おいうち,あやしいひかり,みちづれ hidden_power=いわ/61
+
+turn 1
+choose: 1p=switch4 2p=move4
+2p accuracy: 31/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 251/256 => no
+2p damage: 6/39 => 222
+replace: 1p=1
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 3/256 => yes
+2p accuracy: 230/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move3 2p=move3
+both speed_tie: 2/2 => 2p
+2p confuse_turns: 1/4 => 2
+1p confusion: 2/2 => no
+
+turn 6
+choose: 1p=switch1 2p=move3
+2p confuse_turns: 1/4 => 2
+
+turn 7
+choose: 1p=switch3 2p=move2
+
+turn 8
+choose: 1p=move4 2p=switch3
+1p accuracy: 230/256 => no

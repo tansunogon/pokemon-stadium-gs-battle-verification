@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+トランセル type=むし lv=50 sex=m hp=51 atk=112 def=50 spe=60 s_atk=46 s_def=48 item=おうごんのみ moves=ほろびのうた,バトンタッチ,まきびし,ほえる hidden_power=かくとう/51
+マリル type=みず lv=55 sex=f hp=176 atk=139 def=115 spe=199 s_atk=140 s_def=140 moves=ちきゅうなげ,まきびし,バトンタッチ,やどりぎのタネ happiness=95 hidden_power=いわ/47
+マンタイン type=みず/ひこう lv=50 sex=f hp=99 atk=116 def=128 spe=53 s_atk=72 s_def=56 item=たべのこし moves=あさのひざし,ほえる,いたみわけ,はらだいこ hidden_power=じめん/46
+
+party 2p: 3
+デンリュウ type=でんき lv=45 sex=m hp=62 atk=121 def=41 spe=114 s_atk=69 s_def=68 item=きせきのみ moves=まきびし,ちきゅうなげ,バトンタッチ,ゆびをふる hidden_power=どく/60
+ゴルバット type=どく/ひこう lv=50 sex=m hp=145 atk=62 def=135 spe=81 s_atk=87 s_def=90 moves=はねる,ゆびをふる,いたみわけ,あさのひざし happiness=130 hidden_power=はがね/57
+エンテイ type=ほのお lv=50 sex=none hp=160 atk=58 def=99 spe=69 s_atk=84 s_def=140 moves=しんぴのまもり,ゆびをふる,バトンタッチ,いたみわけ hidden_power=いわ/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move3

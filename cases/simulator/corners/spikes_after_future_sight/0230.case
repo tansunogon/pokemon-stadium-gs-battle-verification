@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ピチュー type=でんき lv=50 sex=m hp=114 atk=80 def=99 spe=143 s_atk=634 s_def=44 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=205 hidden_power=どく/61
+イノムー type=こおり/じめん lv=50 sex=m hp=83 atk=45 def=108 spe=70 s_atk=119 s_def=88 item=たべのこし moves=ちきゅうなげ,じこさいせい,たいあたり,みねうち happiness=91 hidden_power=ドラゴン/54
+
+party 2p: 4
+マリルリ type=みず lv=50 sex=f hp=57 atk=136 def=92 spe=51 s_atk=48 s_def=34 item=きあいのハチマキ moves=はねる,バトンタッチ,はらだいこ,がまん hidden_power=ひこう/39
+セレビィ type=くさ/エスパー lv=100 sex=none hp=12 atk=93 def=89 spe=91 s_atk=126 s_def=91 moves=ナイトヘッド,ねむる,くろいまなざし,ほろびのうた hidden_power=あく/61
+レディバ type=ひこう/むし lv=50 sex=m hp=87 atk=96 def=134 spe=63 s_atk=55 s_def=106 item=きせきのみ moves=どくどく,なみのり,ちきゅうなげ,まきびし hidden_power=かくとう/66
+ベトベトン type=どく lv=50 sex=m hp=72 atk=107 def=87 spe=73 s_atk=140 s_def=46 item=おうごんのみ moves=しんぴのまもり,まきびし,リフレクター,ほえる hidden_power=エスパー/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 17/39 => 233
+1p future_accuracy: 151/256 => yes
+replace: 2p=1
+replace: 1p=2 2p=4
+
+turn 5
+choose: 1p=move2 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move2
+replace: 2p=3

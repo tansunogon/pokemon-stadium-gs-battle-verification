@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マグマラシ type=ほのお lv=50 sex=m hp=11 atk=101 def=77 spe=50 s_atk=98 s_def=37 item=きあいのハチマキ moves=はねる,バトンタッチ,アンコール,ふくろだたき happiness=120 hidden_power=むし/37
+キングドラ type=みず/ドラゴン lv=14 sex=m hp=12 atk=72 def=74 spe=116 s_atk=78 s_def=90 moves=ちきゅうなげ,ふきとばし,くろいまなざし,まきびし hidden_power=でんき/61
+ニョロボン type=みず/かくとう lv=50 sex=m hp=195 atk=93 def=86 spe=41 s_atk=125 s_def=107 item=たべのこし moves=まきつく,だいばくはつ,あさのひざし,はらだいこ hidden_power=むし/54
+ウリムー type=こおり/じめん lv=50 sex=m hp=98 atk=104 def=85 spe=107 s_atk=121 s_def=60 item=おうごんのみ moves=きしかいせい,あやしいひかり,ほえる,やどりぎのタネ hidden_power=むし/69
+
+party 2p: 2
+オオタチ type=ノーマル lv=10 sex=m hp=15 atk=138 def=127 spe=106 s_atk=455 s_def=93 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし happiness=126 hidden_power=どく/61
+マリルリ type=みず lv=50 sex=m hp=170 atk=140 def=72 spe=117 s_atk=77 s_def=45 moves=まもる,カウンター,ギガドレイン,みちづれ happiness=149 hidden_power=くさ/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 24/39 => 240
+2p future_accuracy: 229/256 => yes
+replace: 1p=1
+replace: 1p=4 2p=2
+
+turn 5
+choose: 1p=switch3 2p=move3
+2p crit: 33/256 => no
+2p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 18/256 => no
+2p damage: 20/39 => 236

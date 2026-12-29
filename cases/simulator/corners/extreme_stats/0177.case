@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=457 atk=353 def=1 spe=995 s_atk=997 s_def=446 item=もくたん moves=プレゼント,めざめるパワー,ひかりのかべ,たいあたり hidden_power=かくとう/52
+シードラ type=みず lv=50 sex=m hp=730 atk=546 def=611 spe=996 s_atk=2 s_def=3 item=ピンクのリボン moves=トリプルキック,あまごい,ソーラービーム,リフレクター hidden_power=ゴースト/62
+
+party 2p: 3
+ゴルダック type=みず lv=50 sex=m hp=874 atk=995 def=2 spe=455 s_atk=2 s_def=902 item=きあいのハチマキ moves=マグニチュード,かみなり,きしかいせい,たいあたり hidden_power=みず/61
+クサイハナ type=くさ/どく lv=50 sex=f hp=302 atk=1 def=990 spe=31 s_atk=918 s_def=999 item=せんせいのツメ moves=なみのり,おんがえし,だいもんじ,つるぎのまい happiness=25 hidden_power=ドラゴン/46
+ノコッチ type=ノーマル lv=100 sex=m hp=633 atk=3 def=2 spe=268 s_atk=994 s_def=990 item=じしゃく moves=れんぞくぎり,リフレクター,まるくなる,やつあたり hidden_power=あく/58
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 18/256 => yes
+2p crit: 97/256 => no
+2p damage: 9/39 => 225
+1p accuracy: 39/256 => yes
+1p crit: 10/256 => yes
+1p present: 232/256 => heal
+
+turn 3
+choose: 1p=move1 2p=move2
+2p quick_claw: 21/256 => yes
+2p crit: 17/256 => yes
+2p damage: 8/39 => 224
+1p accuracy: 229/256 => yes
+1p crit: 112/256 => no
+1p present: 148/256 => 80
+1p damage: 13/39 => 229
+
+turn 4
+choose: 1p=move2 2p=move4
+2p quick_claw: 60/256 => yes
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move3 2p=move2
+2p quick_claw: 37/256 => yes
+2p crit: 67/256 => no
+2p damage: 39/39 => 255
+
+turn 6
+choose: 1p=move4 2p=move4
+2p quick_claw: 56/256 => yes
+1p crit: 3/256 => yes
+1p damage: 38/39 => 254
+1p accuracy: 153/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move1
+2p crit: 229/256 => no
+2p damage: 1/39 => 217
+
+turn 8
+choose: 1p=move1 2p=switch1
+1p accuracy: 111/256 => yes
+1p crit: 14/256 => yes
+1p damage: 1/39 => 217
+1p triple_kick: 2/3 => 2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+2p focus_band: 30/256 => yes

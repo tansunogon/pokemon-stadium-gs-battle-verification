@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+サンダース type=でんき lv=50 sex=m hp=242 atk=120 def=136 spe=128 s_atk=87 s_def=55 item=やけたきのみ moves=キノコのほうし,バトンタッチ,れいとうビーム,にほんばれ hidden_power=ドラゴン/67
+イシツブテ type=じめん/いわ lv=50 sex=f hp=251 atk=139 def=111 spe=133 s_atk=67 s_def=54 moves=にほんばれ,せいなるほのお,かえんぐるま,トライアタック happiness=182 hidden_power=ひこう/40
+ケーシィ type=エスパー lv=50 sex=m hp=224 atk=140 def=115 spe=148 s_atk=147 s_def=63 item=きせきのみ moves=いやしのすず,トライアタック,ねごと,バトンタッチ hidden_power=はがね/66
+
+party 2p: 3
+フシギダネ type=くさ/どく lv=50 sex=m hp=224 atk=117 def=146 spe=120 s_atk=121 s_def=92 moves=いやしのすず,ねごと,バトンタッチ,トライアタック hidden_power=じめん/40
+ヌオー type=みず/じめん lv=50 sex=m hp=265 atk=126 def=94 spe=117 s_atk=123 s_def=114 moves=にほんばれ,ねごと,バトンタッチ,みがわり hidden_power=はがね/62
+デルビル type=ほのお/あく lv=50 sex=m hp=161 atk=135 def=111 spe=81 s_atk=116 s_def=153 item=やけたきのみ moves=せいなるほのお,バトンタッチ,いやしのすず,ほえる happiness=115 hidden_power=ひこう/52
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 52/256 => no
+
+turn 2
+choose: 1p=move1 2p=move4
+1p sleep: 7/19 => 2
+
+turn 3
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=switch3 2p=move3
+replace: 2p=3
+
+turn 5
+choose: 1p=move1 2p=move2
+replace: 2p=2
+
+turn 6
+choose: 1p=switch2 2p=move2
+
+turn 7
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=move3 2p=switch3

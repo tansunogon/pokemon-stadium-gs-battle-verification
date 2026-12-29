@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: バトンタッチ で引き継ぐもの・引き継がないもの
+rule: normal
+
+party 1p: 3
+エビワラー type=かくとう lv=50 sex=m hp=84 atk=122 def=134 spe=77 s_atk=41 s_def=76 moves=やどりぎのタネ,どくどく,あくむ,バトンタッチ hidden_power=どく/63
+アズマオウ type=みず lv=50 sex=f hp=158 atk=40 def=58 spe=87 s_atk=133 s_def=118 moves=かなしばり,バトンタッチ,つるぎのまい,まるくなる happiness=47 hidden_power=いわ/35
+ケンタロス type=ノーマル lv=50 sex=m hp=89 atk=54 def=58 spe=69 s_atk=131 s_def=118 moves=バトンタッチ,アンコール,まきびし,あやしいひかり happiness=231 hidden_power=ドラゴン/52
+
+party 2p: 3
+ブーバー type=ほのお lv=50 sex=m hp=163 atk=133 def=107 spe=55 s_atk=96 s_def=100 moves=のろい,みやぶる,まきびし,バトンタッチ hidden_power=あく/54
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=166 atk=137 def=125 spe=57 s_atk=82 s_def=114 moves=バトンタッチ,まきつく,まきびし,かなしばり happiness=113 hidden_power=かくとう/60
+ドククラゲ type=みず/どく lv=50 sex=f hp=83 atk=158 def=53 spe=75 s_atk=68 s_def=121 moves=きあいだめ,バトンタッチ,あくむ,やどりぎのタネ hidden_power=はがね/41
+
+turn 1
+choose: 1p=move2 2p=move3
+1p accuracy: 177/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p accuracy: 126/256 => yes
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p accuracy: 20/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move2
+replace: 1p=2
+2p accuracy: 216/256 => yes
+2p crit: 241/256 => no
+2p damage: 12/39 => 228
+2p trap_turns: 1/4 => 3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p accuracy: 161/256 => no
+2p accuracy: 217/256 => no
+2p crit: 12/256 => yes
+2p damage: 12/39 => 228
+
+turn 7
+choose: 1p=move3 2p=move1
+replace: 2p=1
+
+turn 8
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p

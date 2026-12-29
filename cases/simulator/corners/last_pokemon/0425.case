@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+コイル type=でんき/はがね lv=50 sex=none hp=21 atk=87 def=144 spe=64 s_atk=86 s_def=118 moves=みらいよち,じごくぐるま,やどりぎのタネ,みちづれ hidden_power=こおり/34
+
+party 2p: 2
+キャタピー type=むし lv=50 sex=f hp=41 atk=119 def=72 spe=125 s_atk=135 s_def=141 moves=こらえる,みちづれ,やどりぎのタネ,おいうち hidden_power=かくとう/33
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=52 atk=141 def=57 spe=147 s_atk=41 s_def=56 item=きあいのハチマキ moves=まもる,のろい,やどりぎのタネ,じごくぐるま hidden_power=どく/44
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 47/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 59/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+1p accuracy: 61/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 49/256 => no
+1p damage: 7/39 => 223
+1p accuracy: 145/256 => yes

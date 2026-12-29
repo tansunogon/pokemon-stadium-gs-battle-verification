@@ -1,0 +1,22 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ミルタンク type=ノーマル lv=50 sex=f hp=38 atk=49 def=87 spe=97 s_atk=81 s_def=44 item=きあいのハチマキ moves=だいばくはつ,どくどく,こらえる,やどりぎのタネ hidden_power=どく/64
+
+party 2p: 1
+ヘラクロス type=かくとう/むし lv=50 sex=f hp=24 atk=55 def=123 spe=77 s_atk=102 s_def=77 moves=すなあらし,すてみタックル,だいばくはつ,じばく hidden_power=みず/46
+
+turn 1
+choose: 1p=move3 2p=move1
+1p protect: 59/255 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+1p protect: 198/255 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+1p crit: 180/256 => no
+1p damage: 25/39 => 241

@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+セレビィ type=くさ/エスパー lv=50 sex=none hp=58 atk=62 def=72 spe=55 s_atk=46 s_def=74 item=きのみジュース moves=ほろびのうた,バトンタッチ,きしかいせい,リフレクター happiness=88 hidden_power=むし/59
+ベトベター type=どく lv=50 sex=m hp=99 atk=54 def=81 spe=108 s_atk=45 s_def=66 moves=はねる,きしかいせい,じばく,こうそくスピン hidden_power=あく/62
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=133 atk=55 def=111 spe=67 s_atk=133 s_def=78 item=せんせいのツメ moves=どくどく,どろぼう,とっしん,きしかいせい hidden_power=ドラゴン/53
+ギャロップ type=ほのお lv=50 sex=f hp=174 atk=111 def=99 spe=60 s_atk=128 s_def=130 item=たべのこし moves=じこさいせい,いたみわけ,こらえる,はかいこうせん happiness=46 hidden_power=ひこう/46
+
+party 2p: 3
+ヤドキング type=みず/エスパー lv=55 sex=m hp=104 atk=73 def=48 spe=144 s_atk=86 s_def=43 moves=まきびし,ナイトヘッド,しんぴのまもり,だましうち happiness=215 hidden_power=じめん/58
+ライコウ type=でんき lv=50 sex=none hp=183 atk=103 def=125 spe=80 s_atk=70 s_def=69 item=たべのこし moves=はねる,みねうち,まきびし,じたばた hidden_power=みず/42
+リザード type=ほのお lv=50 sex=f hp=165 atk=56 def=136 spe=94 s_atk=126 s_def=82 moves=はかいこうせん,みちづれ,まもる,たいあたり hidden_power=むし/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch4 2p=move1
+
+turn 6
+choose: 1p=switch1 2p=move4
+replace: 1p=4

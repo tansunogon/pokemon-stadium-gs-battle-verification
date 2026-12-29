@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ラッタ type=ノーマル lv=50 sex=m hp=114 atk=41 def=66 spe=45 s_atk=109 s_def=28 item=きあいのハチマキ moves=はねる,バトンタッチ,やどりぎのタネ,みねうち hidden_power=みず/52
+サンドパン type=じめん lv=13 sex=f hp=17 atk=109 def=40 spe=67 s_atk=114 s_def=91 moves=ちきゅうなげ,おいうち,まもる,みがわり happiness=212 hidden_power=むし/32
+マダツボミ type=くさ/どく lv=50 sex=f hp=175 atk=78 def=42 spe=89 s_atk=118 s_def=90 item=きのみジュース moves=じこさいせい,ちきゅうなげ,みちづれ,がまん hidden_power=どく/43
+ラフレシア type=くさ/どく lv=50 sex=f hp=139 atk=131 def=49 spe=126 s_atk=63 s_def=110 moves=こらえる,みちづれ,どくどく,のろい hidden_power=どく/44
+
+party 2p: 3
+レディバ type=ひこう/むし lv=100 sex=m hp=14 atk=40 def=79 spe=89 s_atk=813 s_def=46 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=じめん/62
+バリヤード type=エスパー lv=50 sex=f hp=86 atk=71 def=79 spe=113 s_atk=90 s_def=123 moves=やどりぎのタネ,なみのり,どくどく,がまん happiness=219 hidden_power=こおり/40
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=94 atk=81 def=109 spe=129 s_atk=69 s_def=84 item=せんせいのツメ moves=ねむる,カウンター,リフレクター,しんぴのまもり hidden_power=くさ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 32/39 => 248
+2p future_accuracy: 134/256 => yes
+replace: 1p=1
+replace: 1p=4 2p=2
+
+turn 5
+choose: 1p=move1 2p=move4
+1p protect: 31/255 => yes
+2p bide_turns: 2/2 => 4
+
+turn 6
+choose: 1p=move3 2p=move3
+1p accuracy: 41/256 => yes

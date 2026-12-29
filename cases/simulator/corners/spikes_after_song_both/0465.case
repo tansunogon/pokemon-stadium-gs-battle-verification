@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オコリザル type=かくとう lv=50 sex=m hp=51 atk=89 def=107 spe=77 s_atk=113 s_def=71 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,すなあらし,やどりぎのタネ hidden_power=あく/62
+ピチュー type=でんき lv=50 sex=f hp=163 atk=59 def=135 spe=117 s_atk=115 s_def=93 moves=ナイトヘッド,まきびし,みらいよち,どくどく hidden_power=ゴースト/47
+ユンゲラー type=エスパー lv=50 sex=m hp=120 atk=92 def=109 spe=75 s_atk=117 s_def=92 item=おうごんのみ moves=おいうち,だいばくはつ,バトンタッチ,こらえる hidden_power=むし/54
+
+party 2p: 3
+チコリータ type=くさ lv=46 sex=m hp=57 atk=131 def=48 spe=108 s_atk=107 s_def=47 item=きのみジュース moves=まきびし,ちきゅうなげ,バトンタッチ,ねむる hidden_power=かくとう/54
+アズマオウ type=みず lv=50 sex=m hp=153 atk=60 def=80 spe=85 s_atk=105 s_def=80 moves=はねる,ねむりごな,まきびし,でんじは hidden_power=むし/64
+ウツボット type=くさ/どく lv=50 sex=f hp=98 atk=65 def=51 spe=46 s_atk=106 s_def=66 item=たべのこし moves=やどりぎのタネ,みちづれ,みがわり,たいあたり hidden_power=どく/31
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 47/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move4 2p=move2
+1p protect: 210/255 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+1p protect: 46/255 => yes
+2p crit: 9/256 => yes
+2p damage: 7/39 => 223
+2p accuracy: 63/256 => yes

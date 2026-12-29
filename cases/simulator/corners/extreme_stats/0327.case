@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ハリーセン type=みず/どく lv=100 sex=f hp=629 atk=994 def=3 spe=2 s_atk=1 s_def=320 item=きあいのハチマキ moves=ころがる,あまごい,プレゼント,リフレクター hidden_power=みず/44
+ドククラゲ type=みず/どく lv=100 sex=m hp=417 atk=942 def=1 spe=268 s_atk=1 s_def=584 item=りゅうのキバ moves=トリプルキック,リフレクター,めざめるパワー,おんがえし hidden_power=くさ/63
+
+party 2p: 2
+オタチ type=ノーマル lv=1 sex=m hp=424 atk=991 def=886 spe=1 s_atk=924 s_def=801 moves=おんがえし,プレゼント,じばく,にほんばれ hidden_power=ゴースト/65
+イトマル type=どく/むし lv=1 sex=m hp=956 atk=992 def=1 spe=209 s_atk=1 s_def=990 item=きよめのおふだ moves=にほんばれ,サイコウェーブ,やつあたり,たいあたり hidden_power=こおり/57
+
+turn 1
+choose: 1p=move3 2p=move1
+1p accuracy: 181/256 => yes
+1p crit: 206/256 => no
+1p present: 8/256 => 40
+1p damage: 14/39 => 230
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+1p focus_band: 18/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p accuracy: 229/256 => yes
+1p crit: 16/256 => yes
+1p present: 117/256 => 80
+1p damage: 29/39 => 245
+
+turn 3
+choose: 1p=move3 2p=move2
+1p accuracy: 148/256 => yes
+1p crit: 187/256 => no
+1p present: 251/256 => heal
+2p accuracy: 87/256 => yes
+2p crit: 17/256 => yes
+2p present: 7/256 => 40
+2p damage: 39/39 => 255
+1p focus_band: 250/256 => no
+replace: 1p=2
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+
+turn 5
+choose: 1p=move1 2p=move1
+1p accuracy: 229/256 => yes
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+1p triple_kick: 1/3 => 1
+2p crit: 9/256 => yes
+2p damage: 38/39 => 254

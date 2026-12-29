@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+ゴース type=どく/ゴースト lv=50 sex=m hp=150 atk=103 def=65 spe=41 s_atk=48 s_def=114 moves=オウムがえし,うらみ,ほえる,へんしん happiness=24 hidden_power=ひこう/51 pp=2,1,1,3
+メガニウム type=くさ lv=50 sex=m hp=349 atk=65 def=54 spe=122 s_atk=144 s_def=126 item=ふしぎなきのみ moves=へんしん,はかいこうせん,アンコール,かなしばり hidden_power=ほのお/34 pp=1,1,2,3
+フシギダネ type=くさ/どく lv=50 sex=m hp=155 atk=88 def=113 spe=125 s_atk=64 s_def=151 moves=バトンタッチ,ころがる,アンコール,がまん happiness=139 hidden_power=エスパー/33 pp=2,3,2,2
+
+party 2p: 2
+バリヤード type=エスパー lv=50 sex=f hp=313 atk=109 def=160 spe=90 s_atk=71 s_def=72 moves=れんぞくぎり,ソーラービーム,ころがる,へんしん happiness=191 hidden_power=いわ/37 pp=4,4,4,2
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=206 atk=139 def=156 spe=128 s_atk=54 s_def=59 item=ふしぎなきのみ moves=へんしん,ころがる,アンコール,ねごと hidden_power=ひこう/70 pp=4,4,1,2
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move4 2p=move3
+2p force_switch: 3
+
+turn 3
+choose: 1p=move4 2p=move1
+1p bide_turns: 1/2 => 3
+2p bide_turns: 1/2 => 3
+
+turn 4
+choose: 1p=move2 2p=switch2
+
+turn 5
+choose: 1p=move1 2p=move3
+2p encore_turns: 1/4 => 3
+
+turn 6
+choose: 1p=move1 2p=move1
+1p bide_turns: 1/2 => 3
+
+turn 7
+choose: 1p=move1 2p=switch1
+
+turn 8
+choose: 1p=move3 2p=move2

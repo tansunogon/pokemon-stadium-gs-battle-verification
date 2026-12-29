@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ヒマナッツ type=くさ lv=50 sex=m hp=19 atk=94 def=68 spe=53 s_atk=71 s_def=54 moves=まもる,ほろびのうた,だいばくはつ,とっしん hidden_power=むし/66
+
+party 2p: 1
+ルギア type=ひこう/エスパー lv=50 sex=none hp=31 atk=74 def=44 spe=153 s_atk=155 s_def=93 moves=まもる,じばく,みちづれ,すなあらし hidden_power=みず/42
+
+turn 1
+choose: 1p=move4 2p=move2
+2p crit: 9/256 => yes
+2p damage: 26/39 => 242

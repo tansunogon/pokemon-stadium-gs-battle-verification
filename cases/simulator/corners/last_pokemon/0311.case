@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ベトベター type=どく lv=50 sex=f hp=51 atk=59 def=139 spe=86 s_atk=152 s_def=151 moves=とっしん,じごくぐるま,じばく,まもる happiness=163 hidden_power=どく/43
+
+party 2p: 2
+ダグトリオ type=じめん lv=50 sex=f hp=53 atk=131 def=42 spe=95 s_atk=89 s_def=133 item=きあいのハチマキ moves=じごくぐるま,みらいよち,みがわり,のろい happiness=217 hidden_power=かくとう/43
+マンタイン type=みず/ひこう lv=50 sex=f hp=29 atk=157 def=152 spe=145 s_atk=69 s_def=134 moves=じごくぐるま,だいばくはつ,すなあらし,ほろびのうた hidden_power=じめん/46
+
+turn 1
+choose: 1p=move4 2p=move1
+1p protect: 56/255 => yes
+2p crit: 3/256 => yes
+2p damage: 31/39 => 247
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 15/256 => yes
+1p damage: 33/39 => 249
+1p accuracy: 152/256 => yes
+2p focus_band: 217/256 => no
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+2p crit: 1/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 49/256 => yes
+1p crit: 18/256 => no
+1p damage: 8/39 => 224

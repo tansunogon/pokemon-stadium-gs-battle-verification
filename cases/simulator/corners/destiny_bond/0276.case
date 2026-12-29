@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 2
+サナギラス type=じめん/いわ lv=50 sex=f hp=41 atk=45 def=137 spe=78 s_atk=142 s_def=153 item=きあいのハチマキ moves=みらいよち,はかいこうせん,みがわり,みちづれ happiness=140 hidden_power=かくとう/41
+セレビィ type=くさ/エスパー lv=50 sex=none hp=35 atk=104 def=48 spe=159 s_atk=144 s_def=146 item=きあいのハチマキ moves=まきびし,みちづれ,やどりぎのタネ,みがわり hidden_power=はがね/34
+
+party 2p: 2
+コイキング type=みず lv=50 sex=f hp=58 atk=125 def=109 spe=114 s_atk=121 s_def=132 moves=みちづれ,じばく,みらいよち,れんぞくパンチ happiness=169 hidden_power=いわ/37
+エアームド type=ひこう/はがね lv=50 sex=f hp=33 atk=45 def=141 spe=84 s_atk=146 s_def=115 item=きあいのハチマキ moves=みちづれ,れんぞくパンチ,おいうち,じばく hidden_power=かくとう/35
+
+turn 1
+choose: 1p=switch2 2p=move2
+2p crit: 148/256 => no
+2p damage: 39/39 => 255
+1p focus_band: 171/256 => no
+replace: 1p=1 2p=2
+
+turn 2
+choose: 1p=move2 2p=move3
+2p crit: 12/256 => yes
+2p damage: 3/39 => 219
+1p crit: 2/256 => yes
+1p damage: 13/39 => 229
+1p accuracy: 159/256 => yes
+
+turn 3
+choose: 1p=none 2p=move3
+2p crit: 8/256 => yes
+2p damage: 37/39 => 253
+1p focus_band: 36/256 => no

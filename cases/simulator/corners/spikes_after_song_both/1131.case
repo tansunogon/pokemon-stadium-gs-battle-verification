@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+チコリータ type=くさ lv=50 sex=f hp=115 atk=51 def=121 spe=111 s_atk=86 s_def=106 item=たべのこし moves=ほろびのうた,バトンタッチ,きしかいせい,まもる hidden_power=ひこう/42
+ビードル type=どく/むし lv=50 sex=f hp=165 atk=138 def=91 spe=156 s_atk=104 s_def=125 moves=ちきゅうなげ,まきびし,まきつく,じたばた hidden_power=でんき/33
+ハピナス type=ノーマル lv=50 sex=f hp=153 atk=97 def=132 spe=46 s_atk=109 s_def=47 item=おうごんのみ moves=だいばくはつ,だましうち,アンコール,でんこうせっか hidden_power=かくとう/43
+
+party 2p: 3
+ニョロトノ type=みず lv=100 sex=f hp=51 atk=105 def=59 spe=135 s_atk=121 s_def=59 item=きのみ moves=まきびし,ナイトヘッド,バトンタッチ,きしかいせい hidden_power=ゴースト/44
+サイドン type=じめん/いわ lv=50 sex=f hp=139 atk=114 def=123 spe=66 s_atk=90 s_def=107 moves=はねる,ねむる,あさのひざし,カウンター hidden_power=かくとう/31
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=75 atk=63 def=74 spe=82 s_atk=113 s_def=106 item=きせきのみ moves=すなあらし,みねうち,こうそくスピン,きしかいせい hidden_power=ゴースト/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+2p crit: 10/256 => yes
+2p damage: 30/39 => 246
+
+turn 6
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240

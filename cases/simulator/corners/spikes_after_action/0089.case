@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+フシギバナ type=くさ/どく lv=55 sex=m hp=19 atk=48 def=137 spe=115 s_atk=91 s_def=74 moves=ナイトヘッド,まきびし,リフレクター,ねむる hidden_power=ひこう/62
+ゴルバット type=どく/ひこう lv=16 sex=f hp=67 atk=132 def=67 spe=138 s_atk=106 s_def=84 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,はねる happiness=138 hidden_power=でんき/45
+
+party 2p: 4
+パウワウ type=みず lv=17 sex=f hp=56 atk=65 def=53 spe=89 s_atk=130 s_def=45 item=きあいのハチマキ moves=ナイトヘッド,でんじは,ふくろだたき,たいあたり hidden_power=あく/43
+ラッキー type=ノーマル lv=66 sex=f hp=18 atk=118 def=62 spe=114 s_atk=54 s_def=42 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,だいばくはつ,はねる hidden_power=ドラゴン/53
+ミルタンク type=ノーマル lv=50 sex=f hp=103 atk=137 def=95 spe=65 s_atk=40 s_def=102 item=たべのこし moves=おいうち,こらえる,とっしん,みがわり hidden_power=みず/39
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=65 atk=58 def=111 spe=79 s_atk=109 s_def=73 moves=ミラーコート,みねうち,あさのひざし,でんこうせっか hidden_power=むし/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 34/39 => 250
+2p focus_band: 19/256 => yes
+replace: 1p=1

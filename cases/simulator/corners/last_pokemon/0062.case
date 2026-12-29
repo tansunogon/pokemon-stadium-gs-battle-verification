@@ -1,0 +1,16 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ギャラドス type=みず/ひこう lv=50 sex=f hp=35 atk=97 def=43 spe=90 s_atk=62 s_def=140 item=きあいのハチマキ moves=まもる,みちづれ,すなあらし,やどりぎのタネ happiness=7 hidden_power=ゴースト/45
+ノコッチ type=ノーマル lv=50 sex=m hp=24 atk=68 def=113 spe=51 s_atk=131 s_def=68 item=きあいのハチマキ moves=とっしん,おいうち,まきつく,どくどく hidden_power=はがね/67
+
+party 2p: 1
+クロバット type=どく/ひこう lv=50 sex=m hp=62 atk=124 def=158 spe=133 s_atk=99 s_def=82 moves=みがわり,じばく,おいうち,すなあらし hidden_power=エスパー/55
+
+turn 1
+choose: 1p=move3 2p=move2
+2p crit: 13/256 => yes
+2p damage: 27/39 => 243
+1p focus_band: 31/256 => no

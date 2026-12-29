@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=41 atk=117 def=131 spe=79 s_atk=126 s_def=112 moves=まきびし,ナイトヘッド,しめつける,すなあらし hidden_power=でんき/31
+
+party 2p: 1
+ナッシー type=くさ/エスパー lv=50 sex=f hp=57 atk=147 def=91 spe=103 s_atk=122 s_def=83 moves=まきびし,はねる,まきつく,みねうち happiness=184 hidden_power=いわ/32
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 7/256 => yes
+2p damage: 22/39 => 238
+
+turn 2
+choose: 1p=move4 2p=move1

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=224 atk=139 def=45 spe=53 s_atk=137 s_def=152 item=せんせいのツメ moves=バトンタッチ,みちづれ,あてみなげ,ほえる hidden_power=ゴースト/45
+パラス type=くさ/むし lv=50 sex=f hp=109 atk=111 def=135 spe=53 s_atk=147 s_def=58 moves=みちづれ,こうそくいどう,おいうち,まもる hidden_power=くさ/34
+
+party 2p: 2
+イノムー type=こおり/じめん lv=50 sex=f hp=297 atk=51 def=45 spe=53 s_atk=131 s_def=60 moves=でんこうせっか,あてみなげ,こわいかお,みちづれ happiness=35 hidden_power=くさ/37
+サンダース type=でんき lv=50 sex=m hp=215 atk=127 def=75 spe=53 s_atk=156 s_def=107 item=せんせいのツメ moves=ミラーコート,たいあたり,まもる,しんそく happiness=70 hidden_power=かくとう/62
+
+turn 1
+choose: 1p=move1 2p=switch2
+replace: 1p=2
+
+turn 2
+choose: 1p=move1 2p=switch1
+
+turn 3
+choose: 1p=move1 2p=move4
+both speed_tie: 2/2 => 2p
+
+turn 4
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
+
+turn 5
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=switch1 2p=move2
+2p crit: 8/256 => yes
+2p damage: 35/39 => 251
+
+turn 7
+choose: 1p=switch2 2p=move3
+2p accuracy: 230/256 => no
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 39/256 => no
+2p damage: 21/39 => 237

@@ -1,0 +1,75 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ミルタンク type=ノーマル lv=100 sex=f hp=425 atk=3 def=2 spe=997 s_atk=997 s_def=994 item=おうじゃのしるし moves=にほんばれ,だいもんじ,かみなり,トリプルキック hidden_power=ほのお/67
+ウパー type=みず/じめん lv=50 sex=m hp=366 atk=654 def=1 spe=2 s_atk=3 s_def=836 item=きあいのハチマキ moves=ひかりのかべ,かみなり,リフレクター,あまごい hidden_power=ほのお/66
+デルビル type=ほのお/あく lv=50 sex=m hp=739 atk=995 def=221 spe=398 s_atk=483 s_def=82 moves=かみなり,まるくなる,つるぎのまい,ひかりのかべ hidden_power=じめん/67
+
+party 2p: 2
+ユンゲラー type=エスパー lv=1 sex=f hp=533 atk=3 def=3 spe=997 s_atk=995 s_def=990 item=メタルパウダー moves=つるぎのまい,マグニチュード,なみのり,まるくなる hidden_power=みず/50
+ププリン type=ノーマル lv=1 sex=f hp=728 atk=1 def=1 spe=79 s_atk=63 s_def=995 item=じしゃく moves=ころがる,かみなり,はかいこうせん,きしかいせい hidden_power=でんき/61
+
+turn 1
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 3/256 => yes
+1p accuracy: 160/256 => yes
+1p secondary: 38/256 => yes
+1p damage: 39/39 => 255
+2p paralysis: 4/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 6/256 => yes
+1p accuracy: 230/256 => no
+1p secondary: 77/256 => no
+2p paralysis: 72/256 => no
+
+turn 3
+choose: 1p=move2 2p=move4
+1p crit: 5/256 => yes
+1p damage: 7/39 => 223
+1p accuracy: 216/256 => yes
+1p secondary: 4/256 => yes
+2p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+1p crit: 15/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 216/256 => yes
+1p secondary: 233/256 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p accuracy: 178/256 => yes
+1p secondary: 188/256 => no
+1p damage: 12/39 => 228
+2p crit: 60/256 => no
+2p accuracy: 13/256 => yes
+2p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move2 2p=none
+1p crit: 127/256 => no
+1p damage: 20/39 => 236
+1p accuracy: 87/256 => yes
+1p secondary: 20/256 => yes
+2p crit: 247/256 => no
+2p accuracy: 208/256 => yes
+2p damage: 39/39 => 255
+
+turn 7
+choose: 1p=move4 2p=none
+1p accuracy: 198/256 => yes
+1p crit: 18/256 => no
+1p damage: 23/39 => 239
+1p triple_kick: 3/3 => 3
+1p crit: 13/256 => yes
+1p damage: 29/39 => 245
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246

@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+イトマル type=どく/むし lv=50 sex=m hp=56 atk=69 def=76 spe=24 s_atk=70 s_def=118 item=きのみ moves=ほろびのうた,バトンタッチ,まきびし,みがわり hidden_power=みず/58
+パルシェン type=みず/こおり lv=50 sex=m hp=73 atk=55 def=107 spe=83 s_atk=122 s_def=94 moves=はねる,みらいよち,ほえる,はかいこうせん hidden_power=じめん/59
+コイキング type=みず lv=50 sex=m hp=73 atk=89 def=49 spe=55 s_atk=140 s_def=66 item=きのみ moves=とっしん,どくどく,やどりぎのタネ,まきびし hidden_power=はがね/53
+
+party 2p: 3
+フリーザー type=こおり/ひこう lv=55 sex=none hp=83 atk=89 def=54 spe=181 s_atk=117 s_def=69 moves=まきびし,ナイトヘッド,でんこうせっか,ねむる hidden_power=むし/67
+ゴルバット type=どく/ひこう lv=50 sex=m hp=36 atk=103 def=48 spe=42 s_atk=125 s_def=111 item=せんせいのツメ moves=はねる,こうそくスピン,だいばくはつ,いたみわけ hidden_power=いわ/67
+マダツボミ type=くさ/どく lv=50 sex=m hp=72 atk=77 def=118 spe=55 s_atk=40 s_def=57 item=きのみ moves=どくどく,こうそくスピン,ほえる,どろぼう hidden_power=むし/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 252/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+2p quick_claw: 179/256 => no
+2p crit: 3/256 => yes
+2p damage: 23/39 => 239
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move4
+2p quick_claw: 145/256 => no
+1p accuracy: 112/256 => yes

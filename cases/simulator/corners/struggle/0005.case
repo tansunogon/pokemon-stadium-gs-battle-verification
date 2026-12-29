@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+バタフリー type=ひこう/むし lv=50 sex=f hp=84 atk=155 def=107 spe=76 s_atk=121 s_def=47 moves=のろい,バトンタッチ,アンコール,かなしばり happiness=94 hidden_power=ドラゴン/31 pp=2,0,1,1
+ベトベター type=どく lv=50 sex=f hp=154 atk=134 def=50 spe=74 s_atk=157 s_def=150 moves=たいあたり,こらえる,かなしばり,アンコール happiness=116 hidden_power=はがね/44 pp=0,0,1,1
+
+party 2p: 3
+アズマオウ type=みず lv=50 sex=f hp=176 atk=159 def=123 spe=83 s_atk=80 s_def=98 moves=カウンター,かなしばり,がまん,ねむる happiness=201 hidden_power=かくとう/46 pp=0,0,2,0
+ミニリュウ type=ドラゴン lv=50 sex=f hp=108 atk=40 def=156 spe=42 s_atk=130 s_def=47 item=ふしぎなきのみ moves=まもる,カウンター,ねむる,こらえる hidden_power=ドラゴン/38 pp=1,2,1,0
+モココ type=でんき lv=50 sex=f hp=178 atk=147 def=60 spe=99 s_atk=85 s_def=57 moves=アンコール,たいあたり,バトンタッチ,ものまね hidden_power=むし/42 pp=0,1,1,2
+
+turn 1
+choose: 1p=move3 2p=move3
+2p bide_turns: 2/2 => 4
+1p encore_turns: 1/4 => 3
+
+turn 2
+choose: 1p=move4 2p=move3
+1p accuracy: 141/256 => no
+
+turn 3
+choose: 1p=switch2 2p=move3
+
+turn 4
+choose: 1p=switch1 2p=move3
+
+turn 5
+choose: 1p=move1 2p=move3
+2p bide_turns: 2/2 => 4
+
+turn 6
+choose: 1p=move1 2p=struggle
+
+turn 7
+choose: 1p=struggle 2p=switch2
+1p crit: 73/256 => no
+1p damage: 31/39 => 247
+
+turn 8
+choose: 1p=struggle 2p=move4
+2p protect: 193/255 => yes
+1p crit: 67/256 => no
+1p damage: 14/39 => 230

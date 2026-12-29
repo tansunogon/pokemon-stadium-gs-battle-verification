@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 2
+コダック type=みず lv=5 sex=m hp=17 atk=5 def=21 spe=23 s_atk=37 s_def=10 item=たべのこし moves=すなあらし,みがわり,まきつく,はねる hidden_power=ひこう/67
+アンノーン type=エスパー lv=5 sex=none hp=15 atk=40 def=33 spe=37 s_atk=28 s_def=5 item=たべのこし moves=やどりぎのタネ,まもる,はねる,まきつく happiness=100 hidden_power=いわ/59
+
+party 2p: 2
+オタチ type=ノーマル lv=5 sex=m hp=13 atk=44 def=20 spe=40 s_atk=23 s_def=43 item=たべのこし moves=やどりぎのタネ,はねる,まきつく,すなあらし hidden_power=あく/62
+アリアドス type=どく/むし lv=10 sex=m hp=13 atk=32 def=39 spe=22 s_atk=15 s_def=28 item=たべのこし moves=はねる,やどりぎのタネ,まもる,いたみわけ happiness=126 hidden_power=いわ/70
+
+turn 1
+choose: 1p=move1 2p=move3
+2p accuracy: 50/256 => yes
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move4 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 210/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move3 2p=move3
+2p accuracy: 128/256 => yes
+2p crit: 5/256 => yes
+2p damage: 28/39 => 244
+2p trap_turns: 3/4 => 5
+
+turn 5
+choose: 1p=move4 2p=move4
+1p accuracy: 104/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+1p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 22/256 => yes
+1p accuracy: 113/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move4
+1p accuracy: 226/256 => no
+1p crit: 55/256 => no
+1p damage: 4/39 => 220
+
+turn 8
+choose: 1p=move3 2p=move3
+2p accuracy: 216/256 => yes
+2p crit: 1/256 => yes
+2p damage: 2/39 => 218

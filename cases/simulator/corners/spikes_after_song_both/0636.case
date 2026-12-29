@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウインディ type=ほのお lv=55 sex=f hp=16 atk=44 def=51 spe=173 s_atk=53 s_def=120 item=せんせいのツメ moves=まきびし,ちきゅうなげ,バトンタッチ,みねうち hidden_power=じめん/38
+ミュウ type=エスパー lv=50 sex=none hp=136 atk=86 def=57 spe=96 s_atk=50 s_def=90 moves=はねる,まきつく,だましうち,こうそくスピン hidden_power=はがね/36
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=94 atk=57 def=66 spe=100 s_atk=125 s_def=136 item=きあいのハチマキ moves=でんこうせっか,まもる,どろぼう,こらえる hidden_power=じめん/47
+デリバード type=こおり/ひこう lv=50 sex=f hp=172 atk=50 def=122 spe=95 s_atk=54 s_def=123 item=きせきのみ moves=リフレクター,いたみわけ,へんしん,みがわり happiness=194 hidden_power=ほのお/34
+
+party 2p: 2
+ニドリーナ type=どく lv=50 sex=f hp=62 atk=48 def=110 spe=107 s_atk=80 s_def=86 item=きのみジュース moves=ほろびのうた,バトンタッチ,こうそくスピン,ミラーコート happiness=236 hidden_power=じめん/55
+ガーディ type=ほのお lv=14 sex=m hp=149 atk=127 def=116 spe=192 s_atk=117 s_def=132 moves=ちきゅうなげ,まきびし,いたみわけ,カウンター hidden_power=かくとう/53
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 30/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 91/256 => no
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p quick_claw: 240/256 => no
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

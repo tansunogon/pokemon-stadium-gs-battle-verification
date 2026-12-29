@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+カメックス type=みず lv=50 sex=m hp=148 atk=152 def=147 spe=75 s_atk=54 s_def=150 moves=かみなり,あなをほる,あまごい,そらをとぶ hidden_power=こおり/36
+ニョロトノ type=みず lv=50 sex=f hp=132 atk=49 def=58 spe=60 s_atk=144 s_def=60 item=たべのこし moves=あまごい,そらをとぶ,あさのひざし,こうごうせい happiness=250 hidden_power=みず/44
+ミニリュウ type=ドラゴン lv=50 sex=f hp=251 atk=118 def=110 spe=72 s_atk=125 s_def=126 item=たべのこし moves=だいもんじ,あなをほる,すなあらし,にほんばれ happiness=153 hidden_power=はがね/41
+
+party 2p: 3
+ドククラゲ type=みず/どく lv=50 sex=m hp=140 atk=151 def=86 spe=62 s_atk=121 s_def=137 item=たべのこし moves=ソーラービーム,あなをほる,すなあらし,はねる hidden_power=いわ/65
+クヌギダマ type=むし lv=50 sex=m hp=136 atk=142 def=112 spe=97 s_atk=67 s_def=129 item=たべのこし moves=ソーラービーム,みがわり,そらをとぶ,なみのり happiness=2 hidden_power=いわ/64
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=205 atk=121 def=69 spe=60 s_atk=134 s_def=76 moves=つきのひかり,こうごうせい,ソーラービーム,だいもんじ happiness=37 hidden_power=いわ/42
+
+turn 1
+choose: 1p=switch3 2p=move1
+
+turn 2
+choose: 1p=move3 2p=none
+2p crit: 195/256 => no
+2p damage: 4/39 => 220
+
+turn 3
+choose: 1p=switch1 2p=move4
+
+turn 4
+choose: 1p=move4 2p=switch3
+
+turn 5
+choose: 1p=none 2p=move3
+1p crit: 14/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 119/256 => yes
+
+turn 6
+choose: 1p=move2 2p=none
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+
+turn 7
+choose: 1p=none 2p=move3
+1p crit: 157/256 => no
+
+turn 8
+choose: 1p=move3 2p=none
+2p crit: 18/256 => no
+2p damage: 14/39 => 230
+
+turn 9
+choose: 1p=move2 2p=move2
+
+turn 10
+choose: 1p=none 2p=move1
+1p crit: 78/256 => no

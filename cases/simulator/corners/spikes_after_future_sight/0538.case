@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+スターミー type=みず/エスパー lv=10 sex=none hp=16 atk=80 def=131 spe=82 s_atk=593 s_def=124 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし happiness=57 hidden_power=エスパー/66
+ニドラン♀ type=どく lv=50 sex=f hp=191 atk=41 def=45 spe=56 s_atk=71 s_def=119 item=おうごんのみ moves=アンコール,ギガドレイン,いたみわけ,へんしん happiness=68 hidden_power=ほのお/47
+カブトプス type=みず/いわ lv=50 sex=m hp=144 atk=79 def=137 spe=88 s_atk=109 s_def=85 item=きあいのハチマキ moves=いたみわけ,カウンター,みねうち,じこさいせい happiness=246 hidden_power=くさ/70
+
+party 2p: 3
+フーディン type=エスパー lv=50 sex=m hp=11 atk=137 def=80 spe=46 s_atk=91 s_def=39 item=たべのこし moves=はねる,バトンタッチ,こらえる,あさのひざし happiness=164 hidden_power=どく/66
+スリーパー type=エスパー lv=15 sex=f hp=12 atk=75 def=47 spe=66 s_atk=47 s_def=60 moves=ナイトヘッド,あさのひざし,カウンター,しんぴのまもり hidden_power=あく/39
+パラセクト type=くさ/むし lv=50 sex=m hp=145 atk=103 def=93 spe=105 s_atk=85 s_def=58 item=せんせいのツメ moves=ふくろだたき,やどりぎのタネ,ほえる,あやしいひかり hidden_power=かくとう/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 34/39 => 250
+1p future_accuracy: 156/256 => yes
+replace: 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move2
+2p quick_claw: 60/256 => yes
+2p accuracy: 229/256 => yes
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+
+turn 6
+choose: 1p=move4 2p=move4
+2p quick_claw: 61/256 => no
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes

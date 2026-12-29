@@ -1,0 +1,21 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ルギア type=ひこう/エスパー lv=50 sex=none hp=16 atk=110 def=94 spe=148 s_atk=64 s_def=79 moves=みねうち,はねる,すなあらし,まきびし happiness=56 hidden_power=じめん/48
+
+party 2p: 1
+ジュゴン type=みず/こおり lv=50 sex=f hp=26 atk=72 def=95 spe=99 s_atk=71 s_def=114 moves=まきつく,まきびし,うずしお,ナイトヘッド hidden_power=ひこう/34
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 56/256 => yes
+2p crit: 4/256 => yes
+2p damage: 32/39 => 248
+2p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235

@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=511 atk=3 def=992 spe=475 s_atk=1 s_def=1 item=ふといホネ moves=ころがる,サイコウェーブ,たいあたり,あまごい happiness=158 hidden_power=でんき/51
+メタモン type=ノーマル lv=100 sex=none hp=868 atk=542 def=3 spe=744 s_atk=3 s_def=992 item=かたいいし moves=プレゼント,リフレクター,あまごい,かみなり hidden_power=いわ/70
+レディバ type=ひこう/むし lv=1 sex=m hp=628 atk=215 def=1 spe=997 s_atk=996 s_def=385 moves=ころがる,なみのり,きしかいせい,つるぎのまい hidden_power=かくとう/61
+
+party 2p: 3
+クロバット type=どく/ひこう lv=50 sex=m hp=733 atk=661 def=992 spe=993 s_atk=997 s_def=685 item=きせきのみ moves=ころがる,れんぞくぎり,つるぎのまい,なみのり hidden_power=はがね/61
+ベイリーフ type=くさ lv=1 sex=m hp=842 atk=994 def=1 spe=2 s_atk=997 s_def=2 moves=おんがえし,やつあたり,なみのり,きしかいせい hidden_power=どく/55
+メリープ type=でんき lv=1 sex=m hp=706 atk=386 def=276 spe=591 s_atk=992 s_def=999 item=りゅうのウロコ moves=にほんばれ,あまごい,きしかいせい,はかいこうせん happiness=73 hidden_power=エスパー/61
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+replace: 1p=2
+
+turn 2
+choose: 1p=move3 2p=move4
+2p crit: 16/256 => yes
+2p damage: 25/39 => 241
+
+turn 3
+choose: 1p=switch3 2p=move4
+2p crit: 16/256 => yes
+2p damage: 31/39 => 247
+
+turn 4
+choose: 1p=move4 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 2/256 => yes
+1p damage: 39/39 => 255
+2p crit: 108/256 => no
+2p accuracy: 96/256 => yes
+2p damage: 20/39 => 236
+replace: 1p=2
+
+turn 6
+choose: 1p=move4 2p=none
+2p crit: 8/256 => yes
+2p accuracy: 1/256 => yes
+2p damage: 39/39 => 255

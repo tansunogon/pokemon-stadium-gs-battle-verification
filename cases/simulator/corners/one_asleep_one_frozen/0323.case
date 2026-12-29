@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=291 atk=106 def=143 spe=93 s_atk=128 s_def=134 moves=ねむりごな,キノコのほうし,ねむる,ほえる hidden_power=くさ/56
+ヤドキング type=みず/エスパー lv=50 sex=f hp=219 atk=63 def=64 spe=94 s_atk=149 s_def=108 item=はっかのみ moves=かえんぐるま,ふぶき,バトンタッチ,ねごと happiness=102 hidden_power=ドラゴン/37
+ドンファン type=じめん lv=50 sex=m hp=287 atk=122 def=144 spe=83 s_atk=114 s_def=153 item=やけたきのみ moves=キノコのほうし,バトンタッチ,れいとうビーム,ほえる hidden_power=どく/67
+
+party 2p: 4
+スリープ type=エスパー lv=50 sex=m hp=185 atk=109 def=58 spe=119 s_atk=84 s_def=72 moves=いびき,バトンタッチ,せいなるほのお,にほんばれ hidden_power=どく/55
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=237 atk=85 def=49 spe=101 s_atk=69 s_def=106 item=やけたきのみ moves=ねむりごな,ほえる,トライアタック,いびき hidden_power=でんき/47
+ミュウツー type=エスパー lv=50 sex=none hp=266 atk=65 def=61 spe=115 s_atk=112 s_def=141 item=やけたきのみ moves=せいなるほのお,ほえる,ねむりごな,にほんばれ hidden_power=かくとう/67
+エレキッド type=でんき lv=50 sex=f hp=194 atk=114 def=48 spe=143 s_atk=153 s_def=86 item=やけたきのみ moves=にほんばれ,みがわり,ほえる,いびき hidden_power=みず/34
+
+turn 1
+choose: 1p=move3 2p=switch3
+
+turn 2
+choose: 1p=move2 2p=switch1
+1p sleep: 10/19 => 2
+
+turn 3
+choose: 1p=move4 2p=switch4
+1p force_switch: 3
+
+turn 4
+choose: 1p=switch2 2p=move3
+2p accuracy: 145/256 => yes
+2p sleep: 1/19 => 1
+
+turn 5
+choose: 1p=switch3 2p=move2
+2p force_switch: 2
+
+turn 6
+choose: 1p=move3 2p=switch4
+replace: 1p=1
+
+turn 7
+choose: 1p=move3 2p=switch2
+
+turn 8
+choose: 1p=move2 2p=move1
+2p accuracy: 192/256 => no

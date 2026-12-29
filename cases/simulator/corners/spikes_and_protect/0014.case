@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=97 atk=60 def=120 spe=143 s_atk=74 s_def=92 moves=まきびし,ナイトヘッド,みらいよち,へんしん hidden_power=ゴースト/37
+ヘルガー type=ほのお/あく lv=50 sex=f hp=69 atk=60 def=62 spe=47 s_atk=44 s_def=65 moves=はねる,まもる,おいうち,じたばた hidden_power=ゴースト/43
+
+party 2p: 4
+スイクン type=みず lv=50 sex=none hp=57 atk=73 def=44 spe=23 s_atk=137 s_def=101 moves=ほろびのうた,バトンタッチ,くろいまなざし,ねむりごな hidden_power=じめん/64
+ベトベトン type=どく lv=50 sex=m hp=112 atk=96 def=66 spe=112 s_atk=67 s_def=121 moves=はねる,みらいよち,リフレクター,すなあらし hidden_power=エスパー/59
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=69 atk=57 def=98 spe=54 s_atk=112 s_def=62 item=たべのこし moves=どくどく,ふくろだたき,ほえる,だいばくはつ happiness=170 hidden_power=いわ/61
+ゼニガメ type=みず lv=50 sex=m hp=110 atk=95 def=51 spe=61 s_atk=80 s_def=108 item=きのみジュース moves=どくどく,カウンター,ミラーコート,すなあらし hidden_power=ドラゴン/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p protect: 102/255 => yes
+replace: 2p=3
+2p future_damage: 13/39 => 229
+
+turn 6
+choose: 1p=move2 2p=move3
+1p protect: 3/255 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 13/256 => yes
+2p damage: 15/39 => 231
+2p crit: 11/256 => yes
+2p damage: 20/39 => 236
+2p crit: 41/256 => no
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 51/256 => yes

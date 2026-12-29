@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ニドラン♂ type=どく lv=5 sex=m hp=24 atk=155 def=83 spe=156 s_atk=122 s_def=63 moves=はねる,すなあらし,やどりぎのタネ,いたみわけ hidden_power=くさ/34
+レディアン type=ひこう/むし lv=5 sex=f hp=33 atk=51 def=148 spe=102 s_atk=127 s_def=62 item=たべのこし moves=あくむ,はらだいこ,みねうち,みがわり hidden_power=エスパー/35
+ゴローニャ type=じめん/いわ lv=5 sex=f hp=12 atk=100 def=149 spe=58 s_atk=55 s_def=70 item=たべのこし moves=すなあらし,にほんばれ,あやしいひかり,まきびし hidden_power=じめん/44
+ベロリンガ type=ノーマル lv=5 sex=m hp=15 atk=81 def=119 spe=62 s_atk=51 s_def=100 moves=あやしいひかり,はねる,みねうち,にほんばれ happiness=65 hidden_power=でんき/52
+
+party 2p: 3
+ヤミカラス type=ひこう/あく lv=5 sex=f hp=13 atk=108 def=137 spe=90 s_atk=111 s_def=136 moves=みがわり,まきびし,はらだいこ,みねうち happiness=77 hidden_power=あく/37
+ゴーリキー type=かくとう lv=5 sex=m hp=36 atk=122 def=101 spe=109 s_atk=96 s_def=97 item=たべのこし moves=うずしお,すなあらし,どくのこな,みがわり happiness=200 hidden_power=でんき/51
+ゴース type=どく/ゴースト lv=5 sex=m hp=25 atk=50 def=63 spe=121 s_atk=87 s_def=95 moves=どくどく,はらだいこ,ねむりごな,どくのこな happiness=192 hidden_power=じめん/61
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 10/256 => yes
+2p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move2 2p=move4
+2p crit: 137/256 => no
+2p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 3/256 => yes
+2p damage: 39/39 => 255
+replace: 1p=4
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=switch2 2p=move2
+
+turn 6
+choose: 1p=move1 2p=switch2
+
+turn 7
+choose: 1p=move1 2p=move4
+
+turn 8
+choose: 1p=move3 2p=move4
+1p crit: 7/256 => yes
+1p damage: 15/39 => 231

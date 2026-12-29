@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ピッピ type=ノーマル lv=50 sex=m hp=87 atk=46 def=57 spe=56 s_atk=40 s_def=127 item=きせきのみ moves=ほろびのうた,バトンタッチ,とっしん,みがわり happiness=187 hidden_power=じめん/65
+イノムー type=こおり/じめん lv=50 sex=m hp=112 atk=47 def=108 spe=121 s_atk=106 s_def=114 moves=はねる,じこさいせい,ちきゅうなげ,まきつく hidden_power=いわ/68
+ギャラドス type=みず/ひこう lv=50 sex=m hp=133 atk=101 def=124 spe=125 s_atk=115 s_def=126 item=きせきのみ moves=おいうち,ギガドレイン,ゆびをふる,どろぼう happiness=197 hidden_power=でんき/64
+ウツドン type=くさ/どく lv=50 sex=f hp=100 atk=92 def=88 spe=80 s_atk=135 s_def=99 item=せんせいのツメ moves=たいあたり,じばく,あさのひざし,ふきとばし hidden_power=でんき/34
+
+party 2p: 2
+サニーゴ type=みず/いわ lv=82 sex=f hp=136 atk=97 def=123 spe=187 s_atk=100 s_def=121 moves=まきびし,ちきゅうなげ,でんこうせっか,くろいまなざし hidden_power=はがね/59
+カビゴン type=ノーマル lv=50 sex=m hp=27 atk=59 def=127 spe=54 s_atk=105 s_def=83 item=きのみジュース moves=はねる,みちづれ,あやしいひかり,きしかいせい hidden_power=でんき/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move3
+2p confuse_turns: 3/4 => 4
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+1p secondary: 229/256 => yes

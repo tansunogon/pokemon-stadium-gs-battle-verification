@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+カイリキー type=かくとう lv=5 sex=m hp=38 atk=10 def=11 spe=16 s_atk=5 s_def=24 item=メタルコート moves=りゅうのいかり,れいとうビーム,まきびし,ねむりごな hidden_power=こおり/61
+デンリュウ type=でんき lv=5 sex=f hp=30 atk=12 def=12 spe=9 s_atk=11 s_def=5 moves=じばく,みがわり,すなあらし,れいとうビーム hidden_power=かくとう/32
+フリーザー type=こおり/ひこう lv=5 sex=none hp=25 atk=18 def=16 spe=11 s_atk=18 s_def=6 moves=おいうち,まきびし,たいあたり,りゅうのいかり hidden_power=くさ/41
+
+party 2p: 3
+ウツボット type=くさ/どく lv=5 sex=m hp=18 atk=10 def=13 spe=14 s_atk=15 s_def=7 item=くろおび moves=れいとうビーム,みがわり,やどりぎのタネ,みちづれ hidden_power=ドラゴン/59
+イシツブテ type=じめん/いわ lv=5 sex=m hp=13 atk=22 def=14 spe=13 s_atk=21 s_def=16 item=こおったきのみ moves=みがわり,まきびし,りゅうのいかり,たいあたり happiness=182 hidden_power=いわ/69
+サナギラス type=じめん/いわ lv=5 sex=m hp=39 atk=20 def=18 spe=22 s_atk=15 s_def=8 item=くろおび moves=やどりぎのタネ,たいあたり,みがわり,れいとうビーム hidden_power=ゴースト/62
+
+turn 1
+choose: 1p=move4 2p=move3
+1p accuracy: 136/256 => yes
+1p sleep: 2/19 => 2
+
+turn 2
+choose: 1p=move4 2p=move2
+1p accuracy: 195/256 => no
+
+turn 3
+choose: 1p=move2 2p=move4
+1p crit: 150/256 => no
+1p damage: 29/39 => 245
+1p secondary: 11/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=move4
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 183/256 => yes
+1p crit: 18/256 => no
+1p damage: 2/39 => 218
+replace: 2p=2
+
+turn 6
+choose: 1p=switch1 2p=move4
+2p crit: 18/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 45/256 => yes
+
+turn 7
+choose: 1p=move4 2p=switch3
+1p accuracy: 192/256 => no
+
+turn 8
+choose: 1p=switch2 2p=move1
+2p accuracy: 229/256 => yes

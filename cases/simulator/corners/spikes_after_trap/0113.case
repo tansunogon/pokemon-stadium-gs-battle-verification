@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+スピアー type=どく/むし lv=50 sex=f hp=114 atk=101 def=41 spe=52 s_atk=81 s_def=66 item=せんせいのツメ moves=ちきゅうなげ,ほろびのうた,カウンター,まきつく hidden_power=じめん/38
+アンノーン type=エスパー lv=50 sex=none hp=83 atk=4 def=999 spe=112 s_atk=4 s_def=999 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,しめつける,はねる hidden_power=かくとう/42
+パラセクト type=くさ/むし lv=50 sex=f hp=155 atk=57 def=91 spe=97 s_atk=102 s_def=54 item=きのみ moves=ふきとばし,なみのり,おいうち,ねむる hidden_power=じめん/40
+
+party 2p: 3
+ププリン type=ノーマル lv=100 sex=f hp=57 atk=69 def=53 spe=54 s_atk=70 s_def=73 moves=ナイトヘッド,へんしん,きしかいせい,なみのり hidden_power=かくとう/51
+オドシシ type=ノーマル lv=75 sex=f hp=54 atk=3 def=999 spe=112 s_atk=3 s_def=999 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=かくとう/40
+アズマオウ type=みず lv=50 sex=m hp=184 atk=132 def=64 spe=67 s_atk=98 s_def=84 item=きのみ moves=しんぴのまもり,こらえる,ほえる,ねむりごな hidden_power=ドラゴン/68
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 13/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+
+turn 4
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 5
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+1p trap_turns: 3/4 => 5
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move1
+1p accuracy: 191/256 => yes
+1p crit: 53/256 => no
+1p damage: 20/39 => 236
+1p trap_turns: 2/4 => 4
+
+turn 7
+choose: 1p=move2 2p=move3
+2p force_switch: 1
+replace: 1p=3

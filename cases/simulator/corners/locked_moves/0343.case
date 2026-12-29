@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+イワーク type=じめん/いわ lv=50 sex=f hp=325 atk=62 def=60 spe=155 s_atk=145 s_def=143 item=おうじゃのしるし moves=でんじは,しんぴのまもり,はかいこうせん,そらをとぶ hidden_power=くさ/33
+ビリリダマ type=でんき lv=50 sex=none hp=310 atk=131 def=153 spe=158 s_atk=57 s_def=43 item=きせきのみ moves=まもる,はなびらのまい,アンコール,しんぴのまもり hidden_power=どく/39
+マリルリ type=みず lv=50 sex=f hp=326 atk=90 def=45 spe=111 s_atk=141 s_def=58 moves=れんぞくぎり,しんぴのまもり,ソーラービーム,あなをほる hidden_power=むし/36
+
+party 2p: 2
+ランターン type=みず/でんき lv=50 sex=f hp=317 atk=70 def=64 spe=57 s_atk=117 s_def=128 item=きせきのみ moves=そらをとぶ,れんぞくぎり,アンコール,はなびらのまい hidden_power=くさ/32
+エイパム type=ノーマル lv=50 sex=f hp=341 atk=154 def=142 spe=81 s_atk=75 s_def=70 moves=そらをとぶ,げきりん,まもる,れいとうビーム happiness=151 hidden_power=こおり/36
+
+turn 1
+choose: 1p=move1 2p=move3
+2p encore_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move3 2p=move2
+2p paralysis: 74/256 => no
+2p crit: 91/256 => no
+2p accuracy: 143/256 => yes
+2p damage: 19/39 => 235
+
+turn 3
+choose: 1p=move2 2p=move3
+2p paralysis: 64/256 => no
+
+turn 4
+choose: 1p=move4 2p=move1
+2p paralysis: 64/256 => no
+
+turn 5
+choose: 1p=move4 2p=none
+2p paralysis: 191/256 => no
+2p crit: 7/256 => yes
+2p damage: 11/39 => 227
+
+turn 6
+choose: 1p=none 2p=move4
+1p crit: 7/256 => yes
+1p damage: 30/39 => 246
+1p accuracy: 121/256 => yes
+1p kings_rock: 31/256 => no
+2p paralysis: 248/256 => no
+2p rampage_turns: 1/2 => 2
+2p crit: 4/256 => yes
+2p damage: 24/39 => 240
+
+turn 7
+choose: 1p=move4 2p=none
+2p paralysis: 1/256 => yes
+
+turn 8
+choose: 1p=none 2p=move2
+1p crit: 5/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 57/256 => yes
+1p kings_rock: 31/256 => no
+2p paralysis: 17/256 => yes

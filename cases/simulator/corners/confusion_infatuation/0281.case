@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=113 atk=81 def=127 spe=78 s_atk=65 s_def=128 item=おうじゃのしるし moves=ばくれつパンチ,まもる,がまん,ふみつけ happiness=71 hidden_power=ゴースト/63
+ロコン type=ほのお lv=50 sex=f hp=99 atk=117 def=78 spe=137 s_atk=158 s_def=54 moves=まもる,がまん,いばる,のろい happiness=85 hidden_power=ドラゴン/47
+
+party 2p: 3
+カメール type=みず lv=50 sex=m hp=47 atk=104 def=87 spe=160 s_atk=43 s_def=41 moves=しんぴのまもり,メロメロ,でんじは,ばくれつパンチ hidden_power=いわ/57
+ニドキング type=どく/じめん lv=50 sex=m hp=60 atk=80 def=47 spe=77 s_atk=123 s_def=149 item=きせきのみ moves=ねむる,しんぴのまもり,メロメロ,ばくれつパンチ hidden_power=いわ/59
+ディグダ type=じめん lv=50 sex=m hp=40 atk=104 def=136 spe=149 s_atk=124 s_def=140 item=きせきのみ moves=がまん,あやしいひかり,でんじは,ねむる hidden_power=むし/69
+
+turn 1
+choose: 1p=switch2 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move3
+1p attract: 2/2 => no
+1p paralysis: 142/256 => no
+1p accuracy: 109/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 3
+choose: 1p=move3 2p=move3
+2p confusion: 1/2 => yes
+1p attract: 2/2 => no
+1p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=move1 2p=move4
+1p paralysis: 64/256 => no
+1p protect: 202/255 => yes
+2p crit: 58/256 => no
+2p damage: 10/39 => 226
+2p secondary: 256/256 => no
+
+turn 6
+choose: 1p=switch1 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move2
+1p protect: 222/255 => yes
+
+turn 8
+choose: 1p=move4 2p=move4
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p secondary: 77/256 => no
+2p crit: 113/256 => no
+2p damage: 20/39 => 236
+2p accuracy: 126/256 => yes
+2p secondary: 91/256 => yes
+2p confuse_turns: 3/4 => 4

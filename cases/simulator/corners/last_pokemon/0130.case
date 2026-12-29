@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ガルーラ type=ノーマル lv=50 sex=f hp=66 atk=134 def=81 spe=79 s_atk=79 s_def=53 moves=だいばくはつ,みちづれ,すてみタックル,やどりぎのタネ hidden_power=あく/56
+
+party 2p: 1
+ビードル type=どく/むし lv=50 sex=f hp=57 atk=105 def=95 spe=146 s_atk=63 s_def=142 item=きあいのハチマキ moves=どくどく,みがわり,すてみタックル,まきつく hidden_power=くさ/43
+
+turn 1
+choose: 1p=move4 2p=move4
+2p accuracy: 27/256 => yes
+2p crit: 14/256 => yes
+2p damage: 10/39 => 226
+2p trap_turns: 3/4 => 5
+1p accuracy: 83/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 234/256 => no
+1p damage: 21/39 => 237
+2p focus_band: 5/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p accuracy: 48/256 => yes
+2p crit: 167/256 => no
+2p damage: 25/39 => 241
+1p crit: 6/256 => yes
+1p damage: 30/39 => 246
+2p focus_band: 52/256 => no

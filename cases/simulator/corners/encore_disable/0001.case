@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=258 atk=89 def=71 spe=56 s_atk=117 s_def=125 moves=ほえる,かなしばり,うらみ,あばれる happiness=222 hidden_power=はがね/41 pp=2,3,1,3
+デルビル type=ほのお/あく lv=50 sex=m hp=330 atk=44 def=142 spe=156 s_atk=153 s_def=130 item=ふしぎなきのみ moves=ころがる,はかいこうせん,バトンタッチ,かなしばり happiness=232 hidden_power=はがね/66 pp=1,3,3,1
+
+party 2p: 2
+ストライク type=ひこう/むし lv=50 sex=f hp=231 atk=50 def=106 spe=144 s_atk=158 s_def=101 item=ふしぎなきのみ moves=ソーラービーム,ころがる,いかり,スケッチ hidden_power=こおり/43 pp=2,2,4,1
+ライコウ type=でんき lv=50 sex=none hp=329 atk=112 def=76 spe=41 s_atk=111 s_def=77 item=ふしぎなきのみ moves=がまん,うらみ,スケッチ,オウムがえし happiness=150 hidden_power=かくとう/60 pp=4,2,1,1
+
+turn 1
+choose: 1p=move3 2p=move3
+2p crit: 6/256 => yes
+2p damage: 28/39 => 244
+1p spite: 4/4 => 5
+
+turn 2
+choose: 1p=move2 2p=move1
+1p accuracy: 93/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 3
+choose: 1p=move2 2p=none
+1p accuracy: 141/256 => no
+
+turn 4
+choose: 1p=move4 2p=move2
+2p crit: 2/256 => yes
+2p accuracy: 201/256 => yes
+2p damage: 9/39 => 225
+1p rampage_turns: 2/2 => 3
+1p crit: 220/256 => no
+1p damage: 38/39 => 254
+
+turn 5
+choose: 1p=none 2p=none
+2p crit: 243/256 => no
+2p accuracy: 113/256 => yes
+2p damage: 24/39 => 240
+1p crit: 17/256 => yes
+1p damage: 37/39 => 253
+
+turn 6
+choose: 1p=none 2p=none
+2p crit: 17/256 => yes
+2p accuracy: 230/256 => no
+1p rampage_confuse: 1/2 => 2
+1p crit: 1/256 => yes
+1p damage: 28/39 => 244
+replace: 2p=2
+
+turn 7
+choose: 1p=switch2 2p=move3
+
+turn 8
+choose: 1p=move3 2p=move3
+replace: 1p=1

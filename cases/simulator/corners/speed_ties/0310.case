@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+ヤドン type=みず/エスパー lv=50 sex=f hp=287 atk=74 def=45 spe=164 s_atk=129 s_def=132 item=おうじゃのしるし moves=こらえる,あてみなげ,カウンター,みちづれ hidden_power=ほのお/36
+チコリータ type=くさ lv=50 sex=f hp=127 atk=99 def=42 spe=50 s_atk=47 s_def=92 item=おうじゃのしるし moves=あてみなげ,ばくれつパンチ,バトンタッチ,まもる happiness=249 hidden_power=かくとう/44
+
+party 2p: 2
+シャワーズ type=みず lv=50 sex=m hp=174 atk=78 def=75 spe=164 s_atk=119 s_def=149 item=せんせいのツメ moves=しんそく,みちづれ,こらえる,ミラーコート hidden_power=かくとう/44
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=138 atk=119 def=132 spe=164 s_atk=155 s_def=70 item=おうじゃのしるし moves=しんそく,たいあたり,まもる,カウンター hidden_power=ほのお/35
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 1/256 => yes
+1p damage: 12/39 => 228
+1p kings_rock: 30/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 3/256 => yes
+2p damage: 14/39 => 230
+replace: 2p=2
+
+turn 3
+choose: 1p=move4 2p=move3
+2p protect: 55/255 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p protect: 36/255 => yes
+2p crit: 2/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 200/256 => yes
+2p kings_rock: 18/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+2p protect: 90/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p protect: 109/255 => yes
+
+turn 7
+choose: 1p=switch2 2p=move4
+
+turn 8
+choose: 1p=switch1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+replace: 1p=2

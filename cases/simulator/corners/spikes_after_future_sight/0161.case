@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=106 atk=45 def=87 spe=29 s_atk=86 s_def=12 item=きのみ moves=はねる,バトンタッチ,のろい,まもる hidden_power=どく/44
+ペルシアン type=ノーマル lv=10 sex=f hp=21 atk=132 def=106 spe=67 s_atk=84 s_def=109 moves=ナイトヘッド,ねむりごな,ふくろだたき,じばく happiness=153 hidden_power=ゴースト/39
+パラセクト type=くさ/むし lv=50 sex=m hp=164 atk=69 def=40 spe=98 s_atk=81 s_def=137 item=おうごんのみ moves=どくどく,あさのひざし,やどりぎのタネ,じばく hidden_power=むし/57
+
+party 2p: 3
+エンテイ type=ほのお lv=93 sex=none hp=12 atk=61 def=88 spe=64 s_atk=403 s_def=107 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=162 hidden_power=くさ/45
+レアコイル type=でんき/はがね lv=50 sex=none hp=115 atk=106 def=130 spe=68 s_atk=95 s_def=55 item=きせきのみ moves=じたばた,あやしいひかり,ちきゅうなげ,ギガドレイン happiness=124 hidden_power=あく/35
+ギャラドス type=みず/ひこう lv=50 sex=f hp=102 atk=53 def=50 spe=90 s_atk=109 s_def=98 moves=バトンタッチ,まもる,じばく,はかいこうせん hidden_power=むし/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 28/39 => 244
+2p future_accuracy: 97/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 5
+choose: 1p=move3 2p=move1
+1p accuracy: 61/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254

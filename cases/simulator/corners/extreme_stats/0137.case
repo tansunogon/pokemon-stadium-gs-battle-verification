@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=588 atk=3 def=996 spe=835 s_atk=992 s_def=805 item=おまもりこばん moves=あまごい,トリプルキック,めざめるパワー,リフレクター hidden_power=はがね/48
+メガニウム type=くさ lv=100 sex=m hp=684 atk=990 def=990 spe=914 s_atk=1 s_def=1 item=たべのこし moves=おんがえし,マグニチュード,じばく,つるぎのまい happiness=179 hidden_power=あく/57
+
+party 2p: 2
+ライチュウ type=でんき lv=1 sex=f hp=327 atk=990 def=994 spe=848 s_atk=997 s_def=2 item=じしゃく moves=にほんばれ,きしかいせい,おんがえし,マグニチュード hidden_power=ほのお/50
+レディバ type=ひこう/むし lv=1 sex=f hp=818 atk=95 def=2 spe=990 s_atk=506 s_def=7 item=きあいのハチマキ moves=めざめるパワー,れんぞくぎり,にほんばれ,つるぎのまい hidden_power=でんき/39
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 4/256 => yes
+2p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move4 2p=move3
+2p crit: 16/256 => yes
+2p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p magnitude: 135/256 => 7
+1p accuracy: 30/256 => yes
+1p crit: 226/256 => no
+1p damage: 37/39 => 253
+1p triple_kick: 3/3 => 3
+1p crit: 63/256 => no
+1p damage: 1/39 => 217
+1p crit: 10/256 => yes
+1p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 16/39 => 232
+
+turn 6
+choose: 1p=move2 2p=move2
+1p accuracy: 229/256 => yes
+1p crit: 8/256 => yes
+1p damage: 37/39 => 253
+1p triple_kick: 2/3 => 2
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=switch2 2p=move1

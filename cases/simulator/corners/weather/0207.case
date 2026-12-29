@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 2
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=102 atk=157 def=46 spe=91 s_atk=123 s_def=69 item=たべのこし moves=みがわり,ソーラービーム,かみなり,つきのひかり happiness=139 hidden_power=はがね/58
+ブーバー type=ほのお lv=50 sex=f hp=200 atk=53 def=153 spe=68 s_atk=68 s_def=55 item=たべのこし moves=だいもんじ,あまごい,はねる,なみのり hidden_power=くさ/42
+
+party 2p: 3
+スピアー type=どく/むし lv=50 sex=m hp=158 atk=103 def=138 spe=124 s_atk=58 s_def=109 item=たべのこし moves=はねる,そらをとぶ,にほんばれ,かみなり happiness=34 hidden_power=はがね/64
+フォレトス type=むし/はがね lv=50 sex=m hp=167 atk=156 def=84 spe=45 s_atk=101 s_def=42 item=たべのこし moves=なみのり,つきのひかり,こうごうせい,あまごい hidden_power=あく/53
+ニョロゾ type=みず lv=50 sex=m hp=118 atk=113 def=99 spe=76 s_atk=61 s_def=54 item=たべのこし moves=みがわり,すなあらし,かみなり,そらをとぶ happiness=106 hidden_power=かくとう/64
+
+turn 1
+choose: 1p=move1 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 217/256 => no
+1p damage: 36/39 => 252
+
+turn 3
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=move2 2p=move4
+
+turn 5
+choose: 1p=move1 2p=none
+2p crit: 156/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 171/256 => yes
+1p crit: 84/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 222/256 => no
+1p secondary: 26/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 141/256 => no
+2p secondary: 33/256 => yes
+2p damage: 20/39 => 236
+1p paralysis: 29/256 => yes
+
+turn 7
+choose: 1p=move3 2p=switch1
+1p paralysis: 182/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p paralysis: 31/256 => yes
+
+turn 9
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p accuracy: 211/256 => no
+2p secondary: 49/256 => yes
+1p paralysis: 63/256 => yes
+
+turn 10
+choose: 1p=switch1 2p=move2

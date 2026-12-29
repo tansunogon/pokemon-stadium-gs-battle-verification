@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ウリムー type=こおり/じめん lv=14 sex=f hp=17 atk=77 def=131 spe=130 s_atk=129 s_def=53 item=せんせいのツメ moves=ちきゅうなげ,まもる,くろいまなざし,しんぴのまもり happiness=51 hidden_power=ゴースト/46
+ミルタンク type=ノーマル lv=50 sex=f hp=19 atk=84 def=135 spe=60 s_atk=121 s_def=133 moves=ナイトヘッド,まきびし,すなあらし,はねる happiness=185 hidden_power=でんき/66
+
+party 2p: 2
+メタモン type=ノーマル lv=15 sex=none hp=16 atk=139 def=139 spe=95 s_atk=118 s_def=137 moves=ちきゅうなげ,どくどく,ねむる,たいあたり hidden_power=どく/50
+レディアン type=ひこう/むし lv=16 sex=f hp=55 atk=125 def=62 spe=103 s_atk=69 s_def=127 moves=ちきゅうなげ,まきびし,はねる hidden_power=みず/40
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 74/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1

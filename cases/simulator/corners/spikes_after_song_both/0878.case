@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウインディ type=ほのお lv=13 sex=m hp=20 atk=98 def=135 spe=175 s_atk=139 s_def=69 item=きのみジュース moves=まきびし,ちきゅうなげ,バトンタッチ,あさのひざし hidden_power=あく/64
+ラフレシア type=くさ/どく lv=50 sex=m hp=92 atk=54 def=86 spe=115 s_atk=139 s_def=57 moves=はねる,いたみわけ,おいうち,みらいよち hidden_power=じめん/62
+ヘルガー type=ほのお/あく lv=50 sex=f hp=195 atk=51 def=55 spe=40 s_atk=49 s_def=91 moves=どろぼう,ほえる,ギガドレイン,へんしん hidden_power=むし/46
+シェルダー type=みず lv=50 sex=m hp=127 atk=66 def=58 spe=107 s_atk=90 s_def=77 item=たべのこし moves=いやしのすず,はらだいこ,なみのり,じたばた hidden_power=どく/66
+
+party 2p: 4
+ブーバー type=ほのお lv=50 sex=m hp=14 atk=54 def=49 spe=51 s_atk=62 s_def=133 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はらだいこ,いやしのすず hidden_power=こおり/67
+ライチュウ type=でんき lv=10 sex=m hp=102 atk=140 def=135 spe=193 s_atk=140 s_def=46 moves=ナイトヘッド,まきびし,じこさいせい,ギガドレイン hidden_power=ゴースト/67
+ウインディ type=ほのお lv=50 sex=f hp=184 atk=132 def=122 spe=95 s_atk=98 s_def=69 item=きのみジュース moves=だましうち,みちづれ,みねうち,はらだいこ hidden_power=エスパー/32
+ゴースト type=どく/ゴースト lv=50 sex=m hp=116 atk=52 def=69 spe=68 s_atk=92 s_def=77 item=たべのこし moves=くろいまなざし,へんしん,ふくろだたき,カウンター hidden_power=エスパー/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 5
+choose: 1p=switch3 2p=move2
+
+turn 6
+choose: 1p=switch4 2p=move4

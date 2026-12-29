@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ポニータ type=ほのお lv=50 sex=m hp=660 atk=158 def=157 spe=59 s_atk=147 s_def=97 moves=はがねのつばさ,のろい,ちいさくなる,バトンタッチ happiness=215 hidden_power=ひこう/70
+プクリン type=ノーマル lv=50 sex=f hp=228 atk=151 def=78 spe=124 s_atk=132 s_def=104 moves=とける,のろい,くろいきり,はらだいこ hidden_power=でんき/52
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=629 atk=160 def=130 spe=97 s_atk=138 s_def=70 moves=ちいさくなる,じこあんじ,たいあたり,あまえる happiness=163 hidden_power=いわ/70
+
+party 2p: 3
+シードラ type=みず lv=50 sex=f hp=218 atk=138 def=157 spe=126 s_atk=53 s_def=112 moves=はらだいこ,はがねのつばさ,くろいきり,こうそくいどう hidden_power=こおり/39
+グランブル type=ノーマル lv=50 sex=f hp=359 atk=96 def=72 spe=160 s_atk=61 s_def=119 moves=げんしのちから,しろいきり,はらだいこ,のろい hidden_power=みず/69
+サンダース type=でんき lv=50 sex=m hp=611 atk=121 def=49 spe=46 s_atk=89 s_def=42 moves=いやなおと,しろいきり,すなかけ,げんしのちから hidden_power=でんき/39
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p accuracy: 20/256 => yes
+2p secondary: 2/256 => yes
+1p crit: 17/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 230/256 => no
+1p secondary: 110/256 => no
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p crit: 137/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 229/256 => yes
+2p secondary: 24/256 => yes
+
+turn 4
+choose: 1p=move2 2p=switch2
+
+turn 5
+choose: 1p=move3 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=move3 2p=move4

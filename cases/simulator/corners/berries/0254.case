@@ -1,0 +1,71 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+カメール type=みず lv=50 sex=m hp=46 atk=110 def=57 spe=59 s_atk=121 s_def=96 item=おうごんのみ moves=みがわり,こらえる,すなあらし,いたみわけ hidden_power=こおり/52
+ケンタロス type=ノーマル lv=50 sex=m hp=58 atk=150 def=148 spe=102 s_atk=47 s_def=116 item=きのみ moves=こらえる,みだれづき,どろぼう,まきつく hidden_power=ひこう/47
+ギャラドス type=みず/ひこう lv=50 sex=f hp=50 atk=114 def=152 spe=48 s_atk=63 s_def=53 item=きのみジュース moves=どろぼう,まきつく,ナイトヘッド,やどりぎのタネ hidden_power=どく/31
+
+party 2p: 3
+フシギバナ type=くさ/どく lv=50 sex=m hp=60 atk=59 def=83 spe=144 s_atk=58 s_def=65 item=きのみ moves=ナイトヘッド,みねうち,こらえる,どろぼう hidden_power=くさ/31
+ゴースト type=どく/ゴースト lv=50 sex=f hp=53 atk=45 def=88 spe=153 s_atk=137 s_def=65 item=きのみ moves=みねうち,まきつく,みだれづき,はらだいこ hidden_power=ひこう/32
+プリン type=ノーマル lv=50 sex=f hp=13 atk=138 def=121 spe=42 s_atk=74 s_def=122 item=きのみ moves=みねうち,こらえる,れんぞくパンチ,みだれづき hidden_power=ひこう/43
+
+turn 1
+choose: 1p=move2 2p=move3
+2p protect: 1/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=switch3
+1p accuracy: 206/256 => yes
+1p crit: 219/256 => no
+1p damage: 11/39 => 227
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p protect: 247/255 => yes
+2p crit: 8/256 => yes
+2p damage: 4/39 => 220
+
+turn 5
+choose: 1p=move1 2p=move4
+1p protect: 128/255 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+1p accuracy: 162/256 => yes
+1p crit: 12/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+2p accuracy: 45/256 => yes
+2p crit: 18/256 => no
+2p damage: 25/39 => 241
+2p trap_turns: 3/4 => 5
+1p accuracy: 4/256 => yes
+1p crit: 5/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move3
+1p protect: 185/255 => yes
+2p accuracy: 216/256 => yes
+2p crit: 80/256 => no
+2p damage: 22/39 => 238
+2p multi_hit: 8/8 => 5
+2p crit: 12/256 => yes
+2p damage: 30/39 => 246
+2p crit: 234/256 => no
+2p damage: 21/39 => 237
+2p crit: 20/256 => no
+2p damage: 23/39 => 239
+2p crit: 61/256 => no
+2p damage: 7/39 => 223
+replace: 1p=3

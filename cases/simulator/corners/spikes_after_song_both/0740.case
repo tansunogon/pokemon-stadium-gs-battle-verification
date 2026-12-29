@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+チコリータ type=くさ lv=10 sex=m hp=44 atk=85 def=133 spe=84 s_atk=133 s_def=74 item=きのみジュース moves=まきびし,ナイトヘッド,バトンタッチ,みがわり happiness=113 hidden_power=むし/48
+サンダース type=でんき lv=50 sex=m hp=171 atk=79 def=110 spe=40 s_atk=108 s_def=83 moves=はねる,ふきとばし,ゆびをふる,みねうち happiness=235 hidden_power=ひこう/61
+ヤドキング type=みず/エスパー lv=50 sex=f hp=165 atk=132 def=65 spe=50 s_atk=106 s_def=134 item=おうごんのみ moves=まきびし,ほろびのうた,ほえる,なみのり happiness=16 hidden_power=くさ/47
+パラセクト type=くさ/むし lv=50 sex=f hp=164 atk=117 def=71 spe=68 s_atk=86 s_def=45 moves=しんぴのまもり,まきびし,ねむる,バトンタッチ happiness=195 hidden_power=ほのお/49
+
+party 2p: 2
+マルマイン type=でんき lv=50 sex=none hp=11 atk=125 def=140 spe=27 s_atk=100 s_def=64 item=たべのこし moves=ほろびのうた,バトンタッチ,ミラーコート,みらいよち hidden_power=むし/70
+ホーホー type=ノーマル/ひこう lv=15 sex=f hp=138 atk=83 def=70 spe=198 s_atk=97 s_def=124 moves=ちきゅうなげ,まきびし,まもる,やどりぎのタネ hidden_power=エスパー/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

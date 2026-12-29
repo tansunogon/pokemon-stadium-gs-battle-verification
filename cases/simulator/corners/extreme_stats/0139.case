@@ -1,0 +1,77 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+キレイハナ type=くさ lv=1 sex=f hp=460 atk=990 def=249 spe=993 s_atk=584 s_def=996 item=くろいメガネ moves=マグニチュード,たいあたり,じばく,きしかいせい hidden_power=エスパー/43
+エーフィ type=エスパー lv=100 sex=m hp=315 atk=1 def=2 spe=2 s_atk=3 s_def=2 item=にがいきのみ moves=やつあたり,ころがる,かみなり,リフレクター hidden_power=くさ/38
+バクフーン type=ほのお lv=1 sex=m hp=941 atk=1 def=2 spe=205 s_atk=992 s_def=992 item=やわらかいすな moves=プレゼント,かみなり,ソーラービーム,れんぞくぎり hidden_power=どく/40
+
+party 2p: 2
+アーボ type=どく lv=100 sex=f hp=903 atk=2 def=3 spe=3 s_atk=996 s_def=593 item=はかいのいでんし moves=まるくなる,ソーラービーム,ひかりのかべ,めざめるパワー hidden_power=はがね/34
+カビゴン type=ノーマル lv=100 sex=f hp=741 atk=1 def=145 spe=1 s_atk=710 s_def=994 item=おうごんのみ moves=きしかいせい,ひかりのかべ,ころがる,つるぎのまい happiness=247 hidden_power=かくとう/37
+
+turn 1
+choose: 1p=move3 2p=move2
+2p confuse_turns: 2/4 => 3
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
+replace: 1p=3 2p=2
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 10/256 => yes
+1p accuracy: 179/256 => no
+1p secondary: 95/256 => no
+2p crit: 143/256 => no
+2p accuracy: 229/256 => yes
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move4 2p=none
+1p crit: 201/256 => no
+1p accuracy: 242/256 => yes
+1p damage: 20/39 => 236
+2p crit: 172/256 => no
+2p accuracy: 85/256 => yes
+2p damage: 21/39 => 237
+
+turn 4
+choose: 1p=switch2 2p=none
+2p crit: 179/256 => no
+2p accuracy: 141/256 => yes
+2p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move1 2p=none
+1p crit: 199/256 => no
+2p crit: 12/256 => yes
+2p accuracy: 36/256 => yes
+2p damage: 10/39 => 226
+
+turn 6
+choose: 1p=move3 2p=none
+1p crit: 69/256 => no
+1p accuracy: 176/256 => yes
+1p secondary: 41/256 => yes
+1p damage: 15/39 => 231
+2p paralysis: 64/256 => no
+2p crit: 202/256 => no
+2p accuracy: 167/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 1/256 => yes
+1p crit: 128/256 => no
+1p present: 92/256 => 40
+1p damage: 19/39 => 235
+2p paralysis: 45/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move2
+1p crit: 3/256 => yes
+1p accuracy: 218/256 => yes
+1p damage: 29/39 => 245
+2p paralysis: 108/256 => no

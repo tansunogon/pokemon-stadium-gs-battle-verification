@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+テッポウオ type=みず lv=50 sex=f hp=22 atk=69 def=85 spe=75 s_atk=139 s_def=121 moves=みねうち,はらだいこ,のろい,まきつく happiness=236 hidden_power=じめん/36
+エイパム type=ノーマル lv=50 sex=f hp=15 atk=73 def=140 spe=41 s_atk=158 s_def=90 item=たべのこし moves=あくむ,どくのこな,あやしいひかり,すなあらし hidden_power=ドラゴン/32
+
+party 2p: 2
+ビリリダマ type=でんき lv=5 sex=none hp=40 atk=149 def=59 spe=159 s_atk=89 s_def=146 moves=すなあらし,どくのこな,どくどく,みねうち hidden_power=どく/64
+メタモン type=ノーマル lv=50 sex=none hp=16 atk=71 def=53 spe=147 s_atk=77 s_def=94 moves=うずしお,はねる,すなあらし,ほのおのうず hidden_power=ドラゴン/48
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 235/256 => no
+1p damage: 28/39 => 244
+
+turn 2
+choose: 1p=switch2 2p=move3
+2p accuracy: 150/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+1p confuse_turns: 2/4 => 3
+
+turn 4
+choose: 1p=switch1 2p=move1
+2p confusion: 2/2 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move3
+
+turn 6
+choose: 1p=move2 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 19/39 => 235

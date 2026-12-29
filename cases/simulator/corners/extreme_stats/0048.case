@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+キレイハナ type=くさ lv=50 sex=f hp=932 atk=43 def=418 spe=995 s_atk=363 s_def=3 item=きあいのハチマキ moves=にほんばれ,やつあたり,おんがえし,はかいこうせん happiness=152 hidden_power=エスパー/32
+ウツボット type=くさ/どく lv=50 sex=f hp=618 atk=994 def=996 spe=2 s_atk=2 s_def=209 item=りゅうのウロコ moves=にほんばれ,マグニチュード,れんぞくぎり,じばく happiness=63 hidden_power=くさ/45
+ラフレシア type=くさ/どく lv=50 sex=m hp=303 atk=991 def=241 spe=298 s_atk=3 s_def=3 item=でんきだま moves=まるくなる,れんぞくぎり,つるぎのまい,マグニチュード hidden_power=くさ/69
+
+party 2p: 2
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=833 atk=992 def=993 spe=997 s_atk=996 s_def=498 moves=はかいこうせん,かみなり,じばく,おんがえし hidden_power=ゴースト/59
+フーディン type=エスパー lv=50 sex=m hp=954 atk=3 def=998 spe=874 s_atk=1 s_def=993 item=きあいのハチマキ moves=プレゼント,きしかいせい,マグニチュード,はかいこうせん hidden_power=くさ/42
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 180/256 => no
+2p damage: 7/39 => 223
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+2p crit: 12/256 => yes
+2p magnitude: 220/256 => 9
+
+turn 4
+choose: 1p=move2 2p=move3
+1p crit: 221/256 => no
+1p damage: 39/39 => 255
+2p crit: 1/256 => yes
+2p magnitude: 250/256 => 10
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 10/256 => yes
+1p damage: 24/39 => 240
+2p crit: 3/256 => yes
+2p magnitude: 62/256 => 6
+
+turn 6
+choose: 1p=move4 2p=move4
+1p crit: 194/256 => no
+1p damage: 36/39 => 252
+1p accuracy: 185/256 => yes
+2p crit: 17/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 229/256 => yes
+
+turn 7
+choose: 1p=none 2p=none
+
+turn 8
+choose: 1p=move2 2p=move2
+1p crit: 7/256 => yes
+1p damage: 39/39 => 255

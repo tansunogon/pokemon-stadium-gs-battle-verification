@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+オムスター type=みず/いわ lv=50 sex=m hp=285 atk=94 def=151 spe=160 s_atk=51 s_def=72 item=やけたきのみ moves=ふぶき,いびき,かえんぐるま,ほえる happiness=101 hidden_power=はがね/37
+カブト type=みず/いわ lv=50 sex=m hp=280 atk=148 def=88 spe=149 s_atk=122 s_def=101 item=きせきのみ moves=ほえる,にほんばれ,バトンタッチ,れいとうビーム hidden_power=かくとう/56
+ヘルガー type=ほのお/あく lv=50 sex=m hp=187 atk=128 def=155 spe=68 s_atk=62 s_def=62 item=きせきのみ moves=キノコのほうし,みがわり,ねむる,トライアタック hidden_power=ほのお/54
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=170 atk=124 def=86 spe=155 s_atk=144 s_def=65 item=きせきのみ moves=みがわり,れいとうビーム,ふぶき,ねむりごな hidden_power=こおり/65
+
+party 2p: 4
+マルマイン type=でんき lv=50 sex=none hp=294 atk=102 def=47 spe=113 s_atk=59 s_def=113 moves=みがわり,ねむりごな,かえんぐるま,にほんばれ hidden_power=こおり/51
+イトマル type=どく/むし lv=50 sex=m hp=232 atk=144 def=121 spe=129 s_atk=98 s_def=138 moves=ねむる,ねむりごな,ふぶき,いやしのすず hidden_power=みず/52
+バタフリー type=ひこう/むし lv=50 sex=f hp=238 atk=69 def=43 spe=68 s_atk=86 s_def=120 item=はっかのみ moves=せいなるほのお,ねむりごな,ふぶき,かえんぐるま hidden_power=いわ/41
+リザードン type=ほのお/ひこう lv=50 sex=m hp=253 atk=83 def=58 spe=80 s_atk=151 s_def=128 moves=みがわり,ふぶき,いびき,いやしのすず hidden_power=でんき/67
+
+turn 1
+choose: 1p=switch3 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=move4
+
+turn 3
+choose: 1p=switch1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 26/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+1p crit: 4/256 => yes
+1p damage: 28/39 => 244
+2p accuracy: 191/256 => yes
+2p sleep: 13/19 => 3
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 16/256 => yes
+1p damage: 13/39 => 229
+2p accuracy: 33/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 8
+choose: 1p=switch3 2p=switch4
+both switch_order: 1/2 => 1p

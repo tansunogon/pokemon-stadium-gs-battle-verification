@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+タマタマ type=くさ/エスパー lv=10 sex=f hp=16 atk=72 def=127 spe=99 s_atk=77 s_def=75 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,どろぼう hidden_power=みず/39
+ヌオー type=みず/じめん lv=50 sex=m hp=174 atk=117 def=127 spe=61 s_atk=91 s_def=79 moves=はねる,みねうち,リフレクター,なみのり hidden_power=くさ/67
+ニョロモ type=みず lv=50 sex=f hp=95 atk=46 def=71 spe=72 s_atk=104 s_def=51 item=たべのこし moves=みがわり,はらだいこ,あさのひざし,だましうち happiness=198 hidden_power=くさ/44
+
+party 2p: 3
+サワムラー type=かくとう lv=50 sex=m hp=11 atk=50 def=99 spe=56 s_atk=74 s_def=113 moves=ほろびのうた,バトンタッチ,みちづれ,まもる hidden_power=どく/32
+トサキント type=みず lv=14 sex=f hp=77 atk=55 def=101 spe=152 s_atk=56 s_def=87 moves=ちきゅうなげ,まきびし,でんじは,あやしいひかり hidden_power=くさ/40
+トゲピー type=ノーマル lv=50 sex=f hp=134 atk=63 def=55 spe=70 s_atk=71 s_def=87 moves=じたばた,いたみわけ,とっしん,ほえる happiness=176 hidden_power=はがね/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 224/256 => no
+1p damage: 2/39 => 218

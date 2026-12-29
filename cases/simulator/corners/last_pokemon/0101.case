@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=70 atk=149 def=136 spe=90 s_atk=148 s_def=146 item=きあいのハチマキ moves=みらいよち,すてみタックル,じばく,まもる happiness=246 hidden_power=みず/41
+
+party 2p: 2
+デンリュウ type=でんき lv=50 sex=f hp=24 atk=77 def=111 spe=59 s_atk=63 s_def=90 moves=どくどく,やどりぎのタネ,こらえる,じばく happiness=48 hidden_power=ドラゴン/39
+オクタン type=みず lv=50 sex=f hp=13 atk=98 def=101 spe=58 s_atk=91 s_def=68 item=きあいのハチマキ moves=みがわり,じばく,だいばくはつ,まきつく happiness=122 hidden_power=でんき/42
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 15/256 => yes
+1p damage: 16/39 => 232

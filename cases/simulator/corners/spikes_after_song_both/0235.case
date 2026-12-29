@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+シャワーズ type=みず lv=50 sex=m hp=22 atk=71 def=139 spe=93 s_atk=74 s_def=135 item=きせきのみ moves=ほろびのうた,バトンタッチ,こらえる,まもる hidden_power=ドラゴン/63
+エレブー type=でんき lv=56 sex=f hp=113 atk=92 def=78 spe=186 s_atk=128 s_def=103 moves=ナイトヘッド,まきびし,ほろびのうた,ねむる happiness=79 hidden_power=じめん/49
+
+party 2p: 4
+ライコウ type=でんき lv=20 sex=none hp=57 atk=126 def=88 spe=136 s_atk=134 s_def=103 item=きせきのみ moves=まきびし,ちきゅうなげ,バトンタッチ,じたばた happiness=216 hidden_power=エスパー/56
+ギャロップ type=ほのお lv=50 sex=f hp=103 atk=62 def=58 spe=110 s_atk=94 s_def=101 moves=はねる,どろぼう,こうそくスピン,がまん hidden_power=ドラゴン/39
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=140 atk=73 def=76 spe=115 s_atk=140 s_def=106 item=きのみジュース moves=でんこうせっか,はらだいこ,みちづれ,どくどく hidden_power=エスパー/40
+ウパー type=みず/じめん lv=50 sex=m hp=125 atk=118 def=82 spe=126 s_atk=53 s_def=126 item=せんせいのツメ moves=ギガドレイン,みらいよち,がまん,こらえる hidden_power=こおり/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

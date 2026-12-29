@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ピィ type=ノーマル lv=45 sex=f hp=22 atk=83 def=129 spe=114 s_atk=140 s_def=115 item=きあいのハチマキ moves=ちきゅうなげ,でんじは,いたみわけ,きしかいせい hidden_power=いわ/42
+ヒメグマ type=ノーマル lv=55 sex=f hp=18 atk=119 def=69 spe=45 s_atk=62 s_def=133 moves=ちきゅうなげ,まきびし,はねる hidden_power=でんき/47
+ミュウツー type=エスパー lv=50 sex=none hp=127 atk=118 def=57 spe=62 s_atk=102 s_def=46 item=おうごんのみ moves=でんじは,みがわり,どろぼう,アンコール hidden_power=くさ/62
+
+party 2p: 3
+ヤドラン type=みず/エスパー lv=21 sex=f hp=49 atk=43 def=106 spe=135 s_atk=64 s_def=100 item=せんせいのツメ moves=ちきゅうなげ,みらいよち,みがわり,ほえる happiness=40 hidden_power=ほのお/38
+ピィ type=ノーマル lv=15 sex=f hp=64 atk=98 def=89 spe=62 s_atk=80 s_def=140 moves=ちきゅうなげ,まきびし,バトンタッチ hidden_power=くさ/68
+ゴース type=どく/ゴースト lv=50 sex=f hp=120 atk=103 def=123 spe=52 s_atk=94 s_def=78 item=たべのこし moves=へんしん,だいばくはつ,じばく,やどりぎのタネ hidden_power=あく/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 60/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=2
+
+turn 6
+choose: 1p=switch3 2p=move3
+replace: 2p=3
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+replace: 2p=2

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+ゴースト type=どく/ゴースト lv=50 sex=f hp=51 atk=86 def=48 spe=17 s_atk=72 s_def=94 moves=ほろびのうた,バトンタッチ,がまん,のろい hidden_power=あく/39
+ウツドン type=くさ/どく lv=50 sex=m hp=114 atk=114 def=85 spe=88 s_atk=115 s_def=95 moves=はねる,みらいよち,じたばた,いたみわけ hidden_power=こおり/66
+アーボック type=どく lv=50 sex=f hp=156 atk=140 def=116 spe=99 s_atk=83 s_def=50 item=たべのこし moves=でんじは,ねむる,とっしん,へんしん happiness=164 hidden_power=こおり/35
+ゴルダック type=みず lv=50 sex=m hp=109 atk=139 def=108 spe=55 s_atk=56 s_def=92 item=きせきのみ moves=たいあたり,はらだいこ,はかいこうせん,がまん happiness=36 hidden_power=こおり/63
+
+party 2p: 3
+ハクリュー type=ドラゴン lv=50 sex=f hp=200 atk=47 def=129 spe=132 s_atk=79 s_def=79 moves=まきびし,ナイトヘッド,ねむる,みちづれ hidden_power=エスパー/42
+マグマラシ type=ほのお lv=50 sex=m hp=43 atk=49 def=63 spe=84 s_atk=131 s_def=98 moves=はねる,まもる,すなあらし,あさのひざし hidden_power=あく/42
+エイパム type=ノーマル lv=50 sex=m hp=166 atk=113 def=92 spe=98 s_atk=53 s_def=67 item=きあいのハチマキ moves=きしかいせい,みちづれ,みらいよち,どくどく hidden_power=ドラゴン/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p protect: 195/255 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 256/256 => no
+1p damage: 29/39 => 245
+
+turn 7
+choose: 1p=move2 2p=move2
+2p protect: 46/255 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+1p bide_turns: 2/2 => 4

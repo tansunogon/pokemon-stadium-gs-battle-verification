@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+フシギダネ type=くさ/どく lv=50 sex=m hp=32 atk=128 def=103 spe=35 s_atk=130 s_def=97 moves=ほろびのうた,バトンタッチ,ちきゅうなげ,ねむる happiness=149 hidden_power=でんき/44
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=114 atk=60 def=48 spe=69 s_atk=85 s_def=103 moves=はねる,みちづれ,ねむりごな,いたみわけ hidden_power=はがね/44
+
+party 2p: 3
+ビリリダマ type=でんき lv=29 sex=none hp=88 atk=117 def=74 spe=113 s_atk=70 s_def=140 moves=まきびし,ナイトヘッド,でんじは,いやしのすず happiness=124 hidden_power=エスパー/64
+ディグダ type=じめん lv=50 sex=m hp=151 atk=140 def=81 spe=107 s_atk=53 s_def=40 moves=はねる,なみのり,がまん,のろい happiness=199 hidden_power=こおり/56
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=125 atk=46 def=96 spe=62 s_atk=41 s_def=47 moves=ほろびのうた,こうそくスピン,まもる,じこさいせい hidden_power=かくとう/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move4

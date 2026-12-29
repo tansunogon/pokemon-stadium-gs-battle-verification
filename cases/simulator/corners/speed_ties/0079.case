@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=m hp=164 atk=67 def=96 spe=47 s_atk=106 s_def=81 item=おうじゃのしるし moves=こうそくいどう,ばくれつパンチ,でんこうせっか,こらえる happiness=205 hidden_power=むし/64
+レディバ type=ひこう/むし lv=50 sex=f hp=271 atk=154 def=97 spe=160 s_atk=57 s_def=121 moves=こわいかお,こうそくいどう,ばくれつパンチ,ミラーコート hidden_power=いわ/41
+ズバット type=どく/ひこう lv=50 sex=f hp=217 atk=127 def=155 spe=47 s_atk=64 s_def=68 item=せんせいのツメ moves=こらえる,まもる,みちづれ,たいあたり happiness=199 hidden_power=あく/50
+
+party 2p: 2
+ニドラン♂ type=どく lv=50 sex=m hp=203 atk=56 def=78 spe=47 s_atk=121 s_def=52 item=おうじゃのしるし moves=ばくれつパンチ,こわいかお,こらえる,バトンタッチ hidden_power=あく/31
+ウツドン type=くさ/どく lv=50 sex=f hp=244 atk=131 def=139 spe=47 s_atk=121 s_def=44 moves=おいうち,こわいかお,ほえる,あてみなげ hidden_power=エスパー/45
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p crit: 12/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 35/256 => yes
+1p secondary: 255/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 2
+choose: 1p=move2 2p=switch1
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+1p accuracy: 202/256 => no
+1p secondary: 255/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move1
+1p protect: 70/255 => yes
+2p crit: 244/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 128/256 => no
+2p secondary: 256/256 => no
+
+turn 4
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+2p crit: 66/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 126/256 => yes
+2p secondary: 256/256 => no
+
+turn 5
+choose: 1p=switch3 2p=move3
+
+turn 6
+choose: 1p=move1 2p=move4
+1p protect: 197/255 => yes
+replace: 2p=2
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=switch1 2p=move4
+replace: 2p=2

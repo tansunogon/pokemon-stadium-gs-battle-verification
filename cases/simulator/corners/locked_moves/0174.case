@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+スピアー type=どく/むし lv=50 sex=f hp=347 atk=127 def=56 spe=144 s_atk=142 s_def=60 moves=アンコール,ふみつけ,はなびらのまい,でんじは hidden_power=くさ/32
+ハガネール type=じめん/はがね lv=50 sex=f hp=309 atk=46 def=128 spe=110 s_atk=71 s_def=139 item=おうじゃのしるし moves=ねむりごな,でんじは,れんぞくぎり,まもる happiness=206 hidden_power=じめん/41
+モココ type=でんき lv=50 sex=m hp=345 atk=124 def=91 spe=90 s_atk=97 s_def=114 moves=あやしいひかり,げきりん,でんじは,ほえる happiness=116 hidden_power=ほのお/66
+
+party 2p: 3
+コンパン type=どく/むし lv=50 sex=f hp=293 atk=144 def=142 spe=149 s_atk=115 s_def=68 item=きせきのみ moves=でんじは,れいとうビーム,はかいこうせん,れんぞくぎり happiness=137 hidden_power=ひこう/46
+メガニウム type=くさ lv=50 sex=m hp=256 atk=85 def=69 spe=148 s_atk=146 s_def=102 moves=ソーラービーム,れいとうビーム,あやしいひかり,ころがる happiness=187 hidden_power=こおり/34
+レアコイル type=でんき/はがね lv=50 sex=none hp=343 atk=79 def=136 spe=125 s_atk=89 s_def=57 item=おうじゃのしるし moves=ソーラービーム,れいとうビーム,アンコール,しんぴのまもり hidden_power=ドラゴン/34
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move4 2p=move3
+2p confuse_turns: 2/4 => 3
+1p confusion: 2/2 => no
+
+turn 3
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+2p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move4
+1p rampage_turns: 2/2 => 3
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+2p paralysis: 24/256 => yes
+
+turn 5
+choose: 1p=none 2p=move1
+1p crit: 18/256 => no
+1p damage: 10/39 => 226
+2p paralysis: 35/256 => yes
+
+turn 6
+choose: 1p=none 2p=move4
+1p rampage_confuse: 1/2 => 2
+1p crit: 6/256 => yes
+1p damage: 12/39 => 228
+2p paralysis: 28/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p confusion: 1/2 => yes
+2p paralysis: 102/256 => no
+
+turn 8
+choose: 1p=move4 2p=move3
+2p paralysis: 63/256 => yes

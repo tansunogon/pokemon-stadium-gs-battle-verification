@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+ガラガラ type=じめん lv=50 sex=m hp=158 atk=64 def=61 spe=128 s_atk=81 s_def=149 moves=だいもんじ,あなをほる,すなあらし,なみのり hidden_power=かくとう/60
+オオタチ type=ノーマル lv=50 sex=m hp=238 atk=107 def=102 spe=51 s_atk=112 s_def=160 item=たべのこし moves=あまごい,かみなり,あさのひざし,つきのひかり happiness=124 hidden_power=ゴースト/56
+ゴルバット type=どく/ひこう lv=50 sex=m hp=223 atk=48 def=44 spe=104 s_atk=43 s_def=132 item=たべのこし moves=あまごい,にほんばれ,はねる,まもる hidden_power=いわ/55
+
+party 2p: 3
+フォレトス type=むし/はがね lv=50 sex=m hp=109 atk=104 def=148 spe=66 s_atk=120 s_def=137 item=たべのこし moves=あなをほる,はねる,こうごうせい,にほんばれ hidden_power=どく/66
+ソーナンス type=エスパー lv=50 sex=m hp=234 atk=74 def=145 spe=81 s_atk=65 s_def=143 item=たべのこし moves=こうごうせい,みがわり,ソーラービーム,にほんばれ hidden_power=はがね/57
+トサキント type=みず lv=50 sex=f hp=174 atk=117 def=57 spe=102 s_atk=106 s_def=140 moves=みがわり,かみなり,はねる,すなあらし hidden_power=あく/47
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=none 2p=move4
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 1/256 => yes
+1p damage: 16/39 => 232
+
+turn 4
+choose: 1p=move1 2p=none
+1p crit: 9/256 => yes
+1p damage: 36/39 => 252
+1p secondary: 4/256 => yes
+2p crit: 6/256 => yes
+2p damage: 29/39 => 245
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=none 2p=move1
+1p crit: 217/256 => no
+1p damage: 21/39 => 237
+
+turn 7
+choose: 1p=move4 2p=none
+1p crit: 200/256 => no
+1p damage: 18/39 => 234
+2p crit: 16/256 => yes
+2p damage: 35/39 => 251
+replace: 1p=3
+
+turn 8
+choose: 1p=move3 2p=move1
+
+turn 9
+choose: 1p=move1 2p=none
+2p crit: 18/256 => no
+
+turn 10
+choose: 1p=move2 2p=move4

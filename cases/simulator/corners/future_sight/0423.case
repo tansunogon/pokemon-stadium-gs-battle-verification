@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 2
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=73 atk=142 def=47 spe=97 s_atk=60 s_def=118 moves=ミラーコート,ほえる,まもる,みらいよち hidden_power=かくとう/44
+オーダイル type=みず lv=50 sex=m hp=71 atk=138 def=66 spe=123 s_atk=141 s_def=110 moves=テクスチャー２,はねる,そらをとぶ,みらいよち happiness=27 hidden_power=ゴースト/63
+
+party 2p: 3
+クヌギダマ type=むし lv=50 sex=m hp=36 atk=66 def=107 spe=50 s_atk=83 s_def=131 item=ひかりのこな moves=まもる,はかいこうせん,ほえる,みらいよち happiness=213 hidden_power=エスパー/59
+ライチュウ type=でんき lv=50 sex=m hp=36 atk=82 def=102 spe=122 s_atk=93 s_def=112 item=ひかりのこな moves=みらいよち,まもる,バトンタッチ,そらをとぶ hidden_power=エスパー/60
+ヒマナッツ type=くさ lv=50 sex=f hp=97 atk=142 def=106 spe=74 s_atk=108 s_def=153 item=ひかりのこな moves=みらいよち,そらをとぶ,はかいこうせん,あなをほる hidden_power=ドラゴン/31
+
+turn 1
+choose: 1p=move3 2p=move1
+1p protect: 3/255 => yes
+
+turn 2
+choose: 1p=move4 2p=switch2
+
+turn 3
+choose: 1p=move2 2p=switch1
+1p accuracy: 133/256 => yes
+1p force_switch: 3
+
+turn 4
+choose: 1p=switch2 2p=move3
+2p crit: 10/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 171/256 => yes
+replace: 1p=1
+1p future_damage: 39/39 => 255
+1p future_accuracy: 229/256 => yes
+
+turn 5
+choose: 1p=move2 2p=none
+1p accuracy: 235/256 => yes
+1p force_switch: 1
+
+turn 6
+choose: 1p=move3 2p=move1
+1p protect: 68/255 => yes
+
+turn 7
+choose: 1p=move4 2p=move4
+
+turn 8
+choose: 1p=move4 2p=switch3

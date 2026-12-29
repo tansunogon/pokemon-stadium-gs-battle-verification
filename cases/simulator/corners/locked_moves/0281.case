@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+ドーブル type=ノーマル lv=50 sex=f hp=279 atk=156 def=89 spe=141 s_atk=87 s_def=52 item=きせきのみ moves=ロケットずつき,ころがる,しんぴのまもり,まもる happiness=196 hidden_power=こおり/48
+ラッタ type=ノーマル lv=50 sex=f hp=167 atk=65 def=135 spe=118 s_atk=56 s_def=105 item=おうじゃのしるし moves=ふみつけ,アンコール,ほえる,ころがる hidden_power=どく/44
+
+party 2p: 3
+ペルシアン type=ノーマル lv=50 sex=m hp=215 atk=61 def=52 spe=41 s_atk=65 s_def=69 item=きせきのみ moves=ほえる,あなをほる,あやしいひかり,しんぴのまもり hidden_power=ドラゴン/54
+オコリザル type=かくとう lv=50 sex=m hp=171 atk=80 def=144 spe=58 s_atk=44 s_def=107 item=おうじゃのしるし moves=ロケットずつき,ねむりごな,まもる,しんぴのまもり hidden_power=みず/51
+ニドクイン type=どく/じめん lv=50 sex=f hp=294 atk=116 def=118 spe=41 s_atk=50 s_def=88 item=おうじゃのしるし moves=はかいこうせん,ソーラービーム,しんぴのまもり,あやしいひかり happiness=208 hidden_power=こおり/62
+
+turn 1
+choose: 1p=move1 2p=move3
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=none 2p=move1
+1p crit: 18/256 => no
+1p damage: 35/39 => 251
+2p force_switch: 2
+
+turn 3
+choose: 1p=switch1 2p=move1
+2p force_switch: 2
+
+turn 4
+choose: 1p=move2 2p=switch2
+
+turn 5
+choose: 1p=move4 2p=move4
+1p crit: 195/256 => no
+1p accuracy: 154/256 => yes
+1p damage: 1/39 => 217
+1p kings_rock: 11/256 => yes
+
+turn 6
+choose: 1p=none 2p=move4
+1p crit: 15/256 => yes
+1p accuracy: 76/256 => yes
+1p damage: 11/39 => 227
+1p kings_rock: 13/256 => yes
+
+turn 7
+choose: 1p=none 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 7/256 => yes
+1p damage: 22/39 => 238
+1p kings_rock: 13/256 => yes
+
+turn 8
+choose: 1p=none 2p=move2
+1p crit: 17/256 => yes
+1p accuracy: 57/256 => yes
+1p damage: 16/39 => 232
+1p kings_rock: 202/256 => no
+2p accuracy: 82/256 => yes
+2p sleep: 11/19 => 3

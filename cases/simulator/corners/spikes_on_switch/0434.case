@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+マタドガス type=どく lv=16 sex=f hp=17 atk=57 def=40 spe=136 s_atk=63 s_def=137 moves=ちきゅうなげ,まもる,バトンタッチ,リフレクター hidden_power=こおり/37
+フシギダネ type=くさ/どく lv=14 sex=f hp=115 atk=139 def=40 spe=134 s_atk=134 s_def=61 moves=ちきゅうなげ,まきびし,はねる happiness=199 hidden_power=じめん/44
+イノムー type=こおり/じめん lv=50 sex=f hp=176 atk=105 def=52 spe=84 s_atk=51 s_def=47 item=きせきのみ moves=だいばくはつ,ギガドレイン,バトンタッチ,こうそくスピン hidden_power=ゴースト/49
+
+party 2p: 2
+ポリゴン２ type=ノーマル lv=16 sex=none hp=18 atk=134 def=41 spe=122 s_atk=47 s_def=84 item=きあいのハチマキ moves=ナイトヘッド,まもる,あさのひざし,ふきとばし happiness=77 hidden_power=むし/57
+プクリン type=ノーマル lv=100 sex=f hp=17 atk=79 def=100 spe=139 s_atk=116 s_def=125 moves=ナイトヘッド,まきびし,バトンタッチ hidden_power=じめん/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=2
+
+turn 6
+choose: 1p=move2 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move1
+replace: 1p=1
+replace: 1p=3

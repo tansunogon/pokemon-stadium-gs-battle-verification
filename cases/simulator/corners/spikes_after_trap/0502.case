@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ノコッチ type=ノーマル lv=10 sex=m hp=16 atk=90 def=126 spe=98 s_atk=121 s_def=91 item=たべのこし moves=ナイトヘッド,なみのり,すなあらし,カウンター happiness=45 hidden_power=こおり/62
+マルマイン type=でんき lv=15 sex=none hp=55 atk=5 def=999 spe=115 s_atk=5 s_def=999 moves=ちきゅうなげ,まきびし,ほのおのうず,はねる happiness=135 hidden_power=あく/61
+ヌオー type=みず/じめん lv=50 sex=f hp=98 atk=97 def=49 spe=114 s_atk=71 s_def=101 item=きのみジュース moves=ほろびのうた,たいあたり,おいうち,ゆびをふる happiness=12 hidden_power=ゴースト/31
+
+party 2p: 3
+キングドラ type=みず/ドラゴン lv=15 sex=f hp=11 atk=101 def=63 spe=85 s_atk=88 s_def=40 item=たべのこし moves=ちきゅうなげ,リフレクター,すなあらし,あさのひざし happiness=80 hidden_power=でんき/46
+キュウコン type=ほのお lv=50 sex=f hp=19 atk=5 def=999 spe=136 s_atk=5 s_def=999 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,ほのおのうず,はねる happiness=156 hidden_power=かくとう/31
+サンダー type=でんき/ひこう lv=50 sex=none hp=69 atk=119 def=87 spe=139 s_atk=79 s_def=52 item=きせきのみ moves=へんしん,どくどく,いたみわけ,なみのり hidden_power=こおり/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+2p trap_turns: 3/4 => 5
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p trap_turns: 4/4 => 6
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 162/256 => no
+1p damage: 31/39 => 247
+2p focus_band: 212/256 => no
+replace: 2p=1
+replace: 2p=3

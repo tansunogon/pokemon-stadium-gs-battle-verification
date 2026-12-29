@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=216 atk=80 def=49 spe=100 s_atk=106 s_def=122 moves=ほえる,ふぶき,キノコのほうし,ねむりごな happiness=158 hidden_power=どく/63
+ロコン type=ほのお lv=50 sex=f hp=172 atk=87 def=41 spe=60 s_atk=104 s_def=59 moves=いやしのすず,ねごと,ねむる,せいなるほのお hidden_power=ゴースト/38
+ドーブル type=ノーマル lv=50 sex=f hp=276 atk=95 def=157 spe=136 s_atk=54 s_def=141 item=やけたきのみ moves=トライアタック,にほんばれ,バトンタッチ,ふぶき happiness=171 hidden_power=はがね/46
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=185 atk=82 def=68 spe=158 s_atk=77 s_def=59 item=はっかのみ moves=ねむる,バトンタッチ,にほんばれ,ねむりごな hidden_power=じめん/54
+
+party 2p: 3
+コダック type=みず lv=50 sex=m hp=291 atk=109 def=40 spe=66 s_atk=86 s_def=77 moves=ふぶき,いやしのすず,れいとうビーム,にほんばれ hidden_power=かくとう/69
+マタドガス type=どく lv=50 sex=m hp=228 atk=110 def=65 spe=156 s_atk=151 s_def=136 item=やけたきのみ moves=ねむりごな,ねむる,バトンタッチ,かえんぐるま happiness=145 hidden_power=かくとう/61
+モンジャラ type=くさ lv=50 sex=m hp=150 atk=121 def=150 spe=124 s_atk=104 s_def=43 item=はっかのみ moves=にほんばれ,せいなるほのお,ふぶき,バトンタッチ hidden_power=じめん/54
+
+turn 1
+choose: 1p=switch4 2p=move1
+2p crit: 2/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 178/256 => yes
+2p secondary: 25/256 => yes
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move1
+replace: 1p=1
+2p crit: 186/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 59/256 => yes
+2p secondary: 26/256 => no
+
+turn 3
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 191/256 => yes
+2p sleep: 5/19 => 2
+
+turn 5
+choose: 1p=switch3 2p=move3
+replace: 2p=1
+
+turn 6
+choose: 1p=move4 2p=switch2
+1p crit: 5/256 => yes
+1p damage: 26/39 => 242
+1p accuracy: 57/256 => yes
+1p secondary: 102/256 => no
+
+turn 7
+choose: 1p=move4 2p=switch3
+1p crit: 130/256 => no
+1p damage: 2/39 => 218
+1p accuracy: 178/256 => yes
+1p secondary: 25/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=1
+2p thaw: 118/256 => no

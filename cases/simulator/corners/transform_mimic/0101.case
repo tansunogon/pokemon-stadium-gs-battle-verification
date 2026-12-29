@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+マリルリ type=みず lv=50 sex=m hp=181 atk=146 def=63 spe=134 s_atk=40 s_def=132 moves=ものまね,のろい,つるぎのまい,アンコール happiness=1 hidden_power=どく/51 pp=1,10,1,4
+カイリキー type=かくとう lv=50 sex=m hp=260 atk=92 def=114 spe=150 s_atk=107 s_def=133 moves=テクスチャー,かなしばり,つるぎのまい,のろい hidden_power=こおり/36 pp=2,9,9,8
+
+party 2p: 3
+リザードン type=ほのお/ひこう lv=50 sex=m hp=149 atk=71 def=88 spe=113 s_atk=90 s_def=153 moves=テクスチャー,うらみ,ほえる,テクスチャー２ happiness=72 hidden_power=どく/67 pp=10,5,8,7
+イーブイ type=ノーマル lv=50 sex=m hp=168 atk=67 def=65 spe=143 s_atk=118 s_def=88 moves=オウムがえし,めざめるパワー,かなしばり,アンコール happiness=110 hidden_power=ドラゴン/45 pp=1,5,7,4
+ゴマゾウ type=じめん lv=50 sex=f hp=190 atk=133 def=75 spe=98 s_atk=122 s_def=68 moves=みがわり,テクスチャー２,のろい,へんしん hidden_power=いわ/31 pp=1,9,5,2
+
+turn 1
+choose: 1p=move3 2p=move4
+2p conversion2: ゴースト
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p conversion: 4
+
+turn 3
+choose: 1p=move2 2p=switch3
+1p accuracy: 132/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+2p conversion2: いわ
+
+turn 5
+choose: 1p=move4 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move3
+1p accuracy: 20/256 => yes
+1p disable_turns: 5/7 => 5
+
+turn 7
+choose: 1p=move2 2p=move1
+1p accuracy: 73/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move4
+1p conversion: 3

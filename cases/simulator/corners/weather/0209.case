@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+エーフィ type=エスパー lv=50 sex=m hp=128 atk=94 def=96 spe=141 s_atk=51 s_def=134 item=たべのこし moves=すなあらし,まもる,なみのり,あなをほる hidden_power=エスパー/70
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=137 atk=159 def=55 spe=112 s_atk=131 s_def=53 item=たべのこし moves=そらをとぶ,だいもんじ,まもる,あまごい happiness=21 hidden_power=むし/44
+エンテイ type=ほのお lv=50 sex=none hp=141 atk=76 def=70 spe=150 s_atk=80 s_def=111 item=たべのこし moves=すなあらし,かみなり,ソーラービーム,こうごうせい hidden_power=ドラゴン/49
+
+party 2p: 3
+オムスター type=みず/いわ lv=50 sex=f hp=163 atk=147 def=143 spe=81 s_atk=92 s_def=118 item=たべのこし moves=なみのり,そらをとぶ,ソーラービーム,つきのひかり hidden_power=ひこう/46
+ヒトデマン type=みず lv=50 sex=none hp=122 atk=155 def=103 spe=128 s_atk=98 s_def=42 item=たべのこし moves=ソーラービーム,そらをとぶ,まもる,あなをほる happiness=171 hidden_power=じめん/49
+シードラ type=みず lv=50 sex=f hp=127 atk=73 def=52 spe=41 s_atk=147 s_def=40 moves=かみなり,みがわり,にほんばれ,こうごうせい hidden_power=かくとう/31
+
+turn 1
+choose: 1p=move2 2p=move1
+1p protect: 252/255 => yes
+2p crit: 44/256 => no
+2p damage: 21/39 => 237
+
+turn 2
+choose: 1p=move1 2p=switch3
+
+turn 3
+choose: 1p=switch3 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move1
+2p crit: 1/256 => yes
+2p accuracy: 151/256 => yes
+2p secondary: 16/256 => yes
+2p damage: 11/39 => 227
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 75/256 => no
+1p damage: 20/39 => 236
+2p crit: 40/256 => no
+2p accuracy: 77/256 => yes
+2p secondary: 77/256 => no
+2p damage: 5/39 => 221
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=none 2p=move3
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+
+turn 8
+choose: 1p=move2 2p=switch1
+
+turn 9
+choose: 1p=move2 2p=move1
+1p protect: 240/255 => yes
+2p crit: 16/256 => yes
+2p damage: 39/39 => 255
+
+turn 10
+choose: 1p=move4 2p=switch3

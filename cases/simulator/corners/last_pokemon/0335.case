@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=45 atk=128 def=68 spe=121 s_atk=160 s_def=74 item=きあいのハチマキ moves=まもる,まきつく,ほろびのうた,みちづれ hidden_power=いわ/70
+ニドラン♀ type=どく lv=50 sex=f hp=35 atk=62 def=97 spe=100 s_atk=114 s_def=76 item=きあいのハチマキ moves=やどりぎのタネ,だいばくはつ,のろい,すなあらし hidden_power=かくとう/67
+
+party 2p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=34 atk=72 def=109 spe=116 s_atk=125 s_def=153 moves=とっしん,じごくぐるま,まきつく,のろい hidden_power=どく/49
+メタモン type=ノーマル lv=50 sex=none hp=62 atk=113 def=123 spe=59 s_atk=93 s_def=40 moves=ほろびのうた,のろい,とっしん,すてみタックル hidden_power=ドラゴン/55
+
+turn 1
+choose: 1p=move2 2p=move1
+1p accuracy: 117/256 => yes
+1p crit: 78/256 => no
+1p damage: 14/39 => 230
+1p trap_turns: 2/4 => 4
+2p crit: 28/256 => no
+2p accuracy: 13/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 18/256 => no
+2p accuracy: 101/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p accuracy: 195/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+2p crit: 250/256 => no
+2p accuracy: 216/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+1p accuracy: 173/256 => yes
+1p crit: 242/256 => no
+1p damage: 32/39 => 248
+1p trap_turns: 1/4 => 3
+replace: 1p=2 2p=2
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 3/39 => 219

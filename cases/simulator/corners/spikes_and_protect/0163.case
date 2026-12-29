@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ピッピ type=ノーマル lv=50 sex=f hp=101 atk=120 def=68 spe=23 s_atk=107 s_def=112 moves=ほろびのうた,バトンタッチ,アンコール,みらいよち happiness=149 hidden_power=はがね/62
+コンパン type=どく/むし lv=50 sex=m hp=168 atk=58 def=93 spe=40 s_atk=64 s_def=48 moves=はねる,みらいよち,こうそくスピン,ほろびのうた hidden_power=どく/57
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=108 atk=101 def=67 spe=116 s_atk=139 s_def=67 item=きのみジュース moves=どくどく,たいあたり,ふくろだたき,みらいよち happiness=108 hidden_power=むし/44
+
+party 2p: 3
+キングドラ type=みず/ドラゴン lv=100 sex=m hp=125 atk=62 def=43 spe=125 s_atk=54 s_def=106 moves=まきびし,ちきゅうなげ,どくどく,バトンタッチ happiness=23 hidden_power=ひこう/66
+パラス type=くさ/むし lv=50 sex=f hp=139 atk=126 def=137 spe=118 s_atk=57 s_def=95 item=きのみ moves=はねる,まもる,リフレクター,ねむりごな happiness=220 hidden_power=あく/48
+オムスター type=みず/いわ lv=50 sex=m hp=123 atk=80 def=113 spe=58 s_atk=64 s_def=140 item=たべのこし moves=こらえる,くろいまなざし,あさのひざし,いやしのすず happiness=67 hidden_power=はがね/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p protect: 89/255 => yes
+replace: 1p=3
+1p future_damage: 17/39 => 233
+
+turn 6
+choose: 1p=move3 2p=move2
+2p protect: 76/255 => yes
+1p crit: 256/256 => no
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=move3 2p=move4
+2p accuracy: 139/256 => yes
+2p sleep: 5/19 => 2
+
+turn 8
+choose: 1p=move1 2p=move1

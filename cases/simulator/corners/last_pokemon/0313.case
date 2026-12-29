@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+シードラ type=みず lv=50 sex=m hp=35 atk=152 def=137 spe=111 s_atk=44 s_def=106 moves=じばく,のろい,やどりぎのタネ,とっしん happiness=220 hidden_power=でんき/64
+
+party 2p: 1
+サンド type=じめん lv=50 sex=f hp=62 atk=98 def=150 spe=46 s_atk=53 s_def=98 moves=どくどく,じばく,だいばくはつ,みちづれ hidden_power=あく/43
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 7/256 => yes
+2p damage: 36/39 => 252

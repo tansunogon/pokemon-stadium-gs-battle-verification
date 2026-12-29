@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 2
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=19 atk=157 def=71 spe=122 s_atk=104 s_def=49 moves=みちづれ,はかいこうせん,じばく,みがわり hidden_power=ほのお/32
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=35 atk=154 def=146 spe=81 s_atk=76 s_def=88 item=きあいのハチマキ moves=みがわり,みちづれ,みらいよち,じばく hidden_power=じめん/66
+
+party 2p: 3
+バタフリー type=ひこう/むし lv=50 sex=f hp=16 atk=104 def=135 spe=104 s_atk=120 s_def=138 moves=れんぞくパンチ,まきびし,みがわり,みちづれ happiness=13 hidden_power=じめん/42
+グライガー type=じめん/ひこう lv=50 sex=f hp=30 atk=145 def=120 spe=74 s_atk=135 s_def=115 item=せんせいのツメ moves=おいうち,みがわり,れんぞくパンチ,みちづれ hidden_power=ドラゴン/46
+モココ type=でんき lv=50 sex=f hp=13 atk=124 def=92 spe=62 s_atk=144 s_def=157 item=きあいのハチマキ moves=みちづれ,みがわり,まきびし,れんぞくパンチ hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move4 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 7/39 => 223
+replace: 1p=2 2p=3
+
+turn 3
+choose: 1p=move1 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move2
+1p crit: 252/256 => no
+1p damage: 4/39 => 220
+2p focus_band: 57/256 => no

@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 2
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=205 atk=61 def=124 spe=131 s_atk=126 s_def=43 item=たべのこし moves=つきのひかり,はねる,あなをほる,だいもんじ hidden_power=ゴースト/50
+ヒトカゲ type=ほのお lv=50 sex=m hp=197 atk=48 def=65 spe=147 s_atk=133 s_def=100 item=たべのこし moves=すなあらし,あなをほる,ソーラービーム,そらをとぶ hidden_power=こおり/52
+
+party 2p: 3
+ピィ type=ノーマル lv=50 sex=f hp=189 atk=69 def=40 spe=46 s_atk=112 s_def=134 moves=こうごうせい,なみのり,あまごい,ソーラービーム hidden_power=みず/35
+ドーブル type=ノーマル lv=50 sex=m hp=233 atk=110 def=108 spe=76 s_atk=140 s_def=46 item=たべのこし moves=そらをとぶ,だいもんじ,ソーラービーム,あさのひざし hidden_power=あく/59
+カブト type=みず/いわ lv=50 sex=m hp=196 atk=58 def=92 spe=96 s_atk=100 s_def=54 item=たべのこし moves=そらをとぶ,はねる,かみなり,ソーラービーム hidden_power=あく/51
+
+turn 1
+choose: 1p=move4 2p=move2
+1p crit: 187/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 216/256 => yes
+1p secondary: 18/256 => yes
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+replace: 1p=2
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=none 2p=move1
+1p crit: 2/256 => yes
+1p damage: 21/39 => 237
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=none 2p=move4
+1p crit: 211/256 => no
+1p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move2 2p=none
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+
+turn 7
+choose: 1p=none 2p=move2
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+replace: 2p=3
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=move4 2p=move4
+
+turn 10
+choose: 1p=none 2p=none
+1p crit: 35/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 189/256 => yes
+2p crit: 182/256 => no
+2p damage: 26/39 => 242

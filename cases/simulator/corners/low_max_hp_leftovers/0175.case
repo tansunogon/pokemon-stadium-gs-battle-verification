@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 3
+ブラッキー type=あく lv=5 sex=m hp=17 atk=23 def=36 spe=13 s_atk=34 s_def=42 item=たべのこし moves=はねる,すなあらし,まもる,みねうち hidden_power=はがね/52
+ハネッコ type=くさ/ひこう lv=10 sex=m hp=13 atk=38 def=23 spe=15 s_atk=11 s_def=46 item=たべのこし moves=まきつく,いたみわけ,まもる,みねうち hidden_power=はがね/64
+エアームド type=ひこう/はがね lv=5 sex=m hp=17 atk=58 def=34 spe=20 s_atk=46 s_def=11 item=たべのこし moves=みねうち,やどりぎのタネ,いたみわけ,まもる hidden_power=どく/59
+
+party 2p: 3
+ヘラクロス type=かくとう/むし lv=5 sex=m hp=16 atk=53 def=58 spe=45 s_atk=16 s_def=47 item=たべのこし moves=まきつく,みがわり,いたみわけ,まもる hidden_power=でんき/61
+エンテイ type=ほのお lv=5 sex=none hp=16 atk=21 def=7 spe=12 s_atk=43 s_def=48 item=たべのこし moves=みねうち,すなあらし,まもる,はねる happiness=13 hidden_power=エスパー/64
+ウツドン type=くさ/どく lv=5 sex=m hp=17 atk=14 def=53 spe=34 s_atk=26 s_def=27 item=たべのこし moves=みねうち,すなあらし,まきつく,まもる happiness=238 hidden_power=でんき/64
+
+turn 1
+choose: 1p=move3 2p=move4
+2p protect: 203/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 217/256 => no
+2p crit: 16/256 => yes
+2p damage: 33/39 => 249
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move2
+1p accuracy: 187/256 => yes
+1p crit: 64/256 => no
+1p damage: 33/39 => 249
+
+turn 5
+choose: 1p=move4 2p=move4
+1p crit: 140/256 => no
+1p damage: 19/39 => 235
+
+turn 6
+choose: 1p=move3 2p=move1
+1p protect: 253/255 => yes
+2p crit: 244/256 => no
+2p damage: 26/39 => 242
+
+turn 7
+choose: 1p=move1 2p=move3
+1p accuracy: 29/256 => yes
+1p crit: 15/256 => yes
+1p damage: 12/39 => 228
+1p trap_turns: 3/4 => 5
+
+turn 8
+choose: 1p=move2 2p=move4
+2p protect: 138/255 => yes

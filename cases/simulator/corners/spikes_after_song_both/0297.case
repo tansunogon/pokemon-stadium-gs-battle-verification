@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+クラブ type=みず lv=50 sex=f hp=17 atk=117 def=134 spe=144 s_atk=79 s_def=64 item=たべのこし moves=ほろびのうた,バトンタッチ,だいばくはつ,あやしいひかり happiness=147 hidden_power=でんき/32
+ベトベトン type=どく lv=10 sex=m hp=79 atk=61 def=135 spe=191 s_atk=42 s_def=48 moves=ナイトヘッド,まきびし,はらだいこ,まもる happiness=43 hidden_power=でんき/69
+スイクン type=みず lv=50 sex=none hp=113 atk=120 def=73 spe=95 s_atk=55 s_def=70 item=きせきのみ moves=リフレクター,へんしん,ミラーコート,ねむりごな happiness=198 hidden_power=いわ/45
+
+party 2p: 4
+ランターン type=みず/でんき lv=15 sex=f hp=37 atk=45 def=126 spe=161 s_atk=69 s_def=100 moves=まきびし,ちきゅうなげ,バトンタッチ,どろぼう happiness=225 hidden_power=いわ/41
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=130 atk=124 def=124 spe=118 s_atk=112 s_def=79 moves=はねる,いたみわけ,ねむる,でんじは happiness=235 hidden_power=かくとう/63
+エアームド type=ひこう/はがね lv=50 sex=f hp=191 atk=99 def=65 spe=116 s_atk=86 s_def=109 item=きのみ moves=ねむりごな,とっしん,まきびし,みがわり happiness=51 hidden_power=じめん/42
+サンドパン type=じめん lv=50 sex=m hp=194 atk=61 def=48 spe=126 s_atk=42 s_def=75 item=きあいのハチマキ moves=のろい,がまん,おいうち,でんこうせっか happiness=38 hidden_power=ドラゴン/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=switch3 2p=move4
+2p crit: 50/256 => no
+2p damage: 20/39 => 236
+2p secondary: 109/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+replace: 2p=4

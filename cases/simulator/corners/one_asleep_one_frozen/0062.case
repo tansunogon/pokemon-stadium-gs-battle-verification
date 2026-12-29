@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ウツボット type=くさ/どく lv=50 sex=f hp=265 atk=80 def=77 spe=88 s_atk=61 s_def=109 moves=ふぶき,いびき,ねごと,れいとうビーム hidden_power=みず/36
+サイドン type=じめん/いわ lv=50 sex=m hp=198 atk=152 def=109 spe=149 s_atk=121 s_def=76 item=やけたきのみ moves=ねむりごな,れいとうビーム,にほんばれ,いやしのすず happiness=97 hidden_power=あく/64
+カメール type=みず lv=50 sex=m hp=223 atk=89 def=103 spe=121 s_atk=129 s_def=98 item=きせきのみ moves=せいなるほのお,ねむりごな,トライアタック,バトンタッチ hidden_power=あく/37
+
+party 2p: 4
+スターミー type=みず/エスパー lv=50 sex=none hp=193 atk=139 def=151 spe=81 s_atk=55 s_def=95 item=きせきのみ moves=かえんぐるま,ねむりごな,ほえる,いびき hidden_power=じめん/44
+サニーゴ type=みず/いわ lv=50 sex=f hp=176 atk=151 def=122 spe=62 s_atk=89 s_def=137 moves=トライアタック,かえんぐるま,ねむる,ふぶき hidden_power=かくとう/69
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=168 atk=101 def=136 spe=60 s_atk=96 s_def=124 moves=バトンタッチ,いびき,ねごと,みがわり hidden_power=かくとう/46
+ビリリダマ type=でんき lv=50 sex=none hp=281 atk=114 def=92 spe=52 s_atk=41 s_def=108 moves=ねごと,キノコのほうし,いびき,ほえる happiness=21 hidden_power=はがね/37
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 76/256 => no
+2p damage: 21/39 => 237
+2p secondary: 77/256 => no
+
+turn 2
+choose: 1p=move4 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+1p secondary: 17/256 => yes
+
+turn 3
+choose: 1p=switch2 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=switch1 2p=switch1
+both switch_order: 2/2 => 2p
+
+turn 5
+choose: 1p=move3 2p=switch2
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 66/256 => no
+1p damage: 35/39 => 251
+1p secondary: 79/256 => no
+2p crit: 249/256 => no
+2p damage: 2/39 => 218
+2p accuracy: 167/256 => yes
+2p secondary: 9/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move4
+2p crit: 69/256 => no
+2p damage: 18/39 => 234
+2p accuracy: 160/256 => yes
+2p secondary: 17/256 => yes
+
+turn 8
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p
+1p thaw: 25/256 => yes
+2p thaw: 216/256 => no

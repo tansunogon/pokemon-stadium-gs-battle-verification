@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+バンギラス type=いわ/あく lv=50 sex=f hp=167 atk=91 def=117 spe=132 s_atk=47 s_def=139 moves=リフレクター,ほえる,ねむりごな,こうそくスピン hidden_power=いわ/42
+スリープ type=エスパー lv=50 sex=f hp=294 atk=48 def=128 spe=46 s_atk=139 s_def=69 moves=ほえる,たいあたり,ひかりのかべ,こうそくスピン happiness=135 hidden_power=エスパー/38
+セレビィ type=くさ/エスパー lv=50 sex=none hp=296 atk=144 def=152 spe=53 s_atk=156 s_def=98 moves=リフレクター,まきびし,ほえる,しんぴのまもり happiness=8 hidden_power=かくとう/47
+
+party 2p: 3
+リングマ type=ノーマル lv=50 sex=f hp=222 atk=100 def=86 spe=87 s_atk=67 s_def=130 moves=あやしいひかり,バトンタッチ,リフレクター,まきびし hidden_power=むし/31
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=230 atk=78 def=149 spe=60 s_atk=75 s_def=109 moves=こうそくスピン,なみのり,リフレクター,たいあたり happiness=78 hidden_power=くさ/40
+ベトベトン type=どく lv=50 sex=f hp=268 atk=44 def=56 spe=137 s_atk=118 s_def=111 moves=しんぴのまもり,ほえる,バトンタッチ,まきびし happiness=235 hidden_power=ゴースト/46
+
+turn 1
+choose: 1p=move3 2p=move3
+1p accuracy: 201/256 => no
+
+turn 2
+choose: 1p=move2 2p=move3
+1p force_switch: 3
+
+turn 3
+choose: 1p=switch2 2p=move4
+
+turn 4
+choose: 1p=switch3 2p=move3
+replace: 2p=1
+
+turn 5
+choose: 1p=move4 2p=move3
+
+turn 6
+choose: 1p=switch1 2p=move2
+replace: 2p=2
+
+turn 7
+choose: 1p=switch2 2p=move3
+
+turn 8
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 9
+choose: 1p=move1 2p=move3
+
+turn 10
+choose: 1p=move3 2p=move3
+1p accuracy: 192/256 => no

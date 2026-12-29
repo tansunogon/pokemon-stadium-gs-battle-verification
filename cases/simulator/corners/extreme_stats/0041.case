@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ベロリンガ type=ノーマル lv=50 sex=m hp=465 atk=992 def=208 spe=999 s_atk=3 s_def=1 moves=にほんばれ,リフレクター,サイコウェーブ,じばく happiness=134 hidden_power=はがね/57
+ホーホー type=ノーマル/ひこう lv=1 sex=f hp=372 atk=994 def=567 spe=997 s_atk=996 s_def=1 item=おうじゃのしるし moves=サイコウェーブ,まるくなる,おんがえし,ソーラービーム happiness=23 hidden_power=ひこう/49
+
+party 2p: 3
+ナゾノクサ type=くさ/どく lv=1 sex=m hp=926 atk=1 def=992 spe=991 s_atk=1 s_def=2 item=かたいいし moves=やつあたり,れんぞくぎり,つるぎのまい,めざめるパワー hidden_power=でんき/70
+ニャース type=ノーマル lv=50 sex=f hp=325 atk=996 def=3 spe=1 s_atk=2 s_def=368 item=きあいのハチマキ moves=ソーラービーム,リフレクター,やつあたり,ころがる happiness=48 hidden_power=いわ/47
+エレキッド type=でんき lv=1 sex=m hp=921 atk=2 def=3 spe=999 s_atk=990 s_def=3 item=ふしぎなきのみ moves=マグニチュード,なみのり,ころがる,ソーラービーム hidden_power=みず/52
+
+turn 1
+choose: 1p=move3 2p=move1
+1p psywave: 64/75 => 64
+1p accuracy: 152/256 => yes
+2p crit: 209/256 => no
+
+turn 2
+choose: 1p=move1 2p=switch2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+2p focus_band: 1/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move2 2p=move4
+2p crit: 12/256 => yes
+2p accuracy: 38/256 => yes
+2p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move1 2p=none
+1p psywave: 1/1 => 1
+1p accuracy: 89/256 => yes
+2p focus_band: 11/256 => yes
+1p kings_rock: 27/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+2p focus_band: 8/256 => yes
+1p kings_rock: 217/256 => no
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+
+turn 7
+choose: 1p=move4 2p=move1
+
+turn 8
+choose: 1p=none 2p=none
+1p crit: 186/256 => no
+1p damage: 39/39 => 255
+2p focus_band: 1/256 => yes
+1p kings_rock: 20/256 => yes

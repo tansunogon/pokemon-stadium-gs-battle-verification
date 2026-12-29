@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 4
+アーボック type=どく lv=50 sex=f hp=35 atk=47 def=143 spe=158 s_atk=50 s_def=96 item=せんせいのツメ moves=みがわり,のろい,おいうち,どくどく happiness=44 hidden_power=どく/33
+ケーシィ type=エスパー lv=50 sex=m hp=23 atk=83 def=113 spe=110 s_atk=63 s_def=112 item=せんせいのツメ moves=おいうち,みちづれ,やどりぎのタネ,あやしいひかり hidden_power=くさ/57
+シードラ type=みず lv=50 sex=m hp=36 atk=101 def=53 spe=40 s_atk=102 s_def=133 item=おうじゃのしるし moves=のろい,カウンター,おいうち,みがわり hidden_power=じめん/56
+ウツボット type=くさ/どく lv=50 sex=m hp=67 atk=41 def=158 spe=95 s_atk=93 s_def=110 item=せんせいのツメ moves=メロメロ,おいうち,みがわり,どくどく hidden_power=エスパー/62
+
+party 2p: 4
+ジュゴン type=みず/こおり lv=50 sex=m hp=26 atk=52 def=70 spe=122 s_atk=127 s_def=87 item=せんせいのツメ moves=カウンター,みらいよち,のろい,おいうち hidden_power=こおり/61
+メリープ type=でんき lv=50 sex=f hp=83 atk=63 def=132 spe=109 s_atk=159 s_def=152 item=きあいのハチマキ moves=おいうち,カウンター,みらいよち,まきびし hidden_power=かくとう/31
+ナッシー type=くさ/エスパー lv=50 sex=m hp=58 atk=97 def=66 spe=130 s_atk=122 s_def=83 item=きあいのハチマキ moves=まきびし,こらえる,バトンタッチ,おいうち hidden_power=どく/61
+ミニリュウ type=ドラゴン lv=50 sex=m hp=49 atk=79 def=79 spe=98 s_atk=53 s_def=95 item=おうじゃのしるし moves=おいうち,あやしいひかり,こらえる,バトンタッチ hidden_power=みず/60
+
+turn 1
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=move2 2p=switch2
+1p crit: 140/256 => no
+1p damage: 37/39 => 253
+
+turn 3
+choose: 1p=switch1 2p=switch1
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=switch4 2p=move2
+
+turn 5
+choose: 1p=switch3 2p=move4
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+
+turn 6
+choose: 1p=move2 2p=move1
+2p quick_claw: 2/256 => yes
+2p future_damage: 30/39 => 246
+2p future_accuracy: 204/256 => yes
+replace: 1p=4
+
+turn 7
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=switch1 2p=switch4
+both switch_order: 2/2 => 2p

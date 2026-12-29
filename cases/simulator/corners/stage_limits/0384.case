@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ポリゴン type=ノーマル lv=50 sex=none hp=698 atk=150 def=48 spe=155 s_atk=117 s_def=131 moves=あまえる,シャドーボール,じこあんじ,なきごえ happiness=241 hidden_power=こおり/65
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=371 atk=143 def=145 spe=158 s_atk=144 s_def=71 moves=とける,ドわすれ,あまえる,つるぎのまい hidden_power=ドラゴン/37
+オムナイト type=みず/いわ lv=50 sex=m hp=407 atk=90 def=92 spe=95 s_atk=49 s_def=151 moves=たいあたり,こうそくいどう,なきごえ,あまえる happiness=203 hidden_power=むし/59
+
+party 2p: 3
+ハッサム type=むし/はがね lv=50 sex=m hp=456 atk=156 def=80 spe=73 s_atk=147 s_def=145 moves=あまいかおり,あまえる,わたほうし,いばる hidden_power=むし/63
+トサキント type=みず lv=50 sex=m hp=429 atk=45 def=148 spe=46 s_atk=57 s_def=127 moves=ちいさくなる,はらだいこ,いばる,しろいきり happiness=20 hidden_power=みず/55
+バタフリー type=ひこう/むし lv=50 sex=f hp=677 atk=120 def=74 spe=59 s_atk=137 s_def=66 moves=シャドーボール,くろいきり,いばる,つるぎのまい happiness=26 hidden_power=はがね/36
+
+turn 1
+choose: 1p=move3 2p=move4
+2p accuracy: 99/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 2
+choose: 1p=move3 2p=move3
+1p confusion: 2/2 => no
+2p accuracy: 70/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+1p confusion: 2/2 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move4
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=move4 2p=move4
+2p confuse_turns: 4/4 => 5
+1p confusion: 2/2 => no

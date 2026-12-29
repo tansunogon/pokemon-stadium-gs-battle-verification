@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ガラガラ type=じめん lv=50 sex=f hp=27 atk=127 def=129 spe=46 s_atk=119 s_def=48 moves=だいばくはつ,じごくぐるま,こらえる,おいうち hidden_power=ドラゴン/43
+
+party 2p: 2
+サイホーン type=じめん/いわ lv=50 sex=f hp=54 atk=50 def=87 spe=69 s_atk=155 s_def=47 moves=じばく,すなあらし,のろい,やどりぎのタネ happiness=193 hidden_power=ほのお/34
+ヒマナッツ type=くさ lv=50 sex=f hp=22 atk=60 def=69 spe=84 s_atk=148 s_def=63 moves=まもる,すなあらし,のろい,だいばくはつ hidden_power=ドラゴン/35
+
+turn 1
+choose: 1p=move4 2p=move2
+1p crit: 139/256 => no
+1p damage: 5/39 => 221
+
+turn 2
+choose: 1p=move3 2p=move4
+1p protect: 231/255 => yes
+2p accuracy: 159/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+1p protect: 128/255 => no
+2p crit: 152/256 => no
+2p damage: 22/39 => 238

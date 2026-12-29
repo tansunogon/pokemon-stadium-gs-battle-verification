@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+ビリリダマ type=でんき lv=50 sex=none hp=81 atk=156 def=81 spe=124 s_atk=97 s_def=83 moves=みらいよち,あなをほる,まもる,はかいこうせん hidden_power=いわ/42
+メガニウム type=くさ lv=50 sex=f hp=104 atk=107 def=97 spe=159 s_atk=148 s_def=42 moves=ミラーコート,みらいよち,まもる,テクスチャー２ happiness=47 hidden_power=いわ/49
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=66 atk=46 def=70 spe=136 s_atk=51 s_def=101 moves=ほえる,はねる,みらいよち,あなをほる hidden_power=かくとう/40
+
+party 2p: 3
+エンテイ type=ほのお lv=50 sex=none hp=98 atk=73 def=114 spe=88 s_atk=135 s_def=66 item=きあいのハチマキ moves=おいうち,あなをほる,みがわり,みらいよち hidden_power=ドラゴン/34
+ミュウツー type=エスパー lv=50 sex=none hp=84 atk=46 def=76 spe=46 s_atk=98 s_def=121 item=ひかりのこな moves=そらをとぶ,こらえる,みらいよち,あなをほる hidden_power=かくとう/63
+メノクラゲ type=みず/どく lv=50 sex=m hp=21 atk=137 def=80 spe=152 s_atk=46 s_def=130 item=ひかりのこな moves=みらいよち,バトンタッチ,おいうち,そらをとぶ hidden_power=いわ/61
+
+turn 1
+choose: 1p=switch3 2p=move4
+
+turn 2
+choose: 1p=switch1 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+2p future_damage: 28/39 => 244
+2p future_accuracy: 226/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 15/256 => yes
+2p damage: 18/39 => 234
+
+turn 5
+choose: 1p=move2 2p=switch1
+
+turn 6
+choose: 1p=switch1 2p=move2
+1p future_damage: 36/39 => 252
+
+turn 7
+choose: 1p=move2 2p=none
+2p crit: 6/256 => yes
+2p damage: 36/39 => 252
+
+turn 8
+choose: 1p=none 2p=move1
+1p crit: 14/256 => yes
+1p damage: 34/39 => 250
+2p focus_band: 242/256 => no
+replace: 2p=3

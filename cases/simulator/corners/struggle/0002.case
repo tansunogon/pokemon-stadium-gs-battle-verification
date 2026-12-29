@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+エレブー type=でんき lv=50 sex=m hp=74 atk=74 def=83 spe=51 s_atk=119 s_def=94 item=ふしぎなきのみ moves=たいあたり,かなしばり,ものまね,へんしん hidden_power=はがね/48 pp=2,2,1,0
+ヤドキング type=みず/エスパー lv=50 sex=f hp=73 atk=128 def=128 spe=144 s_atk=97 s_def=146 moves=のろい,たいあたり,かなしばり,ものまね happiness=129 hidden_power=エスパー/37 pp=1,1,1,2
+ウソッキー type=いわ lv=50 sex=f hp=65 atk=120 def=154 spe=155 s_atk=138 s_def=116 moves=うらみ,ねむる,おいうち,みがわり happiness=174 hidden_power=あく/48 pp=2,1,2,1
+
+party 2p: 2
+カラカラ type=じめん lv=50 sex=m hp=175 atk=60 def=152 spe=124 s_atk=110 s_def=50 moves=うらみ,おいうち,ものまね,たいあたり happiness=250 hidden_power=くさ/61 pp=2,1,0,0
+メノクラゲ type=みず/どく lv=50 sex=m hp=96 atk=52 def=86 spe=112 s_atk=152 s_def=143 moves=カウンター,みがわり,のろい,かなしばり hidden_power=はがね/69 pp=2,2,2,0
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 85/256 => no
+2p damage: 8/39 => 224
+1p crit: 206/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 242/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+2p spite: 3/4 => 4
+
+turn 4
+choose: 1p=move4 2p=struggle
+2p crit: 168/256 => no
+2p damage: 11/39 => 227
+
+turn 5
+choose: 1p=move3 2p=struggle
+both speed_tie: 2/2 => 2p
+2p crit: 18/256 => no
+2p damage: 15/39 => 231
+
+turn 6
+choose: 1p=move3 2p=struggle
+both speed_tie: 1/2 => 1p
+2p crit: 18/256 => no
+2p damage: 32/39 => 248
+
+turn 7
+choose: 1p=move3 2p=struggle
+both speed_tie: 2/2 => 2p
+2p crit: 11/256 => yes
+2p damage: 2/39 => 218
+
+turn 8
+choose: 1p=move3 2p=struggle
+both speed_tie: 2/2 => 2p
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235
+replace: 1p=2

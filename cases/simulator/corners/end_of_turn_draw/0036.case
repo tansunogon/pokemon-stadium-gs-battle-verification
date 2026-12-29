@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+タッツー type=みず lv=50 sex=f hp=19 atk=129 def=90 spe=85 s_atk=91 s_def=137 moves=しめつける,ナイトヘッド,うずしお,みらいよち hidden_power=むし/47
+プクリン type=ノーマル lv=50 sex=f hp=13 atk=142 def=136 spe=127 s_atk=134 s_def=75 moves=はねる,みらいよち,うずしお,まきびし happiness=201 hidden_power=はがね/41
+
+party 2p: 1
+ミルタンク type=ノーマル lv=50 sex=f hp=19 atk=125 def=126 spe=136 s_atk=91 s_def=89 moves=ナイトヘッド,すなあらし,しめつける,みねうち hidden_power=ひこう/66
+
+turn 1
+choose: 1p=switch2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move2 2p=move4
+2p crit: 133/256 => no
+2p damage: 10/39 => 226
+replace: 1p=1
+
+turn 4
+choose: 1p=move3 2p=move4
+2p crit: 164/256 => no
+2p damage: 36/39 => 252
+1p accuracy: 90/256 => yes
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
+1p trap_turns: 3/4 => 5

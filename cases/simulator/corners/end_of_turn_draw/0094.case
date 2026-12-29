@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+オタチ type=ノーマル lv=50 sex=f hp=41 atk=67 def=68 spe=98 s_atk=70 s_def=88 moves=みらいよち,ナイトヘッド,すなあらし,うずしお happiness=107 hidden_power=はがね/47
+
+party 2p: 1
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=13 atk=146 def=150 spe=154 s_atk=107 s_def=65 moves=はねる,みねうち,まきつく,みらいよち happiness=211 hidden_power=ひこう/48
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 12/256 => yes
+2p damage: 27/39 => 243
+
+turn 2
+choose: 1p=move1 2p=move4
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 1/256 => yes
+2p damage: 31/39 => 247
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 127/256 => no
+2p damage: 24/39 => 240
+1p future_damage: 34/39 => 250
+1p future_accuracy: 229/256 => yes
+2p future_damage: 8/39 => 224
+2p future_accuracy: 196/256 => yes

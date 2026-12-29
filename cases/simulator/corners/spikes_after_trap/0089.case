@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+プリン type=ノーマル lv=16 sex=f hp=56 atk=125 def=80 spe=80 s_atk=136 s_def=98 moves=ちきゅうなげ,すなあらし,ねむる,じばく hidden_power=ほのお/57
+プクリン type=ノーマル lv=10 sex=f hp=18 atk=2 def=999 spe=107 s_atk=2 s_def=999 item=きあいのハチマキ moves=ナイトヘッド,まきびし,うずしお,はねる hidden_power=ほのお/34
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=50 sex=none hp=17 atk=130 def=40 spe=67 s_atk=130 s_def=84 item=きあいのハチマキ moves=ちきゅうなげ,みちづれ,のろい,まきびし hidden_power=ゴースト/59
+スターミー type=みず/エスパー lv=15 sex=none hp=14 atk=3 def=999 spe=96 s_atk=3 s_def=999 moves=ちきゅうなげ,まきびし,うずしお,はねる hidden_power=ゴースト/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p trap_turns: 1/4 => 3
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 22/39 => 238
+2p trap_turns: 3/4 => 5
+replace: 1p=1

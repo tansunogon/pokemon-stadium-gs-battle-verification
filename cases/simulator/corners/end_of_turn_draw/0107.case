@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+デンリュウ type=でんき lv=50 sex=f hp=54 atk=88 def=89 spe=104 s_atk=108 s_def=146 moves=うずしお,しめつける,はねる,みらいよち hidden_power=どく/36
+
+party 2p: 1
+プリン type=ノーマル lv=50 sex=f hp=55 atk=78 def=136 spe=66 s_atk=75 s_def=118 moves=はねる,すなあらし,うずしお,まきつく hidden_power=みず/62
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 178/256 => yes
+1p crit: 253/256 => no
+1p damage: 14/39 => 230
+1p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move2 2p=move4
+1p accuracy: 10/256 => yes
+1p crit: 234/256 => no
+1p damage: 7/39 => 223
+2p accuracy: 86/256 => yes
+2p crit: 7/256 => yes
+2p damage: 27/39 => 243
+2p trap_turns: 1/4 => 3
+
+turn 3
+choose: 1p=move2 2p=move3
+1p accuracy: 100/256 => yes
+1p crit: 3/256 => yes
+1p damage: 32/39 => 248
+2p accuracy: 52/256 => yes
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+
+turn 4
+choose: 1p=move2 2p=move3
+1p accuracy: 113/256 => yes
+1p crit: 144/256 => no
+1p damage: 35/39 => 251
+2p accuracy: 178/256 => yes
+2p crit: 18/256 => no
+2p damage: 36/39 => 252

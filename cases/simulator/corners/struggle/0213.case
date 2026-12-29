@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+ペルシアン type=ノーマル lv=50 sex=f hp=124 atk=137 def=137 spe=44 s_atk=101 s_def=104 moves=ものまね,へんしん,おいうち,かなしばり happiness=241 hidden_power=みず/45 pp=1,0,1,2
+ルギア type=ひこう/エスパー lv=50 sex=none hp=61 atk=78 def=85 spe=113 s_atk=143 s_def=75 item=ふしぎなきのみ moves=バトンタッチ,のろい,こらえる,うらみ happiness=193 hidden_power=エスパー/57 pp=0,2,1,1
+オドシシ type=ノーマル lv=50 sex=f hp=71 atk=130 def=97 spe=76 s_atk=110 s_def=133 moves=こらえる,ねむる,おいうち,みちづれ hidden_power=ほのお/44 pp=2,0,1,2
+
+party 2p: 3
+キレイハナ type=くさ lv=50 sex=f hp=200 atk=120 def=137 spe=79 s_atk=88 s_def=46 moves=ものまね,のろい,みちづれ,まもる hidden_power=エスパー/36 pp=1,2,1,0
+デリバード type=こおり/ひこう lv=50 sex=f hp=172 atk=145 def=158 spe=123 s_atk=75 s_def=152 moves=のろい,へんしん,アンコール,うらみ happiness=11 hidden_power=あく/45 pp=2,1,0,0
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=161 atk=84 def=109 spe=160 s_atk=154 s_def=139 item=ふしぎなきのみ moves=たいあたり,カウンター,こらえる,アンコール happiness=95 hidden_power=あく/44 pp=0,0,0,0
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 13/256 => yes
+1p damage: 6/39 => 222
+
+turn 2
+choose: 1p=move1 2p=switch2
+
+turn 3
+choose: 1p=move4 2p=move2
+1p accuracy: 122/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+1p accuracy: 4/256 => yes
+2p crit: 95/256 => no
+2p damage: 26/39 => 242
+
+turn 5
+choose: 1p=struggle 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 17/256 => yes
+1p damage: 13/39 => 229
+
+turn 6
+choose: 1p=struggle 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 159/256 => no
+1p damage: 10/39 => 226
+
+turn 7
+choose: 1p=struggle 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 4/256 => yes
+1p damage: 37/39 => 253
+
+turn 8
+choose: 1p=struggle 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230

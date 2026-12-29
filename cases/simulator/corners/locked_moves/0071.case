@@ -1,0 +1,73 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+ナッシー type=くさ/エスパー lv=50 sex=f hp=328 atk=141 def=159 spe=43 s_atk=74 s_def=73 moves=ソーラービーム,はなびらのまい,ふみつけ,アンコール hidden_power=はがね/32
+パウワウ type=みず lv=50 sex=f hp=296 atk=155 def=65 spe=153 s_atk=76 s_def=76 moves=あなをほる,まもる,あやしいひかり,ほえる happiness=63 hidden_power=ドラゴン/48
+ハガネール type=じめん/はがね lv=50 sex=f hp=292 atk=150 def=90 spe=60 s_atk=132 s_def=124 moves=アンコール,ロケットずつき,げきりん,あばれる happiness=20 hidden_power=いわ/45
+
+party 2p: 3
+サニーゴ type=みず/いわ lv=50 sex=f hp=203 atk=120 def=75 spe=142 s_atk=126 s_def=87 item=きせきのみ moves=れいとうビーム,れんぞくぎり,あなをほる,かなしばり hidden_power=くさ/65
+セレビィ type=くさ/エスパー lv=50 sex=none hp=236 atk=55 def=54 spe=103 s_atk=87 s_def=43 moves=でんじは,げきりん,ころがる,ねむりごな hidden_power=ほのお/62
+マグマッグ type=ほのお lv=50 sex=f hp=336 atk=125 def=114 spe=82 s_atk=92 s_def=104 moves=ほえる,はかいこうせん,あばれる,れいとうビーム hidden_power=じめん/48
+
+turn 1
+choose: 1p=move2 2p=move3
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+
+turn 2
+choose: 1p=none 2p=none
+2p crit: 29/256 => no
+2p damage: 3/39 => 219
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+replace: 2p=3
+
+turn 3
+choose: 1p=none 2p=move2
+2p crit: 229/256 => no
+2p damage: 9/39 => 225
+2p accuracy: 230/256 => no
+1p rampage_confuse: 1/2 => 2
+1p crit: 132/256 => no
+1p damage: 13/39 => 229
+
+turn 4
+choose: 1p=move3 2p=switch2
+1p confusion: 2/2 => no
+1p crit: 17/256 => yes
+1p damage: 6/39 => 222
+1p secondary: 39/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+2p rampage_turns: 2/2 => 3
+2p crit: 10/256 => yes
+2p damage: 27/39 => 243
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+1p secondary: 76/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+2p crit: 66/256 => no
+2p damage: 16/39 => 232
+2p secondary: 218/256 => no
+1p encore_turns: 1/4 => 3
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 8/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 25/256 => yes
+replace: 1p=3
+
+turn 8
+choose: 1p=switch2 2p=move1
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
+2p secondary: 6/256 => yes

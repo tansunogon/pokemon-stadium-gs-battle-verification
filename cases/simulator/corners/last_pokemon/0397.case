@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+スピアー type=どく/むし lv=50 sex=f hp=56 atk=147 def=98 spe=70 s_atk=147 s_def=72 item=きあいのハチマキ moves=じばく,みがわり,とっしん,すてみタックル hidden_power=じめん/43
+
+party 2p: 1
+スターミー type=みず/エスパー lv=50 sex=none hp=45 atk=100 def=110 spe=82 s_atk=118 s_def=74 item=きあいのハチマキ moves=みがわり,のろい,おいうち,とっしん hidden_power=みず/62
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+
+turn 3
+choose: 1p=move3 2p=move4
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236
+1p accuracy: 192/256 => yes
+2p focus_band: 22/256 => yes
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 23/256 => yes
+1p focus_band: 20/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+2p focus_band: 105/256 => no

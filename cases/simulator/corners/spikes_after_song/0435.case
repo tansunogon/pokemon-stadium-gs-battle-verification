@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=108 atk=63 def=54 spe=16 s_atk=74 s_def=128 item=きせきのみ moves=ほろびのうた,バトンタッチ,まきびし,アンコール hidden_power=あく/47
+エーフィ type=エスパー lv=50 sex=m hp=164 atk=80 def=80 spe=48 s_atk=52 s_def=52 moves=はねる,ふきとばし,へんしん,カウンター happiness=182 hidden_power=ひこう/43
+ニドラン♂ type=どく lv=50 sex=m hp=147 atk=43 def=120 spe=104 s_atk=72 s_def=134 item=たべのこし moves=だましうち,みがわり,あやしいひかり,いやしのすず hidden_power=でんき/39
+
+party 2p: 4
+フーディン type=エスパー lv=100 sex=m hp=64 atk=118 def=114 spe=188 s_atk=87 s_def=89 moves=まきびし,ナイトヘッド,みちづれ,ギガドレイン hidden_power=はがね/67
+カメックス type=みず lv=50 sex=m hp=34 atk=81 def=87 spe=57 s_atk=139 s_def=91 moves=はねる,じばく,アンコール,なみのり hidden_power=むし/62
+スターミー type=みず/エスパー lv=50 sex=none hp=70 atk=80 def=41 spe=119 s_atk=55 s_def=69 item=せんせいのツメ moves=とっしん,のろい,ゆびをふる,たいあたり hidden_power=じめん/43
+ガラガラ type=じめん lv=50 sex=m hp=147 atk=88 def=103 spe=118 s_atk=42 s_def=54 item=きのみジュース moves=くろいまなざし,カウンター,ほえる,たいあたり hidden_power=はがね/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 176/256 => no
+2p damage: 18/39 => 234
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move1

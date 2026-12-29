@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ブルー type=ノーマル lv=50 sex=f hp=56 atk=96 def=48 spe=47 s_atk=41 s_def=82 moves=すなあらし,まもる,だいばくはつ,じごくぐるま happiness=74 hidden_power=いわ/62
+
+party 2p: 1
+ニドラン♀ type=どく lv=50 sex=f hp=14 atk=53 def=125 spe=55 s_atk=124 s_def=96 item=きあいのハチマキ moves=まきつく,みちづれ,のろい,やどりぎのタネ hidden_power=あく/42
+
+turn 1
+choose: 1p=move4 2p=move1
+2p accuracy: 115/256 => yes
+2p crit: 187/256 => no
+2p damage: 35/39 => 251
+2p trap_turns: 3/4 => 5
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+1p accuracy: 205/256 => no
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move3 2p=move3
+1p crit: 14/256 => yes
+1p damage: 28/39 => 244
+2p focus_band: 134/256 => no

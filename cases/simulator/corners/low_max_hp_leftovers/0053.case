@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 3
+ピジョン type=ノーマル/ひこう lv=5 sex=m hp=13 atk=51 def=32 spe=41 s_atk=9 s_def=56 item=たべのこし moves=みねうち,すなあらし,みがわり,まもる happiness=231 hidden_power=じめん/69
+ギャラドス type=みず/ひこう lv=5 sex=m hp=17 atk=5 def=15 spe=19 s_atk=41 s_def=29 item=たべのこし moves=いたみわけ,やどりぎのタネ,みねうち,はねる hidden_power=むし/66
+オニスズメ type=ノーマル/ひこう lv=10 sex=f hp=16 atk=21 def=19 spe=6 s_atk=45 s_def=50 item=たべのこし moves=やどりぎのタネ,みねうち,まもる,はねる hidden_power=ひこう/36
+
+party 2p: 3
+オニドリル type=ノーマル/ひこう lv=5 sex=m hp=17 atk=39 def=49 spe=15 s_atk=14 s_def=41 item=たべのこし moves=まきつく,まもる,やどりぎのタネ,みねうち happiness=24 hidden_power=むし/51
+イノムー type=こおり/じめん lv=10 sex=m hp=13 atk=11 def=14 spe=42 s_atk=33 s_def=59 item=たべのこし moves=すなあらし,みがわり,みねうち,はねる happiness=130 hidden_power=エスパー/64
+ベトベトン type=どく lv=10 sex=f hp=16 atk=57 def=37 spe=29 s_atk=12 s_def=51 item=たべのこし moves=みねうち,はねる,やどりぎのタネ,まもる happiness=107 hidden_power=でんき/44
+
+turn 1
+choose: 1p=move4 2p=move3
+1p protect: 53/255 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p protect: 148/255 => yes
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move4
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+2p crit: 102/256 => no
+2p damage: 27/39 => 243
+
+turn 5
+choose: 1p=move4 2p=move2
+2p protect: 187/255 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 229/256 => yes
+
+turn 7
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 8
+choose: 1p=switch1 2p=move2

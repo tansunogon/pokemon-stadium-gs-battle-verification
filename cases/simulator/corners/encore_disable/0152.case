@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+バルキー type=かくとう lv=50 sex=m hp=152 atk=148 def=133 spe=158 s_atk=118 s_def=140 moves=みがわり,ねごと,かなしばり,アンコール hidden_power=いわ/39 pp=2,2,2,1
+サンダー type=でんき/ひこう lv=50 sex=none hp=252 atk=117 def=90 spe=62 s_atk=128 s_def=91 moves=れんぞくぎり,スケッチ,たいあたり,ねむる happiness=211 hidden_power=ドラゴン/42 pp=1,1,3,1
+
+party 2p: 3
+ケーシィ type=エスパー lv=50 sex=f hp=346 atk=69 def=113 spe=132 s_atk=140 s_def=121 moves=あばれる,たいあたり,ころがる,ねむる hidden_power=あく/36 pp=3,3,4,2
+ガーディ type=ほのお lv=50 sex=m hp=249 atk=106 def=125 spe=121 s_atk=77 s_def=58 moves=ほえる,ものまね,れんぞくぎり,いかり happiness=199 hidden_power=かくとう/38 pp=4,1,2,4
+カイリキー type=かくとう lv=50 sex=m hp=268 atk=108 def=102 spe=114 s_atk=108 s_def=92 moves=ねごと,みがわり,バトンタッチ,うらみ hidden_power=こおり/47 pp=2,4,2,2
+
+turn 1
+choose: 1p=move2 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 104/256 => no
+2p damage: 2/39 => 218
+
+turn 2
+choose: 1p=move3 2p=none
+1p accuracy: 113/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 3
+choose: 1p=move4 2p=move2
+1p encore_turns: 2/4 => 4
+
+turn 4
+choose: 1p=switch2 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move2
+2p rampage_turns: 2/2 => 3
+2p crit: 155/256 => no
+2p damage: 26/39 => 242
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 163/256 => no
+2p damage: 28/39 => 244
+
+turn 7
+choose: 1p=move3 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 237/256 => no
+2p damage: 30/39 => 246
+
+turn 8
+choose: 1p=move3 2p=move3
+2p confusion: 1/2 => yes
+1p crit: 133/256 => no
+1p damage: 19/39 => 235
+1p accuracy: 243/256 => no

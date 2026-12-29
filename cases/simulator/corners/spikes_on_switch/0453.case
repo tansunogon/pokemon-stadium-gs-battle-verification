@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+エンテイ type=ほのお lv=55 sex=none hp=16 atk=65 def=111 spe=102 s_atk=41 s_def=104 item=せんせいのツメ moves=ちきゅうなげ,とっしん,いたみわけ,まきびし hidden_power=でんき/34
+ウツドン type=くさ/どく lv=15 sex=f hp=115 atk=119 def=65 spe=67 s_atk=50 s_def=83 moves=ちきゅうなげ,まきびし,はねる happiness=68 hidden_power=かくとう/40
+
+party 2p: 3
+ププリン type=ノーマル lv=14 sex=m hp=62 atk=49 def=104 spe=106 s_atk=116 s_def=74 item=せんせいのツメ moves=ちきゅうなげ,へんしん,でんこうせっか,ほろびのうた hidden_power=みず/69
+トゲチック type=ノーマル/ひこう lv=100 sex=m hp=19 atk=75 def=110 spe=35 s_atk=45 s_def=44 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,ふきとばし hidden_power=エスパー/62
+マリル type=みず lv=50 sex=m hp=170 atk=79 def=96 spe=45 s_atk=72 s_def=98 item=たべのこし moves=でんこうせっか,でんじは,じこさいせい,とっしん happiness=166 hidden_power=くさ/67
+
+turn 1
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 60/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p force_switch: 1
+replace: 1p=2
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move2

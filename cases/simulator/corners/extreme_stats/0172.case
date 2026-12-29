@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=713 atk=3 def=3 spe=1 s_atk=849 s_def=2 item=やけたきのみ moves=つるぎのまい,れんぞくぎり,なみのり,ひかりのかべ happiness=30 hidden_power=ゴースト/32
+サナギラス type=じめん/いわ lv=100 sex=f hp=403 atk=14 def=411 spe=27 s_atk=997 s_def=3 moves=マグニチュード,まるくなる,つるぎのまい,だいもんじ hidden_power=こおり/39
+ブルー type=ノーマル lv=50 sex=f hp=577 atk=993 def=3 spe=992 s_atk=997 s_def=225 moves=ひかりのかべ,かみなり,きしかいせい,あまごい hidden_power=くさ/62
+
+party 2p: 2
+コクーン type=どく/むし lv=50 sex=f hp=567 atk=992 def=3 spe=1 s_atk=1 s_def=993 moves=リフレクター,おんがえし,だいもんじ,れんぞくぎり hidden_power=ゴースト/42
+スターミー type=みず/エスパー lv=50 sex=none hp=483 atk=883 def=995 spe=994 s_atk=3 s_def=993 item=にがいきのみ moves=かみなり,あまごい,リフレクター,トリプルキック happiness=213 hidden_power=ドラゴン/63
+
+turn 1
+choose: 1p=move1 2p=move4
+both speed_tie: 2/2 => 2p
+2p crit: 250/256 => no
+2p accuracy: 78/256 => yes
+2p damage: 26/39 => 242
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 140/256 => no
+2p damage: 1/39 => 217
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+1p crit: 17/256 => yes
+1p magnitude: 230/256 => 9
+1p damage: 13/39 => 229
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move4
+2p accuracy: 230/256 => no
+2p crit: 65/256 => no
+2p damage: 39/39 => 255
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 17/256 => yes
+1p magnitude: 27/256 => 5
+1p damage: 35/39 => 251
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 125/256 => no
+1p magnitude: 242/256 => 9
+1p damage: 23/39 => 239
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 30/256 => yes
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p triple_kick: 3/3 => 3
+2p crit: 12/256 => yes
+2p damage: 16/39 => 232
+2p crit: 200/256 => no
+2p damage: 26/39 => 242
+1p crit: 99/256 => no
+1p magnitude: 140/256 => 7
+1p damage: 3/39 => 219

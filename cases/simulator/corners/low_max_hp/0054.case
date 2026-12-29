@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ヒメグマ type=ノーマル lv=50 sex=m hp=40 atk=108 def=58 spe=52 s_atk=41 s_def=84 item=たべのこし moves=みねうち,どくのこな,いたみわけ,あくむ happiness=223 hidden_power=むし/68
+エビワラー type=かくとう lv=5 sex=m hp=39 atk=64 def=139 spe=46 s_atk=79 s_def=114 item=たべのこし moves=はらだいこ,どくどく,すなあらし,みねうち happiness=15 hidden_power=ゴースト/58
+オタチ type=ノーマル lv=5 sex=m hp=14 atk=108 def=152 spe=108 s_atk=131 s_def=147 moves=あくむ,にほんばれ,うずしお,はねる hidden_power=あく/64
+アーボック type=どく lv=50 sex=f hp=25 atk=155 def=129 spe=151 s_atk=156 s_def=152 moves=どくのこな,あくむ,はらだいこ,みねうち happiness=203 hidden_power=くさ/46
+
+party 2p: 4
+ハネッコ type=くさ/ひこう lv=50 sex=m hp=24 atk=144 def=73 spe=82 s_atk=47 s_def=48 moves=みねうち,はらだいこ,うずしお,どくどく hidden_power=エスパー/64
+メタモン type=ノーマル lv=50 sex=none hp=30 atk=86 def=44 spe=91 s_atk=124 s_def=49 item=たべのこし moves=いたみわけ,はねる,やどりぎのタネ,あくむ happiness=105 hidden_power=ほのお/70
+ベトベトン type=どく lv=50 sex=f hp=20 atk=77 def=95 spe=46 s_atk=130 s_def=94 moves=やどりぎのタネ,にほんばれ,あやしいひかり,みがわり hidden_power=いわ/38
+ゴルバット type=どく/ひこう lv=50 sex=m hp=26 atk=134 def=41 spe=141 s_atk=92 s_def=138 moves=すなあらし,ねむりごな,はらだいこ,にほんばれ hidden_power=でんき/63
+
+turn 1
+choose: 1p=switch2 2p=move2
+
+turn 2
+choose: 1p=move4 2p=move3
+2p accuracy: 178/256 => yes
+2p crit: 15/256 => yes
+2p damage: 9/39 => 225
+2p trap_turns: 1/4 => 3
+1p crit: 16/256 => yes
+1p damage: 12/39 => 228
+
+turn 3
+choose: 1p=move3 2p=move4
+2p accuracy: 65/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+2p crit: 8/256 => yes
+2p damage: 1/39 => 217
+1p accuracy: 104/256 => yes
+replace: 1p=4
+
+turn 5
+choose: 1p=move4 2p=switch3
+1p crit: 3/256 => yes
+1p damage: 14/39 => 230
+replace: 2p=1
+
+turn 6
+choose: 1p=move4 2p=move3
+1p crit: 12/256 => yes
+1p damage: 7/39 => 223
+2p accuracy: 45/256 => yes
+2p crit: 1/256 => yes
+2p damage: 1/39 => 217
+2p trap_turns: 2/4 => 4
+replace: 2p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 68/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move4
+1p crit: 9/256 => yes
+1p damage: 18/39 => 234
+replace: 2p=4

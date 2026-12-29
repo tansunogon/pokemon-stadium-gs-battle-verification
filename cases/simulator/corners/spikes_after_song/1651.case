@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+キマワリ type=くさ lv=50 sex=m hp=17 atk=42 def=40 spe=34 s_atk=75 s_def=135 item=きせきのみ moves=ほろびのうた,バトンタッチ,だいばくはつ,じたばた hidden_power=いわ/70
+ドンファン type=じめん lv=50 sex=m hp=64 atk=61 def=114 spe=132 s_atk=58 s_def=121 moves=はねる,まきつく,なみのり,あさのひざし happiness=167 hidden_power=ドラゴン/67
+
+party 2p: 4
+オクタン type=みず lv=15 sex=f hp=62 atk=117 def=85 spe=129 s_atk=139 s_def=70 moves=まきびし,ナイトヘッド,みらいよち,ほえる hidden_power=ひこう/43
+ピカチュウ type=でんき lv=50 sex=m hp=86 atk=138 def=134 spe=93 s_atk=66 s_def=99 item=たべのこし moves=はねる,とっしん,ちきゅうなげ,きしかいせい happiness=249 hidden_power=ゴースト/64
+カブトプス type=みず/いわ lv=50 sex=m hp=173 atk=131 def=111 spe=101 s_atk=124 s_def=114 item=せんせいのツメ moves=ちきゅうなげ,やどりぎのタネ,みねうち,くろいまなざし hidden_power=むし/42
+ニューラ type=こおり/あく lv=50 sex=f hp=100 atk=64 def=53 spe=114 s_atk=59 s_def=109 moves=でんじは,くろいまなざし,あやしいひかり,へんしん hidden_power=みず/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1

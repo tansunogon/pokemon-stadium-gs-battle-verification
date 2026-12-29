@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+コクーン type=どく/むし lv=50 sex=m hp=57 atk=49 def=94 spe=47 s_atk=137 s_def=29 item=たべのこし moves=はねる,バトンタッチ,みちづれ,いたみわけ hidden_power=エスパー/55
+ブビィ type=ほのお lv=10 sex=m hp=18 atk=57 def=43 spe=57 s_atk=47 s_def=57 moves=ナイトヘッド,ふきとばし,はかいこうせん,おいうち hidden_power=エスパー/31
+ニドリーノ type=どく lv=50 sex=m hp=161 atk=78 def=127 spe=136 s_atk=120 s_def=47 item=きせきのみ moves=どろぼう,カウンター,じこさいせい,まきつく hidden_power=はがね/45
+ブビィ type=ほのお lv=50 sex=f hp=136 atk=46 def=131 spe=86 s_atk=85 s_def=105 item=きのみジュース moves=いやしのすず,ちきゅうなげ,みらいよち,とっしん happiness=202 hidden_power=いわ/45
+
+party 2p: 3
+リザードン type=ほのお/ひこう lv=50 sex=m hp=11 atk=47 def=41 spe=189 s_atk=541 s_def=132 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=みず/65
+ベトベトン type=どく lv=50 sex=f hp=102 atk=110 def=95 spe=118 s_atk=94 s_def=56 item=きあいのハチマキ moves=だましうち,じばく,ほろびのうた,はらだいこ hidden_power=はがね/49
+メノクラゲ type=みず/どく lv=50 sex=f hp=83 atk=134 def=129 spe=117 s_atk=91 s_def=95 moves=ギガドレイン,やどりぎのタネ,でんじは,どくどく hidden_power=ひこう/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 38/39 => 254
+2p future_accuracy: 65/256 => yes
+replace: 1p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 207/256 => no
+1p damage: 12/39 => 228
+1p secondary: 113/256 => yes
+2p accuracy: 117/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move4
+2p accuracy: 217/256 => no

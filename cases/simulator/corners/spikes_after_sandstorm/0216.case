@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ライチュウ type=でんき lv=100 sex=m hp=16 atk=70 def=51 spe=135 s_atk=108 s_def=51 item=たべのこし moves=ちきゅうなげ,ふくろだたき,みらいよち,ふきとばし hidden_power=くさ/65
+メリープ type=でんき lv=50 sex=m hp=51 atk=85 def=50 spe=73 s_atk=62 s_def=46 moves=ちきゅうなげ,まきびし,はねる hidden_power=いわ/59
+レディアン type=ひこう/むし lv=50 sex=f hp=182 atk=57 def=81 spe=64 s_atk=109 s_def=124 moves=じこさいせい,あやしいひかり,がまん,こらえる hidden_power=はがね/37
+トサキント type=みず lv=50 sex=f hp=147 atk=42 def=92 spe=87 s_atk=72 s_def=47 item=せんせいのツメ moves=ふくろだたき,とっしん,ミラーコート,ギガドレイン happiness=188 hidden_power=あく/31
+
+party 2p: 3
+ウソッキー type=いわ lv=14 sex=f hp=101 atk=65 def=84 spe=102 s_atk=45 s_def=130 item=せんせいのツメ moves=ちきゅうなげ,はらだいこ,とっしん,バトンタッチ hidden_power=ほのお/44
+ウツドン type=くさ/どく lv=44 sex=m hp=51 atk=53 def=43 spe=61 s_atk=88 s_def=137 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=じめん/56
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=65 atk=80 def=114 spe=75 s_atk=129 s_def=47 moves=のろい,へんしん,ねむる,やどりぎのタネ hidden_power=むし/39
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 43/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move3 2p=move3
+replace: 1p=1
+
+turn 7
+choose: 1p=move4 2p=move1
+replace: 1p=4

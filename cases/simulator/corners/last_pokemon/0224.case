@@ -1,0 +1,20 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ドガース type=どく lv=50 sex=f hp=61 atk=41 def=95 spe=151 s_atk=40 s_def=56 moves=すてみタックル,じばく,まきつく,まもる hidden_power=どく/39
+
+party 2p: 1
+バリヤード type=エスパー lv=50 sex=m hp=36 atk=139 def=155 spe=104 s_atk=136 s_def=70 moves=どくどく,じばく,まきつく,みがわり hidden_power=エスパー/67
+
+turn 1
+choose: 1p=move1 2p=move1
+1p crit: 30/256 => no
+1p damage: 15/39 => 231
+2p accuracy: 216/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 12/256 => yes
+1p damage: 39/39 => 255

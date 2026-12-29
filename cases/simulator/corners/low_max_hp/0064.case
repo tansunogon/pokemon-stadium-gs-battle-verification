@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+サンド type=じめん lv=50 sex=f hp=13 atk=97 def=114 spe=113 s_atk=100 s_def=101 moves=のろい,どくのこな,みねうち,すなあらし hidden_power=かくとう/38
+エレブー type=でんき lv=5 sex=f hp=35 atk=160 def=96 spe=61 s_atk=62 s_def=106 moves=にほんばれ,どくのこな,はらだいこ,みがわり hidden_power=ほのお/36
+
+party 2p: 2
+マグマッグ type=ほのお lv=50 sex=f hp=13 atk=42 def=46 spe=71 s_atk=122 s_def=51 moves=ねむりごな,まきびし,うずしお,すなあらし hidden_power=あく/48
+ストライク type=ひこう/むし lv=5 sex=f hp=34 atk=96 def=87 spe=94 s_atk=140 s_def=154 moves=どくのこな,いたみわけ,あくむ,じこさいせい happiness=246 hidden_power=じめん/31
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move4
+1p accuracy: 192/256 => no
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 3/256 => yes
+1p damage: 28/39 => 244
+2p accuracy: 187/256 => yes
+2p sleep: 5/19 => 2
+replace: 2p=2
+
+turn 5
+choose: 1p=move2 2p=move3
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move2 2p=move3
+1p accuracy: 124/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2

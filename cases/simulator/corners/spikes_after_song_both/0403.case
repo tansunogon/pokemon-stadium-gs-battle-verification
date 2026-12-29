@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=100 atk=80 def=110 spe=26 s_atk=81 s_def=65 item=きのみジュース moves=ほろびのうた,バトンタッチ,やどりぎのタネ,ゆびをふる hidden_power=かくとう/67
+レアコイル type=でんき/はがね lv=55 sex=none hp=78 atk=110 def=100 spe=94 s_atk=102 s_def=99 moves=ちきゅうなげ,まきびし,でんじは,どくどく hidden_power=ドラゴン/40
+ピカチュウ type=でんき lv=50 sex=f hp=198 atk=69 def=83 spe=86 s_atk=127 s_def=54 item=おうごんのみ moves=なみのり,ほえる,みがわり,みねうち hidden_power=どく/44
+
+party 2p: 3
+ニャース type=ノーマル lv=86 sex=m hp=62 atk=109 def=99 spe=62 s_atk=68 s_def=115 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,だましうち happiness=161 hidden_power=いわ/64
+ギャラドス type=みず/ひこう lv=50 sex=f hp=108 atk=80 def=133 spe=55 s_atk=42 s_def=60 moves=はねる,ねむる,ほろびのうた,どろぼう happiness=8 hidden_power=ほのお/31
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=107 atk=116 def=84 spe=41 s_atk=55 s_def=52 moves=くろいまなざし,ちきゅうなげ,がまん,だましうち hidden_power=じめん/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move1
+1p metronome: ひっかく
+1p crit: 17/256 => yes
+1p damage: 8/39 => 224
+
+turn 6
+choose: 1p=move1 2p=move3
+2p bide_turns: 1/2 => 3

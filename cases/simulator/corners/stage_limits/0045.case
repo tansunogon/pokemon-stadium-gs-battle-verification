@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ゴースト type=どく/ゴースト lv=50 sex=f hp=505 atk=57 def=154 spe=56 s_atk=137 s_def=147 moves=あまいかおり,かげぶんしん,こうそくいどう,ドわすれ happiness=174 hidden_power=あく/44
+パラセクト type=くさ/むし lv=50 sex=f hp=612 atk=43 def=148 spe=111 s_atk=124 s_def=109 moves=なみのり,げんしのちから,こうそくいどう,しろいきり hidden_power=みず/46
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=496 atk=55 def=65 spe=90 s_atk=51 s_def=125 moves=かげぶんしん,こうそくいどう,なみのり,げんしのちから happiness=20 hidden_power=あく/42
+
+party 2p: 3
+パラセクト type=くさ/むし lv=50 sex=f hp=359 atk=119 def=79 spe=110 s_atk=43 s_def=64 moves=なきごえ,ちいさくなる,こうそくいどう,はがねのつばさ hidden_power=はがね/36
+レアコイル type=でんき/はがね lv=50 sex=none hp=681 atk=128 def=122 spe=54 s_atk=74 s_def=89 moves=こうそくいどう,げんしのちから,はがねのつばさ,はらだいこ happiness=215 hidden_power=はがね/46
+ニョロモ type=みず lv=50 sex=f hp=375 atk=42 def=118 spe=112 s_atk=134 s_def=108 moves=すなかけ,なみのり,はらだいこ,のろい hidden_power=エスパー/46
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 150/256 => no
+2p damage: 16/39 => 232
+2p accuracy: 155/256 => yes
+2p secondary: 3/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 94/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+2p crit: 99/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 171/256 => yes
+2p secondary: 25/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 251/256 => no
+2p damage: 23/39 => 239
+2p accuracy: 172/256 => no
+2p secondary: 26/256 => no
+
+turn 6
+choose: 1p=move3 2p=switch2
+
+turn 7
+choose: 1p=move1 2p=switch3
+
+turn 8
+choose: 1p=switch2 2p=move3
+
+turn 9
+choose: 1p=switch1 2p=move1

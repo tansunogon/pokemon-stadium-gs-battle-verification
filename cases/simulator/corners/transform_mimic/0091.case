@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+ゴルバット type=どく/ひこう lv=50 sex=f hp=223 atk=124 def=58 spe=150 s_atk=73 s_def=82 moves=スケッチ,うらみ,めざめるパワー,かなしばり hidden_power=じめん/37 pp=1,9,4,1
+シャワーズ type=みず lv=50 sex=m hp=224 atk=157 def=109 spe=141 s_atk=93 s_def=71 moves=テクスチャー,ものまね,たいあたり,へんしん happiness=128 hidden_power=ほのお/39 pp=5,9,6,5
+
+party 2p: 2
+ピクシー type=ノーマル lv=50 sex=f hp=168 atk=74 def=100 spe=96 s_atk=106 s_def=103 moves=オウムがえし,つるぎのまい,のろい,バトンタッチ happiness=5 hidden_power=でんき/42 pp=3,9,3,7
+サンダー type=でんき/ひこう lv=50 sex=none hp=244 atk=53 def=86 spe=98 s_atk=144 s_def=87 moves=テクスチャー２,ものまね,たいあたり,へんしん hidden_power=あく/52 pp=1,6,9,9
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 3/256 => yes
+1p damage: 11/39 => 227
+
+turn 3
+choose: 1p=move2 2p=move4
+1p spite: 2/4 => 3
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 7/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+1p accuracy: 99/256 => yes
+2p accuracy: 102/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 9/256 => yes
+2p spite: 4/4 => 5
+
+turn 8
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+1p spite: 3/4 => 4
+2p accuracy: 141/256 => no

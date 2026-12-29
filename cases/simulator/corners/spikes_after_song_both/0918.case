@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+コダック type=みず lv=14 sex=m hp=17 atk=43 def=51 spe=54 s_atk=73 s_def=77 item=せんせいのツメ moves=まきびし,ちきゅうなげ,バトンタッチ,ふきとばし hidden_power=ほのお/61
+イトマル type=どく/むし lv=50 sex=m hp=76 atk=107 def=73 spe=60 s_atk=99 s_def=77 moves=はねる,くろいまなざし,じたばた,ギガドレイン happiness=98 hidden_power=ドラゴン/56
+エーフィ type=エスパー lv=50 sex=m hp=189 atk=116 def=82 spe=69 s_atk=133 s_def=60 item=せんせいのツメ moves=はらだいこ,みねうち,ちきゅうなげ,いたみわけ hidden_power=こおり/43
+
+party 2p: 3
+ムチュール type=こおり/エスパー lv=50 sex=f hp=15 atk=98 def=111 spe=41 s_atk=93 s_def=103 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,はらだいこ,のろい happiness=203 hidden_power=あく/36
+ビリリダマ type=でんき lv=15 sex=none hp=190 atk=116 def=75 spe=199 s_atk=98 s_def=43 moves=ナイトヘッド,まきびし,はらだいこ,アンコール happiness=168 hidden_power=どく/38
+マグマッグ type=ほのお lv=50 sex=f hp=135 atk=48 def=86 spe=89 s_atk=50 s_def=80 item=きのみ moves=ほろびのうた,みねうち,へんしん,ミラーコート hidden_power=どく/45
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 168/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 24/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p quick_claw: 15/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move3
+1p quick_claw: 23/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3

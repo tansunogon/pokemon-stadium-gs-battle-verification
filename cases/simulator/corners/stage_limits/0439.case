@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+セレビィ type=くさ/エスパー lv=50 sex=none hp=244 atk=50 def=136 spe=88 s_atk=58 s_def=151 moves=つるぎのまい,はがねのつばさ,かげぶんしん,あまいかおり happiness=67 hidden_power=くさ/34
+ムチュール type=こおり/エスパー lv=50 sex=f hp=398 atk=106 def=117 spe=100 s_atk=46 s_def=59 moves=げんしのちから,とける,はがねのつばさ,くろいきり hidden_power=でんき/54
+ドガース type=どく lv=50 sex=f hp=450 atk=67 def=74 spe=158 s_atk=51 s_def=112 moves=いやなおと,じこあんじ,なきごえ,ちいさくなる hidden_power=はがね/36
+
+party 2p: 3
+フーディン type=エスパー lv=50 sex=f hp=522 atk=154 def=156 spe=157 s_atk=151 s_def=83 moves=のろい,すなかけ,かげぶんしん,げんしのちから happiness=135 hidden_power=ドラゴン/37
+ヤドラン type=みず/エスパー lv=50 sex=f hp=398 atk=99 def=70 spe=105 s_atk=146 s_def=79 moves=ドわすれ,つるぎのまい,はがねのつばさ,バトンタッチ happiness=247 hidden_power=はがね/35
+ブルー type=ノーマル lv=50 sex=f hp=447 atk=56 def=80 spe=136 s_atk=103 s_def=126 moves=ドわすれ,ちいさくなる,あまえる,のろい hidden_power=どく/32
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 33/256 => no
+1p damage: 32/39 => 248
+1p accuracy: 224/256 => no
+1p secondary: 7/256 => yes
+
+turn 2
+choose: 1p=move2 2p=switch2
+1p crit: 10/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 65/256 => yes
+1p secondary: 26/256 => no
+
+turn 3
+choose: 1p=move1 2p=move3
+2p crit: 229/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 96/256 => yes
+2p secondary: 124/256 => no
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 178/256 => yes
+2p secondary: 25/256 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 251/256 => no
+1p secondary: 104/256 => no
+
+turn 5
+choose: 1p=move3 2p=switch3
+
+turn 6
+choose: 1p=move2 2p=move4
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 239/256 => no
+1p secondary: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 47/256 => yes
+
+turn 9
+choose: 1p=move1 2p=move1

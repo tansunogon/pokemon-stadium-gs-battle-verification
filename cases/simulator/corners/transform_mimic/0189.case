@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+ウツボット type=くさ/どく lv=50 sex=m hp=251 atk=90 def=126 spe=77 s_atk=101 s_def=105 moves=へんしん,つるぎのまい,みがわり,バトンタッチ hidden_power=むし/64 pp=3,4,1,5
+ウソッキー type=いわ lv=50 sex=m hp=166 atk=140 def=69 spe=97 s_atk=150 s_def=102 moves=かなしばり,アンコール,たいあたり,つるぎのまい happiness=109 hidden_power=むし/61 pp=10,2,1,1
+ウツボット type=くさ/どく lv=50 sex=f hp=224 atk=137 def=86 spe=75 s_atk=91 s_def=81 moves=みがわり,じこあんじ,テクスチャー２,バトンタッチ happiness=46 hidden_power=エスパー/46 pp=8,7,3,6
+
+party 2p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=197 atk=66 def=105 spe=72 s_atk=125 s_def=102 moves=かなしばり,へんしん,スケッチ,めざめるパワー hidden_power=はがね/47 pp=1,3,1,4
+キマワリ type=くさ lv=50 sex=m hp=195 atk=126 def=95 spe=115 s_atk=90 s_def=158 moves=じこあんじ,オウムがえし,つるぎのまい,ほえる hidden_power=むし/62 pp=5,9,1,3
+ハガネール type=じめん/はがね lv=50 sex=f hp=294 atk=146 def=45 spe=59 s_atk=114 s_def=72 moves=めざめるパワー,スケッチ,かなしばり,ものまね happiness=51 hidden_power=こおり/39 pp=7,1,4,8
+
+turn 1
+choose: 1p=move3 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p
+1p force_switch: 3
+
+turn 4
+choose: 1p=move3 2p=move1
+2p crit: 201/256 => no
+2p damage: 33/39 => 249
+
+turn 5
+choose: 1p=move4 2p=move4
+1p force_switch: 1
+
+turn 6
+choose: 1p=move3 2p=switch2
+
+turn 7
+choose: 1p=move3 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 8
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+2p force_switch: 3

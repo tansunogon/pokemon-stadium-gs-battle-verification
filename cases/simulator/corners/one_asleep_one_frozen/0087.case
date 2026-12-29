@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+マルマイン type=でんき lv=50 sex=none hp=213 atk=63 def=43 spe=138 s_atk=54 s_def=68 item=やけたきのみ moves=ねごと,ほえる,いやしのすず,れいとうビーム hidden_power=むし/51
+サイホーン type=じめん/いわ lv=50 sex=m hp=172 atk=77 def=49 spe=144 s_atk=67 s_def=58 moves=せいなるほのお,トライアタック,いやしのすず,バトンタッチ happiness=19 hidden_power=ひこう/62
+コクーン type=どく/むし lv=50 sex=m hp=191 atk=157 def=120 spe=126 s_atk=84 s_def=79 item=やけたきのみ moves=ほえる,ねむる,にほんばれ,かえんぐるま happiness=86 hidden_power=こおり/62
+
+party 2p: 3
+ワンリキー type=かくとう lv=50 sex=m hp=290 atk=111 def=90 spe=125 s_atk=54 s_def=102 item=やけたきのみ moves=トライアタック,せいなるほのお,ねむりごな,ねむる hidden_power=いわ/46
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=176 atk=52 def=54 spe=136 s_atk=91 s_def=156 moves=ほえる,かえんぐるま,キノコのほうし,いやしのすず happiness=109 hidden_power=くさ/47
+アリゲイツ type=みず lv=50 sex=m hp=184 atk=149 def=153 spe=65 s_atk=145 s_def=68 moves=トライアタック,いびき,ねむりごな,れいとうビーム hidden_power=あく/51
+
+turn 1
+choose: 1p=switch3 2p=move3
+2p accuracy: 108/256 => yes
+2p sleep: 3/19 => 2
+
+turn 2
+choose: 1p=move2 2p=switch2
+
+turn 3
+choose: 1p=move2 2p=move1
+2p force_switch: 2
+
+turn 4
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 192/256 => no
+2p damage: 38/39 => 254
+2p secondary: 14/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=switch2 2p=move2
+2p crit: 16/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 25/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+2p force_switch: 3

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=33 atk=129 def=44 spe=121 s_atk=113 s_def=75 moves=でんじは,がまん,バトンタッチ,しんぴのまもり hidden_power=ドラゴン/51
+ニョロトノ type=みず lv=50 sex=m hp=58 atk=70 def=78 spe=63 s_atk=41 s_def=133 moves=リフレクター,あやしいひかり,のろい,ふみつけ hidden_power=かくとう/65
+リザードン type=ほのお/ひこう lv=50 sex=f hp=108 atk=142 def=53 spe=154 s_atk=151 s_def=119 item=にがいきのみ moves=ちょうおんぱ,のろい,ばくれつパンチ,ねむる hidden_power=いわ/47
+
+party 2p: 3
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=54 atk=82 def=108 spe=149 s_atk=117 s_def=119 item=きせきのみ moves=ちょうおんぱ,のろい,あやしいひかり,リフレクター happiness=184 hidden_power=あく/34
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=118 atk=130 def=74 spe=98 s_atk=49 s_def=148 item=きせきのみ moves=あばれる,リフレクター,ばくれつパンチ,しんぴのまもり hidden_power=むし/34
+ドガース type=どく lv=50 sex=m hp=53 atk=131 def=101 spe=57 s_atk=154 s_def=146 moves=リフレクター,ねむる,みがわり,ばくれつパンチ hidden_power=みず/51
+
+turn 1
+choose: 1p=move2 2p=switch3
+1p bide_turns: 1/2 => 3
+
+turn 2
+choose: 1p=move4 2p=move2
+
+turn 3
+choose: 1p=switch2 2p=move3
+
+turn 4
+choose: 1p=move2 2p=switch1
+1p confuse_turns: 3/4 => 4
+
+turn 5
+choose: 1p=move3 2p=move3
+2p confuse_turns: 3/4 => 4
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move3 2p=switch3
+1p confusion: 2/2 => no
+
+turn 7
+choose: 1p=switch3 2p=move3
+
+turn 8
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p accuracy: 6/256 => yes
+2p secondary: 256/256 => no

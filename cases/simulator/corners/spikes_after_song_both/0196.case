@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+バクフーン type=ほのお lv=29 sex=m hp=90 atk=91 def=65 spe=108 s_atk=114 s_def=138 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,とっしん hidden_power=かくとう/64
+コイル type=でんき/はがね lv=50 sex=none hp=156 atk=120 def=100 spe=56 s_atk=77 s_def=50 moves=はねる,ふくろだたき,しんぴのまもり,みがわり hidden_power=ゴースト/52
+サナギラス type=じめん/いわ lv=50 sex=f hp=68 atk=73 def=127 spe=55 s_atk=94 s_def=77 moves=カウンター,はかいこうせん,はらだいこ,しんぴのまもり happiness=229 hidden_power=いわ/39
+
+party 2p: 2
+キマワリ type=くさ lv=50 sex=f hp=31 atk=82 def=85 spe=88 s_atk=82 s_def=44 moves=ほろびのうた,バトンタッチ,ミラーコート,ふきとばし happiness=9 hidden_power=かくとう/43
+オタチ type=ノーマル lv=78 sex=m hp=75 atk=75 def=47 spe=140 s_atk=69 s_def=52 moves=ちきゅうなげ,まきびし,バトンタッチ,あやしいひかり hidden_power=どく/63
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

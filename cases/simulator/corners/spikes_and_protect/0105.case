@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ダグトリオ type=じめん lv=50 sex=f hp=114 atk=125 def=97 spe=26 s_atk=107 s_def=89 moves=ほろびのうた,バトンタッチ,まきつく,のろい hidden_power=でんき/50
+クラブ type=みず lv=50 sex=m hp=74 atk=76 def=88 spe=98 s_atk=96 s_def=88 moves=はねる,みらいよち,へんしん,だましうち hidden_power=いわ/52
+ロコン type=ほのお lv=50 sex=f hp=148 atk=120 def=101 spe=138 s_atk=58 s_def=83 item=きのみジュース moves=ほえる,いたみわけ,ねむる,ほろびのうた hidden_power=こおり/51
+
+party 2p: 2
+ポリゴン２ type=ノーマル lv=100 sex=none hp=148 atk=56 def=115 spe=149 s_atk=77 s_def=56 moves=まきびし,ナイトヘッド,へんしん,のろい hidden_power=ほのお/37
+サナギラス type=じめん/いわ lv=50 sex=m hp=196 atk=52 def=80 spe=135 s_atk=127 s_def=106 item=きせきのみ moves=はねる,こらえる,バトンタッチ,やどりぎのタネ happiness=248 hidden_power=こおり/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+2p protect: 241/255 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move2
+2p protect: 196/255 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+1p force_switch: 1

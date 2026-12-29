@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+トゲピー type=ノーマル lv=50 sex=m hp=35 atk=134 def=134 spe=80 s_atk=65 s_def=83 item=きのみ moves=ほろびのうた,バトンタッチ,がまん,まきつく hidden_power=ドラゴン/56
+コイキング type=みず lv=55 sex=m hp=142 atk=65 def=94 spe=148 s_atk=41 s_def=97 moves=ちきゅうなげ,まきびし,みらいよち,ゆびをふる hidden_power=エスパー/66
+ヒメグマ type=ノーマル lv=50 sex=m hp=120 atk=82 def=75 spe=52 s_atk=92 s_def=139 item=きせきのみ moves=カウンター,ふきとばし,たいあたり,アンコール hidden_power=どく/51
+
+party 2p: 4
+サンドパン type=じめん lv=34 sex=m hp=56 atk=100 def=139 spe=122 s_atk=125 s_def=122 moves=まきびし,ちきゅうなげ,バトンタッチ,みらいよち happiness=225 hidden_power=あく/66
+マリル type=みず lv=50 sex=m hp=153 atk=138 def=42 spe=114 s_atk=71 s_def=79 moves=はねる,あさのひざし,みらいよち,でんこうせっか hidden_power=あく/69
+メタモン type=ノーマル lv=50 sex=none hp=77 atk=83 def=47 spe=139 s_atk=44 s_def=106 moves=ふきとばし,とっしん,ふくろだたき,ねむる happiness=248 hidden_power=いわ/50
+ヒマナッツ type=くさ lv=50 sex=f hp=135 atk=95 def=121 spe=108 s_atk=107 s_def=117 moves=こらえる,アンコール,みねうち,だましうち happiness=229 hidden_power=でんき/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=4
+
+turn 5
+choose: 1p=move3 2p=move4
+2p crit: 11/256 => yes
+2p damage: 27/39 => 243
+1p crit: 17/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 236/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+2p encore_turns: 3/4 => 5
+1p crit: 2/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 156/256 => yes

@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ヒトカゲ type=ほのお lv=73 sex=m hp=114 atk=116 def=89 spe=38 s_atk=79 s_def=75 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,いたみわけ happiness=181 hidden_power=じめん/33
+タッツー type=みず lv=50 sex=m hp=164 atk=123 def=99 spe=64 s_atk=103 s_def=41 moves=はねる,すなあらし,みねうち,あさのひざし hidden_power=かくとう/57
+
+party 2p: 2
+デルビル type=ほのお/あく lv=50 sex=f hp=83 atk=90 def=128 spe=20 s_atk=44 s_def=135 item=きせきのみ moves=ほろびのうた,バトンタッチ,あさのひざし,でんこうせっか hidden_power=エスパー/35
+スターミー type=みず/エスパー lv=100 sex=none hp=79 atk=83 def=50 spe=101 s_atk=132 s_def=40 moves=ちきゅうなげ,まきびし,でんこうせっか,やどりぎのタネ happiness=133 hidden_power=あく/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

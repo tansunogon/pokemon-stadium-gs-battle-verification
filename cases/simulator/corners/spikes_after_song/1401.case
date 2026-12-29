@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ニョロトノ type=みず lv=50 sex=m hp=18 atk=45 def=51 spe=56 s_atk=82 s_def=126 item=きのみ moves=ほろびのうた,バトンタッチ,こうそくスピン,カウンター happiness=134 hidden_power=むし/58
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=187 atk=139 def=133 spe=58 s_atk=47 s_def=70 moves=はねる,あやしいひかり,こらえる,へんしん happiness=23 hidden_power=くさ/32
+
+party 2p: 2
+ププリン type=ノーマル lv=16 sex=m hp=117 atk=86 def=124 spe=130 s_atk=72 s_def=64 moves=まきびし,ちきゅうなげ,いやしのすず,ゆびをふる hidden_power=かくとう/68
+サナギラス type=じめん/いわ lv=50 sex=m hp=123 atk=110 def=63 spe=128 s_atk=104 s_def=69 item=おうごんのみ moves=はねる,どくどく,あやしいひかり,くろいまなざし happiness=162 hidden_power=ひこう/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+2p confuse_turns: 3/4 => 4
+1p confusion: 2/2 => no
+
+turn 6
+choose: 1p=move1 2p=switch1
+1p confusion: 1/2 => yes

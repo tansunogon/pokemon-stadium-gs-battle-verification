@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=50 sex=m hp=181 atk=84 def=110 spe=61 s_atk=109 s_def=135 moves=のろい,じこあんじ,かなしばり,たいあたり happiness=63 hidden_power=みず/66 pp=1,8,3,3
+サワムラー type=かくとう lv=50 sex=m hp=265 atk=47 def=61 spe=72 s_atk=84 s_def=60 moves=のろい,テクスチャー２,つるぎのまい,ほえる happiness=81 hidden_power=こおり/55 pp=1,4,3,6
+
+party 2p: 3
+カブトプス type=みず/いわ lv=50 sex=m hp=280 atk=121 def=115 spe=72 s_atk=41 s_def=70 moves=じこあんじ,ものまね,のろい,バトンタッチ hidden_power=でんき/66 pp=2,7,9,2
+ニドラン♀ type=どく lv=50 sex=f hp=190 atk=158 def=73 spe=130 s_atk=120 s_def=149 moves=つるぎのまい,へんしん,ものまね,スケッチ happiness=99 hidden_power=みず/64 pp=4,2,6,1
+バクフーン type=ほのお lv=50 sex=m hp=295 atk=54 def=115 spe=76 s_atk=119 s_def=124 moves=バトンタッチ,たいあたり,テクスチャー２,オウムがえし hidden_power=ひこう/51 pp=6,9,3,2
+
+turn 1
+choose: 1p=move3 2p=move4
+replace: 2p=3
+1p accuracy: 80/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p accuracy: 141/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 243/256 => no
+
+turn 4
+choose: 1p=move3 2p=move4
+1p accuracy: 109/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move3
+2p conversion2: はがね
+1p accuracy: 51/256 => yes
+1p disable_turns: 5/7 => 5
+
+turn 6
+choose: 1p=move4 2p=move2
+2p crit: 127/256 => no
+2p damage: 25/39 => 241
+2p accuracy: 180/256 => yes
+1p crit: 180/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 226/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move1
+replace: 2p=1
+
+turn 8
+choose: 1p=move4 2p=switch3
+1p crit: 2/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 33/256 => yes

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+サンド type=じめん lv=50 sex=m hp=43 atk=65 def=88 spe=148 s_atk=109 s_def=50 moves=ふみつけ,がまん,しんぴのまもり,のろい happiness=55 hidden_power=いわ/67
+ウリムー type=こおり/じめん lv=50 sex=m hp=30 atk=87 def=93 spe=158 s_atk=70 s_def=119 moves=まもる,がまん,しんぴのまもり,みがわり hidden_power=ドラゴン/65
+パルシェン type=みず/こおり lv=50 sex=m hp=67 atk=142 def=88 spe=127 s_atk=94 s_def=89 moves=あやしいひかり,しんぴのまもり,ちょうおんぱ,ふみつけ hidden_power=ゴースト/67
+
+party 2p: 3
+フリーザー type=こおり/ひこう lv=50 sex=none hp=57 atk=104 def=76 spe=49 s_atk=70 s_def=90 moves=バトンタッチ,でんじは,ふみつけ,のろい happiness=197 hidden_power=かくとう/60
+トサキント type=みず lv=50 sex=m hp=70 atk=131 def=124 spe=50 s_atk=132 s_def=77 moves=あばれる,まもる,ちょうおんぱ,のろい happiness=161 hidden_power=ゴースト/70
+パラセクト type=くさ/むし lv=50 sex=f hp=85 atk=118 def=127 spe=42 s_atk=84 s_def=91 item=きせきのみ moves=いばる,でんじは,ねむる,メロメロ hidden_power=ゴースト/45
+
+turn 1
+choose: 1p=switch3 2p=move1
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+1p confuse_turns: 1/4 => 2
+2p confusion: 2/2 => no
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move1
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move4
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=move1 2p=move4
+1p protect: 135/255 => yes

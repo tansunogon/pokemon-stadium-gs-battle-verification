@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+アズマオウ type=みず lv=50 sex=f hp=214 atk=78 def=83 spe=137 s_atk=159 s_def=132 moves=あばれる,ねむる,スケッチ,かなしばり happiness=116 hidden_power=でんき/38 pp=4,4,1,4
+コイル type=でんき/はがね lv=50 sex=none hp=320 atk=50 def=128 spe=133 s_atk=78 s_def=78 moves=れんぞくぎり,いかり,あばれる,がまん happiness=170 hidden_power=こおり/31 pp=1,3,2,1
+ヤドラン type=みず/エスパー lv=50 sex=f hp=311 atk=113 def=87 spe=145 s_atk=116 s_def=91 item=ふしぎなきのみ moves=ソーラービーム,アンコール,かなしばり,スケッチ happiness=36 hidden_power=くさ/37 pp=2,1,4,1
+
+party 2p: 3
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=280 atk=126 def=154 spe=66 s_atk=156 s_def=150 item=ふしぎなきのみ moves=いかり,れんぞくぎり,がまん,たいあたり hidden_power=あく/59 pp=1,4,2,2
+アーボ type=どく lv=50 sex=f hp=333 atk=128 def=150 spe=146 s_atk=80 s_def=43 moves=バトンタッチ,アンコール,ソーラービーム,れんぞくぎり hidden_power=エスパー/37 pp=1,2,4,1
+オムスター type=みず/いわ lv=50 sex=m hp=170 atk=96 def=68 spe=126 s_atk=91 s_def=154 moves=あばれる,みがわり,ソーラービーム,バトンタッチ hidden_power=かくとう/44 pp=1,3,3,2
+
+turn 1
+choose: 1p=move2 2p=move2
+2p crit: 34/256 => no
+2p accuracy: 224/256 => yes
+2p damage: 19/39 => 235
+
+turn 2
+choose: 1p=move4 2p=move2
+1p accuracy: 141/256 => no
+2p crit: 17/256 => yes
+2p accuracy: 109/256 => yes
+2p damage: 34/39 => 250
+
+turn 3
+choose: 1p=move4 2p=move1
+1p accuracy: 86/256 => yes
+1p disable_turns: 5/7 => 5
+2p crit: 236/256 => no
+2p damage: 2/39 => 218
+
+turn 4
+choose: 1p=move4 2p=switch3
+1p accuracy: 141/256 => no
+
+turn 5
+choose: 1p=move1 2p=move3
+1p rampage_turns: 2/2 => 3
+1p crit: 3/256 => yes
+1p damage: 35/39 => 251
+
+turn 6
+choose: 1p=none 2p=none
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+2p crit: 18/256 => no
+2p damage: 39/39 => 255
+
+turn 7
+choose: 1p=none 2p=move3
+1p rampage_confuse: 1/2 => 2
+1p crit: 7/256 => yes
+1p damage: 33/39 => 249
+
+turn 8
+choose: 1p=move4 2p=none
+1p confusion: 2/2 => no
+1p accuracy: 99/256 => yes
+1p disable_turns: 2/7 => 2

@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+カイリキー type=かくとう lv=50 sex=f hp=588 atk=45 def=108 spe=144 s_atk=145 s_def=48 moves=げんしのちから,いばる,あまえる,なきごえ happiness=113 hidden_power=じめん/39
+ハガネール type=じめん/はがね lv=50 sex=f hp=381 atk=77 def=159 spe=145 s_atk=92 s_def=153 moves=こうそくいどう,あまえる,ドわすれ,すなかけ hidden_power=いわ/42
+
+party 2p: 3
+ケンタロス type=ノーマル lv=50 sex=m hp=490 atk=150 def=150 spe=47 s_atk=108 s_def=63 moves=とける,オーロラビーム,バトンタッチ,かげぶんしん happiness=16 hidden_power=ゴースト/37
+ニョロゾ type=みず lv=50 sex=m hp=303 atk=98 def=159 spe=97 s_atk=103 s_def=119 moves=とける,つるぎのまい,シャドーボール,げんしのちから hidden_power=むし/64
+ニョロトノ type=みず lv=50 sex=f hp=206 atk=160 def=43 spe=50 s_atk=91 s_def=125 moves=ちいさくなる,なみのり,じこあんじ,はらだいこ hidden_power=むし/38
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 163/256 => no
+1p damage: 37/39 => 253
+1p secondary: 25/256 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 7/39 => 223
+1p secondary: 25/256 => yes
+2p crit: 126/256 => no
+2p damage: 21/39 => 237
+2p secondary: 11/256 => yes
+
+turn 3
+choose: 1p=move1 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move2
+1p accuracy: 191/256 => yes
+2p crit: 2/256 => yes
+2p damage: 30/39 => 246
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 172/256 => no
+
+turn 7
+choose: 1p=switch2 2p=move4
+
+turn 8
+choose: 1p=move3 2p=switch1
+
+turn 9
+choose: 1p=move1 2p=move4

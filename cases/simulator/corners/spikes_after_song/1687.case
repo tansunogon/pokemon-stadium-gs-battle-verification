@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=52 atk=115 def=49 spe=60 s_atk=91 s_def=66 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,リフレクター,ほえる happiness=177 hidden_power=むし/33
+フシギソウ type=くさ/どく lv=50 sex=m hp=89 atk=106 def=95 spe=120 s_atk=58 s_def=80 moves=はねる,こらえる,ミラーコート,おいうち hidden_power=むし/56
+
+party 2p: 4
+ジュゴン type=みず/こおり lv=50 sex=m hp=68 atk=136 def=92 spe=172 s_atk=67 s_def=81 moves=まきびし,ちきゅうなげ,のろい,でんじは hidden_power=じめん/54
+ケーシィ type=エスパー lv=50 sex=f hp=38 atk=98 def=119 spe=87 s_atk=69 s_def=74 item=きあいのハチマキ moves=はねる,しんぴのまもり,ふきとばし,きしかいせい happiness=112 hidden_power=むし/32
+マダツボミ type=くさ/どく lv=50 sex=m hp=173 atk=84 def=51 spe=140 s_atk=71 s_def=53 item=きあいのハチマキ moves=しんぴのまもり,みらいよち,バトンタッチ,まきびし hidden_power=くさ/54
+ヘルガー type=ほのお/あく lv=50 sex=f hp=198 atk=128 def=111 spe=117 s_atk=50 s_def=137 item=きのみ moves=ふきとばし,ねむる,やどりぎのタネ,ほえる hidden_power=ドラゴン/45
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 60/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+1p quick_claw: 3/256 => yes

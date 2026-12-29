@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=15 atk=119 def=135 spe=96 s_atk=71 s_def=121 moves=みらいよち,おいうち,ほろびのうた,どくどく happiness=138 hidden_power=ひこう/59
+
+party 2p: 2
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=13 atk=80 def=65 spe=55 s_atk=46 s_def=134 moves=じごくぐるま,まきつく,とっしん,だいばくはつ hidden_power=こおり/46
+ツボツボ type=むし/いわ lv=50 sex=f hp=60 atk=94 def=160 spe=73 s_atk=98 s_def=150 moves=のろい,とっしん,じばく,みちづれ hidden_power=じめん/39
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 16/256 => yes
+2p damage: 7/39 => 223

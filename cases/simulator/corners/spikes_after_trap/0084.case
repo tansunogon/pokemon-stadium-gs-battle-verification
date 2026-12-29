@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ベトベトン type=どく lv=15 sex=f hp=16 atk=105 def=90 spe=78 s_atk=117 s_def=132 item=たべのこし moves=ちきゅうなげ,ねむる,カウンター,しんぴのまもり hidden_power=エスパー/39
+ビードル type=どく/むし lv=92 sex=f hp=62 atk=5 def=999 spe=79 s_atk=5 s_def=999 moves=ナイトヘッド,まきびし,うずしお,はねる hidden_power=かくとう/47
+
+party 2p: 4
+ペルシアン type=ノーマル lv=15 sex=m hp=16 atk=78 def=43 spe=54 s_atk=46 s_def=88 item=せんせいのツメ moves=ちきゅうなげ,ふきとばし,カウンター,どくどく hidden_power=ゴースト/67
+チコリータ type=くさ lv=55 sex=m hp=96 atk=1 def=999 spe=69 s_atk=1 s_def=999 item=きあいのハチマキ moves=ナイトヘッド,まきびし,うずしお,はねる hidden_power=ドラゴン/67
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=179 atk=71 def=79 spe=66 s_atk=102 s_def=75 item=きせきのみ moves=しんぴのまもり,みらいよち,ふくろだたき,だいばくはつ hidden_power=ゴースト/68
+ケンタロス type=ノーマル lv=50 sex=m hp=108 atk=115 def=135 spe=64 s_atk=75 s_def=126 item=きあいのハチマキ moves=じこさいせい,がまん,あやしいひかり,いやしのすず hidden_power=むし/65
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 34/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p trap_turns: 2/4 => 4
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 17/39 => 233
+2p trap_turns: 4/4 => 6
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+2p crit: 12/256 => yes
+2p damage: 12/39 => 228
+replace: 1p=1 2p=4

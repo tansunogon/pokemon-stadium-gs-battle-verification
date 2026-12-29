@@ -1,0 +1,81 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ツボツボ type=むし/いわ lv=100 sex=m hp=955 atk=3 def=234 spe=998 s_atk=995 s_def=630 item=ピンクのリボン moves=ソーラービーム,つるぎのまい,たいあたり,じばく happiness=242 hidden_power=じめん/59
+リザード type=ほのお lv=100 sex=f hp=713 atk=971 def=114 spe=992 s_atk=447 s_def=31 item=みずたまリボン moves=めざめるパワー,やつあたり,トリプルキック,れんぞくぎり happiness=122 hidden_power=ひこう/34
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=630 atk=997 def=418 spe=16 s_atk=991 s_def=1 item=まがったスプーン moves=トリプルキック,なみのり,だいもんじ,やつあたり hidden_power=いわ/44
+サイホーン type=じめん/いわ lv=50 sex=m hp=542 atk=800 def=2 spe=2 s_atk=179 s_def=3 item=ながねぎ moves=れんぞくぎり,おんがえし,はかいこうせん,にほんばれ hidden_power=かくとう/51
+
+turn 1
+choose: 1p=move2 2p=move1
+2p accuracy: 6/256 => yes
+2p crit: 8/256 => yes
+2p damage: 39/39 => 255
+2p triple_kick: 2/3 => 2
+2p crit: 8/256 => yes
+2p damage: 35/39 => 251
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 16/256 => yes
+2p damage: 12/39 => 228
+
+turn 3
+choose: 1p=none 2p=move1
+1p crit: 18/256 => no
+1p damage: 19/39 => 235
+2p accuracy: 17/256 => yes
+2p crit: 7/256 => yes
+2p damage: 18/39 => 234
+2p triple_kick: 2/3 => 2
+2p crit: 8/256 => yes
+2p damage: 6/39 => 222
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 242/256 => no
+2p damage: 12/39 => 228
+2p accuracy: 251/256 => no
+2p secondary: 54/256 => no
+
+turn 5
+choose: 1p=none 2p=move1
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+2p accuracy: 229/256 => yes
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p triple_kick: 3/3 => 3
+2p crit: 18/256 => no
+2p damage: 26/39 => 242
+2p crit: 61/256 => no
+2p damage: 31/39 => 247
+
+turn 6
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+replace: 1p=2
+
+turn 7
+choose: 1p=move4 2p=move3
+1p crit: 13/256 => yes
+1p accuracy: 44/256 => yes
+1p damage: 34/39 => 250
+2p crit: 4/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 71/256 => yes
+2p secondary: 23/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 142/256 => no
+1p damage: 24/39 => 240
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p accuracy: 166/256 => yes
+2p secondary: 25/256 => yes

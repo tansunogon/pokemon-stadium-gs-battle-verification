@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+コンパン type=どく/むし lv=50 sex=f hp=87 atk=74 def=58 spe=14 s_atk=113 s_def=120 moves=ほろびのうた,バトンタッチ,こらえる,あやしいひかり hidden_power=いわ/42
+ヒメグマ type=ノーマル lv=50 sex=f hp=103 atk=99 def=127 spe=44 s_atk=63 s_def=69 moves=はねる,みらいよち,ギガドレイン,ミラーコート happiness=36 hidden_power=かくとう/33
+フリーザー type=こおり/ひこう lv=50 sex=none hp=134 atk=66 def=65 spe=108 s_atk=78 s_def=97 item=きのみジュース moves=はかいこうせん,ねむる,じたばた,でんこうせっか hidden_power=ほのお/41
+ドガース type=どく lv=50 sex=f hp=187 atk=62 def=62 spe=62 s_atk=57 s_def=124 item=せんせいのツメ moves=たいあたり,まもる,なみのり,やどりぎのタネ happiness=35 hidden_power=どく/42
+
+party 2p: 3
+フォレトス type=むし/はがね lv=85 sex=f hp=187 atk=106 def=64 spe=125 s_atk=71 s_def=63 moves=まきびし,ナイトヘッド,やどりぎのタネ,みらいよち happiness=126 hidden_power=くさ/41
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=97 atk=57 def=50 spe=106 s_atk=75 s_def=43 item=きあいのハチマキ moves=はねる,みきり,みねうち,バトンタッチ hidden_power=ひこう/34
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=82 atk=83 def=140 spe=104 s_atk=86 s_def=42 item=きせきのみ moves=じばく,きしかいせい,ミラーコート,いやしのすず hidden_power=じめん/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move2
+2p protect: 135/255 => yes
+replace: 1p=3
+1p future_damage: 27/39 => 243
+
+turn 6
+choose: 1p=move1 2p=move2
+2p protect: 128/255 => no
+1p crit: 256/256 => no
+1p damage: 5/39 => 221
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 53/256 => no
+2p damage: 16/39 => 232
+
+turn 8
+choose: 1p=move1 2p=move2
+2p protect: 146/255 => yes
+1p crit: 2/256 => yes
+1p damage: 31/39 => 247

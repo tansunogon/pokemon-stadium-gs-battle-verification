@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ウパー type=みず/じめん lv=50 sex=m hp=227 atk=129 def=147 spe=60 s_atk=113 s_def=160 moves=くろいきり,はらだいこ,なみのり,バトンタッチ hidden_power=かくとう/52
+ビードル type=どく/むし lv=50 sex=f hp=442 atk=123 def=111 spe=56 s_atk=81 s_def=85 moves=こうそくいどう,ちいさくなる,バトンタッチ,あまえる happiness=241 hidden_power=いわ/44
+ワニノコ type=みず lv=50 sex=m hp=372 atk=126 def=139 spe=142 s_atk=75 s_def=63 moves=なみのり,バトンタッチ,ドわすれ,つるぎのまい hidden_power=こおり/66
+
+party 2p: 2
+ピッピ type=ノーマル lv=50 sex=f hp=610 atk=95 def=87 spe=76 s_atk=96 s_def=153 moves=ちいさくなる,あまえる,しろいきり,こうそくいどう hidden_power=ほのお/51
+エレブー type=でんき lv=50 sex=f hp=446 atk=74 def=56 spe=104 s_atk=137 s_def=129 moves=あまいかおり,あまえる,じこあんじ,こうそくいどう happiness=119 hidden_power=はがね/47
+
+turn 1
+choose: 1p=move4 2p=move3
+replace: 1p=2
+
+turn 2
+choose: 1p=move3 2p=move2
+replace: 1p=1
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move4 2p=move2
+replace: 1p=2
+
+turn 5
+choose: 1p=move2 2p=switch2
+
+turn 6
+choose: 1p=move1 2p=switch1
+
+turn 7
+choose: 1p=move2 2p=move3
+
+turn 8
+choose: 1p=move4 2p=switch2
+
+turn 9
+choose: 1p=move4 2p=move1
+2p accuracy: 119/256 => yes

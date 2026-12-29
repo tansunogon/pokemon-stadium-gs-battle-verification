@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+オコリザル type=かくとう lv=50 sex=m hp=84 atk=65 def=111 spe=40 s_atk=76 s_def=149 item=にがいきのみ moves=ちょうおんぱ,リフレクター,ばくれつパンチ,いばる hidden_power=かくとう/56
+ブラッキー type=あく lv=50 sex=m hp=49 atk=153 def=86 spe=47 s_atk=62 s_def=54 item=おうじゃのしるし moves=ねむる,メロメロ,あばれる,のろい hidden_power=こおり/44
+サイホーン type=じめん/いわ lv=50 sex=f hp=119 atk=44 def=159 spe=63 s_atk=53 s_def=85 item=きせきのみ moves=いばる,のろい,ばくれつパンチ,でんじは happiness=111 hidden_power=いわ/47
+
+party 2p: 3
+ブーバー type=ほのお lv=50 sex=f hp=80 atk=82 def=115 spe=100 s_atk=95 s_def=58 item=きせきのみ moves=メロメロ,ふみつけ,バトンタッチ,がまん happiness=163 hidden_power=くさ/31
+フリーザー type=こおり/ひこう lv=50 sex=none hp=75 atk=117 def=111 spe=148 s_atk=137 s_def=82 item=にがいきのみ moves=ふみつけ,ちょうおんぱ,メロメロ,のろい hidden_power=ゴースト/56
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=71 atk=108 def=92 spe=72 s_atk=149 s_def=119 moves=ちょうおんぱ,いばる,ばくれつパンチ,ねむる hidden_power=ゴースト/37
+
+turn 1
+choose: 1p=move4 2p=switch2
+1p accuracy: 229/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 2
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+1p accuracy: 36/256 => yes
+1p secondary: 45/256 => yes
+1p confuse_turns: 4/4 => 5
+
+turn 3
+choose: 1p=move1 2p=move2
+2p confusion: 2/2 => no
+2p accuracy: 252/256 => no
+1p accuracy: 141/256 => no
+
+turn 4
+choose: 1p=move4 2p=move1
+2p confusion: 1/2 => yes
+replace: 2p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+2p bide_turns: 2/2 => 4
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+1p accuracy: 42/256 => yes
+1p secondary: 171/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=switch3 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 1p=2

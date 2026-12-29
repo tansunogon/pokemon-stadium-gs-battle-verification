@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+プクリン type=ノーマル lv=50 sex=f hp=163 atk=97 def=125 spe=64 s_atk=139 s_def=125 item=きせきのみ moves=いびき,れいとうビーム,みがわり,ほえる hidden_power=かくとう/57
+ヒメグマ type=ノーマル lv=50 sex=f hp=232 atk=149 def=80 spe=88 s_atk=158 s_def=101 moves=いびき,トライアタック,バトンタッチ,にほんばれ happiness=136 hidden_power=はがね/39
+ブラッキー type=あく lv=50 sex=f hp=158 atk=73 def=127 spe=53 s_atk=53 s_def=66 moves=にほんばれ,ねむる,バトンタッチ,れいとうビーム hidden_power=はがね/47
+
+party 2p: 3
+マリルリ type=みず lv=50 sex=f hp=201 atk=158 def=66 spe=160 s_atk=62 s_def=157 moves=かえんぐるま,いやしのすず,ねむる,れいとうビーム happiness=204 hidden_power=くさ/46
+ヤドキング type=みず/エスパー lv=50 sex=f hp=272 atk=80 def=152 spe=97 s_atk=51 s_def=114 item=やけたきのみ moves=にほんばれ,ねむる,ほえる,せいなるほのお happiness=208 hidden_power=でんき/31
+モンジャラ type=くさ lv=50 sex=f hp=183 atk=92 def=144 spe=54 s_atk=97 s_def=86 item=やけたきのみ moves=せいなるほのお,れいとうビーム,バトンタッチ,いびき happiness=173 hidden_power=ドラゴン/35
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 2/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 3/256 => yes
+
+turn 2
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=1
+
+turn 4
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+2p thaw: 107/256 => no
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 2/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 6/256 => yes
+2p thaw: 17/256 => yes
+
+turn 6
+choose: 1p=switch1 2p=move3
+
+turn 7
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 74/256 => yes
+
+turn 8
+choose: 1p=move4 2p=switch2
+1p force_switch: 3

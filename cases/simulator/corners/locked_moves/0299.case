@@ -1,0 +1,76 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+アーボック type=どく lv=50 sex=m hp=177 atk=131 def=85 spe=135 s_atk=96 s_def=64 item=きせきのみ moves=れいとうビーム,かなしばり,はなびらのまい,れんぞくぎり hidden_power=むし/58
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=298 atk=135 def=40 spe=112 s_atk=90 s_def=61 moves=れいとうビーム,しんぴのまもり,まもる,ふみつけ hidden_power=みず/61
+メノクラゲ type=みず/どく lv=50 sex=m hp=291 atk=135 def=86 spe=40 s_atk=95 s_def=150 item=おうじゃのしるし moves=まもる,あばれる,あやしいひかり,ふみつけ happiness=0 hidden_power=ドラゴン/59
+
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=263 atk=151 def=152 spe=135 s_atk=146 s_def=108 moves=でんじは,まもる,げきりん,あやしいひかり happiness=226 hidden_power=みず/66
+マルマイン type=でんき lv=50 sex=none hp=251 atk=126 def=140 spe=132 s_atk=42 s_def=111 moves=ほえる,あやしいひかり,でんじは,はかいこうせん happiness=151 hidden_power=あく/57
+
+turn 1
+choose: 1p=move1 2p=move4
+both speed_tie: 2/2 => 2p
+2p confuse_turns: 1/4 => 2
+1p crit: 235/256 => no
+1p damage: 9/39 => 225
+1p secondary: 20/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 24/256 => yes
+1p disable_turns: 4/7 => 4
+2p thaw: 10/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 7/256 => yes
+1p damage: 7/39 => 223
+1p secondary: 205/256 => no
+2p rampage_turns: 1/2 => 2
+2p crit: 11/256 => yes
+2p damage: 14/39 => 230
+
+turn 4
+choose: 1p=switch3 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 203/256 => no
+2p damage: 7/39 => 223
+
+turn 5
+choose: 1p=move2 2p=move2
+2p confusion: 2/2 => no
+2p protect: 104/255 => yes
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+
+turn 6
+choose: 1p=none 2p=move3
+2p confusion: 2/2 => no
+2p rampage_turns: 2/2 => 3
+2p crit: 2/256 => yes
+2p damage: 30/39 => 246
+1p crit: 17/256 => yes
+1p damage: 27/39 => 243
+1p kings_rock: 13/256 => yes
+
+turn 7
+choose: 1p=none 2p=none
+2p crit: 8/256 => yes
+2p damage: 16/39 => 232
+1p rampage_confuse: 1/2 => 2
+1p crit: 12/256 => yes
+1p damage: 1/39 => 217
+1p kings_rock: 10/256 => yes
+
+turn 8
+choose: 1p=move3 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+1p confusion: 1/2 => yes

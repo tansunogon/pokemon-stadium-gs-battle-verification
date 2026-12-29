@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+ズバット type=どく/ひこう lv=50 sex=m hp=233 atk=70 def=68 spe=151 s_atk=98 s_def=136 moves=しんぴのまもり,リフレクター,たいあたり,ねむりごな hidden_power=かくとう/64
+ゴルダック type=みず lv=50 sex=f hp=230 atk=96 def=87 spe=104 s_atk=142 s_def=86 moves=ねむりごな,あやしいひかり,しんぴのまもり,まきびし happiness=146 hidden_power=こおり/41
+ハリーセン type=みず/どく lv=50 sex=f hp=178 atk=117 def=77 spe=110 s_atk=102 s_def=130 moves=あやしいひかり,まきびし,ほえる,しんぴのまもり happiness=123 hidden_power=みず/42
+
+party 2p: 3
+カイリキー type=かくとう lv=50 sex=m hp=259 atk=99 def=141 spe=160 s_atk=128 s_def=143 moves=ねむりごな,こうそくスピン,どくどく,しんぴのまもり hidden_power=はがね/67
+スリーパー type=エスパー lv=50 sex=m hp=163 atk=44 def=94 spe=135 s_atk=52 s_def=146 moves=まきびし,こうそくスピン,ねむりごな,しんぴのまもり hidden_power=かくとう/66
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=258 atk=124 def=103 spe=129 s_atk=105 s_def=151 moves=こうそくスピン,リフレクター,たいあたり,ほえる hidden_power=どく/69
+
+turn 1
+choose: 1p=move1 2p=switch3
+
+turn 2
+choose: 1p=switch3 2p=move4
+2p force_switch: 1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p crit: 245/256 => no
+1p damage: 6/39 => 222
+1p accuracy: 189/256 => yes
+2p crit: 238/256 => no
+2p damage: 25/39 => 241
+
+turn 4
+choose: 1p=switch2 2p=move2
+
+turn 5
+choose: 1p=move2 2p=switch2
+1p confuse_turns: 1/4 => 2
+
+turn 6
+choose: 1p=move3 2p=move4
+2p confusion: 2/2 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 22/256 => no
+2p damage: 1/39 => 217
+1p accuracy: 231/256 => no
+
+turn 8
+choose: 1p=switch1 2p=move3
+2p accuracy: 228/256 => no
+
+turn 9
+choose: 1p=switch2 2p=move4
+
+turn 10
+choose: 1p=move4 2p=switch1

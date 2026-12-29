@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウソッキー type=いわ lv=50 sex=m hp=11 atk=85 def=47 spe=46 s_atk=127 s_def=107 item=きのみジュース moves=ほろびのうた,バトンタッチ,でんこうせっか,みねうち hidden_power=じめん/51
+ドククラゲ type=みず/どく lv=50 sex=f hp=149 atk=115 def=139 spe=124 s_atk=87 s_def=106 moves=はねる,ふくろだたき,まきびし,バトンタッチ happiness=19 hidden_power=むし/46
+クロバット type=どく/ひこう lv=50 sex=m hp=131 atk=116 def=63 spe=82 s_atk=84 s_def=57 moves=みちづれ,じたばた,へんしん,こうそくスピン happiness=250 hidden_power=でんき/52
+フシギバナ type=くさ/どく lv=50 sex=m hp=106 atk=82 def=62 spe=72 s_atk=119 s_def=92 item=おうごんのみ moves=リフレクター,じたばた,ほえる,バトンタッチ hidden_power=あく/31
+
+party 2p: 3
+ゴマゾウ type=じめん lv=10 sex=m hp=73 atk=126 def=40 spe=122 s_atk=114 s_def=125 moves=まきびし,ナイトヘッド,ギガドレイン,なみのり hidden_power=ドラゴン/69
+アーボ type=どく lv=50 sex=f hp=139 atk=74 def=96 spe=118 s_atk=77 s_def=137 item=たべのこし moves=はねる,すなあらし,のろい,でんじは hidden_power=むし/43
+メノクラゲ type=みず/どく lv=50 sex=m hp=170 atk=74 def=78 spe=88 s_atk=103 s_def=44 moves=こらえる,じたばた,でんこうせっか,くろいまなざし hidden_power=でんき/55
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+1p paralysis: 23/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p

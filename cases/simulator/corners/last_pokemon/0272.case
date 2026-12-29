@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+メガニウム type=くさ lv=50 sex=m hp=66 atk=50 def=57 spe=154 s_atk=137 s_def=157 moves=ほろびのうた,のろい,じばく,やどりぎのタネ hidden_power=かくとう/34
+
+party 2p: 2
+ウツドン type=くさ/どく lv=50 sex=f hp=43 atk=103 def=50 spe=120 s_atk=102 s_def=43 moves=のろい,じばく,どくどく,おいうち hidden_power=はがね/39
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=68 atk=154 def=133 spe=143 s_atk=117 s_def=122 item=きあいのハチマキ moves=やどりぎのタネ,じごくぐるま,おいうち,ほろびのうた happiness=220 hidden_power=はがね/39
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 44/256 => no
+2p damage: 4/39 => 220

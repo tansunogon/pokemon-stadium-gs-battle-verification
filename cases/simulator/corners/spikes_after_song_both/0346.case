@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ライコウ type=でんき lv=16 sex=none hp=16 atk=92 def=99 spe=173 s_atk=111 s_def=67 item=おうごんのみ moves=まきびし,ちきゅうなげ,バトンタッチ,ふきとばし happiness=106 hidden_power=ドラゴン/45
+ニョロゾ type=みず lv=50 sex=f hp=147 atk=94 def=81 spe=58 s_atk=63 s_def=58 moves=はねる,みらいよち,みちづれ,じばく happiness=32 hidden_power=くさ/32
+
+party 2p: 2
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=17 atk=99 def=87 spe=86 s_atk=114 s_def=61 moves=ほろびのうた,バトンタッチ,ちきゅうなげ,すなあらし happiness=82 hidden_power=くさ/67
+シェルダー type=みず lv=15 sex=f hp=99 atk=78 def=130 spe=197 s_atk=64 s_def=118 moves=ちきゅうなげ,まきびし,ふきとばし,ギガドレイン hidden_power=くさ/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

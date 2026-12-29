@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ウリムー type=こおり/じめん lv=50 sex=m hp=105 atk=75 def=97 spe=43 s_atk=51 s_def=42 item=たべのこし moves=ほろびのうた,バトンタッチ,どくどく,みがわり hidden_power=いわ/66
+ヌオー type=みず/じめん lv=14 sex=m hp=63 atk=88 def=58 spe=191 s_atk=40 s_def=140 moves=ちきゅうなげ,まきびし,ねむる,おいうち hidden_power=でんき/67
+キマワリ type=くさ lv=50 sex=m hp=99 atk=71 def=113 spe=133 s_atk=84 s_def=70 item=せんせいのツメ moves=ほろびのうた,でんこうせっか,だましうち,きしかいせい hidden_power=でんき/60
+
+party 2p: 4
+リングマ type=ノーマル lv=100 sex=f hp=16 atk=70 def=77 spe=175 s_atk=100 s_def=105 item=おうごんのみ moves=まきびし,ちきゅうなげ,バトンタッチ,リフレクター hidden_power=はがね/45
+アリゲイツ type=みず lv=50 sex=m hp=169 atk=87 def=86 spe=140 s_atk=73 s_def=88 moves=はねる,でんこうせっか,だましうち,みねうち hidden_power=ひこう/63
+ドククラゲ type=みず/どく lv=50 sex=f hp=92 atk=100 def=102 spe=76 s_atk=48 s_def=125 moves=ゆびをふる,おいうち,ねむる,いたみわけ hidden_power=ほのお/42
+ゴルバット type=どく/ひこう lv=50 sex=f hp=107 atk=43 def=100 spe=80 s_atk=80 s_def=49 item=たべのこし moves=でんこうせっか,バトンタッチ,あやしいひかり,なみのり happiness=30 hidden_power=あく/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 10/256 => yes
+1p damage: 38/39 => 254
+2p metronome: はがねのつばさ
+2p crit: 5/256 => yes
+2p damage: 38/39 => 254
+2p accuracy: 205/256 => yes
+2p secondary: 173/256 => no
+
+turn 6
+choose: 1p=move4 2p=move4
+1p quick_claw: 9/256 => yes

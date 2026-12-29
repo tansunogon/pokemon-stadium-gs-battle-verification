@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+カイロス type=むし lv=50 sex=m hp=82 atk=130 def=44 spe=49 s_atk=65 s_def=56 moves=みがわり,じばく,どくどく,にどげり hidden_power=じめん/52
+チョンチー type=みず/でんき lv=50 sex=m hp=101 atk=111 def=81 spe=115 s_atk=114 s_def=102 item=おうじゃのしるし moves=どくどく,カウンター,じばく,みがわり hidden_power=あく/56
+
+party 2p: 2
+ミュウツー type=エスパー lv=50 sex=none hp=114 atk=144 def=130 spe=96 s_atk=43 s_def=148 moves=がまん,みねうち,みがわり,にどげり hidden_power=むし/57
+ポニータ type=ほのお lv=50 sex=f hp=75 atk=112 def=42 spe=126 s_atk=96 s_def=121 moves=やどりぎのタネ,にどげり,みがわり,バトンタッチ happiness=157 hidden_power=こおり/31
+
+turn 1
+choose: 1p=move4 2p=move2
+2p crit: 157/256 => no
+2p damage: 20/39 => 236
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+1p crit: 23/256 => no
+1p damage: 32/39 => 248
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 39/256 => no
+2p damage: 32/39 => 248
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
+replace: 1p=2
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 17/256 => yes
+1p damage: 25/39 => 241
+1p kings_rock: 30/256 => yes

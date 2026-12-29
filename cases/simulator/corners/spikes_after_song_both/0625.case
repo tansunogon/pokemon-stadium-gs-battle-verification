@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+トゲピー type=ノーマル lv=50 sex=f hp=13 atk=109 def=102 spe=58 s_atk=62 s_def=111 item=きせきのみ moves=ほろびのうた,バトンタッチ,みがわり,がまん hidden_power=かくとう/47
+スターミー type=みず/エスパー lv=50 sex=none hp=151 atk=117 def=57 spe=91 s_atk=127 s_def=127 moves=ちきゅうなげ,まきびし,ミラーコート,どくどく hidden_power=ひこう/44
+ハピナス type=ノーマル lv=50 sex=f hp=87 atk=120 def=90 spe=123 s_atk=127 s_def=89 item=おうごんのみ moves=でんこうせっか,カウンター,なみのり,ゆびをふる happiness=215 hidden_power=ゴースト/38
+
+party 2p: 4
+ナッシー type=くさ/エスパー lv=10 sex=f hp=57 atk=48 def=94 spe=83 s_atk=47 s_def=90 moves=まきびし,ちきゅうなげ,バトンタッチ,リフレクター hidden_power=ドラゴン/34
+パルシェン type=みず/こおり lv=50 sex=m hp=191 atk=111 def=128 spe=50 s_atk=138 s_def=60 moves=はねる,ギガドレイン,はかいこうせん,くろいまなざし happiness=18 hidden_power=くさ/52
+ケーシィ type=エスパー lv=50 sex=m hp=136 atk=43 def=56 spe=117 s_atk=55 s_def=88 moves=いやしのすず,たいあたり,みちづれ,バトンタッチ hidden_power=かくとう/46
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=182 atk=85 def=59 spe=54 s_atk=47 s_def=102 item=きせきのみ moves=あやしいひかり,みらいよち,カウンター,アンコール happiness=142 hidden_power=みず/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 14/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 143/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+1p metronome: スモッグ
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+1p accuracy: 84/256 => yes
+1p secondary: 102/256 => yes
+replace: 2p=4

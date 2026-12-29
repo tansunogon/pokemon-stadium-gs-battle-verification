@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+バタフリー type=ひこう/むし lv=50 sex=f hp=32 atk=146 def=99 spe=110 s_atk=64 s_def=120 item=きあいのハチマキ moves=みちづれ,じばく,みらいよち,みがわり happiness=201 hidden_power=むし/31
+イノムー type=こおり/じめん lv=50 sex=f hp=55 atk=112 def=140 spe=106 s_atk=87 s_def=135 moves=みらいよち,れんぞくパンチ,じばく,みちづれ hidden_power=みず/45
+オオタチ type=ノーマル lv=50 sex=f hp=60 atk=78 def=91 spe=98 s_atk=52 s_def=64 item=せんせいのツメ moves=みらいよち,みちづれ,れんぞくパンチ,みがわり hidden_power=ひこう/49
+
+party 2p: 3
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=43 atk=47 def=126 spe=78 s_atk=155 s_def=158 item=せんせいのツメ moves=れんぞくパンチ,おいうち,みちづれ,やどりぎのタネ happiness=223 hidden_power=どく/48
+ハピナス type=ノーマル lv=50 sex=f hp=22 atk=50 def=89 spe=121 s_atk=144 s_def=79 item=せんせいのツメ moves=みちづれ,やどりぎのタネ,どくどく,はかいこうせん hidden_power=こおり/57
+フシギバナ type=くさ/どく lv=50 sex=f hp=53 atk=56 def=79 spe=112 s_atk=138 s_def=49 item=きあいのハチマキ moves=おいうち,みちづれ,じばく,どくどく hidden_power=じめん/36
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 47/256 => yes
+2p crit: 56/256 => no
+2p damage: 6/39 => 222
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+1p crit: 71/256 => no
+1p damage: 33/39 => 249
+replace: 1p=2 2p=3
+
+turn 3
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=3 2p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+both claw_order: 1/2 => 1p
+1p quick_claw: 60/256 => yes
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p accuracy: 116/256 => yes

@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ビリリダマ type=でんき lv=50 sex=none hp=57 atk=74 def=130 spe=30 s_atk=48 s_def=137 item=おうごんのみ moves=ほろびのうた,バトンタッチ,ゆびをふる,じこさいせい hidden_power=はがね/56
+ユンゲラー type=エスパー lv=14 sex=m hp=200 atk=51 def=82 spe=92 s_atk=59 s_def=124 moves=ちきゅうなげ,まきびし,ふきとばし,あさのひざし hidden_power=あく/63
+
+party 2p: 3
+ツボツボ type=むし/いわ lv=50 sex=f hp=15 atk=69 def=119 spe=67 s_atk=122 s_def=124 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,ねむる happiness=163 hidden_power=じめん/31
+メノクラゲ type=みず/どく lv=50 sex=m hp=140 atk=127 def=57 spe=111 s_atk=87 s_def=134 moves=はねる,みねうち,まきびし,しんぴのまもり hidden_power=でんき/57
+ヘルガー type=ほのお/あく lv=50 sex=f hp=128 atk=136 def=115 spe=108 s_atk=112 s_def=90 moves=でんじは,じたばた,ねむりごな,あさのひざし hidden_power=かくとう/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

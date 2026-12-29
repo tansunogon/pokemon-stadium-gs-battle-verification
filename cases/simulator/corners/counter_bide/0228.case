@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 2
+ニューラ type=こおり/あく lv=50 sex=f hp=282 atk=45 def=105 spe=86 s_atk=109 s_def=115 item=きあいのハチマキ moves=こらえる,がまん,いかり,にどげり happiness=205 hidden_power=ひこう/35
+ポニータ type=ほのお lv=50 sex=f hp=255 atk=156 def=132 spe=42 s_atk=152 s_def=98 moves=たいあたり,なみのり,みがわり,ミラーコート hidden_power=みず/34
+
+party 2p: 2
+ウツボット type=くさ/どく lv=50 sex=f hp=232 atk=123 def=42 spe=144 s_atk=52 s_def=158 item=きあいのハチマキ moves=こらえる,ミラーコート,じしん,いかり hidden_power=いわ/36
+アリアドス type=どく/むし lv=50 sex=f hp=184 atk=46 def=120 spe=42 s_atk=58 s_def=42 item=きあいのハチマキ moves=いかり,にどげり,なみのり,こらえる happiness=28 hidden_power=ドラゴン/43
+
+turn 1
+choose: 1p=move2 2p=move2
+1p bide_turns: 2/2 => 4
+
+turn 2
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+2p secondary: 35/256 => no
+
+turn 3
+choose: 1p=move2 2p=move3
+2p crit: 69/256 => no
+2p damage: 35/39 => 251
+2p secondary: 183/256 => no
+
+turn 4
+choose: 1p=move2 2p=move2
+2p focus_band: 255/256 => no
+replace: 2p=2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 172/256 => no
+1p damage: 29/39 => 245
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move1 2p=move4
+1p protect: 225/255 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+1p crit: 5/256 => yes
+1p damage: 37/39 => 253
+2p crit: 57/256 => no
+2p damage: 5/39 => 221
+
+turn 8
+choose: 1p=move2 2p=move2
+1p bide_turns: 1/2 => 3
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p crit: 6/256 => yes
+2p damage: 3/39 => 219

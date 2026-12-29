@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ベトベター type=どく lv=50 sex=m hp=11 atk=50 def=104 spe=18 s_atk=59 s_def=45 item=たべのこし moves=ほろびのうた,バトンタッチ,ほえる,みらいよち happiness=216 hidden_power=ドラゴン/55
+カブト type=みず/いわ lv=50 sex=m hp=137 atk=102 def=130 spe=97 s_atk=134 s_def=108 moves=はねる,ねむる,ミラーコート,こらえる happiness=94 hidden_power=むし/51
+
+party 2p: 4
+エーフィ type=エスパー lv=10 sex=m hp=81 atk=136 def=71 spe=93 s_atk=128 s_def=97 moves=まきびし,ちきゅうなげ,はかいこうせん,みねうち happiness=124 hidden_power=みず/36
+グライガー type=じめん/ひこう lv=50 sex=f hp=75 atk=114 def=63 spe=68 s_atk=79 s_def=74 moves=はねる,リフレクター,カウンター,ふきとばし happiness=85 hidden_power=こおり/36
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=166 atk=80 def=106 spe=123 s_atk=97 s_def=91 item=きあいのハチマキ moves=カウンター,アンコール,あさのひざし,いやしのすず hidden_power=むし/52
+カブト type=みず/いわ lv=50 sex=m hp=89 atk=108 def=65 spe=117 s_atk=121 s_def=126 item=せんせいのツメ moves=みねうち,バトンタッチ,へんしん,おいうち hidden_power=ほのお/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move2

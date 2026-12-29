@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ヒノアラシ type=ほのお lv=50 sex=m hp=219 atk=73 def=90 spe=86 s_atk=83 s_def=96 item=きせきのみ moves=いびき,にほんばれ,かえんぐるま,せいなるほのお happiness=71 hidden_power=どく/64
+キリンリキ type=ノーマル/エスパー lv=50 sex=f hp=207 atk=60 def=40 spe=92 s_atk=84 s_def=124 item=やけたきのみ moves=いやしのすず,せいなるほのお,ふぶき,れいとうビーム hidden_power=でんき/47
+ギャラドス type=みず/ひこう lv=50 sex=f hp=250 atk=111 def=82 spe=156 s_atk=111 s_def=101 moves=ねごと,トライアタック,ふぶき,にほんばれ hidden_power=ひこう/31
+
+party 2p: 3
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=154 atk=135 def=45 spe=83 s_atk=158 s_def=60 moves=ねむりごな,ねごと,キノコのほうし,みがわり hidden_power=はがね/42
+カブト type=みず/いわ lv=50 sex=m hp=222 atk=60 def=121 spe=121 s_atk=100 s_def=45 item=やけたきのみ moves=にほんばれ,いやしのすず,れいとうビーム,いびき hidden_power=はがね/44
+ヘルガー type=ほのお/あく lv=50 sex=m hp=256 atk=103 def=85 spe=47 s_atk=114 s_def=61 item=きせきのみ moves=トライアタック,ふぶき,ねむりごな,いびき happiness=85 hidden_power=みず/70
+
+turn 1
+choose: 1p=switch2 2p=move3
+2p sleep: 13/19 => 3
+
+turn 2
+choose: 1p=move1 2p=switch3
+
+turn 3
+choose: 1p=move4 2p=switch2
+
+turn 4
+choose: 1p=switch1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p secondary: 90/256 => no
+
+turn 5
+choose: 1p=move4 2p=switch3
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 11/256 => yes
+1p secondary: 68/256 => yes
+
+turn 6
+choose: 1p=switch3 2p=move1
+2p crit: 7/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 52/256 => no
+
+turn 7
+choose: 1p=move2 2p=switch1
+1p crit: 222/256 => no
+1p damage: 26/39 => 242
+1p secondary: 49/256 => yes
+1p tri_attack: こおり
+
+turn 8
+choose: 1p=move1 2p=move1
+2p thaw: 15/256 => yes

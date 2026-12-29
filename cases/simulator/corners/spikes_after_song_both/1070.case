@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=100 sex=f hp=62 atk=136 def=82 spe=47 s_atk=95 s_def=97 item=きのみ moves=まきびし,ナイトヘッド,バトンタッチ,ゆびをふる hidden_power=みず/34
+フォレトス type=むし/はがね lv=50 sex=f hp=128 atk=116 def=138 spe=59 s_atk=50 s_def=87 moves=はねる,アンコール,ほろびのうた,こうそくスピン happiness=183 hidden_power=ドラゴン/42
+ドガース type=どく lv=50 sex=f hp=110 atk=123 def=72 spe=91 s_atk=77 s_def=47 item=たべのこし moves=みねうち,ふくろだたき,みらいよち,でんじは hidden_power=はがね/48
+
+party 2p: 3
+ニドリーナ type=どく lv=50 sex=f hp=117 atk=81 def=131 spe=27 s_atk=93 s_def=122 item=きせきのみ moves=ほろびのうた,バトンタッチ,でんこうせっか,まきつく hidden_power=ドラゴン/49
+アンノーン type=エスパー lv=55 sex=none hp=87 atk=65 def=43 spe=141 s_atk=97 s_def=61 moves=ナイトヘッド,まきびし,ほえる,まきつく happiness=28 hidden_power=じめん/53
+ハクリュー type=ドラゴン lv=50 sex=f hp=176 atk=47 def=112 spe=43 s_atk=113 s_def=40 item=たべのこし moves=ミラーコート,ふくろだたき,あやしいひかり,バトンタッチ hidden_power=こおり/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+replace: 1p=3
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=switch1
+replace: 2p=3

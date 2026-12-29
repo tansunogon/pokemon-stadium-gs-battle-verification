@@ -1,0 +1,73 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=50 sex=m hp=746 atk=3 def=865 spe=2 s_atk=316 s_def=994 item=まがったスプーン moves=はかいこうせん,めざめるパワー,ひかりのかべ,かみなり happiness=17 hidden_power=あく/49
+マリルリ type=みず lv=50 sex=f hp=774 atk=379 def=3 spe=77 s_atk=466 s_def=998 item=どくバリ moves=マグニチュード,つるぎのまい,たいあたり,ソーラービーム hidden_power=こおり/32
+スターミー type=みず/エスパー lv=100 sex=none hp=820 atk=991 def=997 spe=998 s_atk=990 s_def=3 item=ピンクのリボン moves=かみなり,じばく,にほんばれ,やつあたり hidden_power=あく/60
+
+party 2p: 3
+フォレトス type=むし/はがね lv=50 sex=m hp=918 atk=883 def=996 spe=991 s_atk=994 s_def=1 moves=プレゼント,トリプルキック,じばく,きしかいせい hidden_power=ひこう/51
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=768 atk=993 def=19 spe=3 s_atk=999 s_def=391 item=きせきのタネ moves=ソーラービーム,トリプルキック,かみなり,にほんばれ hidden_power=ほのお/52
+サワムラー type=かくとう lv=50 sex=m hp=924 atk=2 def=999 spe=196 s_atk=998 s_def=2 item=りゅうのキバ moves=やつあたり,ころがる,サイコウェーブ,なみのり happiness=223 hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move2 2p=move1
+2p accuracy: 229/256 => yes
+2p crit: 13/256 => yes
+2p present: 161/256 => 80
+2p damage: 6/39 => 222
+1p crit: 12/256 => yes
+1p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+replace: 2p=3
+
+turn 3
+choose: 1p=move4 2p=move3
+2p psywave: 63/75 => 63
+2p accuracy: 12/256 => yes
+1p crit: 12/256 => yes
+1p accuracy: 178/256 => yes
+1p secondary: 54/256 => yes
+1p damage: 12/39 => 228
+
+turn 4
+choose: 1p=move3 2p=move1
+2p paralysis: 3/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move4
+2p paralysis: 57/256 => yes
+1p crit: 56/256 => no
+1p accuracy: 156/256 => yes
+1p secondary: 77/256 => no
+1p damage: 1/39 => 217
+replace: 2p=2
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 18/256 => no
+1p accuracy: 21/256 => yes
+1p secondary: 50/256 => yes
+1p damage: 19/39 => 235
+
+turn 7
+choose: 1p=move4 2p=none
+1p crit: 211/256 => no
+1p accuracy: 131/256 => yes
+1p secondary: 76/256 => yes
+1p damage: 26/39 => 242
+2p paralysis: 17/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move4
+1p crit: 210/256 => no
+1p accuracy: 178/256 => yes
+1p secondary: 9/256 => yes
+1p damage: 38/39 => 254
+2p paralysis: 23/256 => yes

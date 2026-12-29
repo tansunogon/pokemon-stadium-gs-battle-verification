@@ -1,0 +1,79 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=83 atk=130 def=82 spe=132 s_atk=63 s_def=115 moves=やどりぎのタネ,みがわり,バトンタッチ,にどげり happiness=44 hidden_power=ほのお/60
+サンド type=じめん lv=50 sex=f hp=52 atk=88 def=71 spe=84 s_atk=75 s_def=100 item=おうじゃのしるし moves=とっしん,みがわり,みだれづき,いかりのまえば hidden_power=ひこう/39
+
+party 2p: 2
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=103 atk=151 def=131 spe=153 s_atk=124 s_def=102 moves=トリプルキック,ダブルニードル,みがわり,みねうち hidden_power=じめん/47
+ライチュウ type=でんき lv=50 sex=f hp=68 atk=101 def=103 spe=73 s_atk=67 s_def=136 moves=ギガドレイン,みだれづき,みがわり,いかりのまえば hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 226/256 => no
+2p damage: 6/39 => 222
+1p crit: 18/256 => no
+1p damage: 24/39 => 240
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+
+turn 2
+choose: 1p=switch2 2p=move3
+
+turn 3
+choose: 1p=move1 2p=move2
+2p secondary: 105/256 => no
+2p crit: 18/256 => no
+2p damage: 3/39 => 219
+2p crit: 231/256 => no
+2p damage: 13/39 => 229
+1p crit: 4/256 => yes
+1p damage: 10/39 => 226
+1p accuracy: 41/256 => yes
+1p kings_rock: 3/256 => yes
+
+turn 4
+choose: 1p=move3 2p=switch2
+1p accuracy: 216/256 => yes
+1p crit: 18/256 => no
+1p damage: 22/39 => 238
+1p multi_hit: 5/8 => 3
+1p crit: 10/256 => yes
+1p damage: 10/39 => 226
+1p crit: 252/256 => no
+1p damage: 9/39 => 225
+1p kings_rock: 30/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+1p crit: 13/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 213/256 => yes
+replace: 1p=1 2p=1
+
+turn 6
+choose: 1p=move1 2p=move1
+2p accuracy: 46/256 => yes
+2p crit: 224/256 => no
+2p damage: 17/39 => 233
+2p triple_kick: 3/3 => 3
+2p crit: 4/256 => yes
+2p damage: 26/39 => 242
+2p crit: 118/256 => no
+2p damage: 30/39 => 246
+1p accuracy: 190/256 => yes
+
+turn 7
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 6/39 => 222
+1p crit: 18/256 => no
+1p damage: 33/39 => 249
+1p crit: 13/256 => yes
+1p damage: 27/39 => 243
+
+turn 8
+choose: 1p=move1 2p=move3
+1p accuracy: 4/256 => yes

@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+デリバード type=こおり/ひこう lv=100 sex=m hp=522 atk=999 def=3 spe=998 s_atk=998 s_def=280 item=でんきだま moves=リフレクター,やつあたり,サイコウェーブ,トリプルキック happiness=34 hidden_power=いわ/51
+カイリキー type=かくとう lv=50 sex=m hp=639 atk=864 def=3 spe=991 s_atk=999 s_def=452 item=きあいのハチマキ moves=おんがえし,にほんばれ,かみなり,ころがる happiness=128 hidden_power=ほのお/57
+ニドリーナ type=どく lv=1 sex=f hp=540 atk=760 def=2 spe=3 s_atk=887 s_def=997 item=おうじゃのしるし moves=なみのり,ころがる,サイコウェーブ,にほんばれ happiness=230 hidden_power=ゴースト/54
+
+party 2p: 3
+ウパー type=みず/じめん lv=50 sex=f hp=542 atk=3 def=999 spe=391 s_atk=344 s_def=995 item=せんせいのツメ moves=やつあたり,ソーラービーム,プレゼント,リフレクター hidden_power=くさ/34
+ディグダ type=じめん lv=1 sex=m hp=460 atk=179 def=992 spe=1 s_atk=805 s_def=998 item=きせきのみ moves=あまごい,トリプルキック,れんぞくぎり,めざめるパワー hidden_power=かくとう/53
+ビードル type=どく/むし lv=100 sex=m hp=353 atk=994 def=299 spe=3 s_atk=993 s_def=950 moves=プレゼント,マグニチュード,やつあたり,めざめるパワー hidden_power=ひこう/54
+
+turn 1
+choose: 1p=move3 2p=move2
+2p quick_claw: 60/256 => yes
+1p psywave: 103/150 => 103
+1p accuracy: 121/256 => yes
+
+turn 2
+choose: 1p=move2 2p=none
+2p quick_claw: 60/256 => yes
+2p crit: 130/256 => no
+2p damage: 6/39 => 222
+1p crit: 9/256 => yes
+1p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move3 2p=switch2
+1p psywave: 129/150 => 129
+1p accuracy: 116/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+1p psywave: 92/150 => 92
+1p accuracy: 143/256 => yes
+2p crit: 2/256 => yes
+2p accuracy: 85/256 => yes
+2p damage: 39/39 => 255
+
+turn 5
+choose: 1p=move3 2p=move2
+1p psywave: 93/150 => 93
+1p accuracy: 48/256 => yes
+2p accuracy: 62/256 => yes
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+2p triple_kick: 1/3 => 1
+
+turn 6
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 7
+choose: 1p=move2 2p=switch1
+1p crit: 17/256 => yes
+1p damage: 20/39 => 236
+
+turn 8
+choose: 1p=move2 2p=move4
+2p quick_claw: 247/256 => no
+1p crit: 103/256 => no
+1p damage: 5/39 => 221

@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+サンダー type=でんき/ひこう lv=50 sex=none hp=238 atk=137 def=97 spe=86 s_atk=150 s_def=43 item=はっかのみ moves=にほんばれ,いびき,トライアタック,ねむる happiness=199 hidden_power=エスパー/43
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=186 atk=107 def=55 spe=82 s_atk=134 s_def=149 moves=ほえる,かえんぐるま,ねむりごな,にほんばれ happiness=67 hidden_power=じめん/67
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=227 atk=98 def=50 spe=61 s_atk=92 s_def=95 item=きせきのみ moves=ふぶき,ねむりごな,みがわり,かえんぐるま hidden_power=いわ/34
+バルキー type=かくとう lv=50 sex=m hp=191 atk=137 def=91 spe=49 s_atk=89 s_def=40 moves=れいとうビーム,ねむりごな,みがわり,バトンタッチ hidden_power=かくとう/37
+
+party 2p: 4
+オクタン type=みず lv=50 sex=m hp=158 atk=43 def=83 spe=49 s_atk=44 s_def=120 moves=ねむる,みがわり,れいとうビーム,ふぶき hidden_power=こおり/67
+マグマッグ type=ほのお lv=50 sex=m hp=192 atk=95 def=131 spe=91 s_atk=114 s_def=86 moves=ふぶき,ほえる,にほんばれ,トライアタック hidden_power=いわ/63
+ニドリーノ type=どく lv=50 sex=m hp=181 atk=128 def=47 spe=80 s_atk=139 s_def=119 item=はっかのみ moves=れいとうビーム,かえんぐるま,キノコのほうし,せいなるほのお hidden_power=ひこう/46
+モルフォン type=どく/むし lv=50 sex=f hp=229 atk=141 def=152 spe=154 s_atk=40 s_def=118 moves=ねむる,にほんばれ,ねむりごな,トライアタック hidden_power=ほのお/34
+
+turn 1
+choose: 1p=move1 2p=switch4
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=switch3 2p=move1
+2p crit: 159/256 => no
+2p damage: 6/39 => 222
+2p accuracy: 58/256 => yes
+2p secondary: 25/256 => yes
+
+turn 4
+choose: 1p=move2 2p=switch3
+1p accuracy: 129/256 => yes
+1p sleep: 1/19 => 1
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 18/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 15/256 => yes
+2p secondary: 127/256 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move1 2p=move3
+2p sleep: 7/19 => 2
+
+turn 7
+choose: 1p=switch1 2p=move2
+2p crit: 100/256 => no
+2p damage: 19/39 => 235
+2p secondary: 72/256 => no
+
+turn 8
+choose: 1p=move3 2p=switch4
+1p crit: 103/256 => no
+1p damage: 11/39 => 227
+1p secondary: 223/256 => no

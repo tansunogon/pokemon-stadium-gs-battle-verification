@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ドンファン type=じめん lv=50 sex=f hp=11 atk=115 def=99 spe=58 s_atk=60 s_def=108 moves=ほろびのうた,バトンタッチ,あやしいひかり,アンコール happiness=134 hidden_power=こおり/44
+トゲピー type=ノーマル lv=50 sex=m hp=150 atk=68 def=68 spe=92 s_atk=53 s_def=40 moves=はねる,とっしん,ギガドレイン,じばく hidden_power=いわ/34
+ブラッキー type=あく lv=50 sex=m hp=152 atk=139 def=66 spe=134 s_atk=44 s_def=120 item=きあいのハチマキ moves=アンコール,おいうち,じたばた,あやしいひかり hidden_power=かくとう/52
+
+party 2p: 3
+スターミー type=みず/エスパー lv=10 sex=none hp=111 atk=135 def=66 spe=104 s_atk=105 s_def=140 moves=まきびし,ちきゅうなげ,カウンター,やどりぎのタネ hidden_power=かくとう/37
+ヌオー type=みず/じめん lv=50 sex=f hp=78 atk=70 def=95 spe=105 s_atk=83 s_def=106 moves=はねる,バトンタッチ,がまん,はかいこうせん hidden_power=エスパー/31
+チョンチー type=みず/でんき lv=50 sex=f hp=155 atk=58 def=98 spe=76 s_atk=68 s_def=87 moves=みねうち,どくどく,ねむりごな,やどりぎのタネ hidden_power=みず/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=switch3

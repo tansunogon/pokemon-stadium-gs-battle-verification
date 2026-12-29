@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 2
+マタドガス type=どく lv=50 sex=f hp=228 atk=85 def=106 spe=45 s_atk=137 s_def=49 item=たべのこし moves=あさのひざし,こうごうせい,あまごい,かみなり hidden_power=ひこう/41
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=150 atk=152 def=110 spe=43 s_atk=112 s_def=80 item=たべのこし moves=すなあらし,あなをほる,まもる,かみなり hidden_power=どく/46
+
+party 2p: 3
+ルギア type=ひこう/エスパー lv=50 sex=none hp=214 atk=49 def=90 spe=129 s_atk=44 s_def=83 moves=かみなり,だいもんじ,すなあらし,あなをほる hidden_power=どく/37
+カイリキー type=かくとう lv=50 sex=f hp=230 atk=77 def=88 spe=45 s_atk=159 s_def=55 item=たべのこし moves=あまごい,かみなり,はねる,つきのひかり hidden_power=ほのお/48
+デリバード type=こおり/ひこう lv=50 sex=f hp=225 atk=68 def=153 spe=108 s_atk=92 s_def=140 moves=そらをとぶ,こうごうせい,なみのり,すなあらし happiness=227 hidden_power=むし/32
+
+turn 1
+choose: 1p=switch2 2p=move4
+
+turn 2
+choose: 1p=move1 2p=none
+2p crit: 255/256 => no
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 125/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 185/256 => yes
+2p secondary: 54/256 => no
+
+turn 4
+choose: 1p=none 2p=move3
+1p crit: 23/256 => no
+
+turn 5
+choose: 1p=move2 2p=switch3
+
+turn 6
+choose: 1p=none 2p=switch1
+1p crit: 216/256 => no
+
+turn 7
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 5/39 => 221
+2p accuracy: 156/256 => yes
+2p secondary: 19/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+1p protect: 236/255 => yes
+
+turn 9
+choose: 1p=move2 2p=move3
+
+turn 10
+choose: 1p=none 2p=move1
+2p crit: 21/256 => no
+2p secondary: 66/256 => yes
+1p crit: 16/256 => yes
+replace: 1p=1

@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニューラ type=こおり/あく lv=50 sex=m hp=88 atk=53 def=112 spe=98 s_atk=139 s_def=45 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,みねうち hidden_power=ゴースト/52
+コイキング type=みず lv=50 sex=f hp=77 atk=63 def=48 spe=100 s_atk=140 s_def=42 moves=はねる,いたみわけ,カウンター,ほろびのうた happiness=184 hidden_power=でんき/45
+ピチュー type=でんき lv=50 sex=f hp=173 atk=112 def=48 spe=55 s_atk=70 s_def=68 moves=みらいよち,しんぴのまもり,なみのり,リフレクター hidden_power=どく/46
+
+party 2p: 4
+オーダイル type=みず lv=50 sex=m hp=57 atk=91 def=112 spe=70 s_atk=44 s_def=46 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,のろい,たいあたり happiness=145 hidden_power=でんき/57
+キングドラ type=みず/ドラゴン lv=77 sex=m hp=112 atk=136 def=65 spe=158 s_atk=72 s_def=84 moves=ナイトヘッド,まきびし,みらいよち,だいばくはつ hidden_power=いわ/64
+ヤドン type=みず/エスパー lv=50 sex=m hp=161 atk=135 def=47 spe=134 s_atk=55 s_def=41 moves=いやしのすず,こらえる,アンコール,バトンタッチ hidden_power=ドラゴン/55
+ギャロップ type=ほのお lv=50 sex=f hp=169 atk=124 def=78 spe=124 s_atk=91 s_def=52 item=きのみジュース moves=だましうち,ふきとばし,ミラーコート,はかいこうせん hidden_power=いわ/31
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 188/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 16/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move4 2p=move3
+2p quick_claw: 50/256 => yes
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+
+turn 6
+choose: 1p=move1 2p=switch4

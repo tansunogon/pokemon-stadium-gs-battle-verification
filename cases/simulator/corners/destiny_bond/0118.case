@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 2
+ピチュー type=でんき lv=50 sex=f hp=21 atk=120 def=42 spe=115 s_atk=146 s_def=44 moves=おいうち,みちづれ,みらいよち,みがわり hidden_power=くさ/49
+ズバット type=どく/ひこう lv=50 sex=m hp=54 atk=70 def=90 spe=110 s_atk=105 s_def=124 item=せんせいのツメ moves=やどりぎのタネ,みちづれ,まきびし,みらいよち hidden_power=はがね/54
+
+party 2p: 3
+カラカラ type=じめん lv=50 sex=f hp=44 atk=140 def=44 spe=48 s_atk=148 s_def=114 item=せんせいのツメ moves=みちづれ,みがわり,じばく,どくどく hidden_power=こおり/40
+コイキング type=みず lv=50 sex=f hp=56 atk=66 def=128 spe=68 s_atk=56 s_def=150 moves=じばく,みがわり,れんぞくパンチ,みちづれ hidden_power=でんき/35
+カラカラ type=じめん lv=50 sex=f hp=31 atk=84 def=159 spe=52 s_atk=44 s_def=58 moves=まきびし,みちづれ,はかいこうせん,みらいよち hidden_power=エスパー/44
+
+turn 1
+choose: 1p=move1 2p=move2
+2p quick_claw: 61/256 => no
+1p crit: 4/256 => yes
+1p damage: 8/39 => 224
+
+turn 2
+choose: 1p=move2 2p=move3
+2p quick_claw: 112/256 => no
+2p crit: 3/256 => yes
+2p damage: 16/39 => 232
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p quick_claw: 22/256 => yes
+2p crit: 36/256 => no
+2p damage: 14/39 => 230

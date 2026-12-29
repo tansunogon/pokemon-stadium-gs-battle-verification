@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+フシギソウ type=くさ/どく lv=15 sex=m hp=141 atk=65 def=110 spe=178 s_atk=138 s_def=46 moves=まきびし,ちきゅうなげ,がまん,おいうち hidden_power=みず/66
+サンド type=じめん lv=50 sex=m hp=74 atk=109 def=93 spe=42 s_atk=52 s_def=43 item=たべのこし moves=はねる,ゆびをふる,こうそくスピン,すなあらし hidden_power=むし/57
+ウツボット type=くさ/どく lv=50 sex=f hp=96 atk=80 def=54 spe=119 s_atk=127 s_def=136 item=きのみ moves=じこさいせい,バトンタッチ,ちきゅうなげ,どろぼう hidden_power=あく/33
+ジュゴン type=みず/こおり lv=50 sex=f hp=196 atk=98 def=75 spe=100 s_atk=108 s_def=138 item=たべのこし moves=こうそくスピン,ギガドレイン,みちづれ,リフレクター happiness=183 hidden_power=ひこう/31
+
+party 2p: 4
+ベイリーフ type=くさ lv=50 sex=m hp=17 atk=105 def=46 spe=27 s_atk=123 s_def=73 moves=ほろびのうた,バトンタッチ,まもる,アンコール happiness=103 hidden_power=かくとう/51
+プリン type=ノーマル lv=50 sex=f hp=121 atk=57 def=63 spe=89 s_atk=42 s_def=96 moves=はねる,しんぴのまもり,まもる,だいばくはつ hidden_power=ドラゴン/35
+ズバット type=どく/ひこう lv=50 sex=m hp=98 atk=94 def=102 spe=85 s_atk=53 s_def=130 moves=みねうち,カウンター,みらいよち,じばく hidden_power=エスパー/56
+アーボック type=どく lv=50 sex=f hp=88 atk=93 def=107 spe=85 s_atk=110 s_def=61 item=きのみジュース moves=まもる,だましうち,アンコール,いやしのすず happiness=118 hidden_power=こおり/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p metronome: へんしん
+replace: 2p=3
+
+turn 6
+choose: 1p=switch4 2p=move3

@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+サイホーン type=じめん/いわ lv=5 sex=m hp=17 atk=8 def=11 spe=20 s_atk=6 s_def=9 item=ぎんのこな moves=すなあらし,どくどく,たいあたり,じばく happiness=133 hidden_power=ゴースト/62
+キレイハナ type=くさ lv=5 sex=m hp=35 atk=13 def=16 spe=7 s_atk=12 s_def=24 item=やわらかいすな moves=おいうち,すなあらし,みらいよち,れいとうビーム happiness=30 hidden_power=くさ/64
+オコリザル type=かくとう lv=5 sex=f hp=16 atk=11 def=17 spe=24 s_atk=10 s_def=11 item=ぎんのこな moves=りゅうのいかり,みちづれ,やどりぎのタネ,おいうち happiness=170 hidden_power=みず/33
+
+party 2p: 3
+ガーディ type=ほのお lv=5 sex=m hp=35 atk=21 def=18 spe=20 s_atk=8 s_def=13 item=おうじゃのしるし moves=すなあらし,れいとうビーム,みがわり,みちづれ hidden_power=ほのお/38
+エレキッド type=でんき lv=5 sex=m hp=24 atk=20 def=16 spe=8 s_atk=7 s_def=14 item=たべのこし moves=やどりぎのタネ,ソニックブーム,じばく,どくどく hidden_power=はがね/61
+ブビィ type=ほのお lv=5 sex=m hp=15 atk=8 def=22 spe=13 s_atk=25 s_def=13 item=おうじゃのしるし moves=じばく,たいあたり,まきびし,みちづれ happiness=146 hidden_power=ひこう/38
+
+turn 1
+choose: 1p=move4 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 7/256 => yes
+1p damage: 9/39 => 225
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=move4
+
+turn 3
+choose: 1p=move1 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 22/39 => 238
+
+turn 4
+choose: 1p=move4 2p=switch2
+1p crit: 18/256 => no
+1p damage: 14/39 => 230
+1p secondary: 230/256 => no
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+replace: 1p=3 2p=3
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 8/256 => yes
+1p damage: 12/39 => 228
+2p crit: 97/256 => no
+2p damage: 26/39 => 242

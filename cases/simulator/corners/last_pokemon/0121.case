@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+レアコイル type=でんき/はがね lv=50 sex=none hp=32 atk=53 def=137 spe=52 s_atk=64 s_def=157 moves=じばく,みらいよち,まもる,すなあらし happiness=1 hidden_power=ドラゴン/64
+
+party 2p: 2
+ピクシー type=ノーマル lv=50 sex=f hp=57 atk=120 def=95 spe=135 s_atk=116 s_def=159 moves=すなあらし,すてみタックル,おいうち,じばく hidden_power=くさ/39
+ヌオー type=みず/じめん lv=50 sex=f hp=25 atk=47 def=69 spe=160 s_atk=69 s_def=150 item=きあいのハチマキ moves=こらえる,じばく,だいばくはつ,すなあらし hidden_power=どく/49
+
+turn 1
+choose: 1p=move1 2p=move3
+2p crit: 10/256 => yes
+2p damage: 11/39 => 227
+1p crit: 1/256 => yes
+1p damage: 19/39 => 235

@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マダツボミ type=くさ/どく lv=50 sex=f hp=17 atk=88 def=135 spe=28 s_atk=59 s_def=112 item=たべのこし moves=ほろびのうた,バトンタッチ,ふきとばし,どろぼう hidden_power=くさ/42
+イシツブテ type=じめん/いわ lv=16 sex=f hp=84 atk=121 def=40 spe=71 s_atk=104 s_def=96 moves=ちきゅうなげ,まきびし,ねむる,バトンタッチ hidden_power=いわ/46
+ベトベトン type=どく lv=50 sex=f hp=175 atk=91 def=55 spe=53 s_atk=58 s_def=61 item=きのみジュース moves=こらえる,ふくろだたき,いたみわけ,どくどく hidden_power=ドラゴン/47
+ピィ type=ノーマル lv=50 sex=f hp=66 atk=107 def=74 spe=91 s_atk=133 s_def=114 item=せんせいのツメ moves=はかいこうせん,だましうち,くろいまなざし,しんぴのまもり hidden_power=ゴースト/32
+
+party 2p: 3
+カメックス type=みず lv=14 sex=f hp=18 atk=44 def=88 spe=51 s_atk=105 s_def=75 moves=まきびし,ちきゅうなげ,バトンタッチ,ほろびのうた hidden_power=はがね/32
+ベトベター type=どく lv=50 sex=f hp=188 atk=52 def=64 spe=123 s_atk=99 s_def=76 moves=はねる,はらだいこ,ねむりごな,のろい hidden_power=ほのお/48
+ピィ type=ノーマル lv=50 sex=f hp=158 atk=95 def=67 spe=88 s_atk=99 s_def=67 item=きのみ moves=ギガドレイン,いやしのすず,ほえる,はらだいこ happiness=22 hidden_power=でんき/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move2
+replace: 1p=4

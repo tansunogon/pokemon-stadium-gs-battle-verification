@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+ヒメグマ type=ノーマル lv=50 sex=f hp=112 atk=72 def=53 spe=127 s_atk=159 s_def=141 item=せんせいのツメ moves=カウンター,バトンタッチ,こらえる,でんじは hidden_power=ひこう/45
+チョンチー type=みず/でんき lv=50 sex=f hp=298 atk=77 def=45 spe=127 s_atk=110 s_def=61 item=せんせいのツメ moves=こわいかお,こうそくいどう,ばくれつパンチ,でんこうせっか happiness=120 hidden_power=ほのお/37
+ヘルガー type=ほのお/あく lv=50 sex=m hp=108 atk=109 def=130 spe=94 s_atk=49 s_def=156 moves=ばくれつパンチ,バトンタッチ,みちづれ,おいうち hidden_power=エスパー/57
+
+party 2p: 3
+カイロス type=むし lv=50 sex=m hp=218 atk=87 def=133 spe=127 s_atk=72 s_def=91 moves=こらえる,ばくれつパンチ,こわいかお,しんそく hidden_power=いわ/52
+ライチュウ type=でんき lv=50 sex=f hp=232 atk=54 def=136 spe=127 s_atk=98 s_def=77 item=せんせいのツメ moves=カウンター,みちづれ,こうそくいどう,あてみなげ happiness=124 hidden_power=あく/42
+オコリザル type=かくとう lv=50 sex=m hp=120 atk=128 def=129 spe=127 s_atk=148 s_def=84 moves=でんじは,まもる,あてみなげ,カウンター hidden_power=ゴースト/51
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 8/256 => yes
+2p damage: 22/39 => 238
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 60/256 => yes
+replace: 1p=2
+2p crit: 48/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 89/256 => yes
+2p secondary: 149/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 3
+choose: 1p=move2 2p=move3
+1p quick_claw: 118/256 => no
+both speed_tie: 1/2 => 1p
+1p confusion: 2/2 => no
+2p accuracy: 126/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p confusion: 1/2 => yes
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 147/256 => no
+2p secondary: 256/256 => no
+
+turn 5
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=move2 2p=switch2
+replace: 1p=1
+
+turn 7
+choose: 1p=move2 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 96/256 => no
+2p quick_claw: 61/256 => no
+both speed_tie: 1/2 => 1p
+replace: 1p=3
+
+turn 8
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p

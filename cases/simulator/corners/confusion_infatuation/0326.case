@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=67 atk=64 def=82 spe=101 s_atk=95 s_def=48 item=おうじゃのしるし moves=バトンタッチ,でんじは,のろい,いばる hidden_power=ゴースト/33
+メノクラゲ type=みず/どく lv=50 sex=m hp=77 atk=124 def=127 spe=126 s_atk=48 s_def=126 moves=ばくれつパンチ,でんじは,みがわり,メロメロ happiness=91 hidden_power=ひこう/57
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=107 atk=90 def=92 spe=53 s_atk=96 s_def=128 item=にがいきのみ moves=しんぴのまもり,メロメロ,のろい,ばくれつパンチ hidden_power=どく/65
+
+party 2p: 3
+メタモン type=ノーマル lv=50 sex=none hp=68 atk=102 def=154 spe=143 s_atk=102 s_def=78 item=きせきのみ moves=あやしいひかり,みがわり,バトンタッチ,ふみつけ happiness=137 hidden_power=こおり/52
+ニョロゾ type=みず lv=50 sex=m hp=58 atk=151 def=146 spe=159 s_atk=86 s_def=160 moves=まもる,バトンタッチ,がまん,ちょうおんぱ happiness=62 hidden_power=ドラゴン/52
+コダック type=みず lv=50 sex=m hp=53 atk=112 def=48 spe=126 s_atk=74 s_def=101 item=きせきのみ moves=まもる,バトンタッチ,のろい,ばくれつパンチ hidden_power=じめん/66
+
+turn 1
+choose: 1p=move4 2p=move3
+replace: 2p=2
+1p accuracy: 229/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move3 2p=move2
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+2p confusion: 1/2 => yes
+replace: 2p=3
+
+turn 4
+choose: 1p=move2 2p=move3
+
+turn 5
+choose: 1p=move3 2p=move4
+2p crit: 2/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 69/256 => yes
+2p secondary: 160/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move4 2p=move3
+
+turn 8
+choose: 1p=move1 2p=move1
+2p protect: 69/255 => yes
+1p crit: 2/256 => yes
+1p damage: 8/39 => 224
+1p secondary: 170/256 => yes

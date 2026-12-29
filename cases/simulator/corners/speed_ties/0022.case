@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+ヌオー type=みず/じめん lv=50 sex=f hp=246 atk=68 def=111 spe=22 s_atk=129 s_def=60 item=せんせいのツメ moves=おいうち,たいあたり,でんじは,カウンター hidden_power=はがね/36
+アリアドス type=どく/むし lv=50 sex=m hp=125 atk=74 def=106 spe=44 s_atk=127 s_def=40 item=せんせいのツメ moves=まもる,たいあたり,あてみなげ,でんじは hidden_power=むし/62
+カブト type=みず/いわ lv=50 sex=m hp=211 atk=143 def=115 spe=129 s_atk=135 s_def=96 moves=たいあたり,こらえる,あてみなげ,みちづれ happiness=140 hidden_power=こおり/49
+
+party 2p: 3
+サンダース type=でんき lv=50 sex=m hp=200 atk=120 def=141 spe=132 s_atk=150 s_def=66 item=おうじゃのしるし moves=こらえる,しんそく,カウンター,おいうち hidden_power=むし/66
+ゴース type=どく/ゴースト lv=50 sex=m hp=223 atk=119 def=78 spe=131 s_atk=40 s_def=58 moves=ミラーコート,でんこうせっか,こわいかお,こうそくいどう hidden_power=むし/61
+アンノーン type=エスパー lv=50 sex=none hp=155 atk=97 def=130 spe=22 s_atk=86 s_def=128 item=せんせいのツメ moves=こうそくいどう,バトンタッチ,こわいかお,カウンター hidden_power=かくとう/44
+
+turn 1
+choose: 1p=move2 2p=move4
+1p quick_claw: 230/256 => no
+2p crit: 18/256 => no
+2p damage: 26/39 => 242
+2p kings_rock: 31/256 => no
+1p crit: 16/256 => yes
+1p damage: 4/39 => 220
+1p accuracy: 243/256 => no
+
+turn 2
+choose: 1p=move4 2p=switch2
+
+turn 3
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=switch2 2p=move4
+2p crit: 8/256 => yes
+2p damage: 22/39 => 238
+2p kings_rock: 12/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+2p protect: 190/255 => yes
+1p crit: 8/256 => yes
+1p damage: 33/39 => 249
+
+turn 6
+choose: 1p=move4 2p=move2
+2p crit: 17/256 => yes
+2p damage: 12/39 => 228
+2p kings_rock: 25/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move1
+1p quick_claw: 11/256 => yes
+1p protect: 85/255 => yes
+
+turn 8
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p

@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=65 atk=103 def=99 spe=112 s_atk=113 s_def=140 moves=がまん,うらみ,アンコール,ねむる happiness=161 hidden_power=ひこう/49 pp=2,0,0,0
+ヒマナッツ type=くさ lv=50 sex=f hp=173 atk=92 def=138 spe=101 s_atk=153 s_def=148 item=ふしぎなきのみ moves=ものまね,カウンター,ねむる,みがわり hidden_power=むし/44 pp=0,1,2,1
+
+party 2p: 2
+コンパン type=どく/むし lv=50 sex=f hp=107 atk=63 def=56 spe=77 s_atk=94 s_def=134 item=ふしぎなきのみ moves=バトンタッチ,みちづれ,おいうち,みがわり happiness=127 hidden_power=むし/41 pp=0,1,1,1
+セレビィ type=くさ/エスパー lv=50 sex=none hp=98 atk=87 def=48 spe=149 s_atk=154 s_def=76 item=ふしぎなきのみ moves=うらみ,こらえる,まもる,がまん hidden_power=ひこう/44 pp=0,2,1,0
+
+turn 1
+choose: 1p=move1 2p=move4
+1p bide_turns: 2/2 => 4
+
+turn 2
+choose: 1p=move1 2p=switch2
+
+turn 3
+choose: 1p=move1 2p=move4
+2p bide_turns: 2/2 => 4
+
+turn 4
+choose: 1p=move1 2p=switch1
+
+turn 5
+choose: 1p=move1 2p=switch2
+1p bide_turns: 2/2 => 4
+
+turn 6
+choose: 1p=struggle 2p=move4
+2p bide_turns: 2/2 => 4
+
+turn 7
+choose: 1p=struggle 2p=move2
+
+turn 8
+choose: 1p=struggle 2p=move4

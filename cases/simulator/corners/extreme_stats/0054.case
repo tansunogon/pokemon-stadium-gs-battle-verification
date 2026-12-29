@@ -1,0 +1,75 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+マダツボミ type=くさ/どく lv=100 sex=f hp=917 atk=1 def=149 spe=160 s_atk=990 s_def=2 item=まひなおしのみ moves=ソーラービーム,めざめるパワー,やつあたり,なみのり happiness=103 hidden_power=いわ/32
+ロコン type=ほのお lv=50 sex=m hp=388 atk=2 def=18 spe=2 s_atk=992 s_def=994 item=たべのこし moves=ひかりのかべ,トリプルキック,めざめるパワー,サイコウェーブ hidden_power=じめん/59
+ヤミカラス type=ひこう/あく lv=100 sex=f hp=363 atk=998 def=281 spe=526 s_atk=3 s_def=998 item=くろおび moves=じばく,あまごい,ソーラービーム,きしかいせい hidden_power=じめん/41
+
+party 2p: 2
+ピカチュウ type=でんき lv=100 sex=f hp=607 atk=994 def=998 spe=991 s_atk=366 s_def=999 moves=サイコウェーブ,めざめるパワー,かみなり,きしかいせい hidden_power=ほのお/34
+ライコウ type=でんき lv=100 sex=none hp=620 atk=1 def=996 spe=849 s_atk=920 s_def=993 item=けむりだま moves=ころがる,やつあたり,プレゼント,トリプルキック happiness=26 hidden_power=ほのお/62
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 152/256 => no
+1p damage: 36/39 => 252
+
+turn 2
+choose: 1p=switch3 2p=move1
+2p psywave: 83/150 => 83
+2p accuracy: 174/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 240/256 => no
+2p damage: 33/39 => 249
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+replace: 1p=1 2p=2
+
+turn 4
+choose: 1p=move4 2p=move3
+2p accuracy: 37/256 => yes
+2p crit: 206/256 => no
+2p present: 5/256 => 40
+2p damage: 1/39 => 217
+1p crit: 199/256 => no
+1p damage: 14/39 => 230
+
+turn 5
+choose: 1p=switch2 2p=move3
+2p accuracy: 172/256 => yes
+2p crit: 89/256 => no
+2p present: 235/256 => heal
+
+turn 6
+choose: 1p=move2 2p=move1
+2p crit: 16/256 => yes
+2p accuracy: 55/256 => yes
+2p damage: 5/39 => 221
+1p accuracy: 90/256 => yes
+1p crit: 14/256 => yes
+1p damage: 4/39 => 220
+1p triple_kick: 2/3 => 2
+1p crit: 3/256 => yes
+1p damage: 6/39 => 222
+
+turn 7
+choose: 1p=move2 2p=none
+2p crit: 10/256 => yes
+2p accuracy: 125/256 => yes
+2p damage: 34/39 => 250
+1p accuracy: 191/256 => yes
+1p crit: 12/256 => yes
+1p damage: 21/39 => 237
+1p triple_kick: 1/3 => 1
+
+turn 8
+choose: 1p=move3 2p=none
+2p crit: 10/256 => yes
+2p accuracy: 229/256 => yes
+2p damage: 35/39 => 251
+1p crit: 212/256 => no
+1p damage: 37/39 => 253

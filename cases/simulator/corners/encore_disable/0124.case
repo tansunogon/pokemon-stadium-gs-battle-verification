@@ -1,0 +1,75 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+ミルタンク type=ノーマル lv=50 sex=f hp=201 atk=45 def=91 spe=86 s_atk=133 s_def=80 moves=ころがる,アンコール,はかいこうせん,あばれる hidden_power=じめん/37 pp=1,2,4,4
+バタフリー type=ひこう/むし lv=50 sex=m hp=342 atk=159 def=53 spe=92 s_atk=140 s_def=40 moves=ソーラービーム,はかいこうせん,バトンタッチ,へんしん hidden_power=ドラゴン/62 pp=3,3,3,2
+ズバット type=どく/ひこう lv=50 sex=m hp=339 atk=135 def=91 spe=59 s_atk=146 s_def=101 item=ふしぎなきのみ moves=はかいこうせん,へんしん,かなしばり,スケッチ hidden_power=ゴースト/56 pp=3,1,1,1
+
+party 2p: 2
+スターミー type=みず/エスパー lv=50 sex=none hp=201 atk=94 def=57 spe=127 s_atk=149 s_def=59 item=ふしぎなきのみ moves=うらみ,アンコール,ソーラービーム,へんしん happiness=226 hidden_power=あく/62 pp=3,3,1,4
+ブーバー type=ほのお lv=50 sex=m hp=305 atk=105 def=105 spe=117 s_atk=120 s_def=130 moves=ものまね,スケッチ,オウムがえし,かなしばり happiness=39 hidden_power=ほのお/59 pp=3,1,4,2
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 4/256 => yes
+1p accuracy: 229/256 => yes
+1p damage: 33/39 => 249
+2p crit: 18/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 230/256 => no
+
+turn 3
+choose: 1p=none 2p=move3
+both speed_tie: 1/2 => 1p
+1p crit: 8/256 => yes
+1p accuracy: 229/256 => yes
+1p damage: 20/39 => 236
+2p crit: 15/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 219/256 => yes
+
+turn 4
+choose: 1p=none 2p=none
+both speed_tie: 1/2 => 1p
+1p crit: 35/256 => no
+1p accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move4 2p=move2
+both speed_tie: 1/2 => 1p
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 18/39 => 234
+2p encore_turns: 1/4 => 3
+
+turn 6
+choose: 1p=none 2p=move1
+both speed_tie: 1/2 => 1p
+1p rampage_confuse: 1/2 => 2
+1p crit: 9/256 => yes
+1p damage: 15/39 => 231
+2p crit: 15/256 => yes
+2p accuracy: 111/256 => yes
+2p damage: 38/39 => 254
+
+turn 7
+choose: 1p=move4 2p=none
+both speed_tie: 1/2 => 1p
+1p confusion: 1/2 => yes
+2p crit: 9/256 => yes
+2p accuracy: 229/256 => yes
+2p damage: 23/39 => 239
+
+turn 8
+choose: 1p=move3 2p=none
+both speed_tie: 1/2 => 1p
+1p crit: 3/256 => yes
+1p damage: 2/39 => 218
+1p accuracy: 28/256 => yes
+replace: 2p=2

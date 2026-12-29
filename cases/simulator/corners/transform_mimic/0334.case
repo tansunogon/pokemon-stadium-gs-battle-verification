@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+サンドパン type=じめん lv=50 sex=m hp=158 atk=65 def=83 spe=121 s_atk=90 s_def=68 moves=アンコール,スケッチ,じこあんじ,へんしん happiness=135 hidden_power=どく/52 pp=3,1,10,3
+オーダイル type=みず lv=50 sex=m hp=154 atk=149 def=68 spe=72 s_atk=60 s_def=149 moves=ものまね,じこあんじ,アンコール,テクスチャー hidden_power=かくとう/62 pp=1,2,2,6
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=202 atk=121 def=101 spe=114 s_atk=160 s_def=57 moves=スケッチ,アンコール,みがわり,つるぎのまい hidden_power=むし/36 pp=1,5,9,2
+
+party 2p: 2
+ゴローン type=じめん/いわ lv=50 sex=m hp=214 atk=61 def=85 spe=103 s_atk=81 s_def=52 moves=アンコール,かなしばり,テクスチャー２,のろい happiness=10 hidden_power=むし/61 pp=5,2,6,4
+クヌギダマ type=むし lv=50 sex=m hp=221 atk=52 def=155 spe=71 s_atk=153 s_def=160 moves=ほえる,かなしばり,テクスチャー２,ものまね hidden_power=いわ/70 pp=1,1,7,1
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move4 2p=move1
+
+turn 3
+choose: 1p=move2 2p=move2
+both speed_tie: 2/2 => 2p
+2p accuracy: 113/256 => yes
+1p accuracy: 122/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 4
+choose: 1p=move2 2p=move3
+both speed_tie: 1/2 => 1p
+1p accuracy: 1/256 => yes
+2p conversion2: はがね
+
+turn 5
+choose: 1p=switch2 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move4
+1p encore_turns: 1/4 => 3
+
+turn 7
+choose: 1p=move4 2p=move3
+1p conversion: 3
+
+turn 8
+choose: 1p=move1 2p=switch2

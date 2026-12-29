@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+プクリン type=ノーマル lv=50 sex=f hp=53 atk=146 def=66 spe=57 s_atk=140 s_def=89 item=きあいのハチマキ moves=じばく,やどりぎのタネ,すなあらし,とっしん happiness=127 hidden_power=はがね/51
+
+party 2p: 1
+ハピナス type=ノーマル lv=50 sex=f hp=21 atk=87 def=76 spe=102 s_atk=146 s_def=42 moves=じごくぐるま,まきつく,こらえる,だいばくはつ happiness=106 hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 1/256 => yes
+2p damage: 37/39 => 253
+1p focus_band: 31/256 => no

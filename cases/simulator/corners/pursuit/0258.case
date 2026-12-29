@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 4
+ハリーセン type=みず/どく lv=50 sex=m hp=33 atk=58 def=57 spe=155 s_atk=127 s_def=106 item=きあいのハチマキ moves=みがわり,おいうち,みらいよち,やどりぎのタネ hidden_power=エスパー/51
+パラセクト type=くさ/むし lv=50 sex=m hp=78 atk=72 def=88 spe=98 s_atk=90 s_def=85 moves=まきびし,みがわり,あやしいひかり,おいうち happiness=122 hidden_power=こおり/62
+ポニータ type=ほのお lv=50 sex=f hp=72 atk=63 def=138 spe=58 s_atk=124 s_def=64 item=おうじゃのしるし moves=おいうち,まきびし,どくどく,のろい hidden_power=かくとう/44
+メタモン type=ノーマル lv=50 sex=none hp=73 atk=75 def=143 spe=92 s_atk=136 s_def=75 item=おうじゃのしるし moves=おいうち,バトンタッチ,みちづれ,みがわり happiness=161 hidden_power=どく/54
+
+party 2p: 4
+バンギラス type=いわ/あく lv=50 sex=f hp=22 atk=106 def=144 spe=48 s_atk=112 s_def=153 moves=みちづれ,メロメロ,まきびし,おいうち hidden_power=ひこう/41
+バタフリー type=ひこう/むし lv=50 sex=m hp=52 atk=78 def=97 spe=139 s_atk=92 s_def=78 item=おうじゃのしるし moves=みちづれ,でんじは,おいうち,メロメロ hidden_power=ドラゴン/59
+ブルー type=ノーマル lv=50 sex=f hp=28 atk=85 def=142 spe=72 s_atk=98 s_def=60 item=おうじゃのしるし moves=カウンター,こらえる,でんじは,おいうち hidden_power=ひこう/38
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=68 atk=60 def=143 spe=48 s_atk=42 s_def=158 moves=まきびし,おいうち,バトンタッチ,メロメロ hidden_power=かくとう/62
+
+turn 1
+choose: 1p=move2 2p=move4
+1p crit: 47/256 => no
+1p damage: 31/39 => 247
+2p crit: 152/256 => no
+2p damage: 33/39 => 249
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move4 2p=switch1
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+
+turn 4
+choose: 1p=move3 2p=move2
+1p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=switch3 2p=move4
+2p confusion: 1/2 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=switch2 2p=move3
+
+turn 7
+choose: 1p=switch4 2p=switch4
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=move4 2p=move4

@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ヒトデマン type=みず lv=50 sex=none hp=11 atk=124 def=79 spe=59 s_atk=51 s_def=130 item=きのみ moves=ほろびのうた,バトンタッチ,でんじは,はかいこうせん hidden_power=いわ/31
+モンジャラ type=くさ lv=50 sex=f hp=92 atk=63 def=98 spe=48 s_atk=81 s_def=57 moves=はねる,こらえる,どろぼう,いやしのすず hidden_power=みず/44
+ニドリーナ type=どく lv=50 sex=f hp=82 atk=123 def=43 spe=104 s_atk=111 s_def=127 item=きのみ moves=でんじは,バトンタッチ,どろぼう,こうそくスピン hidden_power=くさ/55
+
+party 2p: 3
+ウツボット type=くさ/どく lv=10 sex=m hp=193 atk=87 def=52 spe=164 s_atk=61 s_def=105 moves=まきびし,ナイトヘッド,ふきとばし,あやしいひかり happiness=209 hidden_power=ドラゴン/64
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=99 atk=109 def=137 spe=131 s_atk=86 s_def=56 item=たべのこし moves=はねる,はかいこうせん,ギガドレイン,ほえる hidden_power=はがね/39
+リザードン type=ほのお/ひこう lv=50 sex=m hp=91 atk=128 def=111 spe=119 s_atk=70 s_def=126 item=きのみジュース moves=でんこうせっか,ギガドレイン,カウンター,こうそくスピン hidden_power=こおり/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+replace: 1p=3
+2p force_switch: 1
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 9/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=3

@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=10 sex=m hp=57 atk=100 def=131 spe=109 s_atk=743 s_def=95 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=でんき/59
+ピジョン type=ノーマル/ひこう lv=50 sex=m hp=107 atk=116 def=67 spe=43 s_atk=74 s_def=126 moves=じたばた,ミラーコート,ギガドレイン,まきびし hidden_power=ほのお/52
+
+party 2p: 4
+ドーブル type=ノーマル lv=50 sex=m hp=11 atk=47 def=100 spe=38 s_atk=120 s_def=15 moves=はねる,バトンタッチ,たいあたり,ほえる hidden_power=ドラゴン/63
+イシツブテ type=じめん/いわ lv=50 sex=f hp=11 atk=109 def=58 spe=138 s_atk=54 s_def=70 moves=ナイトヘッド,きしかいせい,みちづれ,ミラーコート hidden_power=かくとう/45
+サンダー type=でんき/ひこう lv=50 sex=none hp=76 atk=81 def=138 spe=74 s_atk=60 s_def=48 item=きせきのみ moves=だましうち,なみのり,でんこうせっか,だいばくはつ hidden_power=エスパー/66
+クラブ type=みず lv=50 sex=f hp=143 atk=83 def=83 spe=137 s_atk=97 s_def=115 item=せんせいのツメ moves=のろい,でんじは,きしかいせい,ねむりごな happiness=22 hidden_power=ほのお/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 14/39 => 230
+1p future_accuracy: 187/256 => yes
+replace: 2p=1
+replace: 1p=2 2p=3
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 160/256 => no
+2p damage: 39/39 => 255

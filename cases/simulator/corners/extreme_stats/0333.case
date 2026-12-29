@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ピチュー type=でんき lv=50 sex=f hp=330 atk=996 def=587 spe=991 s_atk=993 s_def=994 item=おうじゃのしるし moves=まるくなる,やつあたり,めざめるパワー,じばく hidden_power=いわ/40
+カブト type=みず/いわ lv=1 sex=f hp=929 atk=1 def=1 spe=3 s_atk=2 s_def=990 item=きのみジュース moves=あまごい,ころがる,だいもんじ,じばく happiness=231 hidden_power=はがね/47
+
+party 2p: 2
+ポポッコ type=くさ/ひこう lv=1 sex=m hp=705 atk=990 def=992 spe=2 s_atk=1 s_def=995 item=にがいきのみ moves=じばく,にほんばれ,リフレクター,マグニチュード hidden_power=こおり/59
+ヒトデマン type=みず lv=1 sex=none hp=544 atk=993 def=990 spe=141 s_atk=36 s_def=586 item=おうじゃのしるし moves=プレゼント,トリプルキック,あまごい,きしかいせい happiness=128 hidden_power=ほのお/31
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 73/256 => no
+1p damage: 39/39 => 255
+1p kings_rock: 203/256 => no
+2p crit: 3/256 => yes
+2p damage: 39/39 => 255
+replace: 2p=2
+
+turn 2
+choose: 1p=switch2 2p=move2
+2p accuracy: 60/256 => yes
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p triple_kick: 2/3 => 2
+2p crit: 86/256 => no
+2p damage: 39/39 => 255
+2p kings_rock: 75/256 => no
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 139/256 => yes
+2p crit: 243/256 => no
+2p damage: 18/39 => 234
+replace: 1p=1
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 3/256 => yes
+1p damage: 5/39 => 221
+1p kings_rock: 31/256 => no

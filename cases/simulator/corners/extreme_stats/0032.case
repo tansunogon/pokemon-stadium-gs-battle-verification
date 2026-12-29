@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ゴローン type=じめん/いわ lv=50 sex=m hp=981 atk=1 def=2 spe=990 s_atk=1 s_def=3 item=メタルコート moves=めざめるパワー,かみなり,サイコウェーブ,プレゼント happiness=46 hidden_power=ほのお/66
+ミュウ type=エスパー lv=1 sex=none hp=821 atk=803 def=3 spe=999 s_atk=903 s_def=2 item=どくバリ moves=にほんばれ,れんぞくぎり,めざめるパワー,かみなり hidden_power=かくとう/57
+ハガネール type=じめん/はがね lv=1 sex=f hp=814 atk=992 def=995 spe=319 s_atk=334 s_def=999 item=メタルパウダー moves=なみのり,れんぞくぎり,あまごい,サイコウェーブ happiness=220 hidden_power=こおり/37
+
+party 2p: 3
+ニドラン♀ type=どく lv=1 sex=f hp=335 atk=2 def=406 spe=3 s_atk=257 s_def=992 item=きあいのハチマキ moves=かみなり,めざめるパワー,つるぎのまい,ソーラービーム happiness=203 hidden_power=こおり/32
+オーダイル type=みず lv=1 sex=m hp=369 atk=194 def=287 spe=762 s_atk=1 s_def=3 item=もくたん moves=じばく,やつあたり,ソーラービーム,リフレクター happiness=69 hidden_power=かくとう/52
+パルシェン type=みず/こおり lv=50 sex=f hp=496 atk=1 def=230 spe=998 s_atk=996 s_def=994 item=まひなおしのみ moves=まるくなる,おんがえし,かみなり,プレゼント hidden_power=あく/44
+
+turn 1
+choose: 1p=move3 2p=move1
+1p psywave: 60/75 => 60
+1p accuracy: 231/256 => no
+2p crit: 6/256 => yes
+2p accuracy: 177/256 => yes
+2p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move4
+1p accuracy: 190/256 => yes
+1p crit: 6/256 => yes
+1p present: 108/256 => 80
+1p damage: 16/39 => 232
+
+turn 3
+choose: 1p=move4 2p=none
+1p accuracy: 173/256 => yes
+1p crit: 12/256 => yes
+1p present: 208/256 => heal
+2p crit: 173/256 => no
+2p damage: 21/39 => 237
+replace: 1p=2
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 18/256 => no
+1p accuracy: 132/256 => yes
+1p secondary: 47/256 => yes
+1p damage: 25/39 => 241
+2p paralysis: 63/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p paralysis: 181/256 => no
+
+turn 6
+choose: 1p=move1 2p=move2
+2p paralysis: 45/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+2p paralysis: 197/256 => no
+2p crit: 175/256 => no
+2p damage: 39/39 => 255
+
+turn 8
+choose: 1p=move3 2p=move4
+1p crit: 6/256 => yes
+1p damage: 1/39 => 217
+2p paralysis: 45/256 => yes

@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ウパー type=みず/じめん lv=50 sex=f hp=17 atk=94 def=96 spe=15 s_atk=55 s_def=123 moves=ほろびのうた,バトンタッチ,なみのり,みちづれ hidden_power=エスパー/39
+チョンチー type=みず/でんき lv=50 sex=m hp=86 atk=126 def=71 spe=81 s_atk=50 s_def=79 moves=はねる,みらいよち,リフレクター,いやしのすず hidden_power=くさ/53
+サワムラー type=かくとう lv=50 sex=m hp=155 atk=121 def=44 spe=93 s_atk=117 s_def=127 item=きせきのみ moves=おいうち,ゆびをふる,じこさいせい,まきつく hidden_power=くさ/56
+
+party 2p: 3
+クラブ type=みず lv=15 sex=f hp=80 atk=42 def=57 spe=76 s_atk=73 s_def=86 moves=まきびし,ちきゅうなげ,じこさいせい,のろい hidden_power=でんき/34
+イトマル type=どく/むし lv=50 sex=m hp=189 atk=83 def=134 spe=57 s_atk=75 s_def=79 item=きのみジュース moves=はねる,まもる,あさのひざし,バトンタッチ happiness=207 hidden_power=ゴースト/66
+オドシシ type=ノーマル lv=50 sex=m hp=169 atk=130 def=125 spe=84 s_atk=59 s_def=60 item=きせきのみ moves=こらえる,くろいまなざし,カウンター,なみのり hidden_power=でんき/60
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+2p protect: 244/255 => yes
+replace: 1p=3
+1p future_damage: 30/39 => 246
+
+turn 6
+choose: 1p=move2 2p=move2
+2p protect: 128/255 => no
+1p metronome: バトンタッチ
+
+turn 7
+choose: 1p=move3 2p=switch1
+
+turn 8
+choose: 1p=move4 2p=move2
+1p accuracy: 165/256 => yes
+1p crit: 239/256 => no
+1p damage: 15/39 => 231
+1p trap_turns: 2/4 => 4

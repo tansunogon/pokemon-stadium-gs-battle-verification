@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+パラス type=くさ/むし lv=50 sex=m hp=17 atk=135 def=132 spe=54 s_atk=62 s_def=137 item=たべのこし moves=ほろびのうた,バトンタッチ,でんじは,みちづれ hidden_power=むし/67
+ヒメグマ type=ノーマル lv=50 sex=m hp=63 atk=138 def=90 spe=54 s_atk=131 s_def=40 moves=はねる,バトンタッチ,じたばた,ギガドレイン hidden_power=じめん/69
+
+party 2p: 2
+アンノーン type=エスパー lv=16 sex=none hp=121 atk=75 def=133 spe=91 s_atk=77 s_def=66 moves=まきびし,ナイトヘッド,ふくろだたき,こらえる hidden_power=どく/41
+シェルダー type=みず lv=50 sex=f hp=128 atk=78 def=96 spe=73 s_atk=98 s_def=117 item=きせきのみ moves=はねる,ちきゅうなげ,くろいまなざし,ゆびをふる happiness=221 hidden_power=かくとう/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+2p metronome: じごくぐるま
+2p crit: 27/256 => no
+2p damage: 32/39 => 248
+2p accuracy: 202/256 => yes

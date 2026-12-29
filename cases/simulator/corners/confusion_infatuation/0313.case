@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+ニドリーナ type=どく lv=50 sex=f hp=34 atk=115 def=108 spe=159 s_atk=50 s_def=135 item=にがいきのみ moves=リフレクター,がまん,ふみつけ,ねむる happiness=156 hidden_power=でんき/62
+スリーパー type=エスパー lv=50 sex=f hp=69 atk=157 def=40 spe=48 s_atk=52 s_def=130 moves=メロメロ,のろい,リフレクター,ばくれつパンチ happiness=97 hidden_power=ドラゴン/39
+
+party 2p: 3
+オーダイル type=みず lv=50 sex=m hp=120 atk=104 def=115 spe=88 s_atk=64 s_def=142 moves=いばる,でんじは,のろい,がまん hidden_power=ほのお/70
+ゴースト type=どく/ゴースト lv=50 sex=f hp=37 atk=134 def=79 spe=118 s_atk=141 s_def=137 moves=でんじは,ねむる,リフレクター,のろい happiness=52 hidden_power=いわ/41
+カポエラー type=かくとう lv=50 sex=m hp=78 atk=70 def=125 spe=44 s_atk=120 s_def=42 item=おうじゃのしるし moves=しんぴのまもり,ばくれつパンチ,バトンタッチ,リフレクター hidden_power=あく/34
+
+turn 1
+choose: 1p=move1 2p=switch3
+
+turn 2
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 3
+choose: 1p=move4 2p=move4
+
+turn 4
+choose: 1p=switch2 2p=move1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p paralysis: 36/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move2
+1p paralysis: 9/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move4
+1p paralysis: 63/256 => yes
+
+turn 8
+choose: 1p=move3 2p=switch1
+1p paralysis: 251/256 => no

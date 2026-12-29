@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ウソッキー type=いわ lv=50 sex=f hp=25 atk=71 def=75 spe=151 s_atk=112 s_def=83 item=きあいのハチマキ moves=やどりぎのタネ,じばく,まきつく,のろい happiness=189 hidden_power=どく/37
+
+party 2p: 1
+レディバ type=ひこう/むし lv=50 sex=f hp=33 atk=73 def=77 spe=136 s_atk=64 s_def=102 moves=みらいよち,じばく,とっしん,みがわり hidden_power=ゴースト/37
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 229/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 8/256 => yes
+1p damage: 25/39 => 241

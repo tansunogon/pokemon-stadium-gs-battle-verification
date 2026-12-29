@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=5 sex=none hp=23 atk=55 def=56 spe=122 s_atk=53 s_def=89 moves=やどりぎのタネ,のろい,はらだいこ,にほんばれ happiness=87 hidden_power=じめん/55
+サワムラー type=かくとう lv=5 sex=m hp=29 atk=107 def=139 spe=145 s_atk=113 s_def=140 item=たべのこし moves=まきつく,あさのひざし,やどりぎのタネ,どくのこな happiness=155 hidden_power=どく/54
+
+party 2p: 4
+サニーゴ type=みず/いわ lv=5 sex=f hp=18 atk=71 def=46 spe=76 s_atk=125 s_def=51 moves=ほのおのうず,うずしお,みねうち,どくどく happiness=133 hidden_power=でんき/63
+スターミー type=みず/エスパー lv=50 sex=none hp=12 atk=93 def=71 spe=74 s_atk=111 s_def=75 item=たべのこし moves=どくどく,いたみわけ,あくむ,あさのひざし happiness=93 hidden_power=はがね/41
+ブーバー type=ほのお lv=50 sex=m hp=33 atk=131 def=95 spe=73 s_atk=90 s_def=142 item=たべのこし moves=すなあらし,はらだいこ,みがわり,あさのひざし happiness=243 hidden_power=ドラゴン/48
+スリーパー type=エスパー lv=50 sex=f hp=17 atk=120 def=88 spe=54 s_atk=155 s_def=62 moves=はねる,あくむ,まきびし,まきつく hidden_power=ほのお/42
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 178/256 => yes
+2p crit: 12/256 => yes
+2p damage: 36/39 => 252
+2p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move2 2p=move1
+2p accuracy: 174/256 => yes
+2p crit: 187/256 => no
+2p damage: 18/39 => 234
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 12/256 => yes
+2p damage: 31/39 => 247
+replace: 1p=2
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 230/256 => no
+2p crit: 7/256 => yes
+2p damage: 19/39 => 235
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 7/256 => yes
+2p damage: 23/39 => 239
+
+turn 6
+choose: 1p=move3 2p=move1
+1p accuracy: 229/256 => yes
+2p accuracy: 162/256 => yes
+2p crit: 7/256 => yes
+2p damage: 15/39 => 231
+2p trap_turns: 3/4 => 5
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 202/256 => yes
+1p crit: 17/256 => yes
+1p damage: 3/39 => 219
+1p trap_turns: 2/4 => 4
+2p accuracy: 217/256 => no
+
+turn 8
+choose: 1p=move1 2p=move3
+1p accuracy: 216/256 => yes
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+2p crit: 130/256 => no
+2p damage: 17/39 => 233

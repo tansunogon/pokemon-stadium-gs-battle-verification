@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=267 atk=41 def=57 spe=142 s_atk=100 s_def=133 moves=あばれる,みがわり,ねむる,ころがる hidden_power=あく/44 pp=4,1,4,1
+ドードー type=ノーマル/ひこう lv=50 sex=f hp=347 atk=128 def=62 spe=109 s_atk=154 s_def=75 moves=ものまね,ねごと,あばれる,はかいこうせん hidden_power=でんき/41 pp=1,1,1,1
+オクタン type=みず lv=50 sex=f hp=300 atk=147 def=129 spe=140 s_atk=84 s_def=59 item=ふしぎなきのみ moves=うらみ,バトンタッチ,スケッチ,れんぞくぎり hidden_power=エスパー/31 pp=1,4,1,2
+
+party 2p: 3
+フォレトス type=むし/はがね lv=50 sex=f hp=317 atk=49 def=46 spe=149 s_atk=117 s_def=73 item=ふしぎなきのみ moves=ねむる,かなしばり,ねごと,へんしん hidden_power=むし/42 pp=2,4,2,1
+ポニータ type=ほのお lv=50 sex=m hp=211 atk=99 def=79 spe=123 s_atk=67 s_def=134 moves=れんぞくぎり,ソーラービーム,いかり,へんしん hidden_power=くさ/69 pp=1,1,3,4
+ピカチュウ type=でんき lv=50 sex=m hp=163 atk=137 def=40 spe=94 s_atk=129 s_def=154 item=ふしぎなきのみ moves=みがわり,ものまね,がまん,かなしばり hidden_power=でんき/60 pp=4,4,3,3
+
+turn 1
+choose: 1p=move1 2p=move1
+1p rampage_turns: 1/2 => 2
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+
+turn 2
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 255/256 => no
+1p damage: 26/39 => 242
+
+turn 3
+choose: 1p=switch3 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 148/256 => yes
+1p damage: 8/39 => 224
+
+turn 5
+choose: 1p=switch1 2p=move3
+
+turn 6
+choose: 1p=move1 2p=move2
+2p accuracy: 141/256 => no
+1p rampage_turns: 2/2 => 3
+1p crit: 36/256 => no
+1p damage: 36/39 => 252
+
+turn 7
+choose: 1p=none 2p=move2
+2p accuracy: 81/256 => yes
+2p disable_turns: 5/7 => 5
+
+turn 8
+choose: 1p=move3 2p=move1

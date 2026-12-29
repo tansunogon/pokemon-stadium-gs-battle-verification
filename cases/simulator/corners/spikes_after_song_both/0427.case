@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+サイホーン type=じめん/いわ lv=50 sex=f hp=19 atk=122 def=110 spe=68 s_atk=125 s_def=105 item=きのみ moves=ほろびのうた,バトンタッチ,ギガドレイン,すなあらし hidden_power=こおり/41
+ゴーリキー type=かくとう lv=50 sex=m hp=125 atk=113 def=109 spe=190 s_atk=126 s_def=54 moves=ナイトヘッド,まきびし,のろい,だましうち hidden_power=こおり/53
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=73 atk=126 def=105 spe=77 s_atk=131 s_def=116 moves=どくどく,へんしん,すなあらし,いやしのすず hidden_power=じめん/48
+
+party 2p: 3
+ウソッキー type=いわ lv=18 sex=m hp=57 atk=76 def=123 spe=111 s_atk=86 s_def=77 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,バトンタッチ,のろい happiness=0 hidden_power=みず/57
+オクタン type=みず lv=50 sex=f hp=73 atk=90 def=43 spe=58 s_atk=98 s_def=102 moves=はねる,はらだいこ,くろいまなざし,しんぴのまもり happiness=199 hidden_power=あく/41
+カブト type=みず/いわ lv=50 sex=m hp=112 atk=75 def=71 spe=67 s_atk=140 s_def=67 item=きあいのハチマキ moves=みがわり,たいあたり,みちづれ,みねうち hidden_power=ほのお/54
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move1 2p=move4
+1p accuracy: 130/256 => yes
+2p crit: 9/256 => yes
+2p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move4 2p=move4
+2p crit: 16/256 => yes
+2p damage: 13/39 => 229

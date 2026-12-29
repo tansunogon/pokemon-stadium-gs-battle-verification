@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=17 atk=139 def=74 spe=19 s_atk=113 s_def=134 item=きのみジュース moves=ほろびのうた,バトンタッチ,やどりぎのタネ,カウンター hidden_power=あく/54
+ゴースト type=どく/ゴースト lv=50 sex=m hp=147 atk=114 def=79 spe=131 s_atk=118 s_def=100 moves=はねる,あやしいひかり,ミラーコート,こらえる happiness=88 hidden_power=でんき/63
+オドシシ type=ノーマル lv=50 sex=m hp=187 atk=45 def=104 spe=121 s_atk=67 s_def=42 item=たべのこし moves=じこさいせい,ねむりごな,はらだいこ,へんしん happiness=31 hidden_power=でんき/61
+ランターン type=みず/でんき lv=50 sex=f hp=79 atk=140 def=102 spe=127 s_atk=128 s_def=121 item=きあいのハチマキ moves=いたみわけ,ふきとばし,ミラーコート,おいうち happiness=10 hidden_power=ドラゴン/38
+
+party 2p: 4
+スリープ type=エスパー lv=16 sex=f hp=150 atk=73 def=56 spe=164 s_atk=67 s_def=127 moves=まきびし,ナイトヘッド,じばく,しんぴのまもり happiness=144 hidden_power=かくとう/50
+ウパー type=みず/じめん lv=50 sex=m hp=25 atk=95 def=51 spe=56 s_atk=45 s_def=43 moves=はねる,みちづれ,みがわり,こらえる hidden_power=じめん/59
+ゴマゾウ type=じめん lv=50 sex=m hp=69 atk=62 def=101 spe=65 s_atk=107 s_def=78 item=おうごんのみ moves=ギガドレイン,きしかいせい,ねむる,バトンタッチ hidden_power=どく/59
+ニョロトノ type=みず lv=50 sex=f hp=147 atk=114 def=118 spe=88 s_atk=128 s_def=123 item=きあいのハチマキ moves=しんぴのまもり,みねうち,くろいまなざし,いやしのすず hidden_power=ほのお/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move3
+1p accuracy: 4/256 => yes

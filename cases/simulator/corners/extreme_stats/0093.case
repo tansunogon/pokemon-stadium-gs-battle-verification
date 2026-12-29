@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ビードル type=どく/むし lv=1 sex=f hp=798 atk=990 def=2 spe=996 s_atk=450 s_def=990 item=かたいいし moves=あまごい,マグニチュード,ころがる,ソーラービーム hidden_power=むし/34
+ブラッキー type=あく lv=1 sex=m hp=692 atk=1 def=994 spe=995 s_atk=855 s_def=995 item=きのみジュース moves=ひかりのかべ,にほんばれ,なみのり,たいあたり hidden_power=むし/37
+レアコイル type=でんき/はがね lv=1 sex=none hp=645 atk=3 def=1 spe=3 s_atk=996 s_def=766 moves=きしかいせい,トリプルキック,ひかりのかべ,あまごい happiness=165 hidden_power=むし/60
+
+party 2p: 3
+ムチュール type=こおり/エスパー lv=1 sex=f hp=913 atk=133 def=752 spe=1 s_atk=86 s_def=3 item=りゅうのキバ moves=きしかいせい,おんがえし,トリプルキック,やつあたり hidden_power=ゴースト/51
+カイリュー type=ひこう/ドラゴン lv=1 sex=f hp=772 atk=2 def=580 spe=181 s_atk=3 s_def=1 moves=つるぎのまい,プレゼント,きしかいせい,マグニチュード hidden_power=はがね/34
+ゴーリキー type=かくとう lv=50 sex=m hp=629 atk=2 def=995 spe=994 s_atk=996 s_def=991 item=きあいのハチマキ moves=にほんばれ,ソーラービーム,つるぎのまい,たいあたり happiness=66 hidden_power=ドラゴン/60
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 53/256 => no
+1p accuracy: 229/256 => yes
+1p damage: 30/39 => 246
+
+turn 2
+choose: 1p=none 2p=switch3
+1p crit: 144/256 => no
+1p accuracy: 128/256 => yes
+1p damage: 25/39 => 241
+
+turn 3
+choose: 1p=none 2p=move1
+1p crit: 50/256 => no
+1p accuracy: 230/256 => no
+
+turn 4
+choose: 1p=move1 2p=switch2
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 241/256 => no
+1p accuracy: 229/256 => yes
+1p damage: 6/39 => 222
+2p accuracy: 194/256 => yes
+2p crit: 18/256 => no
+2p present: 248/256 => heal
+
+turn 6
+choose: 1p=none 2p=move4
+1p crit: 18/256 => no
+1p accuracy: 215/256 => yes
+1p damage: 37/39 => 253
+2p crit: 9/256 => yes
+2p magnitude: 170/256 => 8
+2p damage: 15/39 => 231
+
+turn 7
+choose: 1p=none 2p=move2
+1p crit: 16/256 => yes
+1p accuracy: 33/256 => yes
+1p damage: 6/39 => 222
+2p accuracy: 10/256 => yes
+2p crit: 10/256 => yes
+2p present: 109/256 => 80
+2p damage: 1/39 => 217
+
+turn 8
+choose: 1p=none 2p=move4
+1p crit: 27/256 => no
+1p accuracy: 43/256 => yes
+1p damage: 39/39 => 255
+2p crit: 17/256 => yes
+2p magnitude: 3/256 => 4
+2p damage: 5/39 => 221

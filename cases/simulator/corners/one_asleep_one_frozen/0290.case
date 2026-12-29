@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+マグマラシ type=ほのお lv=50 sex=m hp=249 atk=151 def=103 spe=52 s_atk=105 s_def=102 item=はっかのみ moves=かえんぐるま,ねごと,トライアタック,いやしのすず happiness=83 hidden_power=どく/51
+ブビィ type=ほのお lv=50 sex=m hp=267 atk=55 def=51 spe=143 s_atk=149 s_def=114 item=はっかのみ moves=ねごと,ほえる,かえんぐるま,れいとうビーム hidden_power=ゴースト/55
+ピチュー type=でんき lv=50 sex=f hp=269 atk=138 def=77 spe=66 s_atk=140 s_def=46 moves=バトンタッチ,せいなるほのお,にほんばれ,れいとうビーム hidden_power=エスパー/40
+カラカラ type=じめん lv=50 sex=f hp=190 atk=88 def=119 spe=61 s_atk=99 s_def=124 item=やけたきのみ moves=ねむる,にほんばれ,ねごと,かえんぐるま hidden_power=ドラゴン/48
+
+party 2p: 4
+ケーシィ type=エスパー lv=50 sex=f hp=280 atk=141 def=143 spe=52 s_atk=106 s_def=71 item=やけたきのみ moves=ねごと,キノコのほうし,トライアタック,いびき hidden_power=かくとう/50
+リザードン type=ほのお/ひこう lv=50 sex=m hp=229 atk=93 def=160 spe=70 s_atk=67 s_def=155 item=やけたきのみ moves=かえんぐるま,ねむりごな,いびき,みがわり hidden_power=かくとう/39
+フシギバナ type=くさ/どく lv=50 sex=m hp=199 atk=43 def=112 spe=152 s_atk=106 s_def=82 item=はっかのみ moves=ねむりごな,みがわり,キノコのほうし,いびき hidden_power=いわ/55
+コダック type=みず lv=50 sex=f hp=175 atk=135 def=109 spe=43 s_atk=51 s_def=128 moves=ねごと,れいとうビーム,トライアタック,ふぶき happiness=82 hidden_power=むし/46
+
+turn 1
+choose: 1p=move3 2p=switch3
+1p crit: 166/256 => no
+1p damage: 24/39 => 240
+1p secondary: 15/256 => yes
+1p tri_attack: やけど
+
+turn 2
+choose: 1p=switch4 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move2
+2p sleep: 1/19 => 1
+
+turn 4
+choose: 1p=move3 2p=move1
+1p sleep_talk: かえんぐるま
+1p crit: 118/256 => no
+1p damage: 7/39 => 223
+1p secondary: 26/256 => no
+
+turn 5
+choose: 1p=switch3 2p=move3
+2p crit: 66/256 => no
+2p damage: 37/39 => 253
+2p secondary: 52/256 => no
+
+turn 6
+choose: 1p=switch2 2p=switch4
+both switch_order: 2/2 => 2p
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 33/39 => 249
+2p secondary: 50/256 => yes
+2p tri_attack: やけど
+
+turn 8
+choose: 1p=move1 2p=move1

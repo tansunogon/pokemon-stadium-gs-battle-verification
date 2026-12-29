@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 3
+マリルリ type=みず lv=50 sex=f hp=279 atk=142 def=80 spe=139 s_atk=80 s_def=132 moves=のろい,ふくろだたき,たいあたり,こらえる hidden_power=でんき/34
+デンリュウ type=でんき lv=50 sex=m hp=247 atk=63 def=48 spe=80 s_atk=113 s_def=149 moves=がまん,ミラーコート,じしん,カウンター hidden_power=くさ/64
+ウパー type=みず/じめん lv=50 sex=f hp=300 atk=73 def=65 spe=144 s_atk=82 s_def=103 moves=カウンター,みらいよち,めざめるパワー,ふくろだたき hidden_power=どく/37
+
+party 2p: 2
+トゲピー type=ノーマル lv=50 sex=m hp=299 atk=70 def=124 spe=149 s_atk=107 s_def=78 moves=カウンター,たいあたり,じしん,ちきゅうなげ hidden_power=みず/36
+スイクン type=みず lv=50 sex=none hp=174 atk=152 def=89 spe=70 s_atk=128 s_def=140 moves=たいあたり,ふくろだたき,がまん,まもる hidden_power=こおり/41
+
+turn 1
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p secondary: 36/256 => no
+1p crit: 16/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 64/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move4
+1p protect: 86/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 108/256 => no
+2p damage: 8/39 => 224
+2p accuracy: 160/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move4
+1p protect: 78/255 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 38/39 => 254
+1p accuracy: 243/256 => no
+
+turn 6
+choose: 1p=move4 2p=move4
+1p protect: 15/255 => yes
+
+turn 7
+choose: 1p=move4 2p=move2
+1p protect: 109/255 => yes
+2p crit: 7/256 => yes
+2p damage: 25/39 => 241
+2p accuracy: 117/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move2
+2p crit: 18/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 158/256 => yes
+replace: 1p=3

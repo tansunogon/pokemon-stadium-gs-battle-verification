@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+チョンチー type=みず/でんき lv=50 sex=f hp=21 atk=72 def=92 spe=102 s_atk=149 s_def=127 moves=やどりぎのタネ,だいばくはつ,みちづれ,すなあらし hidden_power=あく/47
+
+party 2p: 1
+サンドパン type=じめん lv=50 sex=f hp=28 atk=70 def=100 spe=74 s_atk=47 s_def=90 moves=だいばくはつ,こらえる,みらいよち,みがわり hidden_power=でんき/37
+
+turn 1
+choose: 1p=move1 2p=move1
+1p accuracy: 33/256 => yes
+2p crit: 18/256 => no
+2p damage: 38/39 => 254

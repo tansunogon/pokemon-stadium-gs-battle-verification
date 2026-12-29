@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 3
+ガラガラ type=じめん lv=10 sex=f hp=17 atk=9 def=48 spe=37 s_atk=6 s_def=20 item=たべのこし moves=やどりぎのタネ,まもる,みねうち,はねる hidden_power=でんき/49
+パウワウ type=みず lv=5 sex=m hp=17 atk=39 def=56 spe=52 s_atk=15 s_def=48 item=たべのこし moves=みがわり,いたみわけ,はねる,やどりぎのタネ hidden_power=エスパー/54
+ヌオー type=みず/じめん lv=10 sex=m hp=15 atk=11 def=10 spe=30 s_atk=59 s_def=21 item=たべのこし moves=みがわり,いたみわけ,やどりぎのタネ,まもる hidden_power=むし/61
+
+party 2p: 2
+パウワウ type=みず lv=5 sex=m hp=13 atk=27 def=34 spe=23 s_atk=39 s_def=32 item=たべのこし moves=すなあらし,いたみわけ,まきつく,やどりぎのタネ happiness=82 hidden_power=みず/68
+ニョロゾ type=みず lv=5 sex=m hp=14 atk=44 def=26 spe=32 s_atk=32 s_def=55 item=たべのこし moves=まもる,やどりぎのタネ,まきつく,いたみわけ hidden_power=エスパー/66
+
+turn 1
+choose: 1p=move2 2p=move1
+1p protect: 75/255 => yes
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 247/256 => no
+
+turn 3
+choose: 1p=move3 2p=move4
+1p crit: 7/256 => yes
+1p damage: 35/39 => 251
+2p accuracy: 124/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move2
+1p protect: 137/255 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 143/256 => yes
+2p accuracy: 155/256 => yes
+2p crit: 7/256 => yes
+2p damage: 5/39 => 221
+2p trap_turns: 3/4 => 5
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+2p accuracy: 216/256 => yes
+2p crit: 174/256 => no
+2p damage: 11/39 => 227
+
+turn 7
+choose: 1p=move1 2p=move1
+1p accuracy: 131/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+1p accuracy: 133/256 => yes

@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ポリゴン２ type=ノーマル lv=100 sex=none hp=114 atk=129 def=102 spe=43 s_atk=42 s_def=105 moves=ナイトヘッド,のろい,ギガドレイン,みちづれ hidden_power=あく/64
+ヤドラン type=みず/エスパー lv=14 sex=m hp=114 atk=107 def=88 spe=100 s_atk=136 s_def=82 moves=ちきゅうなげ,まきびし,はねる hidden_power=はがね/67
+ポニータ type=ほのお lv=50 sex=m hp=99 atk=76 def=55 spe=104 s_atk=69 s_def=137 item=きのみジュース moves=みねうち,まもる,しんぴのまもり,でんこうせっか hidden_power=いわ/68
+グランブル type=ノーマル lv=50 sex=f hp=100 atk=85 def=78 spe=93 s_atk=82 s_def=117 item=きせきのみ moves=はかいこうせん,いたみわけ,とっしん,みちづれ hidden_power=こおり/46
+
+party 2p: 3
+デンリュウ type=でんき lv=100 sex=f hp=114 atk=48 def=130 spe=118 s_atk=133 s_def=62 moves=ちきゅうなげ,だいばくはつ,みねうち,なみのり hidden_power=ほのお/47
+ドククラゲ type=みず/どく lv=100 sex=m hp=17 atk=118 def=139 spe=62 s_atk=75 s_def=74 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=でんき/52
+バクフーン type=ほのお lv=50 sex=f hp=74 atk=79 def=138 spe=110 s_atk=110 s_def=64 item=きあいのハチマキ moves=しんぴのまもり,あやしいひかり,みらいよち,じばく hidden_power=いわ/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 172/256 => no
+1p damage: 7/39 => 223
+replace: 2p=1
+replace: 2p=3
+
+turn 7
+choose: 1p=move4 2p=move2
+1p crit: 2/256 => yes
+1p damage: 31/39 => 247
+2p confuse_turns: 2/4 => 3

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=113 atk=84 def=119 spe=160 s_atk=46 s_def=112 moves=あやしいひかり,まもる,のろい,バトンタッチ happiness=202 hidden_power=ひこう/54
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=105 atk=154 def=81 spe=114 s_atk=142 s_def=70 item=おうじゃのしるし moves=まもる,みがわり,しんぴのまもり,でんじは happiness=20 hidden_power=あく/34
+
+party 2p: 3
+キレイハナ type=くさ lv=50 sex=f hp=114 atk=92 def=120 spe=102 s_atk=115 s_def=145 moves=メロメロ,ねむる,ちょうおんぱ,のろい happiness=89 hidden_power=どく/49
+ブラッキー type=あく lv=50 sex=m hp=75 atk=83 def=106 spe=45 s_atk=66 s_def=126 moves=しんぴのまもり,まもる,メロメロ,でんじは hidden_power=ほのお/36
+ハッサム type=むし/はがね lv=50 sex=m hp=119 atk=87 def=44 spe=108 s_atk=135 s_def=49 item=おうじゃのしるし moves=ねむる,みがわり,いばる,まもる hidden_power=こおり/54
+
+turn 1
+choose: 1p=move4 2p=move3
+replace: 1p=2
+2p accuracy: 103/256 => yes
+2p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move2 2p=move3
+1p confusion: 2/2 => no
+2p accuracy: 26/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move3 2p=switch3
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move2
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p paralysis: 45/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move1
+2p paralysis: 132/256 => no

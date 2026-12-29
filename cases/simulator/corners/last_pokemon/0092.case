@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=40 atk=100 def=77 spe=152 s_atk=102 s_def=88 moves=みちづれ,みらいよち,じばく,すなあらし hidden_power=ひこう/48
+
+party 2p: 1
+ワンリキー type=かくとう lv=50 sex=f hp=34 atk=92 def=99 spe=92 s_atk=152 s_def=49 moves=みちづれ,すなあらし,まもる,おいうち hidden_power=はがね/45
+
+turn 1
+choose: 1p=move3 2p=move2
+1p crit: 2/256 => yes
+1p damage: 21/39 => 237

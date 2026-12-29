@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+ドガース type=どく lv=50 sex=m hp=29 atk=42 def=132 spe=104 s_atk=105 s_def=116 item=きあいのハチマキ moves=みらいよち,バトンタッチ,はねる,あなをほる hidden_power=こおり/63
+グライガー type=じめん/ひこう lv=50 sex=m hp=86 atk=108 def=146 spe=151 s_atk=79 s_def=70 item=きあいのハチマキ moves=テクスチャー２,バトンタッチ,こらえる,みらいよち happiness=104 hidden_power=かくとう/67
+ラプラス type=みず/こおり lv=50 sex=f hp=69 atk=69 def=77 spe=79 s_atk=104 s_def=81 item=きあいのハチマキ moves=バトンタッチ,あなをほる,みがわり,みらいよち hidden_power=かくとう/49
+
+party 2p: 3
+スピアー type=どく/むし lv=50 sex=m hp=67 atk=136 def=45 spe=144 s_atk=151 s_def=90 item=きあいのハチマキ moves=テクスチャー２,ほえる,カウンター,みらいよち hidden_power=ゴースト/69
+オーダイル type=みず lv=50 sex=m hp=50 atk=104 def=124 spe=131 s_atk=51 s_def=93 item=ひかりのこな moves=まもる,はかいこうせん,バトンタッチ,みらいよち hidden_power=ひこう/53
+コクーン type=どく/むし lv=50 sex=f hp=77 atk=58 def=158 spe=110 s_atk=140 s_def=137 moves=こらえる,おいうち,みらいよち,カウンター happiness=8 hidden_power=ゴースト/37
+
+turn 1
+choose: 1p=move4 2p=move4
+
+turn 2
+choose: 1p=none 2p=switch3
+1p crit: 18/256 => no
+1p damage: 24/39 => 240
+
+turn 3
+choose: 1p=move2 2p=move4
+replace: 1p=3
+2p future_damage: 26/39 => 242
+2p future_accuracy: 84/256 => yes
+
+turn 4
+choose: 1p=switch1 2p=move4
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=none 2p=move1
+2p protect: 8/255 => yes
+1p crit: 12/256 => yes
+1p damage: 28/39 => 244
+
+turn 7
+choose: 1p=move1 2p=switch2
+
+turn 8
+choose: 1p=move2 2p=move4
+replace: 1p=3

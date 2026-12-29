@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+エンテイ type=ほのお lv=50 sex=none hp=274 atk=123 def=67 spe=130 s_atk=124 s_def=102 moves=へんしん,つるぎのまい,ものまね,ほえる hidden_power=ほのお/31 pp=9,7,1,9
+エンテイ type=ほのお lv=50 sex=none hp=150 atk=115 def=134 spe=113 s_atk=52 s_def=142 moves=ほえる,テクスチャー２,つるぎのまい,ものまね hidden_power=じめん/66 pp=10,5,5,5
+サニーゴ type=みず/いわ lv=50 sex=f hp=296 atk=152 def=148 spe=122 s_atk=159 s_def=139 moves=めざめるパワー,つるぎのまい,アンコール,スケッチ hidden_power=ひこう/64 pp=5,7,2,1
+
+party 2p: 3
+ルギア type=ひこう/エスパー lv=50 sex=none hp=281 atk=138 def=111 spe=55 s_atk=116 s_def=134 moves=アンコール,かなしばり,ものまね,へんしん happiness=211 hidden_power=はがね/51 pp=4,4,4,7
+ヤドン type=みず/エスパー lv=50 sex=f hp=193 atk=148 def=88 spe=90 s_atk=105 s_def=45 moves=バトンタッチ,たいあたり,みがわり,めざめるパワー hidden_power=かくとう/49 pp=9,4,5,1
+マタドガス type=どく lv=50 sex=m hp=246 atk=74 def=86 spe=65 s_atk=96 s_def=160 moves=アンコール,ものまね,テクスチャー２,のろい hidden_power=ドラゴン/58 pp=5,7,5,8
+
+turn 1
+choose: 1p=move4 2p=move3
+1p force_switch: 3
+
+turn 2
+choose: 1p=move1 2p=move4
+
+turn 3
+choose: 1p=move1 2p=move4
+1p encore_turns: 3/4 => 5
+
+turn 4
+choose: 1p=move2 2p=move4
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=switch3 2p=move3
+
+turn 8
+choose: 1p=move2 2p=switch2

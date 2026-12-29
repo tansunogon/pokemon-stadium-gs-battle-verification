@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+サンダース type=でんき lv=55 sex=m hp=114 atk=118 def=117 spe=163 s_atk=132 s_def=117 item=きのみジュース moves=まきびし,ナイトヘッド,バトンタッチ,いやしのすず happiness=125 hidden_power=いわ/32
+アーボ type=どく lv=50 sex=f hp=69 atk=117 def=110 spe=107 s_atk=96 s_def=104 moves=はねる,じたばた,ちきゅうなげ,あさのひざし happiness=1 hidden_power=こおり/42
+
+party 2p: 3
+ピチュー type=でんき lv=50 sex=f hp=63 atk=117 def=140 spe=154 s_atk=51 s_def=121 item=おうごんのみ moves=ほろびのうた,バトンタッチ,まきつく,みがわり hidden_power=くさ/42
+ストライク type=ひこう/むし lv=100 sex=m hp=77 atk=99 def=132 spe=184 s_atk=56 s_def=138 moves=ちきゅうなげ,まきびし,まもる,おいうち hidden_power=エスパー/55
+アーボ type=どく lv=50 sex=f hp=198 atk=124 def=65 spe=87 s_atk=59 s_def=108 item=きせきのみ moves=へんしん,ふくろだたき,アンコール,たいあたり hidden_power=あく/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+2p accuracy: 151/256 => yes
+2p crit: 9/256 => yes
+2p damage: 6/39 => 222
+2p trap_turns: 1/4 => 3
+
+turn 6
+choose: 1p=move2 2p=move1
+replace: 2p=3

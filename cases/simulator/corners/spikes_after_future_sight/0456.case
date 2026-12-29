@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 1
+ブビィ type=ほのお lv=55 sex=m hp=56 atk=94 def=116 spe=192 s_atk=577 s_def=50 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=エスパー/61
+
+party 2p: 3
+ビリリダマ type=でんき lv=50 sex=none hp=59 atk=84 def=51 spe=30 s_atk=42 s_def=30 item=きのみ moves=はねる,バトンタッチ,みねうち,まきびし hidden_power=ひこう/35
+トランセル type=むし lv=55 sex=m hp=11 atk=109 def=77 spe=87 s_atk=54 s_def=85 moves=ちきゅうなげ,へんしん,いたみわけ,はらだいこ happiness=62 hidden_power=ドラゴン/55
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=111 atk=49 def=76 spe=127 s_atk=57 s_def=54 item=きせきのみ moves=アンコール,いやしのすず,ほえる,まもる hidden_power=じめん/55
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move3 2p=move1
+replace: 2p=1
+replace: 2p=3
+1p future_damage: 29/39 => 245
+1p future_accuracy: 230/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+2p encore_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move3 2p=move4
+2p protect: 167/255 => yes

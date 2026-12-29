@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ゼニガメ type=みず lv=50 sex=m hp=268 atk=106 def=113 spe=43 s_atk=137 s_def=119 item=はっかのみ moves=トライアタック,かえんぐるま,ねごと,いびき happiness=223 hidden_power=ほのお/61
+アリゲイツ type=みず lv=50 sex=m hp=290 atk=142 def=124 spe=147 s_atk=93 s_def=123 item=やけたきのみ moves=ふぶき,バトンタッチ,にほんばれ,かえんぐるま hidden_power=いわ/54
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=269 atk=54 def=70 spe=55 s_atk=112 s_def=132 moves=いびき,いやしのすず,ふぶき,ねむる hidden_power=じめん/54
+
+party 2p: 3
+バンギラス type=いわ/あく lv=50 sex=m hp=293 atk=133 def=57 spe=122 s_atk=48 s_def=98 moves=かえんぐるま,ふぶき,にほんばれ,れいとうビーム hidden_power=どく/64
+ゴルバット type=どく/ひこう lv=50 sex=m hp=271 atk=101 def=80 spe=146 s_atk=151 s_def=148 moves=かえんぐるま,いびき,ほえる,ねむりごな hidden_power=いわ/59
+マンキー type=かくとう lv=50 sex=f hp=249 atk=81 def=41 spe=140 s_atk=70 s_def=105 item=はっかのみ moves=バトンタッチ,キノコのほうし,れいとうビーム,ふぶき hidden_power=どく/49
+
+turn 1
+choose: 1p=move4 2p=switch2
+1p crit: 5/256 => yes
+1p damage: 2/39 => 218
+1p secondary: 76/256 => yes
+
+turn 2
+choose: 1p=switch3 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move3 2p=switch1
+1p crit: 7/256 => yes
+1p damage: 38/39 => 254
+1p accuracy: 165/256 => yes
+1p secondary: 210/256 => no
+
+turn 4
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 35/39 => 251
+1p secondary: 52/256 => no
+
+turn 6
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move4 2p=move2
+2p crit: 57/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 71/256 => yes
+2p secondary: 83/256 => no
+
+turn 8
+choose: 1p=switch1 2p=switch2
+both switch_order: 2/2 => 2p

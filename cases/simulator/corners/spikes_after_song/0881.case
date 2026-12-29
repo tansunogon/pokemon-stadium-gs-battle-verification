@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+キャタピー type=むし lv=50 sex=f hp=108 atk=114 def=81 spe=42 s_atk=86 s_def=77 item=おうごんのみ moves=ほろびのうた,バトンタッチ,みがわり,ちきゅうなげ happiness=242 hidden_power=ドラゴン/50
+レディバ type=ひこう/むし lv=50 sex=f hp=189 atk=51 def=74 spe=101 s_atk=99 s_def=45 moves=はねる,いたみわけ,どくどく,じたばた happiness=26 hidden_power=むし/44
+フシギバナ type=くさ/どく lv=50 sex=f hp=160 atk=92 def=104 spe=60 s_atk=90 s_def=41 moves=きしかいせい,でんこうせっか,まきつく,しんぴのまもり hidden_power=じめん/47
+ニョロモ type=みず lv=50 sex=f hp=158 atk=71 def=91 spe=52 s_atk=134 s_def=131 moves=でんじは,まもる,くろいまなざし,おいうち happiness=128 hidden_power=でんき/44
+
+party 2p: 3
+ハクリュー type=ドラゴン lv=100 sex=f hp=61 atk=92 def=114 spe=198 s_atk=46 s_def=135 moves=まきびし,ナイトヘッド,ギガドレイン,じこさいせい hidden_power=でんき/37
+ポリゴン type=ノーマル lv=50 sex=none hp=21 atk=72 def=136 spe=130 s_atk=58 s_def=122 item=きのみジュース moves=はねる,あさのひざし,はらだいこ,いたみわけ hidden_power=ゴースト/55
+ハピナス type=ノーマル lv=50 sex=f hp=96 atk=69 def=74 spe=62 s_atk=103 s_def=107 moves=みちづれ,くろいまなざし,ねむる,へんしん hidden_power=いわ/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+replace: 1p=4
+
+turn 6
+choose: 1p=move4 2p=move3
+1p crit: 1/256 => yes
+1p damage: 9/39 => 225
+replace: 2p=1

@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ニョロゾ type=みず lv=50 sex=m hp=111 atk=90 def=117 spe=55 s_atk=43 s_def=55 item=きのみジュース moves=ほろびのうた,バトンタッチ,ねむりごな,カウンター happiness=241 hidden_power=でんき/61
+サワムラー type=かくとう lv=50 sex=m hp=163 atk=100 def=135 spe=102 s_atk=91 s_def=128 moves=はねる,あやしいひかり,ほえる,カウンター happiness=91 hidden_power=ひこう/66
+
+party 2p: 2
+チコリータ type=くさ lv=100 sex=m hp=175 atk=116 def=131 spe=137 s_atk=48 s_def=104 moves=まきびし,ちきゅうなげ,なみのり,いやしのすず hidden_power=いわ/47
+ベトベター type=どく lv=50 sex=f hp=152 atk=58 def=92 spe=134 s_atk=123 s_def=65 moves=はねる,だましうち,しんぴのまもり,でんこうせっか happiness=61 hidden_power=エスパー/35
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 179/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3

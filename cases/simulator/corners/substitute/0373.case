@@ -1,0 +1,68 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 3
+メリープ type=でんき lv=50 sex=f hp=116 atk=153 def=75 spe=72 s_atk=121 s_def=104 moves=みがわり,バトンタッチ,ギガドレイン,ダブルニードル happiness=45 hidden_power=くさ/31
+ギャラドス type=みず/ひこう lv=50 sex=m hp=104 atk=87 def=48 spe=142 s_atk=159 s_def=141 moves=にどげり,いたみわけ,じばく,みがわり hidden_power=ゴースト/59
+チコリータ type=くさ lv=50 sex=m hp=32 atk=105 def=80 spe=140 s_atk=80 s_def=158 moves=はかいこうせん,れんぞくパンチ,みがわり,がまん happiness=61 hidden_power=どく/60
+
+party 2p: 2
+カポエラー type=かくとう lv=50 sex=m hp=87 atk=86 def=50 spe=146 s_atk=122 s_def=146 item=おうじゃのしるし moves=ゆめくい,どくどく,みがわり,にどげり happiness=90 hidden_power=ゴースト/32
+ピクシー type=ノーマル lv=50 sex=f hp=98 atk=116 def=116 spe=131 s_atk=115 s_def=60 item=おうじゃのしるし moves=いかりのまえば,みねうち,どくどく,みがわり hidden_power=ゴースト/39
+
+turn 1
+choose: 1p=move4 2p=move3
+1p crit: 245/256 => no
+1p damage: 36/39 => 252
+1p crit: 1/256 => yes
+1p damage: 17/39 => 233
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 20/256 => no
+2p damage: 25/39 => 241
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 147/256 => no
+2p damage: 35/39 => 251
+2p crit: 16/256 => yes
+2p damage: 7/39 => 223
+2p kings_rock: 65/256 => no
+
+turn 4
+choose: 1p=move4 2p=move2
+2p accuracy: 247/256 => no
+1p secondary: 126/256 => no
+1p crit: 3/256 => yes
+1p damage: 7/39 => 223
+1p crit: 5/256 => yes
+1p damage: 34/39 => 250
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 79/256 => no
+2p damage: 2/39 => 218
+2p crit: 12/256 => yes
+2p damage: 28/39 => 244
+2p kings_rock: 134/256 => no
+
+turn 6
+choose: 1p=move3 2p=move3
+1p crit: 127/256 => no
+1p damage: 25/39 => 241
+replace: 2p=2
+
+turn 7
+choose: 1p=move4 2p=move3
+2p accuracy: 99/256 => yes
+1p secondary: 156/256 => no
+1p crit: 24/256 => no
+1p damage: 7/39 => 223
+1p crit: 1/256 => yes
+1p damage: 6/39 => 222
+
+turn 8
+choose: 1p=move2 2p=move4
+replace: 1p=2

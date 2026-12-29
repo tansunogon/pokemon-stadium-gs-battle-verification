@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 1
+マンタイン type=みず/ひこう lv=10 sex=f hp=63 atk=41 def=78 spe=167 s_atk=816 s_def=40 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=ドラゴン/36
+
+party 2p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=11 atk=91 def=139 spe=48 s_atk=89 s_def=14 item=たべのこし moves=はねる,バトンタッチ,がまん,みがわり hidden_power=ひこう/46
+フリーザー type=こおり/ひこう lv=55 sex=none hp=16 atk=98 def=42 spe=120 s_atk=118 s_def=136 moves=ナイトヘッド,がまん,アンコール,まきびし hidden_power=どく/66
+フリーザー type=こおり/ひこう lv=50 sex=none hp=136 atk=59 def=63 spe=68 s_atk=73 s_def=89 item=せんせいのツメ moves=あやしいひかり,くろいまなざし,ミラーコート,しんぴのまもり happiness=221 hidden_power=あく/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move3 2p=move1
+1p future_damage: 10/39 => 226
+1p future_accuracy: 71/256 => yes
+replace: 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+2p quick_claw: 106/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3

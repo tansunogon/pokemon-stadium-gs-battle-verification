@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ムチュール type=こおり/エスパー lv=15 sex=f hp=77 atk=64 def=137 spe=96 s_atk=73 s_def=139 moves=まきびし,ナイトヘッド,ゆびをふる,バトンタッチ hidden_power=あく/57
+モンジャラ type=くさ lv=50 sex=f hp=17 atk=77 def=127 spe=95 s_atk=99 s_def=52 item=おうごんのみ moves=はねる,ほろびのうた,どろぼう,まきびし hidden_power=ゴースト/36
+カラカラ type=じめん lv=50 sex=m hp=92 atk=78 def=76 spe=79 s_atk=62 s_def=85 item=おうごんのみ moves=のろい,リフレクター,ねむる,あやしいひかり happiness=138 hidden_power=じめん/51
+
+party 2p: 3
+ウツボット type=くさ/どく lv=50 sex=m hp=17 atk=94 def=67 spe=22 s_atk=76 s_def=78 item=きのみ moves=ほろびのうた,バトンタッチ,どろぼう,でんこうせっか happiness=148 hidden_power=ほのお/59
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=199 atk=93 def=45 spe=77 s_atk=80 s_def=85 moves=はねる,はかいこうせん,じこさいせい,ふきとばし hidden_power=ゴースト/61
+ストライク type=ひこう/むし lv=50 sex=m hp=136 atk=51 def=101 spe=122 s_atk=71 s_def=120 item=おうごんのみ moves=とっしん,はかいこうせん,じこさいせい,でんじは hidden_power=ゴースト/56
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+2p crit: 6/256 => yes
+2p damage: 16/39 => 232
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move3
+1p confuse_turns: 3/4 => 4
+2p confusion: 2/2 => no
+2p crit: 10/256 => yes
+2p damage: 8/39 => 224
+2p secondary: 255/256 => yes

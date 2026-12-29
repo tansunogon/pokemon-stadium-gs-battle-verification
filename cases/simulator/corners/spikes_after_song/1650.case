@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ポリゴン type=ノーマル lv=10 sex=none hp=177 atk=107 def=86 spe=75 s_atk=74 s_def=130 moves=まきびし,ちきゅうなげ,くろいまなざし,どろぼう hidden_power=エスパー/37
+メリープ type=でんき lv=50 sex=f hp=12 atk=81 def=88 spe=100 s_atk=88 s_def=100 item=せんせいのツメ moves=はねる,ゆびをふる,ふきとばし,ミラーコート hidden_power=ほのお/44
+
+party 2p: 2
+シェルダー type=みず lv=50 sex=f hp=11 atk=61 def=52 spe=39 s_atk=126 s_def=60 moves=ほろびのうた,バトンタッチ,カウンター,はかいこうせん hidden_power=こおり/45
+サナギラス type=じめん/いわ lv=50 sex=f hp=172 atk=92 def=128 spe=101 s_atk=55 s_def=47 moves=はねる,いやしのすず,ほろびのうた,じばく hidden_power=あく/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+1p quick_claw: 11/256 => yes
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+1p quick_claw: 45/256 => yes
+1p metronome: あくまのキッス
+1p accuracy: 53/256 => yes
+1p sleep: 3/19 => 2

@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ドガース type=どく lv=99 sex=f hp=11 atk=132 def=63 spe=129 s_atk=329 s_def=45 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=110 hidden_power=くさ/49
+マリル type=みず lv=50 sex=f hp=120 atk=69 def=129 spe=64 s_atk=124 s_def=108 item=たべのこし moves=まきつく,じたばた,でんじは,こうそくスピン hidden_power=ゴースト/31
+タッツー type=みず lv=50 sex=f hp=60 atk=121 def=62 spe=93 s_atk=62 s_def=131 moves=まきつく,リフレクター,ふくろだたき,すなあらし happiness=227 hidden_power=あく/44
+
+party 2p: 4
+ガラガラ type=じめん lv=50 sex=f hp=113 atk=81 def=110 spe=43 s_atk=130 s_def=19 item=せんせいのツメ moves=はねる,バトンタッチ,でんじは,がまん hidden_power=あく/41
+ラプラス type=みず/こおり lv=10 sex=f hp=19 atk=63 def=100 spe=78 s_atk=45 s_def=111 moves=ちきゅうなげ,ミラーコート,がまん,ねむりごな hidden_power=ドラゴン/35
+グライガー type=じめん/ひこう lv=50 sex=f hp=156 atk=116 def=118 spe=63 s_atk=114 s_def=60 item=きのみ moves=ふくろだたき,ねむりごな,じこさいせい,ねむる hidden_power=みず/37
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=63 atk=107 def=134 spe=43 s_atk=105 s_def=53 item=たべのこし moves=すなあらし,ねむりごな,まきびし,はらだいこ hidden_power=いわ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 49/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+2p quick_claw: 23/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+2p quick_claw: 256/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 24/39 => 240
+1p future_accuracy: 25/256 => yes
+replace: 2p=1
+replace: 1p=2 2p=4
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 132/256 => yes
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+1p trap_turns: 4/4 => 6
+
+turn 6
+choose: 1p=move4 2p=move3
+1p crit: 12/256 => yes
+1p damage: 27/39 => 243

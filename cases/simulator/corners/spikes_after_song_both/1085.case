@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オドシシ type=ノーマル lv=50 sex=f hp=17 atk=87 def=109 spe=66 s_atk=56 s_def=123 item=きのみ moves=ほろびのうた,バトンタッチ,リフレクター,しんぴのまもり hidden_power=ほのお/42
+カブト type=みず/いわ lv=100 sex=m hp=196 atk=46 def=95 spe=156 s_atk=59 s_def=115 moves=ちきゅうなげ,まきびし,あやしいひかり,のろい happiness=186 hidden_power=どく/64
+ベトベター type=どく lv=50 sex=f hp=86 atk=55 def=108 spe=72 s_atk=116 s_def=113 item=きせきのみ moves=ギガドレイン,ほろびのうた,ねむりごな,ゆびをふる hidden_power=こおり/33
+
+party 2p: 3
+ワニノコ type=みず lv=15 sex=m hp=114 atk=83 def=56 spe=139 s_atk=89 s_def=57 item=きのみジュース moves=まきびし,ちきゅうなげ,バトンタッチ,やどりぎのタネ hidden_power=でんき/67
+レディバ type=ひこう/むし lv=50 sex=f hp=169 atk=77 def=83 spe=122 s_atk=51 s_def=65 moves=はねる,だましうち,でんじは,まもる happiness=205 hidden_power=こおり/31
+ロコン type=ほのお lv=50 sex=m hp=179 atk=129 def=106 spe=75 s_atk=112 s_def=73 item=たべのこし moves=みちづれ,なみのり,みねうち,くろいまなざし happiness=16 hidden_power=どく/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+1p metronome: たきのぼり
+1p crit: 13/256 => yes
+1p damage: 20/39 => 236

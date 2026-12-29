@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+スターミー type=みず/エスパー lv=50 sex=none hp=17 atk=82 def=74 spe=37 s_atk=136 s_def=99 moves=ほろびのうた,バトンタッチ,ふきとばし,ねむる hidden_power=いわ/64
+シェルダー type=みず lv=50 sex=m hp=74 atk=91 def=70 spe=136 s_atk=66 s_def=138 moves=はねる,のろい,ねむりごな,みらいよち hidden_power=ゴースト/51
+
+party 2p: 4
+フリーザー type=こおり/ひこう lv=15 sex=none hp=73 atk=46 def=54 spe=136 s_atk=95 s_def=139 moves=まきびし,ナイトヘッド,しんぴのまもり,ギガドレイン hidden_power=むし/69
+フーディン type=エスパー lv=50 sex=m hp=143 atk=96 def=82 spe=44 s_atk=107 s_def=50 moves=はねる,ミラーコート,なみのり,ふきとばし hidden_power=ひこう/55
+ヒマナッツ type=くさ lv=50 sex=m hp=121 atk=88 def=91 spe=133 s_atk=121 s_def=137 item=きせきのみ moves=どくどく,いやしのすず,ミラーコート,こうそくスピン hidden_power=でんき/52
+カイリキー type=かくとう lv=50 sex=m hp=147 atk=51 def=50 spe=66 s_atk=138 s_def=85 item=たべのこし moves=じばく,みちづれ,とっしん,へんしん hidden_power=くさ/70
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move2
+
+turn 6
+choose: 1p=move4 2p=switch3

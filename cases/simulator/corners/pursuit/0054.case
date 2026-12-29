@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 3
+ディグダ type=じめん lv=50 sex=m hp=25 atk=40 def=112 spe=141 s_atk=104 s_def=51 item=おうじゃのしるし moves=おいうち,あやしいひかり,みがわり,のろい hidden_power=じめん/55
+ツボツボ type=むし/いわ lv=50 sex=m hp=46 atk=126 def=70 spe=135 s_atk=142 s_def=136 item=おうじゃのしるし moves=おいうち,メロメロ,みらいよち,こらえる hidden_power=みず/62
+キャタピー type=むし lv=50 sex=f hp=72 atk=151 def=144 spe=112 s_atk=155 s_def=128 item=せんせいのツメ moves=みちづれ,あやしいひかり,まきびし,おいうち happiness=253 hidden_power=どく/36
+
+party 2p: 3
+ツボツボ type=むし/いわ lv=50 sex=m hp=78 atk=57 def=131 spe=138 s_atk=123 s_def=41 item=おうじゃのしるし moves=みちづれ,こらえる,どくどく,おいうち happiness=159 hidden_power=ドラゴン/70
+アリゲイツ type=みず lv=50 sex=m hp=80 atk=134 def=42 spe=130 s_atk=96 s_def=60 item=きあいのハチマキ moves=おいうち,こらえる,バトンタッチ,あやしいひかり hidden_power=じめん/36
+サンドパン type=じめん lv=50 sex=m hp=53 atk=138 def=145 spe=97 s_atk=43 s_def=138 moves=おいうち,まきびし,みがわり,みらいよち hidden_power=こおり/57
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 234/256 => no
+2p damage: 9/39 => 225
+2p kings_rock: 31/256 => no
+
+turn 2
+choose: 1p=move4 2p=switch3
+
+turn 3
+choose: 1p=switch2 2p=move3
+
+turn 4
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move2 2p=move1
+1p confuse_turns: 3/4 => 4
+2p confusion: 2/2 => no
+2p crit: 7/256 => yes
+2p damage: 17/39 => 233
+replace: 1p=2
+
+turn 6
+choose: 1p=switch3 2p=move3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=switch2 2p=move3
+2p confusion: 2/2 => no
+replace: 2p=1
+
+turn 8
+choose: 1p=move3 2p=move3
+2p accuracy: 216/256 => yes

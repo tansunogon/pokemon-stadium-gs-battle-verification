@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=17 atk=127 def=56 spe=25 s_atk=55 s_def=54 item=きのみ moves=ほろびのうた,バトンタッチ,ミラーコート,まきつく hidden_power=かくとう/31
+ブラッキー type=あく lv=50 sex=m hp=78 atk=73 def=85 spe=97 s_atk=50 s_def=140 moves=ちきゅうなげ,まきびし,カウンター,すなあらし hidden_power=じめん/66
+キャタピー type=むし lv=50 sex=f hp=142 atk=70 def=128 spe=139 s_atk=120 s_def=135 item=きのみ moves=ギガドレイン,じこさいせい,へんしん,おいうち hidden_power=ひこう/39
+
+party 2p: 3
+チコリータ type=くさ lv=15 sex=f hp=57 atk=111 def=63 spe=70 s_atk=138 s_def=111 moves=まきびし,ナイトヘッド,バトンタッチ,おいうち hidden_power=ゴースト/45
+トサキント type=みず lv=50 sex=f hp=63 atk=53 def=124 spe=91 s_atk=91 s_def=68 moves=はねる,ねむりごな,がまん,でんこうせっか hidden_power=あく/46
+コイル type=でんき/はがね lv=50 sex=none hp=64 atk=66 def=94 spe=105 s_atk=137 s_def=64 item=たべのこし moves=しんぴのまもり,がまん,ねむる,まきつく hidden_power=ゴースト/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move2
+2p bide_turns: 2/2 => 4
+
+turn 6
+choose: 1p=move4 2p=move2
+both speed_tie: 1/2 => 1p
+1p accuracy: 2/256 => yes
+1p crit: 17/256 => yes
+1p damage: 19/39 => 235
+1p trap_turns: 3/4 => 5

@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=f hp=67 atk=82 def=47 spe=55 s_atk=91 s_def=48 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,みちづれ,なみのり happiness=191 hidden_power=ゴースト/39
+ビードル type=どく/むし lv=50 sex=m hp=137 atk=71 def=98 spe=63 s_atk=43 s_def=89 moves=はねる,とっしん,いやしのすず,たいあたり happiness=20 hidden_power=むし/64
+ニドキング type=どく/じめん lv=50 sex=m hp=79 atk=101 def=132 spe=69 s_atk=138 s_def=61 item=おうごんのみ moves=がまん,すなあらし,ねむりごな,まもる hidden_power=こおり/61
+
+party 2p: 3
+パラス type=くさ/むし lv=64 sex=m hp=183 atk=134 def=123 spe=195 s_atk=124 s_def=61 moves=まきびし,ナイトヘッド,のろい,でんこうせっか hidden_power=はがね/61
+ニドリーノ type=どく lv=50 sex=m hp=26 atk=135 def=58 spe=95 s_atk=62 s_def=127 item=たべのこし moves=はねる,ゆびをふる,あさのひざし,アンコール hidden_power=ひこう/48
+キレイハナ type=くさ lv=50 sex=m hp=111 atk=76 def=123 spe=104 s_atk=135 s_def=62 item=たべのこし moves=でんじは,ゆびをふる,おいうち,あさのひざし hidden_power=あく/62
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 28/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 183/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=switch3
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p crit: 13/256 => yes
+2p damage: 11/39 => 227
+1p bide_turns: 2/2 => 4

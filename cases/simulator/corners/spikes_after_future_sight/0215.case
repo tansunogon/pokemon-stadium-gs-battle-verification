@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+サイホーン type=じめん/いわ lv=50 sex=f hp=11 atk=78 def=93 spe=40 s_atk=55 s_def=10 item=たべのこし moves=はねる,バトンタッチ,たいあたり,ねむりごな happiness=71 hidden_power=いわ/36
+ブルー type=ノーマル lv=55 sex=m hp=21 atk=91 def=103 spe=136 s_atk=76 s_def=89 moves=ちきゅうなげ,のろい,でんこうせっか,とっしん happiness=104 hidden_power=あく/51
+ベイリーフ type=くさ lv=50 sex=m hp=96 atk=136 def=114 spe=84 s_atk=54 s_def=116 item=たべのこし moves=あさのひざし,とっしん,じばく,なみのり hidden_power=あく/45
+コイキング type=みず lv=50 sex=f hp=141 atk=90 def=41 spe=43 s_atk=106 s_def=66 item=たべのこし moves=ギガドレイン,くろいまなざし,ふくろだたき,まきびし hidden_power=ゴースト/46
+
+party 2p: 1
+ソーナンス type=エスパー lv=10 sex=f hp=61 atk=128 def=42 spe=200 s_atk=239 s_def=127 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし happiness=160 hidden_power=ほのお/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 6/39 => 222
+2p future_accuracy: 222/256 => yes
+replace: 1p=1

@@ -1,0 +1,23 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+エレキッド type=でんき lv=50 sex=m hp=34 atk=155 def=157 spe=113 s_atk=62 s_def=92 moves=おいうち,じごくぐるま,まきつく,どくどく hidden_power=ひこう/61
+ゴーリキー type=かくとう lv=50 sex=m hp=26 atk=82 def=131 spe=154 s_atk=83 s_def=126 moves=みがわり,じばく,おいうち,こらえる hidden_power=かくとう/54
+
+party 2p: 1
+フーディン type=エスパー lv=50 sex=f hp=63 atk=150 def=122 spe=89 s_atk=149 s_def=81 item=きあいのハチマキ moves=じばく,こらえる,みちづれ,まきつく hidden_power=こおり/45
+
+turn 1
+choose: 1p=move3 2p=move3
+1p accuracy: 38/256 => yes
+1p crit: 18/256 => no
+1p damage: 35/39 => 251
+1p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move4 2p=move1
+1p accuracy: 14/256 => yes
+2p crit: 24/256 => no
+2p damage: 34/39 => 250

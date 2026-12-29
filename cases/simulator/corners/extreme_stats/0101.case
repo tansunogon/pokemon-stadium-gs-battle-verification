@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ライコウ type=でんき lv=100 sex=none hp=523 atk=2 def=997 spe=995 s_atk=991 s_def=995 item=にがいきのみ moves=リフレクター,サイコウェーブ,まるくなる,れんぞくぎり happiness=97 hidden_power=くさ/57
+シェルダー type=みず lv=50 sex=m hp=588 atk=999 def=1 spe=2 s_atk=1 s_def=75 item=どくバリ moves=マグニチュード,あまごい,にほんばれ,ソーラービーム hidden_power=かくとう/66
+ヒトデマン type=みず lv=50 sex=none hp=340 atk=2 def=996 spe=997 s_atk=991 s_def=997 item=とけないこおり moves=トリプルキック,めざめるパワー,ころがる,ひかりのかべ happiness=205 hidden_power=エスパー/55
+
+party 2p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=362 atk=998 def=1 spe=1 s_atk=992 s_def=2 moves=トリプルキック,リフレクター,なみのり,たいあたり happiness=131 hidden_power=はがね/53
+ニョロボン type=みず/かくとう lv=1 sex=m hp=384 atk=995 def=410 spe=1 s_atk=1 s_def=658 item=きあいのハチマキ moves=トリプルキック,かみなり,マグニチュード,ころがる hidden_power=いわ/61
+リザードン type=ほのお/ひこう lv=100 sex=m hp=978 atk=920 def=315 spe=990 s_atk=235 s_def=1 item=ふしぎなきのみ moves=やつあたり,たいあたり,あまごい,じばく hidden_power=ドラゴン/36
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 151/256 => no
+1p accuracy: 242/256 => yes
+1p damage: 4/39 => 220
+2p accuracy: 138/256 => yes
+2p crit: 167/256 => no
+2p damage: 37/39 => 253
+2p triple_kick: 2/3 => 2
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 15/256 => yes
+2p damage: 39/39 => 255
+
+turn 3
+choose: 1p=move1 2p=move1
+2p accuracy: 190/256 => yes
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+2p triple_kick: 3/3 => 3
+2p crit: 16/256 => yes
+2p damage: 20/39 => 236
+2p crit: 100/256 => no
+2p damage: 11/39 => 227
+
+turn 4
+choose: 1p=move3 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+
+turn 6
+choose: 1p=move2 2p=move4
+1p psywave: 145/150 => 145
+1p accuracy: 225/256 => no
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 199/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move4
+1p psywave: 118/150 => 118
+1p accuracy: 204/256 => yes
+2p crit: 111/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 193/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p accuracy: 229/256 => yes
+2p crit: 166/256 => no
+2p damage: 39/39 => 255
+2p triple_kick: 1/3 => 1

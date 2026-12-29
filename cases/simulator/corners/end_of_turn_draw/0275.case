@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+スピアー type=どく/むし lv=50 sex=f hp=46 atk=112 def=146 spe=72 s_atk=107 s_def=71 moves=しめつける,みねうち,はねる,すなあらし hidden_power=かくとう/43
+
+party 2p: 1
+ギャラドス type=みず/ひこう lv=50 sex=f hp=60 atk=96 def=101 spe=79 s_atk=126 s_def=156 moves=うずしお,まきびし,はねる,みねうち hidden_power=いわ/48
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 17/256 => yes
+1p damage: 31/39 => 247
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 24/256 => yes
+2p crit: 17/256 => yes
+2p damage: 32/39 => 248
+2p trap_turns: 2/4 => 4
+
+turn 4
+choose: 1p=move1 2p=move3
+1p accuracy: 77/256 => yes
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+1p trap_turns: 4/4 => 6
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 42/256 => no
+2p damage: 36/39 => 252
+1p crit: 243/256 => no
+1p damage: 11/39 => 227

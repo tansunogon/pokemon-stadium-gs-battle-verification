@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+メガニウム type=くさ lv=50 sex=m hp=11 atk=74 def=105 spe=120 s_atk=120 s_def=126 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,ふくろだたき,でんこうせっか happiness=51 hidden_power=みず/68
+フシギバナ type=くさ/どく lv=50 sex=m hp=139 atk=78 def=58 spe=199 s_atk=138 s_def=89 moves=ちきゅうなげ,まきびし,へんしん,のろい happiness=200 hidden_power=じめん/61
+
+party 2p: 2
+スイクン type=みず lv=10 sex=none hp=51 atk=46 def=138 spe=198 s_atk=97 s_def=114 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,バトンタッチ,がまん happiness=231 hidden_power=ひこう/53
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=164 atk=133 def=53 spe=64 s_atk=105 s_def=127 moves=はねる,ふきとばし,しんぴのまもり,ふくろだたき hidden_power=はがね/50
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 4/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 3/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

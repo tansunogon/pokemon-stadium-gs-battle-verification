@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+メリープ type=でんき lv=50 sex=f hp=27 atk=52 def=102 spe=90 s_atk=93 s_def=137 moves=どくどく,みちづれ,じごくぐるま,のろい happiness=48 hidden_power=ドラゴン/50
+ニョロモ type=みず lv=50 sex=f hp=66 atk=94 def=130 spe=67 s_atk=66 s_def=113 moves=だいばくはつ,じばく,とっしん,のろい hidden_power=ゴースト/34
+
+party 2p: 1
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=65 atk=115 def=65 spe=112 s_atk=67 s_def=145 item=きあいのハチマキ moves=じごくぐるま,じばく,おいうち,こらえる happiness=84 hidden_power=でんき/47
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 211/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 179/256 => yes
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=move1
+2p crit: 39/256 => no
+2p damage: 33/39 => 249
+2p accuracy: 205/256 => no
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+2p focus_band: 217/256 => no

@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=92 atk=119 def=50 spe=99 s_atk=71 s_def=46 item=きせきのみ moves=のろい,メロメロ,ねむる,しんぴのまもり hidden_power=どく/36
+コイキング type=みず lv=50 sex=f hp=113 atk=83 def=134 spe=132 s_atk=107 s_def=150 item=おうじゃのしるし moves=リフレクター,ねむる,がまん,しんぴのまもり hidden_power=ドラゴン/42
+モルフォン type=どく/むし lv=50 sex=f hp=27 atk=119 def=120 spe=79 s_atk=79 s_def=46 moves=がまん,ばくれつパンチ,ちょうおんぱ,みがわり hidden_power=かくとう/34
+
+party 2p: 3
+ヒトカゲ type=ほのお lv=50 sex=m hp=24 atk=132 def=84 spe=46 s_atk=48 s_def=69 moves=バトンタッチ,ちょうおんぱ,ねむる,メロメロ hidden_power=どく/34
+ニョロモ type=みず lv=50 sex=m hp=94 atk=102 def=107 spe=75 s_atk=41 s_def=46 item=にがいきのみ moves=ばくれつパンチ,しんぴのまもり,がまん,メロメロ happiness=77 hidden_power=ほのお/61
+バタフリー type=ひこう/むし lv=50 sex=m hp=66 atk=50 def=107 spe=47 s_atk=89 s_def=80 item=おうじゃのしるし moves=あやしいひかり,ばくれつパンチ,ちょうおんぱ,メロメロ happiness=62 hidden_power=ドラゴン/70
+
+turn 1
+choose: 1p=move2 2p=move4
+2p attract: 1/2 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p attract: 1/2 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p attract: 1/2 => yes
+
+turn 4
+choose: 1p=move2 2p=move3
+2p attract: 1/2 => yes
+
+turn 5
+choose: 1p=switch3 2p=move4
+
+turn 6
+choose: 1p=move1 2p=move3
+1p attract: 1/2 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p attract: 1/2 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+1p attract: 2/2 => no

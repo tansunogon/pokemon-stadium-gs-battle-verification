@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ヒマナッツ type=くさ lv=50 sex=f hp=22 atk=63 def=133 spe=152 s_atk=88 s_def=116 moves=まきつく,みらいよち,しめつける,はねる hidden_power=いわ/49
+
+party 2p: 1
+ヒマナッツ type=くさ lv=50 sex=f hp=13 atk=90 def=82 spe=72 s_atk=77 s_def=63 moves=みねうち,うずしお,すなあらし,みらいよち hidden_power=こおり/42
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move3 2p=move2
+1p accuracy: 192/256 => no
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+2p accuracy: 33/256 => yes
+2p crit: 11/256 => yes
+2p damage: 9/39 => 225
+2p trap_turns: 1/4 => 3
+
+turn 3
+choose: 1p=move3 2p=move3
+1p accuracy: 191/256 => yes
+1p crit: 62/256 => no
+1p damage: 31/39 => 247
+1p trap_turns: 3/4 => 5
+1p future_damage: 32/39 => 248
+1p future_accuracy: 229/256 => yes
+2p future_damage: 17/39 => 233
+2p future_accuracy: 135/256 => yes

@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ライチュウ type=でんき lv=50 sex=m hp=23 atk=137 def=115 spe=72 s_atk=100 s_def=48 moves=ほろびのうた,まきつく,のろい,だいばくはつ hidden_power=でんき/54
+
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=55 atk=127 def=41 spe=64 s_atk=45 s_def=122 moves=だいばくはつ,ほろびのうた,のろい,みがわり hidden_power=はがね/57
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=65 atk=126 def=130 spe=115 s_atk=130 s_def=60 moves=みらいよち,ほろびのうた,やどりぎのタネ,すなあらし hidden_power=いわ/42
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242

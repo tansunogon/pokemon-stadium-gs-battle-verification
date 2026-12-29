@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+フォレトス type=むし/はがね lv=50 sex=f hp=36 atk=55 def=99 spe=115 s_atk=41 s_def=54 item=たべのこし moves=ほろびのうた,バトンタッチ,みねうち,ちきゅうなげ hidden_power=どく/37
+シードラ type=みず lv=100 sex=f hp=115 atk=42 def=125 spe=194 s_atk=77 s_def=93 moves=ちきゅうなげ,まきびし,へんしん,じばく hidden_power=どく/39
+メガニウム type=くさ lv=50 sex=m hp=121 atk=42 def=139 spe=103 s_atk=40 s_def=77 item=せんせいのツメ moves=きしかいせい,なみのり,とっしん,すなあらし happiness=38 hidden_power=みず/36
+
+party 2p: 3
+サワムラー type=かくとう lv=16 sex=m hp=114 atk=114 def=57 spe=124 s_atk=128 s_def=41 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,ふくろだたき hidden_power=どく/43
+ムウマ type=ゴースト lv=50 sex=f hp=185 atk=79 def=70 spe=119 s_atk=113 s_def=89 moves=はねる,じたばた,へんしん,みねうち happiness=190 hidden_power=どく/39
+トランセル type=むし lv=50 sex=m hp=149 atk=82 def=94 spe=89 s_atk=80 s_def=86 item=きのみジュース moves=バトンタッチ,だましうち,こらえる,とっしん hidden_power=ひこう/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move4
+replace: 1p=3
+2p crit: 6/256 => yes
+2p damage: 28/39 => 244
+2p accuracy: 55/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+1p quick_claw: 1/256 => yes
+1p crit: 173/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 18/256 => yes

@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: バトンタッチ で引き継ぐもの・引き継がないもの
+rule: normal
+
+party 1p: 3
+チコリータ type=くさ lv=50 sex=m hp=143 atk=135 def=62 spe=133 s_atk=145 s_def=52 moves=あくむ,バトンタッチ,まきびし,くろいまなざし hidden_power=ひこう/36
+ベイリーフ type=くさ lv=50 sex=m hp=178 atk=160 def=110 spe=74 s_atk=158 s_def=91 moves=バトンタッチ,どくどく,こうそくいどう,くろいまなざし hidden_power=ほのお/56
+クラブ type=みず lv=50 sex=m hp=103 atk=61 def=112 spe=109 s_atk=97 s_def=146 moves=アンコール,バトンタッチ,ほろびのうた,のろい happiness=208 hidden_power=あく/67
+
+party 2p: 3
+メノクラゲ type=みず/どく lv=50 sex=m hp=94 atk=122 def=40 spe=71 s_atk=69 s_def=90 moves=アンコール,メロメロ,バトンタッチ,ロックオン hidden_power=ゴースト/54
+ブースター type=ほのお lv=50 sex=m hp=154 atk=131 def=126 spe=115 s_atk=42 s_def=125 moves=みがわり,バトンタッチ,こうそくいどう,くろいまなざし hidden_power=ドラゴン/64
+ニョロボン type=みず/かくとう lv=50 sex=f hp=143 atk=41 def=73 spe=143 s_atk=81 s_def=81 moves=バトンタッチ,のろい,どくどく,あやしいひかり hidden_power=はがね/49
+
+turn 1
+choose: 1p=move4 2p=move3
+replace: 2p=2
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move4
+replace: 1p=3
+
+turn 4
+choose: 1p=move3 2p=move4
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=move4 2p=move1
+
+turn 7
+choose: 1p=move2 2p=move3
+replace: 1p=2
+replace: 1p=3 2p=3
+
+turn 8
+choose: 1p=move4 2p=move4
+2p confuse_turns: 2/4 => 3
+1p confusion: 2/2 => no

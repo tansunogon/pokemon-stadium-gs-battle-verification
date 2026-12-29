@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=f hp=250 atk=90 def=79 spe=47 s_atk=114 s_def=154 moves=にほんばれ,キノコのほうし,いびき,ねむりごな happiness=49 hidden_power=ゴースト/47
+フシギバナ type=くさ/どく lv=50 sex=m hp=245 atk=81 def=53 spe=130 s_atk=120 s_def=50 item=やけたきのみ moves=ほえる,トライアタック,ねむる,みがわり hidden_power=むし/66
+バンギラス type=いわ/あく lv=50 sex=f hp=288 atk=102 def=128 spe=102 s_atk=156 s_def=105 item=やけたきのみ moves=ねごと,いやしのすず,みがわり,ふぶき happiness=222 hidden_power=ドラゴン/49
+
+party 2p: 3
+クヌギダマ type=むし lv=50 sex=f hp=293 atk=62 def=70 spe=147 s_atk=140 s_def=144 moves=ねむりごな,れいとうビーム,キノコのほうし,かえんぐるま hidden_power=ひこう/31
+ダグトリオ type=じめん lv=50 sex=f hp=245 atk=123 def=130 spe=153 s_atk=150 s_def=110 moves=せいなるほのお,いびき,トライアタック,ふぶき happiness=2 hidden_power=こおり/49
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=283 atk=40 def=133 spe=84 s_atk=86 s_def=132 item=やけたきのみ moves=ふぶき,バトンタッチ,ねむる,キノコのほうし hidden_power=じめん/65
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p sleep: 4/19 => 2
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move3 2p=switch3
+1p crit: 54/256 => no
+1p damage: 19/39 => 235
+1p secondary: 226/256 => no
+
+turn 4
+choose: 1p=move1 2p=switch1
+
+turn 5
+choose: 1p=switch2 2p=move1
+2p accuracy: 251/256 => no
+
+turn 6
+choose: 1p=switch3 2p=move2
+2p crit: 56/256 => no
+2p damage: 16/39 => 232
+2p secondary: 15/256 => yes
+
+turn 7
+choose: 1p=move3 2p=switch2
+
+turn 8
+choose: 1p=move2 2p=switch1

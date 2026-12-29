@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+デルビル type=ほのお/あく lv=50 sex=f hp=58 atk=128 def=134 spe=143 s_atk=125 s_def=148 moves=まきつく,うずしお,まきびし,みねうち hidden_power=じめん/47
+
+party 2p: 1
+オーダイル type=みず lv=50 sex=f hp=36 atk=131 def=148 spe=136 s_atk=83 s_def=150 moves=はねる,まきつく,しめつける,すなあらし happiness=210 hidden_power=じめん/39
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 217/256 => no
+1p crit: 9/256 => yes
+1p damage: 17/39 => 233
+2p accuracy: 120/256 => yes
+2p crit: 26/256 => no
+2p damage: 12/39 => 228
+2p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 137/256 => yes
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p trap_turns: 4/4 => 6
+2p accuracy: 217/256 => no
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 179/256 => no
+1p crit: 9/256 => yes
+1p damage: 15/39 => 231
+
+turn 4
+choose: 1p=move3 2p=move3
+2p accuracy: 121/256 => yes
+2p crit: 18/256 => no
+2p damage: 26/39 => 242
+
+turn 5
+choose: 1p=move2 2p=move1
+1p accuracy: 22/256 => yes
+1p crit: 10/256 => yes
+1p damage: 11/39 => 227
+
+turn 6
+choose: 1p=move2 2p=move3
+1p accuracy: 179/256 => no
+1p crit: 79/256 => no
+1p damage: 28/39 => 244
+2p accuracy: 105/256 => yes
+2p crit: 44/256 => no
+2p damage: 33/39 => 249
+2p trap_turns: 1/4 => 3

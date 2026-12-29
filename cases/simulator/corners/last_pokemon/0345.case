@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+カイロス type=むし lv=50 sex=f hp=12 atk=142 def=151 spe=115 s_atk=92 s_def=151 moves=だいばくはつ,のろい,こらえる,すなあらし happiness=8 hidden_power=みず/44
+
+party 2p: 1
+パウワウ type=みず lv=50 sex=f hp=16 atk=73 def=109 spe=101 s_atk=98 s_def=45 moves=すてみタックル,だいばくはつ,じごくぐるま,みらいよち hidden_power=どく/43
+
+turn 1
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 9/39 => 225

@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=26 atk=145 def=52 spe=123 s_atk=92 s_def=139 item=きあいのハチマキ moves=どくどく,だいばくはつ,みらいよち,すなあらし hidden_power=でんき/54
+オタチ type=ノーマル lv=50 sex=f hp=37 atk=102 def=120 spe=118 s_atk=60 s_def=41 item=きあいのハチマキ moves=だいばくはつ,すなあらし,まきつく,こらえる happiness=30 hidden_power=ほのお/38
+
+party 2p: 2
+アズマオウ type=みず lv=50 sex=f hp=53 atk=101 def=149 spe=101 s_atk=46 s_def=55 moves=みがわり,おいうち,のろい,すなあらし hidden_power=ドラゴン/42
+ウリムー type=こおり/じめん lv=50 sex=f hp=61 atk=127 def=107 spe=40 s_atk=123 s_def=150 item=きあいのハチマキ moves=とっしん,すてみタックル,まもる,みがわり hidden_power=かくとう/39
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+1p focus_band: 227/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move4 2p=move3
+1p protect: 169/255 => yes
+1p future_damage: 6/39 => 222
+1p future_accuracy: 216/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 113/256 => no
+1p damage: 36/39 => 252
+2p focus_band: 141/256 => no

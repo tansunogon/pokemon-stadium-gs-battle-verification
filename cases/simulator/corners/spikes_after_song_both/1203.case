@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=50 sex=m hp=31 atk=129 def=82 spe=38 s_atk=63 s_def=103 item=おうごんのみ moves=ほろびのうた,バトンタッチ,しんぴのまもり,こうそくスピン hidden_power=じめん/56
+サワムラー type=かくとう lv=15 sex=m hp=148 atk=112 def=139 spe=174 s_atk=97 s_def=82 moves=ナイトヘッド,まきびし,ねむりごな,はらだいこ hidden_power=ほのお/59
+パウワウ type=みず lv=50 sex=f hp=61 atk=51 def=107 spe=100 s_atk=83 s_def=67 item=せんせいのツメ moves=ほえる,みがわり,おいうち,なみのり hidden_power=こおり/48
+
+party 2p: 4
+ディグダ type=じめん lv=14 sex=m hp=17 atk=41 def=85 spe=122 s_atk=77 s_def=130 moves=まきびし,ちきゅうなげ,バトンタッチ,がまん hidden_power=ゴースト/56
+ピチュー type=でんき lv=50 sex=m hp=135 atk=118 def=106 spe=82 s_atk=55 s_def=133 moves=はねる,きしかいせい,みがわり,リフレクター happiness=42 hidden_power=ほのお/67
+ワニノコ type=みず lv=50 sex=m hp=115 atk=122 def=128 spe=79 s_atk=83 s_def=52 item=きのみジュース moves=がまん,だましうち,まきびし,じばく hidden_power=あく/66
+ミュウツー type=エスパー lv=50 sex=none hp=114 atk=130 def=49 spe=125 s_atk=85 s_def=88 moves=リフレクター,アンコール,とっしん,じこさいせい hidden_power=むし/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=4
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move1

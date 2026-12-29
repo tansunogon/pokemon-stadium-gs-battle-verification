@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+グランブル type=ノーマル lv=50 sex=f hp=56 atk=58 def=105 spe=72 s_atk=124 s_def=101 moves=まきびし,ちきゅうなげ,バトンタッチ,ねむりごな hidden_power=くさ/31
+オムナイト type=みず/いわ lv=50 sex=m hp=191 atk=123 def=117 spe=76 s_atk=77 s_def=116 moves=はねる,こらえる,へんしん,じばく hidden_power=でんき/57
+レディアン type=ひこう/むし lv=50 sex=f hp=136 atk=118 def=66 spe=51 s_atk=120 s_def=109 item=たべのこし moves=リフレクター,へんしん,アンコール,のろい hidden_power=ほのお/50
+スピアー type=どく/むし lv=50 sex=f hp=105 atk=117 def=112 spe=135 s_atk=57 s_def=125 item=きのみジュース moves=まきつく,でんじは,なみのり,たいあたり happiness=118 hidden_power=はがね/50
+
+party 2p: 2
+コラッタ type=ノーマル lv=50 sex=m hp=57 atk=67 def=118 spe=38 s_atk=128 s_def=40 item=きあいのハチマキ moves=ほろびのうた,バトンタッチ,おいうち,ほえる happiness=121 hidden_power=ゴースト/57
+ピジョット type=ノーマル/ひこう lv=55 sex=f hp=94 atk=130 def=123 spe=164 s_atk=80 s_def=56 moves=ちきゅうなげ,まきびし,ふくろだたき,やどりぎのタネ hidden_power=どく/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

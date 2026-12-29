@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 3
+コイキング type=みず lv=50 sex=f hp=72 atk=159 def=120 spe=95 s_atk=148 s_def=132 moves=おいうち,まきびし,カウンター,みがわり hidden_power=でんき/32
+バタフリー type=ひこう/むし lv=50 sex=f hp=70 atk=88 def=72 spe=48 s_atk=141 s_def=104 item=おうじゃのしるし moves=おいうち,みちづれ,どくどく,こらえる hidden_power=でんき/46
+デリバード type=こおり/ひこう lv=50 sex=m hp=61 atk=106 def=143 spe=89 s_atk=148 s_def=101 item=きあいのハチマキ moves=やどりぎのタネ,カウンター,おいうち,みらいよち hidden_power=かくとう/54
+
+party 2p: 4
+ゴマゾウ type=じめん lv=50 sex=f hp=20 atk=76 def=78 spe=102 s_atk=150 s_def=133 item=せんせいのツメ moves=こらえる,みちづれ,まきびし,おいうち happiness=95 hidden_power=あく/34
+ズバット type=どく/ひこう lv=50 sex=m hp=63 atk=117 def=92 spe=139 s_atk=41 s_def=107 moves=まきびし,カウンター,メロメロ,おいうち hidden_power=でんき/64
+サンド type=じめん lv=50 sex=m hp=40 atk=145 def=78 spe=41 s_atk=141 s_def=73 item=おうじゃのしるし moves=バトンタッチ,やどりぎのタネ,おいうち,こらえる happiness=247 hidden_power=かくとう/61
+ミニリュウ type=ドラゴン lv=50 sex=f hp=54 atk=125 def=49 spe=69 s_atk=82 s_def=51 item=おうじゃのしるし moves=みちづれ,おいうち,でんじは,のろい hidden_power=いわ/37
+
+turn 1
+choose: 1p=switch3 2p=move3
+
+turn 2
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move4 2p=move3
+1p protect: 164/255 => yes
+2p crit: 17/256 => yes
+2p damage: 18/39 => 234
+2p kings_rock: 247/256 => no
+
+turn 4
+choose: 1p=switch3 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move1 2p=switch4
+1p accuracy: 227/256 => yes
+
+turn 6
+choose: 1p=move4 2p=switch3
+
+turn 7
+choose: 1p=move2 2p=switch2
+
+turn 8
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+1p future_damage: 21/39 => 237
+1p future_accuracy: 46/256 => yes
+replace: 2p=4

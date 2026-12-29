@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+マグマッグ type=ほのお lv=50 sex=m hp=51 atk=109 def=76 spe=27 s_atk=46 s_def=40 item=きのみジュース moves=はねる,バトンタッチ,なみのり,すなあらし hidden_power=エスパー/67
+スピアー type=どく/むし lv=16 sex=m hp=16 atk=92 def=115 spe=136 s_atk=113 s_def=102 moves=ちきゅうなげ,あやしいひかり,カウンター,すなあらし hidden_power=くさ/54
+ニドクイン type=どく/じめん lv=50 sex=f hp=182 atk=72 def=136 spe=48 s_atk=69 s_def=136 item=きせきのみ moves=こうそくスピン,ミラーコート,ほえる,みちづれ hidden_power=こおり/53
+ミルタンク type=ノーマル lv=50 sex=f hp=107 atk=108 def=103 spe=106 s_atk=44 s_def=71 item=せんせいのツメ moves=たいあたり,まきつく,こうそくスピン,カウンター happiness=222 hidden_power=エスパー/62
+
+party 2p: 2
+ロコン type=ほのお lv=50 sex=f hp=18 atk=79 def=82 spe=141 s_atk=674 s_def=47 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=どく/46
+ドガース type=どく lv=50 sex=f hp=89 atk=113 def=64 spe=132 s_atk=115 s_def=47 item=きせきのみ moves=ねむりごな,いたみわけ,とっしん,じこさいせい hidden_power=あく/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 23/39 => 239
+2p future_accuracy: 229/256 => yes
+replace: 1p=1
+replace: 1p=4 2p=2
+
+turn 5
+choose: 1p=move3 2p=move1
+1p quick_claw: 71/256 => no
+2p accuracy: 9/256 => yes
+2p sleep: 12/19 => 3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p quick_claw: 206/256 => no

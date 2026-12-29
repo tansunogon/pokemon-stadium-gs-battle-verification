@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ニョロモ type=みず lv=50 sex=m hp=16 atk=83 def=101 spe=30 s_atk=50 s_def=114 item=たべのこし moves=ほろびのうた,バトンタッチ,みちづれ,きしかいせい hidden_power=じめん/61
+ウインディ type=ほのお lv=50 sex=m hp=86 atk=137 def=48 spe=75 s_atk=76 s_def=54 moves=はねる,ほえる,ほろびのうた,でんこうせっか happiness=6 hidden_power=でんき/66
+デリバード type=こおり/ひこう lv=50 sex=m hp=175 atk=131 def=41 spe=103 s_atk=123 s_def=57 moves=どくどく,しんぴのまもり,じたばた,ゆびをふる hidden_power=でんき/57
+
+party 2p: 4
+イシツブテ type=じめん/いわ lv=15 sex=f hp=178 atk=113 def=127 spe=108 s_atk=78 s_def=96 moves=まきびし,ナイトヘッド,なみのり,じばく hidden_power=ほのお/45
+サンダー type=でんき/ひこう lv=50 sex=none hp=40 atk=129 def=71 spe=134 s_atk=101 s_def=81 item=たべのこし moves=はねる,まもる,なみのり,アンコール hidden_power=どく/41
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=196 atk=68 def=48 spe=49 s_atk=69 s_def=112 item=おうごんのみ moves=まきつく,どろぼう,アンコール,みがわり happiness=171 hidden_power=みず/32
+イシツブテ type=じめん/いわ lv=50 sex=f hp=177 atk=73 def=105 spe=118 s_atk=46 s_def=71 item=きのみ moves=のろい,こらえる,じばく,たいあたり happiness=205 hidden_power=ひこう/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move4
+
+turn 6
+choose: 1p=move4 2p=move4
+2p encore_turns: 3/4 => 5

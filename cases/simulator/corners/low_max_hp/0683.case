@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+ワニノコ type=みず lv=5 sex=m hp=27 atk=148 def=67 spe=46 s_atk=75 s_def=99 item=たべのこし moves=やどりぎのタネ,あくむ,まきびし,すなあらし hidden_power=ほのお/68
+バタフリー type=ひこう/むし lv=50 sex=f hp=19 atk=107 def=80 spe=51 s_atk=102 s_def=152 moves=みねうち,うずしお,すなあらし,どくどく hidden_power=くさ/50
+バタフリー type=ひこう/むし lv=50 sex=f hp=17 atk=66 def=43 spe=88 s_atk=119 s_def=101 moves=みがわり,はらだいこ,あくむ,あやしいひかり hidden_power=ゴースト/42
+
+party 2p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=30 atk=71 def=88 spe=124 s_atk=86 s_def=86 moves=うずしお,はねる,ねむりごな,のろい hidden_power=ゴースト/69
+モンジャラ type=くさ lv=5 sex=m hp=12 atk=148 def=160 spe=146 s_atk=64 s_def=78 moves=にほんばれ,のろい,あやしいひかり,あくむ hidden_power=じめん/61
+
+turn 1
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 2
+choose: 1p=move4 2p=move3
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move3
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move2
+1p confusion: 1/2 => yes
+
+turn 6
+choose: 1p=move4 2p=move2
+1p confusion: 2/2 => no
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=switch1
+
+turn 8
+choose: 1p=move1 2p=switch2

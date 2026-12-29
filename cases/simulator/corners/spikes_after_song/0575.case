@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ウインディ type=ほのお lv=50 sex=f hp=57 atk=102 def=133 spe=46 s_atk=131 s_def=88 item=きせきのみ moves=ほろびのうた,バトンタッチ,こらえる,のろい hidden_power=ドラゴン/31
+バタフリー type=ひこう/むし lv=50 sex=f hp=144 atk=98 def=76 spe=136 s_atk=53 s_def=47 moves=はねる,ねむる,とっしん,おいうち hidden_power=ゴースト/47
+エレキッド type=でんき lv=50 sex=f hp=86 atk=48 def=137 spe=86 s_atk=78 s_def=77 item=たべのこし moves=だいばくはつ,ふきとばし,はらだいこ,ねむりごな happiness=189 hidden_power=エスパー/44
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=66 atk=140 def=106 spe=88 s_atk=50 s_def=80 item=きのみ moves=リフレクター,ふきとばし,いやしのすず,くろいまなざし hidden_power=どく/34
+
+party 2p: 4
+ブルー type=ノーマル lv=50 sex=f hp=192 atk=110 def=125 spe=130 s_atk=107 s_def=138 moves=まきびし,ナイトヘッド,カウンター,みねうち hidden_power=どく/43
+ハッサム type=むし/はがね lv=50 sex=f hp=141 atk=90 def=124 spe=59 s_atk=122 s_def=93 item=きのみ moves=はねる,バトンタッチ,でんじは,でんこうせっか hidden_power=どく/46
+ユンゲラー type=エスパー lv=50 sex=f hp=77 atk=96 def=86 spe=116 s_atk=120 s_def=72 item=きあいのハチマキ moves=じたばた,なみのり,じばく,とっしん hidden_power=じめん/45
+ムチュール type=こおり/エスパー lv=50 sex=f hp=128 atk=135 def=116 spe=61 s_atk=109 s_def=108 item=きせきのみ moves=あやしいひかり,だいばくはつ,ふきとばし,すなあらし happiness=10 hidden_power=ほのお/55
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 1p=4
+
+turn 6
+choose: 1p=move2 2p=move2
+replace: 2p=1
+1p force_switch: 3

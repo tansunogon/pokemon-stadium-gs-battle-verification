@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+プテラ type=ひこう/いわ lv=50 sex=m hp=332 atk=149 def=148 spe=156 s_atk=83 s_def=64 item=おうじゃのしるし moves=げきりん,ねむりごな,でんじは,はかいこうせん hidden_power=ドラゴン/67
+カビゴン type=ノーマル lv=50 sex=m hp=349 atk=88 def=89 spe=42 s_atk=74 s_def=116 item=きせきのみ moves=ロケットずつき,ころがる,しんぴのまもり,あなをほる happiness=235 hidden_power=むし/62
+オオタチ type=ノーマル lv=50 sex=m hp=283 atk=116 def=41 spe=100 s_atk=58 s_def=83 item=きせきのみ moves=あやしいひかり,でんじは,はなびらのまい,ほえる hidden_power=エスパー/54
+
+party 2p: 3
+オーダイル type=みず lv=50 sex=m hp=248 atk=54 def=135 spe=120 s_atk=145 s_def=134 item=おうじゃのしるし moves=あばれる,あやしいひかり,あなをほる,げきりん hidden_power=はがね/67
+デンリュウ type=でんき lv=50 sex=m hp=301 atk=127 def=102 spe=116 s_atk=141 s_def=111 item=おうじゃのしるし moves=でんじは,はなびらのまい,れんぞくぎり,あばれる happiness=87 hidden_power=こおり/57
+フーディン type=エスパー lv=50 sex=m hp=266 atk=102 def=152 spe=157 s_atk=134 s_def=58 item=おうじゃのしるし moves=ころがる,れいとうビーム,あやしいひかり,あばれる happiness=10 hidden_power=ほのお/54
+
+turn 1
+choose: 1p=move4 2p=move1
+1p crit: 6/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 215/256 => yes
+2p rampage_turns: 2/2 => 3
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p kings_rock: 27/256 => yes
+
+turn 2
+choose: 1p=move3 2p=none
+2p paralysis: 241/256 => no
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+2p kings_rock: 12/256 => yes
+
+turn 3
+choose: 1p=move3 2p=none
+2p paralysis: 207/256 => no
+2p rampage_confuse: 1/2 => 2
+2p crit: 56/256 => no
+2p damage: 23/39 => 239
+2p kings_rock: 11/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move4
+1p rampage_turns: 2/2 => 3
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+1p kings_rock: 4/256 => yes
+
+turn 5
+choose: 1p=none 2p=move3
+1p crit: 101/256 => no
+1p damage: 23/39 => 239
+1p kings_rock: 30/256 => yes
+
+turn 6
+choose: 1p=none 2p=move3
+1p rampage_confuse: 2/2 => 3
+1p crit: 255/256 => no
+1p damage: 24/39 => 240
+1p kings_rock: 163/256 => no
+2p confusion: 2/2 => no
+2p paralysis: 55/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+1p confusion: 2/2 => no
+1p accuracy: 191/256 => yes
+2p paralysis: 64/256 => no
+
+turn 8
+choose: 1p=switch2 2p=move1
+2p paralysis: 33/256 => yes

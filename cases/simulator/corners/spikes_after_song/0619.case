@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+イワーク type=じめん/いわ lv=50 sex=m hp=57 atk=40 def=48 spe=46 s_atk=102 s_def=59 moves=ほろびのうた,バトンタッチ,でんじは,じばく hidden_power=みず/61
+エーフィ type=エスパー lv=50 sex=m hp=110 atk=120 def=64 spe=71 s_atk=123 s_def=64 moves=はねる,でんじは,みがわり,でんこうせっか hidden_power=でんき/35
+
+party 2p: 3
+スターミー type=みず/エスパー lv=50 sex=none hp=138 atk=43 def=139 spe=66 s_atk=55 s_def=114 moves=まきびし,ナイトヘッド,あさのひざし,じばく hidden_power=でんき/59
+ヤンヤンマ type=ひこう/むし lv=50 sex=f hp=12 atk=82 def=135 spe=130 s_atk=51 s_def=47 item=せんせいのツメ moves=はねる,ほえる,やどりぎのタネ,がまん hidden_power=くさ/48
+パラス type=くさ/むし lv=50 sex=m hp=70 atk=48 def=139 spe=133 s_atk=126 s_def=96 item=きのみジュース moves=はかいこうせん,ねむる,みちづれ,いたみわけ hidden_power=ほのお/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 57/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+2p quick_claw: 61/256 => no
+2p bide_turns: 2/2 => 4

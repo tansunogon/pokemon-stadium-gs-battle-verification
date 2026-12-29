@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=5 sex=m hp=17 atk=43 def=62 spe=77 s_atk=149 s_def=90 moves=まきびし,のろい,あくむ,じこさいせい hidden_power=じめん/64
+スターミー type=みず/エスパー lv=5 sex=none hp=17 atk=44 def=71 spe=129 s_atk=91 s_def=51 moves=あくむ,すなあらし,じこさいせい,いたみわけ hidden_power=みず/42
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=39 atk=58 def=153 spe=135 s_atk=122 s_def=147 moves=まきつく,どくどく,やどりぎのタネ,あやしいひかり hidden_power=くさ/47
+
+party 2p: 4
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=16 atk=81 def=145 spe=76 s_atk=121 s_def=48 moves=まきつく,あくむ,のろい,うずしお hidden_power=くさ/55
+バクフーン type=ほのお lv=50 sex=m hp=34 atk=83 def=160 spe=62 s_atk=109 s_def=65 item=たべのこし moves=どくどく,すなあらし,あくむ,いたみわけ hidden_power=あく/33
+ウツドン type=くさ/どく lv=5 sex=m hp=36 atk=126 def=92 spe=108 s_atk=67 s_def=106 moves=まきびし,あさのひざし,のろい,いたみわけ hidden_power=ほのお/63
+イシツブテ type=じめん/いわ lv=50 sex=m hp=12 atk=77 def=54 spe=40 s_atk=42 s_def=69 moves=あさのひざし,はらだいこ,やどりぎのタネ,あくむ hidden_power=でんき/57
+
+turn 1
+choose: 1p=move1 2p=move4
+2p accuracy: 92/256 => yes
+2p crit: 17/256 => yes
+2p damage: 11/39 => 227
+2p trap_turns: 2/4 => 4
+replace: 1p=3
+
+turn 2
+choose: 1p=move4 2p=switch4
+1p confuse_turns: 4/4 => 5
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 106/256 => yes
+2p confusion: 1/2 => yes
+replace: 2p=3
+
+turn 4
+choose: 1p=move4 2p=move4
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move3 2p=switch2
+1p accuracy: 77/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move4 2p=switch3
+1p confuse_turns: 2/4 => 3
+
+turn 8
+choose: 1p=move2 2p=move3
+1p accuracy: 92/256 => yes
+2p confusion: 2/2 => no

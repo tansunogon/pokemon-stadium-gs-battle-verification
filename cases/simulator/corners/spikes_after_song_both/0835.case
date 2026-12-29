@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ムウマ type=ゴースト lv=50 sex=f hp=62 atk=107 def=110 spe=30 s_atk=59 s_def=40 item=たべのこし moves=ほろびのうた,バトンタッチ,ふくろだたき,のろい happiness=52 hidden_power=ほのお/38
+スリーパー type=エスパー lv=10 sex=f hp=178 atk=139 def=100 spe=175 s_atk=94 s_def=86 moves=ナイトヘッド,まきびし,とっしん,がまん hidden_power=じめん/46
+ムウマ type=ゴースト lv=50 sex=f hp=150 atk=73 def=116 spe=56 s_atk=107 s_def=129 item=たべのこし moves=ねむる,どろぼう,だましうち,やどりぎのタネ happiness=53 hidden_power=むし/43
+
+party 2p: 3
+ニューラ type=こおり/あく lv=55 sex=m hp=11 atk=84 def=126 spe=164 s_atk=108 s_def=105 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,やどりぎのタネ hidden_power=ひこう/51
+スリーパー type=エスパー lv=50 sex=f hp=80 atk=89 def=110 spe=114 s_atk=103 s_def=47 moves=はねる,ゆびをふる,どろぼう,じばく happiness=136 hidden_power=くさ/34
+コイキング type=みず lv=50 sex=f hp=123 atk=62 def=83 spe=101 s_atk=105 s_def=116 item=きせきのみ moves=まきつく,いやしのすず,でんこうせっか,バトンタッチ hidden_power=でんき/38
+
+turn 1
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+2p quick_claw: 8/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 39/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move4 2p=move1
+2p quick_claw: 35/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+2p quick_claw: 41/256 => yes

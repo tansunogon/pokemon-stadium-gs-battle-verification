@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=57 atk=53 def=140 spe=44 s_atk=86 s_def=124 moves=ほろびのうた,バトンタッチ,ゆびをふる,たいあたり hidden_power=くさ/53
+ヒトデマン type=みず lv=50 sex=none hp=180 atk=43 def=140 spe=44 s_atk=136 s_def=118 moves=はねる,なみのり,いたみわけ,でんこうせっか hidden_power=あく/47
+プリン type=ノーマル lv=50 sex=m hp=117 atk=137 def=108 spe=57 s_atk=100 s_def=98 item=きのみ moves=やどりぎのタネ,なみのり,ちきゅうなげ,へんしん hidden_power=ドラゴン/51
+
+party 2p: 4
+ブラッキー type=あく lv=50 sex=m hp=119 atk=47 def=72 spe=118 s_atk=136 s_def=110 moves=まきびし,ナイトヘッド,じばく,ねむりごな hidden_power=どく/67
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=184 atk=52 def=109 spe=43 s_atk=53 s_def=47 item=おうごんのみ moves=はねる,ふきとばし,こうそくスピン,でんじは hidden_power=どく/34
+ドンファン type=じめん lv=50 sex=f hp=82 atk=92 def=98 spe=103 s_atk=135 s_def=62 item=たべのこし moves=まもる,がまん,ちきゅうなげ,じこさいせい hidden_power=ドラゴン/42
+ニドラン♀ type=どく lv=50 sex=f hp=76 atk=50 def=91 spe=48 s_atk=135 s_def=49 item=きのみジュース moves=ギガドレイン,どくどく,なみのり,きしかいせい hidden_power=みず/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move1

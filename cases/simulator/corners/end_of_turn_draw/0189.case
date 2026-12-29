@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=55 atk=131 def=121 spe=107 s_atk=160 s_def=143 moves=すなあらし,うずしお,はねる,みらいよち hidden_power=みず/37
+ロコン type=ほのお lv=50 sex=m hp=20 atk=137 def=62 spe=77 s_atk=155 s_def=101 moves=すなあらし,まきつく,みらいよち,まきびし hidden_power=ドラゴン/54
+
+party 2p: 1
+ヒトカゲ type=ほのお lv=50 sex=m hp=24 atk=71 def=131 spe=156 s_atk=89 s_def=79 moves=すなあらし,みらいよち,はねる,しめつける happiness=12 hidden_power=むし/37
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move4
+2p accuracy: 192/256 => no
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 179/256 => no
+1p crit: 14/256 => yes
+1p damage: 37/39 => 253
+2p future_damage: 2/39 => 218
+2p future_accuracy: 146/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p accuracy: 146/256 => yes
+2p crit: 197/256 => no
+2p damage: 35/39 => 251
+2p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move4 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move4
+2p accuracy: 52/256 => yes
+2p crit: 1/256 => yes
+2p damage: 5/39 => 221
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=move4
+2p accuracy: 191/256 => yes
+2p crit: 16/256 => yes
+2p damage: 3/39 => 219
+2p trap_turns: 4/4 => 6
+1p future_damage: 17/39 => 233
+1p future_accuracy: 185/256 => yes
+2p future_damage: 32/39 => 248
+2p future_accuracy: 207/256 => yes

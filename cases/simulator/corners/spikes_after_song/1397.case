@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+エレブー type=でんき lv=50 sex=m hp=18 atk=51 def=94 spe=53 s_atk=60 s_def=73 item=たべのこし moves=ほろびのうた,バトンタッチ,しんぴのまもり,はかいこうせん hidden_power=ひこう/52
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=194 atk=139 def=40 spe=124 s_atk=63 s_def=89 moves=はねる,がまん,のろい,たいあたり hidden_power=はがね/66
+ドククラゲ type=みず/どく lv=50 sex=m hp=60 atk=120 def=98 spe=82 s_atk=102 s_def=127 item=きのみ moves=へんしん,どくどく,リフレクター,だましうち hidden_power=いわ/63
+
+party 2p: 4
+ドードリオ type=ノーマル/ひこう lv=16 sex=m hp=176 atk=103 def=139 spe=109 s_atk=69 s_def=92 moves=まきびし,ちきゅうなげ,じばく,こうそくスピン hidden_power=どく/52
+テッポウオ type=みず lv=50 sex=f hp=20 atk=55 def=44 spe=41 s_atk=84 s_def=45 item=きのみジュース moves=はねる,たいあたり,きしかいせい,いたみわけ hidden_power=こおり/33
+リングマ type=ノーマル lv=50 sex=m hp=110 atk=44 def=137 spe=101 s_atk=111 s_def=79 moves=アンコール,ゆびをふる,すなあらし,じたばた hidden_power=ほのお/56
+マグマッグ type=ほのお lv=50 sex=m hp=158 atk=46 def=57 spe=91 s_atk=125 s_def=49 item=きせきのみ moves=とっしん,あさのひざし,まもる,リフレクター happiness=169 hidden_power=でんき/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=switch1
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move2

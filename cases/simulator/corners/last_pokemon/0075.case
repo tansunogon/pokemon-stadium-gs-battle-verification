@@ -1,0 +1,25 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+サナギラス type=じめん/いわ lv=50 sex=m hp=62 atk=59 def=133 spe=58 s_atk=66 s_def=109 moves=だいばくはつ,すなあらし,とっしん,みがわり hidden_power=みず/57
+
+party 2p: 1
+サニーゴ type=みず/いわ lv=50 sex=f hp=55 atk=63 def=115 spe=150 s_atk=150 s_def=59 moves=おいうち,やどりぎのタネ,ほろびのうた,のろい happiness=58 hidden_power=こおり/46
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+
+turn 3
+choose: 1p=move4 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move4
+1p crit: 11/256 => yes
+1p damage: 3/39 => 219

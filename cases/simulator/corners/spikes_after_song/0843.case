@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ウツドン type=くさ/どく lv=50 sex=m hp=58 atk=42 def=103 spe=56 s_atk=105 s_def=126 item=きのみジュース moves=ほろびのうた,バトンタッチ,ほえる,たいあたり happiness=104 hidden_power=ひこう/60
+ディグダ type=じめん lv=50 sex=f hp=151 atk=132 def=93 spe=67 s_atk=60 s_def=95 moves=はねる,みがわり,ふくろだたき,ねむりごな hidden_power=ゴースト/49
+
+party 2p: 4
+スリーパー type=エスパー lv=53 sex=m hp=169 atk=89 def=101 spe=149 s_atk=64 s_def=46 moves=まきびし,ちきゅうなげ,おいうち,すなあらし hidden_power=みず/59
+ウツドン type=くさ/どく lv=50 sex=m hp=152 atk=62 def=116 spe=116 s_atk=111 s_def=115 moves=はねる,たいあたり,じこさいせい,まもる hidden_power=むし/53
+ヒトカゲ type=ほのお lv=50 sex=m hp=183 atk=100 def=108 spe=115 s_atk=72 s_def=54 item=きのみジュース moves=おいうち,じたばた,はらだいこ,カウンター hidden_power=みず/31
+オーダイル type=みず lv=50 sex=m hp=67 atk=106 def=100 spe=82 s_atk=108 s_def=52 item=おうごんのみ moves=ミラーコート,すなあらし,こらえる,でんじは hidden_power=エスパー/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 4/256 => yes
+2p damage: 10/39 => 226
+2p accuracy: 76/256 => yes
+1p force_switch: 3
+
+turn 6
+choose: 1p=move1 2p=move4

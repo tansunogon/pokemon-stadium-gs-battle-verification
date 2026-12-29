@@ -1,0 +1,88 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=97 atk=143 def=82 spe=58 s_atk=144 s_def=55 moves=れんぞくパンチ,はかいこうせん,みがわり,バトンタッチ hidden_power=どく/64
+フシギソウ type=くさ/どく lv=50 sex=m hp=60 atk=153 def=132 spe=125 s_atk=94 s_def=84 moves=ギガドレイン,みがわり,ゆめくい,れんぞくパンチ hidden_power=じめん/31
+
+party 2p: 3
+メリープ type=でんき lv=50 sex=f hp=46 atk=122 def=54 spe=123 s_atk=121 s_def=111 moves=みがわり,どくどく,ゆめくい,いかりのまえば happiness=56 hidden_power=こおり/42
+コンパン type=どく/むし lv=50 sex=f hp=90 atk=54 def=123 spe=54 s_atk=149 s_def=117 moves=ゆめくい,はかいこうせん,みがわり,れんぞくパンチ happiness=82 hidden_power=はがね/39
+サイドン type=じめん/いわ lv=50 sex=f hp=46 atk=55 def=111 spe=123 s_atk=113 s_def=81 moves=やどりぎのタネ,はかいこうせん,みがわり,いたみわけ happiness=152 hidden_power=はがね/36
+
+turn 1
+choose: 1p=move1 2p=switch3
+1p accuracy: 84/256 => yes
+1p crit: 2/256 => yes
+1p damage: 35/39 => 251
+1p multi_hit: 5/8 => 3
+1p crit: 167/256 => no
+1p damage: 14/39 => 230
+1p crit: 67/256 => no
+1p damage: 22/39 => 238
+
+turn 2
+choose: 1p=move4 2p=move3
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p accuracy: 235/256 => no
+1p crit: 157/256 => no
+1p damage: 24/39 => 240
+2p accuracy: 198/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p accuracy: 5/256 => yes
+1p crit: 12/256 => yes
+1p damage: 28/39 => 244
+1p multi_hit: 4/8 => 3
+1p crit: 160/256 => no
+1p damage: 17/39 => 233
+1p crit: 10/256 => yes
+1p damage: 26/39 => 242
+replace: 2p=2
+
+turn 5
+choose: 1p=move4 2p=move3
+1p accuracy: 216/256 => yes
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+1p multi_hit: 2/8 => 2
+1p crit: 4/256 => yes
+1p damage: 31/39 => 247
+
+turn 6
+choose: 1p=move2 2p=move4
+2p accuracy: 63/256 => yes
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+2p multi_hit: 5/8 => 3
+2p crit: 7/256 => yes
+2p damage: 23/39 => 239
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+
+turn 7
+choose: 1p=move3 2p=move1
+1p crit: 203/256 => no
+1p damage: 28/39 => 244
+2p crit: 189/256 => no
+2p damage: 23/39 => 239
+
+turn 8
+choose: 1p=move4 2p=move2
+1p accuracy: 102/256 => yes
+1p crit: 2/256 => yes
+1p damage: 14/39 => 230
+1p multi_hit: 4/8 => 3
+1p crit: 12/256 => yes
+1p damage: 1/39 => 217
+1p crit: 193/256 => no
+1p damage: 25/39 => 241
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 229/256 => yes
+replace: 1p=1

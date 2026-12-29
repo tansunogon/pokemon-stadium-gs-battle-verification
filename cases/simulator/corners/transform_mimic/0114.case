@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+ニョロトノ type=みず lv=50 sex=f hp=184 atk=107 def=107 spe=50 s_atk=106 s_def=109 moves=のろい,つるぎのまい,へんしん,めざめるパワー hidden_power=はがね/49 pp=10,4,8,4
+パラセクト type=くさ/むし lv=50 sex=f hp=236 atk=155 def=159 spe=53 s_atk=155 s_def=100 moves=アンコール,たいあたり,オウムがえし,ほえる happiness=216 hidden_power=でんき/31 pp=5,9,4,9
+
+party 2p: 3
+コダック type=みず lv=50 sex=f hp=260 atk=57 def=105 spe=125 s_atk=69 s_def=120 moves=バトンタッチ,つるぎのまい,スケッチ,のろい hidden_power=こおり/39 pp=2,3,1,4
+ヘラクロス type=かくとう/むし lv=50 sex=m hp=218 atk=146 def=80 spe=153 s_atk=46 s_def=91 moves=かなしばり,たいあたり,うらみ,オウムがえし happiness=158 hidden_power=あく/60 pp=8,6,1,9
+デンリュウ type=でんき lv=50 sex=f hp=153 atk=155 def=66 spe=47 s_atk=107 s_def=91 moves=のろい,たいあたり,ものまね,スケッチ hidden_power=でんき/39 pp=1,3,5,1
+
+turn 1
+choose: 1p=move4 2p=switch2
+1p crit: 24/256 => no
+1p damage: 37/39 => 253
+
+turn 2
+choose: 1p=move4 2p=move3
+2p spite: 4/4 => 5
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 27/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move2
+2p crit: 80/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 110/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move1
+both speed_tie: 1/2 => 1p
+2p accuracy: 140/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move4
+both speed_tie: 2/2 => 2p
+
+turn 7
+choose: 1p=move3 2p=move2
+both speed_tie: 1/2 => 1p
+2p crit: 210/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 243/256 => no
+
+turn 8
+choose: 1p=move3 2p=move2
+both speed_tie: 2/2 => 2p
+2p crit: 13/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 23/256 => yes
+1p spite: 4/4 => 5

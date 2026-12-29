@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=60 atk=78 def=129 spe=114 s_atk=76 s_def=155 moves=すなあらし,じごくぐるま,とっしん,じばく happiness=58 hidden_power=いわ/45
+
+party 2p: 2
+レアコイル type=でんき/はがね lv=50 sex=none hp=36 atk=78 def=50 spe=153 s_atk=60 s_def=134 moves=まきつく,みらいよち,どくどく,だいばくはつ hidden_power=ゴースト/45
+マリルリ type=みず lv=50 sex=m hp=56 atk=42 def=57 spe=82 s_atk=149 s_def=154 item=きあいのハチマキ moves=みがわり,おいうち,のろい,すてみタックル happiness=109 hidden_power=むし/51
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move3
+2p accuracy: 71/256 => yes
+1p crit: 18/256 => no
+1p damage: 24/39 => 240
+1p accuracy: 68/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move1
+2p accuracy: 48/256 => yes
+2p crit: 210/256 => no
+2p damage: 10/39 => 226
+2p trap_turns: 2/4 => 4
+1p crit: 8/256 => yes
+1p damage: 18/39 => 234

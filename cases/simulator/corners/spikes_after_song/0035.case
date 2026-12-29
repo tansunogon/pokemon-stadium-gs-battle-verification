@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オムナイト type=みず/いわ lv=50 sex=m hp=56 atk=44 def=45 spe=44 s_atk=63 s_def=52 item=たべのこし moves=ほろびのうた,バトンタッチ,ふくろだたき,ほえる hidden_power=エスパー/32
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=185 atk=44 def=85 spe=66 s_atk=90 s_def=103 moves=はねる,リフレクター,がまん,しんぴのまもり happiness=209 hidden_power=ひこう/36
+グライガー type=じめん/ひこう lv=50 sex=f hp=95 atk=91 def=136 spe=109 s_atk=76 s_def=97 item=たべのこし moves=ねむりごな,たいあたり,カウンター,ちきゅうなげ hidden_power=じめん/39
+
+party 2p: 3
+タッツー type=みず lv=55 sex=f hp=122 atk=108 def=71 spe=177 s_atk=91 s_def=65 moves=まきびし,ちきゅうなげ,ほろびのうた,くろいまなざし hidden_power=でんき/41
+メノクラゲ type=みず/どく lv=50 sex=f hp=111 atk=75 def=95 spe=106 s_atk=45 s_def=61 item=きせきのみ moves=はねる,まもる,みちづれ,くろいまなざし hidden_power=じめん/45
+ランターン type=みず/でんき lv=50 sex=m hp=64 atk=132 def=134 spe=64 s_atk=138 s_def=69 item=おうごんのみ moves=でんこうせっか,じばく,はらだいこ,じたばた happiness=112 hidden_power=あく/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 8/256 => yes
+1p damage: 24/39 => 240
+1p crit: 234/256 => no
+1p damage: 39/39 => 255
+1p crit: 37/256 => no
+
+turn 6
+choose: 1p=move1 2p=move3

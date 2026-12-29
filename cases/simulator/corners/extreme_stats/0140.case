@@ -1,0 +1,66 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ルギア type=ひこう/エスパー lv=1 sex=none hp=641 atk=1 def=571 spe=993 s_atk=993 s_def=792 item=どくけしのみ moves=つるぎのまい,かみなり,きしかいせい,ころがる happiness=251 hidden_power=エスパー/65
+カイリキー type=かくとう lv=50 sex=m hp=450 atk=809 def=996 spe=733 s_atk=2 s_def=993 item=りゅうのキバ moves=ころがる,たいあたり,だいもんじ,リフレクター happiness=8 hidden_power=はがね/56
+チョンチー type=みず/でんき lv=100 sex=f hp=927 atk=991 def=2 spe=1 s_atk=3 s_def=3 item=せんせいのツメ moves=プレゼント,まるくなる,なみのり,つるぎのまい hidden_power=ゴースト/36
+
+party 2p: 2
+ラフレシア type=くさ/どく lv=50 sex=f hp=312 atk=2 def=280 spe=998 s_atk=3 s_def=990 item=メタルパウダー moves=ひかりのかべ,だいもんじ,ソーラービーム,マグニチュード happiness=253 hidden_power=どく/49
+マダツボミ type=くさ/どく lv=50 sex=m hp=839 atk=994 def=85 spe=712 s_atk=994 s_def=3 item=せんせいのツメ moves=たいあたり,じばく,あまごい,はかいこうせん hidden_power=ほのお/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p accuracy: 102/256 => yes
+2p secondary: 221/256 => no
+1p crit: 17/256 => yes
+1p accuracy: 178/256 => yes
+1p secondary: 152/256 => no
+1p damage: 38/39 => 254
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 14/256 => yes
+1p accuracy: 59/256 => yes
+1p secondary: 76/256 => yes
+1p damage: 4/39 => 220
+
+turn 4
+choose: 1p=move1 2p=none
+2p paralysis: 250/256 => no
+2p crit: 18/256 => no
+
+turn 5
+choose: 1p=move1 2p=switch2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p quick_claw: 52/256 => yes
+2p crit: 17/256 => yes
+2p damage: 37/39 => 253
+replace: 2p=1
+
+turn 7
+choose: 1p=move4 2p=move1
+1p crit: 17/256 => yes
+1p accuracy: 216/256 => yes
+1p damage: 12/39 => 228
+2p paralysis: 64/256 => no
+
+turn 8
+choose: 1p=none 2p=move2
+1p crit: 10/256 => yes
+1p accuracy: 229/256 => yes
+1p damage: 1/39 => 217
+2p paralysis: 128/256 => no
+2p crit: 4/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 121/256 => yes
+2p secondary: 13/256 => yes

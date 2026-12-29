@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ラッキー type=ノーマル lv=50 sex=f hp=31 atk=129 def=148 spe=122 s_atk=114 s_def=124 moves=まきつく,ほろびのうた,どくどく,やどりぎのタネ hidden_power=むし/31
+デルビル type=ほのお/あく lv=50 sex=m hp=63 atk=62 def=75 spe=159 s_atk=106 s_def=111 item=きあいのハチマキ moves=すてみタックル,とっしん,じごくぐるま,じばく hidden_power=でんき/52
+
+party 2p: 2
+イトマル type=どく/むし lv=50 sex=f hp=15 atk=96 def=69 spe=66 s_atk=101 s_def=116 moves=ほろびのうた,だいばくはつ,まもる,やどりぎのタネ hidden_power=どく/47
+キャタピー type=むし lv=50 sex=m hp=19 atk=133 def=125 spe=93 s_atk=103 s_def=73 moves=おいうち,ほろびのうた,どくどく,のろい happiness=207 hidden_power=どく/61
+
+turn 1
+choose: 1p=move2 2p=move4
+2p accuracy: 53/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move1
+1p accuracy: 217/256 => no
+1p crit: 14/256 => yes
+1p damage: 27/39 => 243
+
+turn 3
+choose: 1p=move3 2p=switch2
+1p accuracy: 216/256 => yes
+
+turn 4
+choose: 1p=move2 2p=switch1
+replace: 1p=2
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 95/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move1
+1p crit: 18/256 => no
+1p damage: 2/39 => 218

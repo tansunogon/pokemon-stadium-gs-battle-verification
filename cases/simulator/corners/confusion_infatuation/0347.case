@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+リザード type=ほのお lv=50 sex=m hp=115 atk=62 def=98 spe=81 s_atk=150 s_def=107 item=おうじゃのしるし moves=バトンタッチ,メロメロ,のろい,リフレクター happiness=218 hidden_power=じめん/41
+ニドラン♂ type=どく lv=50 sex=m hp=67 atk=155 def=129 spe=81 s_atk=150 s_def=68 item=にがいきのみ moves=がまん,あやしいひかり,まもる,のろい hidden_power=でんき/56
+
+party 2p: 3
+ディグダ type=じめん lv=50 sex=m hp=43 atk=63 def=152 spe=80 s_atk=101 s_def=147 item=きせきのみ moves=いばる,ちょうおんぱ,ばくれつパンチ,あやしいひかり hidden_power=くさ/57
+ワンリキー type=かくとう lv=50 sex=m hp=48 atk=157 def=137 spe=155 s_atk=104 s_def=133 item=おうじゃのしるし moves=バトンタッチ,ふみつけ,あばれる,がまん happiness=197 hidden_power=エスパー/42
+オクタン type=みず lv=50 sex=f hp=94 atk=151 def=54 spe=121 s_atk=152 s_def=64 item=きせきのみ moves=バトンタッチ,いばる,メロメロ,まもる hidden_power=ゴースト/42
+
+turn 1
+choose: 1p=move4 2p=move4
+2p confuse_turns: 2/4 => 3
+
+turn 2
+choose: 1p=move3 2p=move4
+1p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p confusion: 1/2 => yes
+2p accuracy: 140/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move4
+2p confuse_turns: 4/4 => 5
+
+turn 5
+choose: 1p=move2 2p=move3
+1p confusion: 2/2 => no
+2p crit: 4/256 => yes
+2p damage: 31/39 => 247
+2p accuracy: 128/256 => no
+2p secondary: 255/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes
+2p crit: 4/256 => yes
+2p damage: 24/39 => 240
+2p accuracy: 128/256 => no
+2p secondary: 131/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+2p accuracy: 230/256 => no

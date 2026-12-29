@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+バリヤード type=エスパー lv=50 sex=m hp=265 atk=95 def=97 spe=134 s_atk=61 s_def=119 moves=つるぎのまい,バトンタッチ,テクスチャー,のろい hidden_power=みず/56 pp=3,6,5,4
+スリーパー type=エスパー lv=50 sex=m hp=216 atk=152 def=65 spe=89 s_atk=160 s_def=109 moves=ほえる,うらみ,へんしん,かなしばり hidden_power=むし/61 pp=1,3,3,3
+
+party 2p: 3
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=141 atk=141 def=110 spe=100 s_atk=87 s_def=80 moves=うらみ,テクスチャー,めざめるパワー,みがわり hidden_power=エスパー/56 pp=7,9,3,6
+スピアー type=どく/むし lv=50 sex=m hp=217 atk=74 def=53 spe=57 s_atk=70 s_def=102 moves=オウムがえし,めざめるパワー,たいあたり,じこあんじ hidden_power=かくとう/68 pp=2,1,3,4
+ゴース type=どく/ゴースト lv=50 sex=m hp=180 atk=44 def=85 spe=155 s_atk=137 s_def=118 moves=テクスチャー２,バトンタッチ,たいあたり,めざめるパワー hidden_power=どく/63 pp=5,5,7,3
+
+turn 1
+choose: 1p=switch2 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move4
+1p spite: 1/4 => 2
+
+turn 3
+choose: 1p=move2 2p=move4
+1p spite: 1/4 => 2
+
+turn 4
+choose: 1p=move4 2p=move2
+2p conversion: 1
+1p accuracy: 140/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 5
+choose: 1p=move1 2p=move1
+2p spite: 3/4 => 4
+1p force_switch: 3
+
+turn 6
+choose: 1p=switch1 2p=move2
+replace: 2p=2
+
+turn 7
+choose: 1p=switch2 2p=move1
+
+turn 8
+choose: 1p=move2 2p=move4

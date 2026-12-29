@@ -1,0 +1,19 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ニドリーナ type=どく lv=50 sex=f hp=37 atk=47 def=44 spe=58 s_atk=155 s_def=105 moves=じごくぐるま,やどりぎのタネ,すなあらし,とっしん hidden_power=こおり/68
+バリヤード type=エスパー lv=50 sex=f hp=15 atk=106 def=98 spe=100 s_atk=113 s_def=115 moves=じばく,どくどく,のろい,ほろびのうた hidden_power=こおり/36
+
+party 2p: 1
+ワニノコ type=みず lv=50 sex=f hp=54 atk=120 def=62 spe=71 s_atk=127 s_def=122 item=きあいのハチマキ moves=のろい,まもる,みちづれ,みらいよち happiness=164 hidden_power=はがね/44
+
+turn 1
+choose: 1p=switch2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move3
+1p crit: 16/256 => yes
+1p damage: 12/39 => 228
+2p focus_band: 112/256 => no

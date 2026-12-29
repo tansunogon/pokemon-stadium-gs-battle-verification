@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+ニョロゾ type=みず lv=50 sex=f hp=321 atk=59 def=119 spe=118 s_atk=41 s_def=156 moves=かなしばり,ソーラービーム,はなびらのまい,ねむりごな hidden_power=くさ/45
+キレイハナ type=くさ lv=50 sex=m hp=319 atk=74 def=55 spe=153 s_atk=44 s_def=56 item=おうじゃのしるし moves=はかいこうせん,ねむりごな,れいとうビーム,ロケットずつき hidden_power=ゴースト/68
+
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=294 atk=111 def=74 spe=113 s_atk=64 s_def=124 item=おうじゃのしるし moves=そらをとぶ,かなしばり,まもる,しんぴのまもり hidden_power=かくとう/57
+バンギラス type=いわ/あく lv=50 sex=m hp=253 atk=154 def=45 spe=60 s_atk=132 s_def=68 item=おうじゃのしるし moves=はかいこうせん,しんぴのまもり,れんぞくぎり,れいとうビーム hidden_power=あく/62
+
+turn 1
+choose: 1p=move1 2p=move3
+2p protect: 237/255 => yes
+
+turn 2
+choose: 1p=move4 2p=switch2
+1p accuracy: 4/256 => yes
+1p sleep: 14/19 => 3
+
+turn 3
+choose: 1p=move4 2p=move4
+1p accuracy: 122/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=none 2p=move1
+1p crit: 1/256 => yes
+1p damage: 16/39 => 232
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 141/256 => no
+2p crit: 188/256 => no
+2p damage: 24/39 => 240
+2p accuracy: 230/256 => no
+
+turn 7
+choose: 1p=move2 2p=move1
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 38/256 => yes
+
+turn 8
+choose: 1p=none 2p=none
+1p crit: 256/256 => no
+1p damage: 18/39 => 234

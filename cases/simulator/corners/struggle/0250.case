@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+サンドパン type=じめん lv=50 sex=f hp=121 atk=136 def=122 spe=43 s_atk=136 s_def=75 moves=みちづれ,へんしん,アンコール,がまん hidden_power=こおり/31 pp=2,0,0,2
+モンジャラ type=くさ lv=50 sex=f hp=158 atk=94 def=69 spe=119 s_atk=88 s_def=40 moves=みがわり,まもる,カウンター,かなしばり hidden_power=エスパー/35 pp=2,0,2,0
+ライチュウ type=でんき lv=50 sex=f hp=119 atk=105 def=78 spe=116 s_atk=56 s_def=119 moves=たいあたり,のろい,バトンタッチ,カウンター happiness=232 hidden_power=エスパー/50 pp=1,2,1,0
+
+party 2p: 2
+ウパー type=みず/じめん lv=50 sex=f hp=144 atk=132 def=107 spe=97 s_atk=90 s_def=100 moves=かなしばり,のろい,おいうち,アンコール hidden_power=みず/49 pp=0,2,0,1
+サンドパン type=じめん lv=50 sex=f hp=108 atk=137 def=86 spe=53 s_atk=109 s_def=140 moves=かなしばり,みがわり,へんしん,カウンター happiness=180 hidden_power=かくとう/31 pp=0,2,0,1
+
+turn 1
+choose: 1p=move1 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move4 2p=switch2
+1p bide_turns: 2/2 => 4
+
+turn 4
+choose: 1p=switch2 2p=move2
+
+turn 5
+choose: 1p=move1 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move4
+
+turn 7
+choose: 1p=switch3 2p=struggle
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+
+turn 8
+choose: 1p=move3 2p=struggle
+replace: 1p=2
+2p crit: 18/256 => no
+2p damage: 9/39 => 225

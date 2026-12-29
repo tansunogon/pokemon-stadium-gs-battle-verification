@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ライコウ type=でんき lv=50 sex=none hp=11 atk=93 def=118 spe=48 s_atk=101 s_def=41 item=たべのこし moves=ほろびのうた,バトンタッチ,しんぴのまもり,どくどく happiness=12 hidden_power=エスパー/70
+ニョロモ type=みず lv=50 sex=f hp=196 atk=118 def=78 spe=125 s_atk=139 s_def=86 moves=はねる,じたばた,まきつく,すなあらし hidden_power=エスパー/39
+ドンファン type=じめん lv=50 sex=m hp=141 atk=82 def=46 spe=74 s_atk=136 s_def=97 item=きあいのハチマキ moves=でんこうせっか,ねむる,いたみわけ,どくどく happiness=191 hidden_power=はがね/69
+トランセル type=むし lv=50 sex=f hp=108 atk=116 def=47 spe=77 s_atk=72 s_def=113 item=きのみ moves=アンコール,あさのひざし,ねむる,おいうち happiness=74 hidden_power=いわ/45
+
+party 2p: 4
+タッツー type=みず lv=10 sex=m hp=159 atk=137 def=114 spe=126 s_atk=122 s_def=104 moves=まきびし,ナイトヘッド,ミラーコート,はらだいこ happiness=94 hidden_power=むし/51
+ワタッコ type=くさ/ひこう lv=50 sex=m hp=121 atk=102 def=91 spe=119 s_atk=120 s_def=127 item=きせきのみ moves=はねる,みちづれ,アンコール,ちきゅうなげ hidden_power=かくとう/56
+フシギダネ type=くさ/どく lv=50 sex=m hp=188 atk=86 def=137 spe=48 s_atk=112 s_def=122 item=せんせいのツメ moves=のろい,はらだいこ,いやしのすず,ねむる happiness=224 hidden_power=エスパー/65
+ニューラ type=こおり/あく lv=50 sex=m hp=71 atk=139 def=124 spe=73 s_atk=84 s_def=57 item=きせきのみ moves=がまん,カウンター,たいあたり,じばく hidden_power=ゴースト/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=switch3 2p=move1
+
+turn 6
+choose: 1p=move4 2p=move3
+1p accuracy: 9/256 => yes

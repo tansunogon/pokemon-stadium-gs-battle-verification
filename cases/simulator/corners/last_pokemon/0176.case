@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ラッキー type=ノーマル lv=50 sex=f hp=60 atk=143 def=149 spe=95 s_atk=66 s_def=108 moves=まきつく,すてみタックル,ほろびのうた,だいばくはつ hidden_power=じめん/37
+
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=f hp=68 atk=49 def=124 spe=83 s_atk=149 s_def=140 moves=どくどく,のろい,まきつく,すなあらし hidden_power=ひこう/48
+スリーパー type=エスパー lv=50 sex=f hp=57 atk=114 def=157 spe=97 s_atk=115 s_def=129 moves=だいばくはつ,まきつく,おいうち,ほろびのうた happiness=119 hidden_power=ほのお/37
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221

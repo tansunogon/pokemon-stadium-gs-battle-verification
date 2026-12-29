@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ヒトデマン type=みず lv=50 sex=none hp=32 atk=77 def=95 spe=124 s_atk=79 s_def=79 moves=まきびし,うずしお,みらいよち,しめつける hidden_power=でんき/69
+
+party 2p: 1
+ブースター type=ほのお lv=50 sex=f hp=52 atk=126 def=91 spe=73 s_atk=135 s_def=101 moves=すなあらし,みらいよち,うずしお,みねうち hidden_power=じめん/42
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move3 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move4
+1p accuracy: 126/256 => yes
+1p crit: 7/256 => yes
+1p damage: 38/39 => 254
+1p trap_turns: 3/4 => 5
+2p crit: 220/256 => no
+2p damage: 29/39 => 245
+1p future_damage: 38/39 => 254
+1p future_accuracy: 166/256 => yes

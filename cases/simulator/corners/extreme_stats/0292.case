@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+イノムー type=こおり/じめん lv=1 sex=f hp=324 atk=990 def=2 spe=3 s_atk=996 s_def=552 item=するどいくちばし moves=あまごい,プレゼント,じばく,ひかりのかべ hidden_power=みず/41
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=466 atk=993 def=2 spe=366 s_atk=864 s_def=994 item=おまもりこばん moves=おんがえし,トリプルキック,かみなり,ひかりのかべ happiness=172 hidden_power=じめん/35
+
+party 2p: 2
+フシギダネ type=くさ/どく lv=50 sex=m hp=987 atk=991 def=1 spe=614 s_atk=86 s_def=995 item=するどいくちばし moves=なみのり,ソーラービーム,つるぎのまい,にほんばれ happiness=59 hidden_power=でんき/49
+テッポウオ type=みず lv=100 sex=m hp=824 atk=990 def=399 spe=2 s_atk=994 s_def=2 item=やけたきのみ moves=だいもんじ,おんがえし,たいあたり,やつあたり hidden_power=みず/51
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move3
+1p accuracy: 50/256 => yes
+1p crit: 17/256 => yes
+1p present: 92/256 => 40
+1p damage: 34/39 => 250
+
+turn 3
+choose: 1p=move2 2p=move3
+1p accuracy: 162/256 => yes
+1p crit: 13/256 => yes
+1p present: 220/256 => heal
+
+turn 4
+choose: 1p=move1 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 16/256 => yes
+1p damage: 1/39 => 217
+replace: 1p=2 2p=2
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 18/256 => no
+1p accuracy: 39/256 => yes
+1p secondary: 4/256 => yes
+1p damage: 1/39 => 217

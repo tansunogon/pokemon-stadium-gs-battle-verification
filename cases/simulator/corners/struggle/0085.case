@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+ユンゲラー type=エスパー lv=50 sex=f hp=170 atk=52 def=127 spe=83 s_atk=89 s_def=71 item=ふしぎなきのみ moves=ものまね,ねごと,かなしばり,のろい happiness=86 hidden_power=くさ/36 pp=2,2,0,0
+カメックス type=みず lv=50 sex=m hp=65 atk=132 def=60 spe=55 s_atk=49 s_def=52 moves=こらえる,みがわり,おいうち,バトンタッチ hidden_power=ほのお/67 pp=0,1,1,2
+ナッシー type=くさ/エスパー lv=50 sex=f hp=109 atk=44 def=58 spe=91 s_atk=57 s_def=76 moves=ねむる,みがわり,がまん,ねごと happiness=44 hidden_power=ほのお/34 pp=0,0,1,2
+
+party 2p: 2
+サワムラー type=かくとう lv=50 sex=m hp=171 atk=124 def=121 spe=70 s_atk=57 s_def=148 moves=かなしばり,こらえる,まもる,がまん hidden_power=かくとう/68 pp=0,2,0,1
+デリバード type=こおり/ひこう lv=50 sex=f hp=155 atk=157 def=139 spe=144 s_atk=96 s_def=50 moves=こらえる,たいあたり,がまん,おいうち hidden_power=みず/32 pp=1,0,1,2
+
+turn 1
+choose: 1p=move1 2p=move2
+2p protect: 188/255 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+1p accuracy: 79/256 => yes
+1p disable_turns: 7/7 => 7
+2p bide_turns: 2/2 => 4
+
+turn 3
+choose: 1p=switch3 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move2
+
+turn 5
+choose: 1p=move4 2p=move2
+
+turn 6
+choose: 1p=move3 2p=move2
+1p bide_turns: 1/2 => 3
+
+turn 7
+choose: 1p=struggle 2p=move2
+
+turn 8
+choose: 1p=struggle 2p=move2

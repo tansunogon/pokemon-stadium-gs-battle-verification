@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+イトマル type=どく/むし lv=50 sex=f hp=151 atk=68 def=56 spe=101 s_atk=64 s_def=146 item=きせきのみ moves=ねむりごな,いやしのすず,トライアタック,バトンタッチ hidden_power=くさ/41
+シードラ type=みず lv=50 sex=m hp=194 atk=48 def=108 spe=101 s_atk=142 s_def=51 item=やけたきのみ moves=トライアタック,ねごと,ねむる,れいとうビーム hidden_power=むし/66
+ヒトカゲ type=ほのお lv=50 sex=m hp=260 atk=48 def=95 spe=118 s_atk=81 s_def=70 item=やけたきのみ moves=せいなるほのお,キノコのほうし,ほえる,ねごと hidden_power=むし/38
+バルキー type=かくとう lv=50 sex=m hp=244 atk=99 def=123 spe=108 s_atk=147 s_def=62 moves=キノコのほうし,みがわり,ねむる,ねごと happiness=56 hidden_power=ゴースト/41
+
+party 2p: 4
+ブースター type=ほのお lv=50 sex=f hp=180 atk=107 def=148 spe=116 s_atk=71 s_def=126 moves=バトンタッチ,ふぶき,いやしのすず,ねむる hidden_power=どく/34
+クサイハナ type=くさ/どく lv=50 sex=m hp=245 atk=110 def=70 spe=96 s_atk=71 s_def=128 item=やけたきのみ moves=ふぶき,バトンタッチ,ほえる,いびき hidden_power=ドラゴン/54
+ブースター type=ほのお lv=50 sex=m hp=268 atk=76 def=56 spe=119 s_atk=147 s_def=158 item=はっかのみ moves=にほんばれ,トライアタック,れいとうビーム,バトンタッチ hidden_power=かくとう/55
+ドククラゲ type=みず/どく lv=50 sex=f hp=291 atk=155 def=69 spe=86 s_atk=51 s_def=131 moves=いやしのすず,みがわり,ねごと,ねむりごな hidden_power=ゴースト/49
+
+turn 1
+choose: 1p=move3 2p=switch4
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+1p secondary: 7/256 => yes
+1p tri_attack: こおり
+
+turn 2
+choose: 1p=move1 2p=switch1
+1p accuracy: 192/256 => no
+
+turn 3
+choose: 1p=switch3 2p=move2
+2p crit: 3/256 => yes
+2p damage: 27/39 => 243
+2p accuracy: 144/256 => yes
+2p secondary: 32/256 => no
+
+turn 4
+choose: 1p=switch1 2p=move1
+replace: 2p=2
+
+turn 5
+choose: 1p=switch3 2p=switch4
+both switch_order: 1/2 => 1p
+2p thaw: 54/256 => no
+
+turn 6
+choose: 1p=switch2 2p=move2
+2p thaw: 26/256 => no
+
+turn 7
+choose: 1p=switch4 2p=move3
+2p thaw: 75/256 => no
+
+turn 8
+choose: 1p=move2 2p=switch2

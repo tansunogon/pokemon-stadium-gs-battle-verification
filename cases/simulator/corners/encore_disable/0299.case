@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+マンタイン type=みず/ひこう lv=50 sex=m hp=275 atk=41 def=112 spe=156 s_atk=102 s_def=112 moves=アンコール,れんぞくぎり,ころがる,スケッチ hidden_power=じめん/67 pp=4,1,2,1
+キングラー type=みず lv=50 sex=m hp=254 atk=159 def=134 spe=73 s_atk=78 s_def=115 moves=スケッチ,はかいこうせん,れんぞくぎり,へんしん happiness=224 hidden_power=あく/62 pp=1,2,4,2
+ギャロップ type=ほのお lv=50 sex=f hp=194 atk=132 def=153 spe=150 s_atk=46 s_def=69 moves=はかいこうせん,スケッチ,うらみ,たいあたり hidden_power=ひこう/41 pp=2,1,3,1
+
+party 2p: 3
+ライチュウ type=でんき lv=50 sex=f hp=341 atk=152 def=142 spe=110 s_atk=129 s_def=95 moves=はかいこうせん,スケッチ,かなしばり,へんしん happiness=92 hidden_power=くさ/46 pp=3,1,4,2
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=327 atk=90 def=66 spe=119 s_atk=74 s_def=112 moves=オウムがえし,バトンタッチ,うらみ,ねごと hidden_power=かくとう/70 pp=3,3,2,1
+ブーバー type=ほのお lv=50 sex=m hp=286 atk=156 def=144 spe=147 s_atk=115 s_def=156 moves=オウムがえし,みがわり,はかいこうせん,ものまね happiness=15 hidden_power=かくとう/61 pp=4,3,2,4
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 8/256 => yes
+1p accuracy: 253/256 => no
+
+turn 2
+choose: 1p=move4 2p=move4
+
+turn 3
+choose: 1p=move3 2p=move1
+both speed_tie: 1/2 => 1p
+1p crit: 9/256 => yes
+1p accuracy: 230/256 => no
+2p encore_turns: 3/4 => 5
+
+turn 4
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+1p crit: 239/256 => no
+1p accuracy: 154/256 => yes
+1p damage: 17/39 => 233
+
+turn 5
+choose: 1p=none 2p=move2
+both speed_tie: 1/2 => 1p
+1p crit: 202/256 => no
+1p accuracy: 233/256 => no
+2p crit: 209/256 => no
+2p accuracy: 242/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move1
+both speed_tie: 1/2 => 1p
+1p encore_turns: 3/4 => 5
+2p crit: 36/256 => no
+2p accuracy: 115/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+both speed_tie: 2/2 => 2p
+2p crit: 9/256 => yes
+2p accuracy: 57/256 => yes
+2p damage: 18/39 => 234
+
+turn 8
+choose: 1p=switch2 2p=move1
+2p crit: 228/256 => no
+2p accuracy: 242/256 => yes
+2p damage: 28/39 => 244

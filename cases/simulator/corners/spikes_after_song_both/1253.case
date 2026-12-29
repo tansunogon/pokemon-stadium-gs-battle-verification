@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ジュゴン type=みず/こおり lv=50 sex=m hp=102 atk=118 def=63 spe=35 s_atk=136 s_def=77 moves=ほろびのうた,バトンタッチ,カウンター,どろぼう hidden_power=みず/59
+ポリゴン type=ノーマル lv=32 sex=none hp=121 atk=108 def=113 spe=158 s_atk=75 s_def=61 moves=ちきゅうなげ,まきびし,たいあたり,いやしのすず happiness=130 hidden_power=むし/65
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=191 atk=80 def=45 spe=56 s_atk=93 s_def=64 item=たべのこし moves=アンコール,みがわり,はらだいこ,おいうち hidden_power=かくとう/64
+
+party 2p: 4
+ヒメグマ type=ノーマル lv=100 sex=m hp=38 atk=121 def=123 spe=156 s_atk=123 s_def=47 item=きせきのみ moves=まきびし,ちきゅうなげ,バトンタッチ,みらいよち hidden_power=どく/67
+ゴローン type=じめん/いわ lv=50 sex=f hp=200 atk=88 def=125 spe=72 s_atk=65 s_def=52 moves=はねる,おいうち,しんぴのまもり,いたみわけ happiness=226 hidden_power=いわ/39
+ウパー type=みず/じめん lv=50 sex=m hp=128 atk=56 def=61 spe=88 s_atk=61 s_def=127 item=きせきのみ moves=カウンター,ふきとばし,どろぼう,いたみわけ hidden_power=ひこう/69
+クサイハナ type=くさ/どく lv=50 sex=m hp=89 atk=129 def=103 spe=123 s_atk=91 s_def=80 item=せんせいのツメ moves=はらだいこ,どくどく,たいあたり,ふきとばし happiness=152 hidden_power=みず/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move1 2p=move1
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p encore_turns: 4/4 => 6

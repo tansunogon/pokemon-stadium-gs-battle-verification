@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ウツボット type=くさ/どく lv=50 sex=f hp=55 atk=47 def=129 spe=149 s_atk=117 s_def=51 moves=まきつく,すなあらし,やどりぎのタネ,すてみタックル happiness=204 hidden_power=でんき/36
+イトマル type=どく/むし lv=50 sex=f hp=65 atk=51 def=76 spe=72 s_atk=107 s_def=94 moves=おいうち,ほろびのうた,だいばくはつ,まもる happiness=249 hidden_power=エスパー/32
+
+party 2p: 2
+オニドリル type=ノーマル/ひこう lv=50 sex=f hp=31 atk=123 def=123 spe=160 s_atk=98 s_def=142 item=きあいのハチマキ moves=まきつく,すてみタックル,おいうち,だいばくはつ hidden_power=むし/47
+サンダー type=でんき/ひこう lv=50 sex=none hp=37 atk=59 def=87 spe=101 s_atk=150 s_def=111 moves=のろい,ほろびのうた,とっしん,まもる hidden_power=でんき/43
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 224/256 => no
+2p crit: 3/256 => yes
+2p damage: 21/39 => 237
+1p accuracy: 79/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move4
+2p crit: 3/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move4 2p=move4
+2p protect: 79/255 => yes
+
+turn 4
+choose: 1p=move3 2p=move1
+1p crit: 62/256 => no
+1p damage: 9/39 => 225

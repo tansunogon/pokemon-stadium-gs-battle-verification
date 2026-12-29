@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+イシツブテ type=じめん/いわ lv=50 sex=m hp=256 atk=143 def=135 spe=106 s_atk=54 s_def=51 item=せんせいのツメ moves=ミラーコート,こわいかお,でんこうせっか,でんじは happiness=166 hidden_power=でんき/70
+カメックス type=みず lv=50 sex=m hp=215 atk=83 def=116 spe=106 s_atk=144 s_def=153 moves=こわいかお,カウンター,たいあたり,しんそく hidden_power=ゴースト/41
+
+party 2p: 3
+ブーバー type=ほのお lv=50 sex=m hp=149 atk=126 def=119 spe=73 s_atk=76 s_def=138 moves=たいあたり,バトンタッチ,まもる,こらえる hidden_power=ほのお/34
+サンダース type=でんき lv=50 sex=m hp=268 atk=115 def=119 spe=106 s_atk=142 s_def=79 item=せんせいのツメ moves=しんそく,たいあたり,こらえる,こわいかお happiness=194 hidden_power=あく/59
+ニョロモ type=みず lv=50 sex=f hp=140 atk=154 def=59 spe=106 s_atk=145 s_def=140 moves=みちづれ,でんじは,こうそくいどう,おいうち hidden_power=いわ/41
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move2 2p=switch1
+1p accuracy: 98/256 => yes
+
+turn 3
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=move4 2p=move1
+2p quick_claw: 16/256 => yes
+2p paralysis: 49/256 => yes
+1p crit: 146/256 => no
+1p damage: 27/39 => 243
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p paralysis: 59/256 => yes
+
+turn 6
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 7
+choose: 1p=move3 2p=switch2
+1p crit: 13/256 => yes
+1p damage: 5/39 => 221
+1p accuracy: 243/256 => no
+
+turn 8
+choose: 1p=move2 2p=move2
+2p paralysis: 162/256 => no
+2p crit: 211/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 243/256 => no

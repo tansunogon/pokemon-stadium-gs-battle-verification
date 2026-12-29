@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+ウソッキー type=いわ lv=50 sex=m hp=219 atk=127 def=131 spe=96 s_atk=87 s_def=51 moves=へんしん,めざめるパワー,みがわり,オウムがえし hidden_power=むし/68 pp=9,5,1,5
+コンパン type=どく/むし lv=50 sex=f hp=180 atk=67 def=69 spe=76 s_atk=63 s_def=140 moves=かなしばり,テクスチャー２,うらみ,オウムがえし happiness=156 hidden_power=ドラゴン/32 pp=6,10,4,1
+エアームド type=ひこう/はがね lv=50 sex=m hp=243 atk=53 def=62 spe=79 s_atk=125 s_def=128 moves=つるぎのまい,テクスチャー２,オウムがえし,スケッチ hidden_power=かくとう/67 pp=9,9,2,1
+
+party 2p: 2
+サンダー type=でんき/ひこう lv=50 sex=none hp=125 atk=48 def=83 spe=41 s_atk=58 s_def=81 moves=めざめるパワー,ほえる,バトンタッチ,たいあたり happiness=77 hidden_power=くさ/37 pp=6,9,2,10
+サイホーン type=じめん/いわ lv=50 sex=m hp=296 atk=89 def=114 spe=133 s_atk=142 s_def=133 moves=へんしん,テクスチャー,バトンタッチ,じこあんじ hidden_power=むし/69 pp=1,5,1,5
+
+turn 1
+choose: 1p=move3 2p=move1
+2p crit: 16/256 => yes
+2p damage: 33/39 => 249
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 39/256 => no
+1p damage: 36/39 => 252
+2p force_switch: 3
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move1 2p=move2
+both speed_tie: 2/2 => 2p
+2p conversion2: ゴースト
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=switch3 2p=move1
+
+turn 8
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p

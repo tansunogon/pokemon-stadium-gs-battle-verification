@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=50 sex=m hp=18 atk=122 def=92 spe=40 s_atk=101 s_def=127 moves=ほろびのうた,バトンタッチ,アンコール,カウンター happiness=239 hidden_power=ほのお/57
+ミュウ type=エスパー lv=50 sex=none hp=119 atk=72 def=125 spe=89 s_atk=80 s_def=131 moves=はねる,みらいよち,ゆびをふる,はらだいこ happiness=193 hidden_power=ゴースト/51
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=178 atk=86 def=49 spe=136 s_atk=124 s_def=49 item=きあいのハチマキ moves=おいうち,まもる,やどりぎのタネ,すなあらし hidden_power=あく/39
+
+party 2p: 4
+バクフーン type=ほのお lv=16 sex=m hp=195 atk=51 def=62 spe=145 s_atk=42 s_def=140 moves=まきびし,ちきゅうなげ,ミラーコート,おいうち hidden_power=ドラゴン/46
+ワニノコ type=みず lv=50 sex=m hp=189 atk=66 def=65 spe=135 s_atk=100 s_def=115 item=たべのこし moves=はねる,みきり,みちづれ,ねむる happiness=148 hidden_power=くさ/47
+コイキング type=みず lv=50 sex=f hp=124 atk=63 def=57 spe=89 s_atk=118 s_def=54 item=たべのこし moves=やどりぎのタネ,アンコール,じこさいせい,じたばた happiness=73 hidden_power=みず/42
+レアコイル type=でんき/はがね lv=50 sex=none hp=141 atk=63 def=120 spe=74 s_atk=51 s_def=117 item=きのみ moves=ゆびをふる,まきつく,ギガドレイン,ねむりごな hidden_power=はがね/48
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p protect: 95/255 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move4
+1p protect: 110/255 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+2p protect: 249/255 => yes
+
+turn 8
+choose: 1p=move2 2p=switch1

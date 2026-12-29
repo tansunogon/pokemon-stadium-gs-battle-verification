@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=171 atk=132 def=50 spe=159 s_atk=82 s_def=114 moves=バトンタッチ,トライアタック,みがわり,ねごと hidden_power=くさ/69
+ウパー type=みず/じめん lv=50 sex=m hp=261 atk=144 def=42 spe=41 s_atk=57 s_def=102 item=やけたきのみ moves=いやしのすず,トライアタック,ねごと,みがわり hidden_power=ひこう/61
+パラス type=くさ/むし lv=50 sex=f hp=292 atk=156 def=129 spe=143 s_atk=55 s_def=95 moves=バトンタッチ,いびき,せいなるほのお,キノコのほうし hidden_power=ひこう/47
+マルマイン type=でんき lv=50 sex=none hp=185 atk=119 def=134 spe=145 s_atk=58 s_def=126 moves=ねごと,にほんばれ,かえんぐるま,ほえる hidden_power=ほのお/61
+
+party 2p: 4
+ピカチュウ type=でんき lv=50 sex=f hp=294 atk=72 def=48 spe=146 s_atk=122 s_def=151 item=やけたきのみ moves=にほんばれ,トライアタック,れいとうビーム,みがわり hidden_power=いわ/32
+エンテイ type=ほのお lv=50 sex=none hp=170 atk=76 def=119 spe=82 s_atk=117 s_def=41 moves=ふぶき,れいとうビーム,かえんぐるま,キノコのほうし hidden_power=はがね/31
+クロバット type=どく/ひこう lv=50 sex=f hp=211 atk=135 def=137 spe=93 s_atk=41 s_def=46 item=はっかのみ moves=ほえる,ねむる,ふぶき,トライアタック happiness=203 hidden_power=でんき/40
+イトマル type=どく/むし lv=50 sex=m hp=263 atk=117 def=140 spe=40 s_atk=150 s_def=56 item=やけたきのみ moves=トライアタック,いやしのすず,せいなるほのお,にほんばれ happiness=162 hidden_power=あく/51
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move1 2p=switch2
+replace: 1p=4
+
+turn 3
+choose: 1p=move2 2p=move4
+2p sleep: 12/19 => 3
+
+turn 4
+choose: 1p=move2 2p=move2
+2p crit: 10/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 5/256 => yes
+
+turn 5
+choose: 1p=switch2 2p=move3
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 139/256 => no
+
+turn 6
+choose: 1p=move3 2p=move1
+2p crit: 18/256 => no
+2p damage: 19/39 => 235
+2p accuracy: 179/256 => no
+2p secondary: 17/256 => yes
+
+turn 7
+choose: 1p=move2 2p=switch3
+1p crit: 4/256 => yes
+1p damage: 23/39 => 239
+1p secondary: 105/256 => no
+
+turn 8
+choose: 1p=move3 2p=move4
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=3

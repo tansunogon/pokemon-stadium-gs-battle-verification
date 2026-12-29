@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ハリーセン type=みず/どく lv=50 sex=m hp=25 atk=66 def=91 spe=115 s_atk=133 s_def=142 moves=じばく,みらいよち,まきつく,すてみタックル hidden_power=ほのお/54
+
+party 2p: 1
+バタフリー type=ひこう/むし lv=50 sex=m hp=19 atk=79 def=58 spe=116 s_atk=50 s_def=48 item=きあいのハチマキ moves=おいうち,こらえる,のろい,だいばくはつ hidden_power=でんき/56
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+1p crit: 17/256 => yes
+1p damage: 5/39 => 221
+2p focus_band: 31/256 => no

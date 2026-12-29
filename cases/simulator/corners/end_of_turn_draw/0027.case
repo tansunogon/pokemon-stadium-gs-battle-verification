@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+マンタイン type=みず/ひこう lv=50 sex=f hp=60 atk=107 def=76 spe=125 s_atk=100 s_def=141 moves=しめつける,ナイトヘッド,まきびし,まきつく happiness=132 hidden_power=ドラゴン/41
+ドガース type=どく lv=50 sex=f hp=25 atk=156 def=107 spe=132 s_atk=122 s_def=151 moves=うずしお,まきつく,すなあらし,ナイトヘッド happiness=153 hidden_power=じめん/31
+
+party 2p: 1
+ライコウ type=でんき lv=50 sex=none hp=50 atk=149 def=106 spe=138 s_atk=80 s_def=99 moves=まきびし,ナイトヘッド,うずしお,みらいよち hidden_power=いわ/34
+
+turn 1
+choose: 1p=move3 2p=move3
+2p accuracy: 3/256 => yes
+2p crit: 18/256 => no
+2p damage: 25/39 => 241
+2p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move2
+1p accuracy: 19/256 => yes
+1p crit: 17/256 => yes
+1p damage: 2/39 => 218
+1p trap_turns: 2/4 => 4
+
+turn 3
+choose: 1p=move4 2p=move2
+replace: 1p=2
+
+turn 4
+choose: 1p=move3 2p=move3
+2p accuracy: 25/256 => yes
+2p crit: 9/256 => yes
+2p damage: 39/39 => 255
+2p trap_turns: 3/4 => 5
+
+turn 5
+choose: 1p=move2 2p=move3
+2p accuracy: 178/256 => yes
+2p crit: 15/256 => yes
+2p damage: 24/39 => 240
+1p accuracy: 108/256 => yes
+1p crit: 244/256 => no
+1p damage: 7/39 => 223
+1p trap_turns: 3/4 => 5
+
+turn 6
+choose: 1p=move1 2p=move1
+1p accuracy: 87/256 => yes
+1p crit: 159/256 => no
+1p damage: 23/39 => 239

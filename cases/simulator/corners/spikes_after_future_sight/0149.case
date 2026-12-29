@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+サイホーン type=じめん/いわ lv=50 sex=f hp=51 atk=118 def=70 spe=32 s_atk=86 s_def=31 item=きのみ moves=はねる,バトンタッチ,まきつく,じたばた hidden_power=ほのお/34
+エイパム type=ノーマル lv=78 sex=m hp=25 atk=83 def=129 spe=43 s_atk=128 s_def=118 moves=ちきゅうなげ,はかいこうせん,しんぴのまもり,カウンター hidden_power=こおり/61
+
+party 2p: 1
+ピチュー type=でんき lv=50 sex=m hp=92 atk=85 def=114 spe=70 s_atk=650 s_def=135 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=ゴースト/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 13/39 => 229
+2p future_accuracy: 144/256 => yes
+replace: 1p=1

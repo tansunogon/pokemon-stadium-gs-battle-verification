@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 交代する相手への おいうち と、行動の直後の処理
+rule: normal
+
+party 1p: 3
+メノクラゲ type=みず/どく lv=50 sex=m hp=87 atk=152 def=111 spe=160 s_atk=69 s_def=68 item=せんせいのツメ moves=こらえる,おいうち,あやしいひかり,メロメロ happiness=190 hidden_power=むし/65
+ニョロトノ type=みず lv=50 sex=m hp=75 atk=62 def=117 spe=66 s_atk=141 s_def=67 moves=おいうち,みらいよち,まきびし,メロメロ hidden_power=みず/65
+サンダース type=でんき lv=50 sex=m hp=83 atk=126 def=46 spe=91 s_atk=159 s_def=70 moves=おいうち,のろい,みらいよち,みちづれ hidden_power=でんき/42
+
+party 2p: 4
+オムスター type=みず/いわ lv=50 sex=m hp=53 atk=124 def=129 spe=138 s_atk=121 s_def=92 item=きあいのハチマキ moves=こらえる,でんじは,おいうち,のろい hidden_power=くさ/68
+フシギバナ type=くさ/どく lv=50 sex=m hp=26 atk=97 def=40 spe=104 s_atk=103 s_def=116 item=おうじゃのしるし moves=みがわり,おいうち,やどりぎのタネ,こらえる happiness=150 hidden_power=みず/51
+ソーナンス type=エスパー lv=50 sex=m hp=35 atk=105 def=58 spe=81 s_atk=154 s_def=134 item=せんせいのツメ moves=やどりぎのタネ,おいうち,みちづれ,みがわり happiness=169 hidden_power=ひこう/61
+フリーザー type=こおり/ひこう lv=50 sex=none hp=70 atk=45 def=137 spe=105 s_atk=88 s_def=75 moves=みちづれ,バトンタッチ,おいうち,のろい happiness=196 hidden_power=ひこう/39
+
+turn 1
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 2
+choose: 1p=switch1 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move3 2p=switch3
+1p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move2 2p=move2
+both claw_order: 1/2 => 1p
+1p quick_claw: 61/256 => no
+2p quick_claw: 30/256 => yes
+2p confusion: 1/2 => yes
+1p crit: 14/256 => yes
+1p damage: 11/39 => 227
+replace: 2p=4
+
+turn 5
+choose: 1p=move1 2p=switch1
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=move3 2p=switch4
+
+turn 8
+choose: 1p=switch1 2p=move4

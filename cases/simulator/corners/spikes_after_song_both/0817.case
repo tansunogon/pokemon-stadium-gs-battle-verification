@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+フシギダネ type=くさ/どく lv=50 sex=m hp=16 atk=134 def=96 spe=27 s_atk=61 s_def=59 item=きせきのみ moves=ほろびのうた,バトンタッチ,はらだいこ,まきつく happiness=63 hidden_power=どく/41
+レディアン type=ひこう/むし lv=50 sex=f hp=109 atk=118 def=48 spe=175 s_atk=87 s_def=40 moves=ちきゅうなげ,まきびし,だましうち,カウンター hidden_power=みず/45
+
+party 2p: 2
+ゴルダック type=みず lv=14 sex=f hp=58 atk=83 def=81 spe=112 s_atk=130 s_def=42 item=おうごんのみ moves=まきびし,ナイトヘッド,バトンタッチ,みねうち hidden_power=ゴースト/50
+コンパン type=どく/むし lv=50 sex=m hp=125 atk=125 def=71 spe=47 s_atk=69 s_def=53 moves=はねる,じこさいせい,まきつく,じたばた happiness=59 hidden_power=ゴースト/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move1 2p=move3

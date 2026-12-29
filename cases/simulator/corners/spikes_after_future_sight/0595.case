@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キングラー type=みず lv=50 sex=m hp=112 atk=89 def=48 spe=46 s_atk=78 s_def=37 item=きのみジュース moves=はねる,バトンタッチ,ねむる,こうそくスピン happiness=17 hidden_power=ほのお/64
+ユンゲラー type=エスパー lv=10 sex=m hp=14 atk=123 def=89 spe=135 s_atk=135 s_def=106 moves=ちきゅうなげ,ねむりごな,がまん,ふきとばし happiness=56 hidden_power=じめん/66
+エレキッド type=でんき lv=50 sex=m hp=104 atk=108 def=139 spe=128 s_atk=96 s_def=127 moves=まきつく,だましうち,ふきとばし,はかいこうせん hidden_power=どく/34
+
+party 2p: 3
+テッポウオ type=みず lv=100 sex=f hp=12 atk=104 def=111 spe=83 s_atk=702 s_def=94 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=エスパー/37
+カイロス type=むし lv=50 sex=m hp=105 atk=52 def=43 spe=130 s_atk=98 s_def=84 moves=くろいまなざし,じこさいせい,やどりぎのタネ,どくどく hidden_power=あく/68
+リザードン type=ほのお/ひこう lv=50 sex=m hp=75 atk=80 def=129 spe=119 s_atk=99 s_def=43 item=せんせいのツメ moves=ふくろだたき,やどりぎのタネ,だいばくはつ,ゆびをふる happiness=209 hidden_power=いわ/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+2p future_damage: 13/39 => 229
+2p future_accuracy: 198/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 5
+choose: 1p=move2 2p=move4
+1p crit: 14/256 => yes
+1p damage: 7/39 => 223
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p quick_claw: 37/256 => yes
+2p crit: 10/256 => yes
+2p damage: 13/39 => 229

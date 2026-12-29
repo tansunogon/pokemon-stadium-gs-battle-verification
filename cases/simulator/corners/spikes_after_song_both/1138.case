@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+エーフィ type=エスパー lv=50 sex=m hp=116 atk=47 def=50 spe=45 s_atk=50 s_def=101 item=せんせいのツメ moves=まきびし,ちきゅうなげ,バトンタッチ,リフレクター hidden_power=はがね/58
+ヘルガー type=ほのお/あく lv=50 sex=f hp=183 atk=121 def=82 spe=79 s_atk=65 s_def=95 moves=はねる,こうそくスピン,あさのひざし,ちきゅうなげ hidden_power=くさ/40
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=110 atk=125 def=120 spe=44 s_atk=85 s_def=109 moves=ふきとばし,あやしいひかり,まきつく,しんぴのまもり hidden_power=ドラゴン/59
+オドシシ type=ノーマル lv=50 sex=m hp=116 atk=129 def=65 spe=110 s_atk=83 s_def=76 item=せんせいのツメ moves=ちきゅうなげ,ねむる,ねむりごな,こらえる hidden_power=いわ/67
+
+party 2p: 2
+キマワリ type=くさ lv=50 sex=f hp=54 atk=91 def=78 spe=30 s_atk=97 s_def=62 item=たべのこし moves=ほろびのうた,バトンタッチ,こうそくスピン,ギガドレイン hidden_power=ひこう/43
+スイクン type=みず lv=100 sex=none hp=157 atk=133 def=92 spe=187 s_atk=103 s_def=107 moves=ナイトヘッド,まきびし,やどりぎのタネ,くろいまなざし happiness=64 hidden_power=むし/61
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 31/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 39/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p quick_claw: 226/256 => no
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=248 atk=54 def=56 spe=73 s_atk=89 s_def=126 moves=みがわり,にほんばれ,あさのひざし,まもる hidden_power=ドラゴン/41
+ニドラン♀ type=どく lv=50 sex=f hp=237 atk=69 def=72 spe=134 s_atk=56 s_def=48 moves=あなをほる,すなあらし,かみなり,こうごうせい hidden_power=むし/64
+ミニリュウ type=ドラゴン lv=50 sex=f hp=137 atk=84 def=107 spe=122 s_atk=89 s_def=75 moves=はねる,まもる,こうごうせい,だいもんじ happiness=35 hidden_power=はがね/41
+
+party 2p: 3
+クサイハナ type=くさ/どく lv=50 sex=f hp=251 atk=82 def=99 spe=136 s_atk=142 s_def=143 item=たべのこし moves=すなあらし,まもる,あなをほる,こうごうせい hidden_power=むし/32
+ニョロボン type=みず/かくとう lv=50 sex=f hp=132 atk=75 def=115 spe=126 s_atk=132 s_def=76 moves=はねる,こうごうせい,あまごい,かみなり hidden_power=ゴースト/47
+ケーシィ type=エスパー lv=50 sex=f hp=189 atk=155 def=147 spe=76 s_atk=50 s_def=100 moves=はねる,ソーラービーム,あまごい,にほんばれ hidden_power=かくとう/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move3 2p=move3
+
+turn 3
+choose: 1p=move4 2p=none
+2p crit: 51/256 => no
+2p damage: 14/39 => 230
+
+turn 4
+choose: 1p=move2 2p=move2
+2p protect: 158/255 => yes
+
+turn 5
+choose: 1p=move1 2p=move2
+2p protect: 24/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+
+turn 7
+choose: 1p=move1 2p=none
+2p crit: 14/256 => yes
+2p damage: 11/39 => 227
+
+turn 8
+choose: 1p=move3 2p=move4
+
+turn 9
+choose: 1p=move2 2p=move2
+2p protect: 73/255 => yes
+
+turn 10
+choose: 1p=move1 2p=move2
+2p protect: 121/255 => yes

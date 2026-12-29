@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+レアコイル type=でんき/はがね lv=50 sex=none hp=126 atk=118 def=116 spe=83 s_atk=154 s_def=78 item=せんせいのツメ moves=こらえる,でんじは,ミラーコート,こうそくいどう happiness=168 hidden_power=ゴースト/59
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=140 atk=85 def=108 spe=83 s_atk=149 s_def=57 item=おうじゃのしるし moves=こうそくいどう,こらえる,こわいかお,でんじは hidden_power=あく/68
+
+party 2p: 2
+ヒノアラシ type=ほのお lv=50 sex=m hp=104 atk=139 def=96 spe=83 s_atk=85 s_def=116 item=おうじゃのしるし moves=たいあたり,でんじは,ほえる,こうそくいどう hidden_power=くさ/47
+ラプラス type=みず/こおり lv=50 sex=m hp=225 atk=138 def=52 spe=83 s_atk=81 s_def=73 item=おうじゃのしるし moves=ミラーコート,たいあたり,みちづれ,あてみなげ hidden_power=くさ/64
+
+turn 1
+choose: 1p=move3 2p=move3
+1p quick_claw: 34/256 => yes
+2p force_switch: 2
+
+turn 2
+choose: 1p=move3 2p=move4
+both speed_tie: 1/2 => 1p
+1p accuracy: 205/256 => yes
+
+turn 3
+choose: 1p=move4 2p=move4
+both speed_tie: 1/2 => 1p
+2p paralysis: 64/256 => no
+
+turn 4
+choose: 1p=move1 2p=switch2
+
+turn 5
+choose: 1p=switch1 2p=move3
+
+turn 6
+choose: 1p=move4 2p=switch1
+
+turn 7
+choose: 1p=move2 2p=switch2
+
+turn 8
+choose: 1p=move3 2p=move2
+2p paralysis: 131/256 => no
+2p crit: 17/256 => yes
+2p damage: 26/39 => 242
+2p accuracy: 242/256 => yes
+2p kings_rock: 30/256 => yes

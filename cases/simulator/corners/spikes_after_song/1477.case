@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=58 atk=55 def=50 spe=43 s_atk=129 s_def=45 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,リフレクター,ミラーコート hidden_power=みず/59
+ウパー type=みず/じめん lv=50 sex=m hp=146 atk=131 def=97 spe=61 s_atk=115 s_def=122 moves=はねる,だいばくはつ,ふくろだたき,はらだいこ happiness=13 hidden_power=かくとう/63
+パウワウ type=みず lv=50 sex=m hp=193 atk=135 def=134 spe=50 s_atk=117 s_def=88 item=きのみ moves=ミラーコート,はかいこうせん,まきつく,ちきゅうなげ hidden_power=はがね/60
+
+party 2p: 3
+アリアドス type=どく/むし lv=55 sex=f hp=102 atk=58 def=93 spe=191 s_atk=81 s_def=127 moves=まきびし,ちきゅうなげ,ゆびをふる,アンコール happiness=79 hidden_power=くさ/47
+クロバット type=どく/ひこう lv=50 sex=f hp=153 atk=129 def=43 spe=97 s_atk=96 s_def=136 item=きのみ moves=はねる,こうそくスピン,いたみわけ,ねむる happiness=201 hidden_power=いわ/49
+ナッシー type=くさ/エスパー lv=50 sex=m hp=116 atk=58 def=77 spe=110 s_atk=105 s_def=139 moves=アンコール,だいばくはつ,いたみわけ,カウンター hidden_power=むし/69
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 100/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move1
+1p quick_claw: 100/256 => no
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move3

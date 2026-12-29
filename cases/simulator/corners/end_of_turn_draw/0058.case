@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ブラッキー type=あく lv=50 sex=m hp=52 atk=142 def=119 spe=144 s_atk=80 s_def=108 moves=うずしお,みねうち,はねる,ナイトヘッド hidden_power=むし/69
+
+party 2p: 1
+ゼニガメ type=みず lv=50 sex=m hp=22 atk=128 def=127 spe=81 s_atk=147 s_def=154 moves=すなあらし,はねる,みねうち,うずしお hidden_power=エスパー/34
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move3
+1p accuracy: 196/256 => no
+1p crit: 3/256 => yes
+1p damage: 26/39 => 242
+2p crit: 11/256 => yes
+2p damage: 14/39 => 230
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 83/256 => no
+1p damage: 36/39 => 252
+2p crit: 17/256 => yes
+2p damage: 20/39 => 236

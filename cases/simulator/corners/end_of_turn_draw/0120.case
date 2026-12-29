@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ニョロボン type=みず/かくとう lv=50 sex=m hp=31 atk=156 def=121 spe=111 s_atk=76 s_def=76 moves=しめつける,みねうち,みらいよち,まきびし hidden_power=エスパー/52
+
+party 2p: 1
+ユンゲラー type=エスパー lv=50 sex=m hp=42 atk=112 def=131 spe=118 s_atk=123 s_def=127 moves=みねうち,はねる,すなあらし,しめつける hidden_power=じめん/69
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 191/256 => yes
+1p crit: 2/256 => yes
+1p damage: 38/39 => 254
+1p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move4 2p=move1
+2p crit: 9/256 => yes
+2p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move2 2p=move3
+1p crit: 191/256 => no
+1p damage: 31/39 => 247

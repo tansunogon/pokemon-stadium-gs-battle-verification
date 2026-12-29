@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=228 atk=122 def=126 spe=145 s_atk=46 s_def=45 moves=オウムがえし,ものまね,テクスチャー,アンコール happiness=24 hidden_power=エスパー/33 pp=8,1,5,5
+マンタイン type=みず/ひこう lv=50 sex=f hp=249 atk=114 def=52 spe=137 s_atk=52 s_def=103 moves=オウムがえし,テクスチャー,めざめるパワー,うらみ hidden_power=こおり/40 pp=3,1,8,9
+
+party 2p: 2
+カイリキー type=かくとう lv=50 sex=f hp=214 atk=148 def=74 spe=139 s_atk=149 s_def=81 moves=テクスチャー２,めざめるパワー,のろい,テクスチャー hidden_power=ドラゴン/47 pp=9,7,1,9
+トゲチック type=ノーマル/ひこう lv=50 sex=f hp=283 atk=96 def=80 spe=54 s_atk=108 s_def=62 moves=ほえる,アンコール,めざめるパワー,たいあたり hidden_power=じめん/49 pp=6,5,9,4
+
+turn 1
+choose: 1p=move2 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move4
+1p conversion2: いわ
+2p conversion: 1
+
+turn 3
+choose: 1p=move3 2p=move3
+1p conversion: 3
+
+turn 4
+choose: 1p=move3 2p=move2
+1p conversion: 1
+2p crit: 14/256 => yes
+2p damage: 37/39 => 253
+
+turn 5
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 9/39 => 225
+2p crit: 181/256 => no
+2p damage: 24/39 => 240
+
+turn 6
+choose: 1p=move3 2p=move2
+1p conversion: 3
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+replace: 1p=2
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move2
+1p conversion2: ゴースト
+2p crit: 14/256 => yes
+2p damage: 31/39 => 247

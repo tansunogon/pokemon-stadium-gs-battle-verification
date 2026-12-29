@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ニドクイン type=どく/じめん lv=50 sex=f hp=304 atk=124 def=134 spe=70 s_atk=44 s_def=116 moves=しろいきり,かげぶんしん,ちいさくなる,こうそくいどう hidden_power=じめん/41
+トゲチック type=ノーマル/ひこう lv=50 sex=m hp=345 atk=48 def=110 spe=50 s_atk=81 s_def=83 moves=くろいきり,あまいかおり,オーロラビーム,たいあたり hidden_power=みず/66
+ドガース type=どく lv=50 sex=m hp=392 atk=55 def=43 spe=48 s_atk=111 s_def=50 moves=はらだいこ,たいあたり,あまえる,あまいかおり hidden_power=いわ/62
+
+party 2p: 2
+ウインディ type=ほのお lv=50 sex=f hp=213 atk=64 def=99 spe=73 s_atk=155 s_def=100 moves=いやなおと,シャドーボール,のろい,あまえる happiness=159 hidden_power=あく/46
+カブト type=みず/いわ lv=50 sex=m hp=380 atk=133 def=112 spe=79 s_atk=127 s_def=46 moves=バトンタッチ,じこあんじ,たいあたり,つるぎのまい happiness=114 hidden_power=ほのお/61
+
+turn 1
+choose: 1p=move4 2p=move3
+
+turn 2
+choose: 1p=move4 2p=move3
+
+turn 3
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 4
+choose: 1p=switch3 2p=move3
+2p crit: 18/256 => no
+2p damage: 22/39 => 238
+2p accuracy: 80/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move4
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 6/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 242/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+replace: 2p=1
+
+turn 8
+choose: 1p=move3 2p=move4
+
+turn 9
+choose: 1p=move1 2p=move4

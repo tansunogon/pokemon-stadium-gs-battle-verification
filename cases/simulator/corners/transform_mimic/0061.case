@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+マンキー type=かくとう lv=50 sex=m hp=231 atk=147 def=117 spe=107 s_atk=73 s_def=53 moves=めざめるパワー,ほえる,バトンタッチ,じこあんじ hidden_power=でんき/63 pp=10,3,3,4
+ニドラン♀ type=どく lv=50 sex=f hp=298 atk=48 def=93 spe=78 s_atk=56 s_def=159 moves=めざめるパワー,テクスチャー,たいあたり,アンコール hidden_power=エスパー/68 pp=4,2,7,3
+イノムー type=こおり/じめん lv=50 sex=m hp=263 atk=73 def=43 spe=70 s_atk=124 s_def=126 moves=オウムがえし,ものまね,へんしん,つるぎのまい hidden_power=ゴースト/59 pp=8,8,6,6
+
+party 2p: 3
+ヒノアラシ type=ほのお lv=50 sex=m hp=270 atk=122 def=91 spe=103 s_atk=71 s_def=41 moves=のろい,みがわり,たいあたり,じこあんじ happiness=46 hidden_power=あく/44 pp=8,10,1,2
+ピッピ type=ノーマル lv=50 sex=m hp=281 atk=62 def=91 spe=160 s_atk=71 s_def=104 moves=スケッチ,じこあんじ,オウムがえし,テクスチャー２ happiness=113 hidden_power=じめん/52 pp=1,9,1,9
+ハクリュー type=ドラゴン lv=50 sex=f hp=162 atk=121 def=126 spe=46 s_atk=120 s_def=80 moves=ものまね,じこあんじ,バトンタッチ,テクスチャー２ hidden_power=ほのお/32 pp=9,5,8,8
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+
+turn 2
+choose: 1p=move3 2p=move3
+2p crit: 230/256 => no
+2p damage: 16/39 => 232
+replace: 1p=3
+
+turn 3
+choose: 1p=move2 2p=switch3
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 7
+choose: 1p=move2 2p=switch3
+
+turn 8
+choose: 1p=move1 2p=switch1

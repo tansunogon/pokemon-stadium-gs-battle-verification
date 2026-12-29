@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+タマタマ type=くさ/エスパー lv=50 sex=f hp=230 atk=115 def=65 spe=138 s_atk=120 s_def=114 moves=バトンタッチ,あやしいひかり,しんぴのまもり,まきびし happiness=246 hidden_power=どく/31
+サンダー type=でんき/ひこう lv=50 sex=none hp=250 atk=43 def=141 spe=153 s_atk=81 s_def=154 moves=しんぴのまもり,ひかりのかべ,リフレクター,バトンタッチ happiness=240 hidden_power=エスパー/51
+パルシェン type=みず/こおり lv=50 sex=f hp=210 atk=114 def=78 spe=68 s_atk=43 s_def=85 moves=ひかりのかべ,あやしいひかり,リフレクター,バトンタッチ hidden_power=じめん/32
+
+party 2p: 3
+マリル type=みず lv=50 sex=f hp=183 atk=93 def=113 spe=103 s_atk=89 s_def=57 moves=なみのり,まきびし,しんぴのまもり,バトンタッチ hidden_power=いわ/45
+ミュウツー type=エスパー lv=50 sex=none hp=123 atk=128 def=76 spe=82 s_atk=106 s_def=97 moves=リフレクター,たいあたり,まきびし,あやしいひかり happiness=162 hidden_power=こおり/31
+エビワラー type=かくとう lv=50 sex=m hp=224 atk=113 def=126 spe=133 s_atk=86 s_def=139 moves=リフレクター,こうそくスピン,たいあたり,なみのり hidden_power=いわ/40
+
+turn 1
+choose: 1p=move1 2p=move1
+replace: 1p=2
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
+
+turn 2
+choose: 1p=move2 2p=switch2
+
+turn 3
+choose: 1p=switch1 2p=move3
+
+turn 4
+choose: 1p=move2 2p=switch3
+1p confuse_turns: 2/4 => 3
+
+turn 5
+choose: 1p=move2 2p=switch1
+1p confuse_turns: 2/4 => 3
+
+turn 6
+choose: 1p=move1 2p=switch2
+replace: 1p=3
+
+turn 7
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 8
+choose: 1p=switch1 2p=move4
+replace: 2p=3
+
+turn 9
+choose: 1p=move3 2p=move3
+2p crit: 1/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 165/256 => yes
+
+turn 10
+choose: 1p=switch3 2p=move4
+2p crit: 18/256 => no
+2p damage: 26/39 => 242

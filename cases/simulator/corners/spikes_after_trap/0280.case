@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ヘルガー type=ほのお/あく lv=55 sex=f hp=17 atk=119 def=71 spe=51 s_atk=114 s_def=114 item=たべのこし moves=ナイトヘッド,まきつく,でんこうせっか,すなあらし hidden_power=ほのお/45
+ドードリオ type=ノーマル/ひこう lv=16 sex=f hp=18 atk=1 def=999 spe=78 s_atk=1 s_def=999 moves=ちきゅうなげ,まきびし,ほのおのうず,はねる hidden_power=あく/39
+ガラガラ type=じめん lv=50 sex=f hp=95 atk=139 def=103 spe=100 s_atk=91 s_def=122 item=せんせいのツメ moves=こらえる,みらいよち,いやしのすず,でんじは hidden_power=ひこう/39
+
+party 2p: 3
+デルビル type=ほのお/あく lv=16 sex=f hp=56 atk=66 def=41 spe=52 s_atk=135 s_def=62 item=たべのこし moves=ナイトヘッド,ふきとばし,みがわり,どろぼう hidden_power=ほのお/31
+ウツボット type=くさ/どく lv=14 sex=f hp=19 atk=1 def=999 spe=72 s_atk=1 s_def=999 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,ほのおのうず,はねる hidden_power=でんき/31
+ミルタンク type=ノーマル lv=50 sex=f hp=173 atk=54 def=82 spe=113 s_atk=129 s_def=138 moves=しんぴのまもり,リフレクター,じばく,みねうち hidden_power=くさ/66
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p accuracy: 1/256 => yes
+1p crit: 256/256 => no
+1p damage: 21/39 => 237
+2p focus_band: 31/256 => no
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move3 2p=move4
+2p crit: 18/256 => no
+2p damage: 28/39 => 244
+1p accuracy: 179/256 => no
+1p crit: 8/256 => yes
+1p damage: 31/39 => 247

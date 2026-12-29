@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+スリープ type=エスパー lv=5 sex=f hp=19 atk=16 def=22 spe=15 s_atk=21 s_def=12 item=のろいのおふだ moves=れいとうビーム,すなあらし,みがわり,りゅうのいかり happiness=186 hidden_power=いわ/39
+ドンファン type=じめん lv=5 sex=m hp=31 atk=5 def=18 spe=7 s_atk=12 s_def=13 item=ふしぎなきのみ moves=やどりぎのタネ,れいとうビーム,みがわり,おいうち hidden_power=かくとう/51
+キングラー type=みず lv=5 sex=f hp=28 atk=24 def=22 spe=14 s_atk=24 s_def=5 item=きのみジュース moves=ねむりごな,みがわり,すなあらし,みちづれ happiness=240 hidden_power=こおり/48
+
+party 2p: 3
+バタフリー type=ひこう/むし lv=5 sex=f hp=23 atk=24 def=16 spe=9 s_atk=15 s_def=22 item=くろいメガネ moves=みらいよち,ソニックブーム,りゅうのいかり,じばく hidden_power=でんき/37
+ニドラン♀ type=どく lv=5 sex=f hp=20 atk=14 def=5 spe=5 s_atk=10 s_def=24 moves=まきびし,みらいよち,すなあらし,みがわり hidden_power=ほのお/32
+フリーザー type=こおり/ひこう lv=5 sex=none hp=37 atk=22 def=13 spe=14 s_atk=14 s_def=24 item=こおったきのみ moves=おいうち,まきびし,みらいよち,やどりぎのタネ hidden_power=あく/42
+
+turn 1
+choose: 1p=move1 2p=move2
+1p crit: 117/256 => no
+1p damage: 3/39 => 219
+1p secondary: 5/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move2
+2p thaw: 20/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 229/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 2/256 => yes
+1p damage: 16/39 => 232
+1p secondary: 45/256 => no
+replace: 2p=2
+2p future_damage: 36/39 => 252
+2p future_accuracy: 188/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=move2 2p=move3
+replace: 1p=2

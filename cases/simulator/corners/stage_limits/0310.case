@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+ブルー type=ノーマル lv=50 sex=f hp=318 atk=69 def=123 spe=95 s_atk=132 s_def=45 moves=なみのり,とける,いばる,サイコキネシス hidden_power=むし/49
+リザードン type=ほのお/ひこう lv=50 sex=f hp=677 atk=79 def=65 spe=63 s_atk=109 s_def=78 moves=かげぶんしん,ドわすれ,こうそくいどう,バトンタッチ hidden_power=はがね/42
+
+party 2p: 2
+バンギラス type=いわ/あく lv=50 sex=f hp=525 atk=76 def=138 spe=50 s_atk=149 s_def=88 moves=はらだいこ,わたほうし,ちいさくなる,あまいかおり hidden_power=いわ/49
+メリープ type=でんき lv=50 sex=f hp=444 atk=115 def=126 spe=96 s_atk=131 s_def=123 moves=わたほうし,なみのり,いばる,オーロラビーム hidden_power=でんき/33
+
+turn 1
+choose: 1p=move4 2p=move3
+1p crit: 4/256 => yes
+1p secondary: 21/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+2p accuracy: 151/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+replace: 1p=1
+2p accuracy: 217/256 => no
+
+turn 5
+choose: 1p=switch2 2p=move1
+
+turn 6
+choose: 1p=move3 2p=move1
+
+turn 7
+choose: 1p=move2 2p=switch2
+
+turn 8
+choose: 1p=move3 2p=move2
+2p crit: 1/256 => yes
+2p damage: 10/39 => 226
+
+turn 9
+choose: 1p=move2 2p=move2
+2p crit: 133/256 => no
+2p damage: 4/39 => 220

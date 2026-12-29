@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 2
+マグマッグ type=ほのお lv=50 sex=m hp=203 atk=133 def=103 spe=96 s_atk=89 s_def=117 moves=ものまね,ねむる,へんしん,かなしばり hidden_power=かくとう/52 pp=3,2,3,3
+ソーナンス type=エスパー lv=50 sex=f hp=259 atk=74 def=101 spe=147 s_atk=60 s_def=87 moves=ころがる,ものまね,スケッチ,オウムがえし happiness=136 hidden_power=あく/43 pp=4,3,1,3
+
+party 2p: 2
+イシツブテ type=じめん/いわ lv=50 sex=f hp=237 atk=77 def=120 spe=47 s_atk=125 s_def=139 moves=れんぞくぎり,ほえる,ころがる,たいあたり hidden_power=かくとう/44 pp=3,4,3,4
+ニドラン♀ type=どく lv=50 sex=f hp=215 atk=52 def=97 spe=117 s_atk=117 s_def=122 item=ふしぎなきのみ moves=たいあたり,へんしん,ねごと,アンコール happiness=23 hidden_power=じめん/42 pp=4,4,1,3
+
+turn 1
+choose: 1p=move2 2p=move4
+2p crit: 10/256 => yes
+2p damage: 33/39 => 249
+2p accuracy: 242/256 => yes
+
+turn 2
+choose: 1p=move4 2p=move3
+1p accuracy: 151/256 => no
+2p crit: 233/256 => no
+2p accuracy: 229/256 => yes
+2p damage: 28/39 => 244
+
+turn 3
+choose: 1p=move4 2p=none
+1p accuracy: 47/256 => yes
+1p disable_turns: 3/7 => 3
+
+turn 4
+choose: 1p=move3 2p=move2
+2p force_switch: 2
+
+turn 5
+choose: 1p=move4 2p=move2
+2p force_switch: 1
+
+turn 6
+choose: 1p=move1 2p=move1
+2p crit: 31/256 => no
+2p accuracy: 242/256 => yes
+2p damage: 36/39 => 252
+
+turn 7
+choose: 1p=switch2 2p=move2
+2p force_switch: 1
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 17/256 => yes
+2p accuracy: 243/256 => no

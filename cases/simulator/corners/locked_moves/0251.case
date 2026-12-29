@@ -1,0 +1,65 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=223 atk=141 def=105 spe=89 s_atk=62 s_def=43 item=きせきのみ moves=でんじは,ふみつけ,ほえる,あばれる hidden_power=みず/36
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=210 atk=114 def=41 spe=41 s_atk=143 s_def=156 moves=ころがる,ソーラービーム,アンコール,ねむりごな hidden_power=ひこう/64
+キマワリ type=くさ lv=50 sex=m hp=242 atk=152 def=50 spe=71 s_atk=126 s_def=56 item=きせきのみ moves=かなしばり,ころがる,ほえる,はかいこうせん hidden_power=ゴースト/64
+
+party 2p: 3
+スリーパー type=エスパー lv=50 sex=m hp=248 atk=68 def=66 spe=73 s_atk=75 s_def=113 item=きせきのみ moves=でんじは,れんぞくぎり,げきりん,ふみつけ happiness=50 hidden_power=エスパー/52
+ハリーセン type=みず/どく lv=50 sex=m hp=346 atk=95 def=108 spe=122 s_atk=45 s_def=142 moves=あばれる,あやしいひかり,れいとうビーム,はなびらのまい hidden_power=どく/61
+スターミー type=みず/エスパー lv=50 sex=none hp=235 atk=80 def=72 spe=74 s_atk=97 s_def=67 item=きせきのみ moves=ねむりごな,あばれる,れんぞくぎり,はなびらのまい hidden_power=かくとう/56
+
+turn 1
+choose: 1p=move3 2p=move3
+2p rampage_turns: 2/2 => 3
+2p crit: 12/256 => yes
+2p damage: 22/39 => 238
+1p force_switch: 2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p rampage_turns: 2/2 => 3
+2p crit: 18/256 => no
+2p damage: 24/39 => 240
+
+turn 3
+choose: 1p=move1 2p=none
+2p paralysis: 62/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=move4
+2p paralysis: 247/256 => no
+2p rampage_turns: 1/2 => 2
+2p crit: 6/256 => yes
+2p damage: 30/39 => 246
+
+turn 5
+choose: 1p=move1 2p=none
+1p crit: 18/256 => no
+1p accuracy: 129/256 => yes
+1p damage: 32/39 => 248
+2p paralysis: 63/256 => yes
+
+turn 6
+choose: 1p=none 2p=move1
+1p crit: 92/256 => no
+1p accuracy: 91/256 => yes
+1p damage: 9/39 => 225
+2p paralysis: 17/256 => yes
+
+turn 7
+choose: 1p=none 2p=move1
+1p crit: 61/256 => no
+1p accuracy: 30/256 => yes
+1p damage: 3/39 => 219
+2p paralysis: 22/256 => yes
+
+turn 8
+choose: 1p=none 2p=move1
+1p crit: 18/256 => no
+1p accuracy: 201/256 => yes
+1p damage: 24/39 => 240
+2p paralysis: 42/256 => yes

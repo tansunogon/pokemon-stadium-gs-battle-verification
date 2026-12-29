@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ライコウ type=でんき lv=50 sex=none hp=433 atk=2 def=992 spe=1 s_atk=992 s_def=994 item=もくたん moves=トリプルキック,やつあたり,だいもんじ,ソーラービーム hidden_power=くさ/59
+ポリゴン type=ノーマル lv=1 sex=none hp=867 atk=2 def=1 spe=3 s_atk=704 s_def=922 item=きせきのみ moves=にほんばれ,めざめるパワー,はかいこうせん,れんぞくぎり hidden_power=どく/38
+
+party 2p: 3
+ニョロゾ type=みず lv=100 sex=f hp=685 atk=956 def=990 spe=994 s_atk=996 s_def=776 item=おうごんのみ moves=ソーラービーム,はかいこうせん,だいもんじ,ひかりのかべ happiness=225 hidden_power=じめん/31
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=937 atk=995 def=2 spe=236 s_atk=82 s_def=605 item=ぎんのこな moves=やつあたり,トリプルキック,めざめるパワー,プレゼント hidden_power=いわ/68
+ハッサム type=むし/はがね lv=100 sex=m hp=629 atk=996 def=2 spe=968 s_atk=990 s_def=539 item=はっかのみ moves=だいもんじ,れんぞくぎり,まるくなる,つるぎのまい happiness=42 hidden_power=ほのお/69
+
+turn 1
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+
+turn 2
+choose: 1p=move2 2p=none
+2p crit: 11/256 => yes
+2p damage: 3/39 => 219
+1p crit: 18/256 => no
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 236/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 229/256 => yes
+1p accuracy: 229/256 => yes
+1p crit: 8/256 => yes
+1p damage: 16/39 => 232
+1p triple_kick: 3/3 => 3
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246
+1p crit: 4/256 => yes
+1p damage: 20/39 => 236
+
+turn 4
+choose: 1p=move1 2p=none
+1p accuracy: 77/256 => yes
+1p crit: 2/256 => yes
+1p damage: 31/39 => 247
+1p triple_kick: 3/3 => 3
+1p crit: 14/256 => yes
+1p damage: 16/39 => 232
+1p crit: 18/256 => no
+1p damage: 15/39 => 231
+
+turn 5
+choose: 1p=move2 2p=move1
+1p crit: 71/256 => no
+
+turn 6
+choose: 1p=move1 2p=none
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+replace: 1p=2
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 65/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 230/256 => no
+1p crit: 17/256 => yes
+1p damage: 29/39 => 245
+
+turn 8
+choose: 1p=move3 2p=move2
+2p crit: 18/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 150/256 => yes
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 111/256 => yes

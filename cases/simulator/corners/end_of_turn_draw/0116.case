@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ジュゴン type=みず/こおり lv=50 sex=f hp=25 atk=81 def=99 spe=139 s_atk=102 s_def=112 moves=はねる,みらいよち,ナイトヘッド,みねうち hidden_power=どく/36
+
+party 2p: 2
+ニューラ type=こおり/あく lv=50 sex=f hp=12 atk=97 def=61 spe=154 s_atk=98 s_def=122 moves=しめつける,まきつく,すなあらし,うずしお happiness=163 hidden_power=こおり/31
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=41 atk=69 def=60 spe=64 s_atk=118 s_def=109 moves=まきびし,まきつく,みらいよち,うずしお hidden_power=ほのお/49
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 70/256 => yes
+2p crit: 164/256 => no
+2p damage: 22/39 => 238
+2p trap_turns: 3/4 => 5
+replace: 2p=2
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move1 2p=move4
+2p accuracy: 178/256 => yes
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+2p trap_turns: 1/4 => 3
+
+turn 4
+choose: 1p=move4 2p=move1
+1p crit: 3/256 => yes
+1p damage: 30/39 => 246
+1p future_damage: 14/39 => 230
+1p future_accuracy: 159/256 => yes
+2p future_damage: 12/39 => 228
+2p future_accuracy: 203/256 => yes

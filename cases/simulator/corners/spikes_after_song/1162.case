@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+モココ type=でんき lv=55 sex=m hp=98 atk=55 def=81 spe=90 s_atk=53 s_def=72 moves=まきびし,ナイトヘッド,いやしのすず,でんこうせっか hidden_power=ドラゴン/51
+カメール type=みず lv=50 sex=m hp=185 atk=76 def=99 spe=97 s_atk=94 s_def=118 item=きのみジュース moves=はねる,あやしいひかり,はかいこうせん,みちづれ hidden_power=あく/56
+ミュウツー type=エスパー lv=50 sex=none hp=114 atk=106 def=109 spe=78 s_atk=42 s_def=118 moves=リフレクター,まきつく,ほろびのうた,じたばた happiness=241 hidden_power=かくとう/64
+
+party 2p: 4
+ブースター type=ほのお lv=50 sex=f hp=62 atk=127 def=127 spe=37 s_atk=136 s_def=96 item=きのみジュース moves=ほろびのうた,バトンタッチ,ミラーコート,じたばた hidden_power=いわ/37
+ヘルガー type=ほのお/あく lv=50 sex=m hp=180 atk=51 def=99 spe=104 s_atk=98 s_def=138 moves=はねる,どろぼう,どくどく,こらえる hidden_power=むし/51
+マダツボミ type=くさ/どく lv=50 sex=f hp=113 atk=111 def=114 spe=91 s_atk=97 s_def=111 item=きのみジュース moves=ねむる,あさのひざし,すなあらし,でんこうせっか hidden_power=でんき/49
+キュウコン type=ほのお lv=50 sex=f hp=100 atk=89 def=48 spe=121 s_atk=101 s_def=100 item=おうごんのみ moves=まきびし,ふくろだたき,じばく,はらだいこ happiness=239 hidden_power=あく/59
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 148/256 => no
+1p damage: 17/39 => 233
+1p accuracy: 230/256 => no
+
+turn 6
+choose: 1p=move1 2p=switch4

@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+リザードン type=ほのお/ひこう lv=50 sex=m hp=45 atk=158 def=138 spe=137 s_atk=120 s_def=63 item=きのみ moves=みねうち,すなあらし,ナイトヘッド,みがわり hidden_power=どく/46
+カイロス type=むし lv=50 sex=f hp=43 atk=127 def=61 spe=64 s_atk=121 s_def=146 item=きのみジュース moves=どくどく,ナイトヘッド,やどりぎのタネ,まきびし hidden_power=ゴースト/46
+ヒノアラシ type=ほのお lv=50 sex=m hp=53 atk=95 def=133 spe=137 s_atk=103 s_def=118 item=きあいのハチマキ moves=みがわり,ナイトヘッド,まきびし,はらだいこ happiness=151 hidden_power=どく/58
+
+party 2p: 2
+カポエラー type=かくとう lv=50 sex=m hp=56 atk=116 def=62 spe=78 s_atk=154 s_def=61 item=きあいのハチマキ moves=いたみわけ,どろぼう,こらえる,まきびし hidden_power=ゴースト/55
+オムナイト type=みず/いわ lv=50 sex=f hp=66 atk=43 def=159 spe=66 s_atk=131 s_def=127 item=きせきのみ moves=いたみわけ,バトンタッチ,やどりぎのタネ,ナイトヘッド hidden_power=かくとう/49
+
+turn 1
+choose: 1p=move3 2p=move3
+2p protect: 245/255 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move4
+2p focus_band: 130/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move3
+2p accuracy: 72/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move1
+
+turn 7
+choose: 1p=move4 2p=move2
+
+turn 8
+choose: 1p=switch2 2p=move3
+2p accuracy: 178/256 => yes

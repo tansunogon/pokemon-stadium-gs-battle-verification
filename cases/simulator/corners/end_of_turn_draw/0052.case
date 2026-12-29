@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+マグマラシ type=ほのお lv=50 sex=m hp=33 atk=66 def=106 spe=122 s_atk=153 s_def=88 moves=まきびし,すなあらし,みねうち,しめつける hidden_power=エスパー/42
+テッポウオ type=みず lv=50 sex=f hp=22 atk=99 def=117 spe=156 s_atk=61 s_def=147 moves=うずしお,はねる,みねうち,まきびし happiness=152 hidden_power=むし/50
+
+party 2p: 1
+フーディン type=エスパー lv=50 sex=m hp=21 atk=156 def=124 spe=128 s_atk=128 s_def=131 moves=うずしお,みねうち,すなあらし,はねる happiness=155 hidden_power=ほのお/59
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move2 2p=move3
+
+turn 3
+choose: 1p=move2 2p=move4
+
+turn 4
+choose: 1p=move1 2p=move3
+
+turn 5
+choose: 1p=move4 2p=move3
+1p accuracy: 116/256 => yes
+1p crit: 1/256 => yes
+1p damage: 30/39 => 246
+1p trap_turns: 2/4 => 4
+
+turn 6
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 27/39 => 243
+
+turn 7
+choose: 1p=move1 2p=move3
+replace: 1p=2
+
+turn 8
+choose: 1p=move4 2p=move2
+2p crit: 125/256 => no
+2p damage: 16/39 => 232

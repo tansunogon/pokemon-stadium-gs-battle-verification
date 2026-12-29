@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=14 atk=82 def=107 spe=112 s_atk=84 s_def=88 moves=しめつける,すなあらし,みねうち,みらいよち hidden_power=じめん/49
+ヤドラン type=みず/エスパー lv=50 sex=m hp=46 atk=65 def=63 spe=84 s_atk=64 s_def=154 moves=しめつける,みらいよち,まきつく,すなあらし happiness=232 hidden_power=くさ/53
+
+party 2p: 1
+アズマオウ type=みず lv=50 sex=m hp=22 atk=121 def=146 spe=122 s_atk=123 s_def=105 moves=まきつく,みらいよち,はねる,ナイトヘッド hidden_power=じめん/64
+
+turn 1
+choose: 1p=move4 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move1
+2p accuracy: 5/256 => yes
+2p crit: 8/256 => yes
+2p damage: 28/39 => 244
+replace: 1p=2
+
+turn 3
+choose: 1p=move2 2p=move3
+1p future_damage: 12/39 => 228
+1p future_accuracy: 79/256 => yes
+2p future_damage: 25/39 => 241
+2p future_accuracy: 37/256 => yes

@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+バリヤード type=エスパー lv=50 sex=f hp=30 atk=144 def=56 spe=73 s_atk=85 s_def=67 moves=ふみつけ,リフレクター,ちょうおんぱ,バトンタッチ hidden_power=ドラゴン/33
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=24 atk=129 def=76 spe=144 s_atk=144 s_def=138 item=きせきのみ moves=あばれる,ねむる,バトンタッチ,でんじは happiness=15 hidden_power=エスパー/32
+ドンファン type=じめん lv=50 sex=f hp=40 atk=124 def=154 spe=92 s_atk=66 s_def=110 moves=あばれる,のろい,いばる,あやしいひかり hidden_power=ドラゴン/46
+
+party 2p: 3
+レディアン type=ひこう/むし lv=50 sex=m hp=23 atk=131 def=70 spe=83 s_atk=145 s_def=43 moves=まもる,リフレクター,あばれる,バトンタッチ happiness=21 hidden_power=ひこう/52
+スリーパー type=エスパー lv=50 sex=m hp=63 atk=103 def=75 spe=48 s_atk=91 s_def=84 item=きせきのみ moves=あばれる,みがわり,ちょうおんぱ,ばくれつパンチ hidden_power=どく/52
+エビワラー type=かくとう lv=50 sex=m hp=32 atk=146 def=51 spe=55 s_atk=59 s_def=67 item=おうじゃのしるし moves=でんじは,あばれる,のろい,バトンタッチ hidden_power=ひこう/39
+
+turn 1
+choose: 1p=move4 2p=move4
+replace: 2p=3
+replace: 1p=2
+
+turn 2
+choose: 1p=move4 2p=move3
+2p paralysis: 63/256 => yes
+
+turn 3
+choose: 1p=switch3 2p=move3
+2p paralysis: 63/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+1p rampage_turns: 1/2 => 2
+1p crit: 14/256 => yes
+1p damage: 11/39 => 227
+replace: 2p=2
+
+turn 5
+choose: 1p=none 2p=move4
+1p rampage_confuse: 2/2 => 3
+1p crit: 18/256 => no
+1p damage: 31/39 => 247
+replace: 2p=1
+
+turn 6
+choose: 1p=move3 2p=move1
+2p protect: 197/255 => yes
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+1p confuse_turns: 1/4 => 2
+2p confusion: 1/2 => yes

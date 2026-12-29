@@ -1,0 +1,16 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=55 atk=90 def=84 spe=86 s_atk=110 s_def=145 item=きあいのハチマキ moves=どくどく,ほろびのうた,じばく,まきつく hidden_power=こおり/32
+
+party 2p: 2
+コクーン type=どく/むし lv=50 sex=f hp=29 atk=67 def=111 spe=133 s_atk=110 s_def=121 item=きあいのハチマキ moves=とっしん,じばく,こらえる,どくどく hidden_power=ゴースト/34
+エアームド type=ひこう/はがね lv=50 sex=f hp=15 atk=80 def=40 spe=129 s_atk=66 s_def=60 moves=ほろびのうた,みちづれ,みがわり,じごくぐるま happiness=121 hidden_power=あく/41
+
+turn 1
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 2/39 => 218
+1p focus_band: 63/256 => no

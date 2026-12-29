@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ビードル type=どく/むし lv=50 sex=m hp=17 atk=89 def=99 spe=25 s_atk=125 s_def=93 item=たべのこし moves=ほろびのうた,バトンタッチ,すなあらし,こらえる hidden_power=あく/62
+ヒトカゲ type=ほのお lv=50 sex=m hp=71 atk=82 def=103 spe=119 s_atk=120 s_def=127 moves=はねる,おいうち,やどりぎのタネ,バトンタッチ hidden_power=かくとう/37
+デンリュウ type=でんき lv=50 sex=m hp=68 atk=64 def=45 spe=123 s_atk=119 s_def=51 item=きのみジュース moves=じばく,じたばた,いたみわけ,こらえる hidden_power=あく/54
+
+party 2p: 4
+カイリキー type=かくとう lv=15 sex=m hp=146 atk=112 def=123 spe=178 s_atk=105 s_def=129 moves=まきびし,ナイトヘッド,あやしいひかり,じたばた happiness=130 hidden_power=ゴースト/51
+コイキング type=みず lv=50 sex=m hp=198 atk=137 def=56 spe=90 s_atk=106 s_def=117 item=たべのこし moves=はねる,はらだいこ,ほえる,でんじは happiness=82 hidden_power=でんき/54
+マルマイン type=でんき lv=50 sex=none hp=83 atk=71 def=63 spe=73 s_atk=109 s_def=72 item=せんせいのツメ moves=あやしいひかり,たいあたり,どくどく,しんぴのまもり hidden_power=こおり/34
+ラッタ type=ノーマル lv=50 sex=f hp=139 atk=112 def=87 spe=131 s_atk=95 s_def=85 item=きのみ moves=のろい,ほろびのうた,まもる,あさのひざし happiness=63 hidden_power=かくとう/34
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move4
+1p protect: 129/255 => yes
+
+turn 6
+choose: 1p=move1 2p=switch4
+1p paralysis: 185/256 => no

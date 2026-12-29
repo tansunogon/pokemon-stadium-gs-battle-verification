@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+マタドガス type=どく lv=50 sex=m hp=79 atk=113 def=118 spe=45 s_atk=63 s_def=106 moves=みちづれ,まもる,バトンタッチ,ものまね hidden_power=いわ/69 pp=0,1,2,1
+ニョロトノ type=みず lv=50 sex=f hp=92 atk=115 def=143 spe=52 s_atk=86 s_def=101 item=ふしぎなきのみ moves=ねごと,へんしん,カウンター,かなしばり happiness=226 hidden_power=ほのお/37 pp=0,0,0,1
+
+party 2p: 3
+ケーシィ type=エスパー lv=50 sex=m hp=83 atk=106 def=90 spe=108 s_atk=103 s_def=118 item=ふしぎなきのみ moves=たいあたり,へんしん,カウンター,こらえる hidden_power=あく/70 pp=0,2,0,1
+ラフレシア type=くさ/どく lv=50 sex=f hp=161 atk=119 def=47 spe=78 s_atk=88 s_def=103 moves=まもる,バトンタッチ,アンコール,ねむる happiness=144 hidden_power=ほのお/46 pp=0,0,0,1
+ゴローン type=じめん/いわ lv=50 sex=f hp=163 atk=90 def=105 spe=91 s_atk=92 s_def=55 item=ふしぎなきのみ moves=カウンター,ねごと,ねむる,がまん happiness=184 hidden_power=エスパー/35 pp=1,2,2,0
+
+turn 1
+choose: 1p=move3 2p=move2
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=move2
+2p protect: 207/255 => yes
+
+turn 3
+choose: 1p=move3 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=switch1 2p=move4
+
+turn 5
+choose: 1p=move4 2p=struggle
+2p crit: 1/256 => yes
+2p damage: 18/39 => 234
+
+turn 6
+choose: 1p=move2 2p=struggle
+1p protect: 250/255 => yes
+2p crit: 130/256 => no
+2p damage: 17/39 => 233
+
+turn 7
+choose: 1p=move3 2p=struggle
+2p crit: 18/256 => no
+2p damage: 37/39 => 253
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=struggle
+2p crit: 14/256 => yes
+2p damage: 29/39 => 245

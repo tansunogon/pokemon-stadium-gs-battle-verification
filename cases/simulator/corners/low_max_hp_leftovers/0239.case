@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 2
+ゴルダック type=みず lv=10 sex=m hp=14 atk=45 def=36 spe=60 s_atk=39 s_def=6 item=たべのこし moves=やどりぎのタネ,みがわり,みねうち,まもる happiness=245 hidden_power=どく/66
+カメール type=みず lv=5 sex=m hp=13 atk=53 def=17 spe=21 s_atk=11 s_def=6 item=たべのこし moves=まもる,やどりぎのタネ,いたみわけ,まきつく hidden_power=あく/66
+
+party 2p: 3
+キリンリキ type=ノーマル/エスパー lv=10 sex=f hp=16 atk=18 def=47 spe=31 s_atk=7 s_def=24 item=たべのこし moves=みがわり,いたみわけ,みねうち,やどりぎのタネ happiness=163 hidden_power=いわ/39
+タッツー type=みず lv=10 sex=m hp=18 atk=59 def=55 spe=14 s_atk=27 s_def=60 item=たべのこし moves=まきつく,すなあらし,まもる,みがわり happiness=200 hidden_power=むし/70
+チコリータ type=くさ lv=5 sex=m hp=17 atk=51 def=53 spe=9 s_atk=31 s_def=51 item=たべのこし moves=まきつく,すなあらし,はねる,みがわり happiness=39 hidden_power=はがね/52
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 75/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move3
+1p crit: 10/256 => yes
+1p damage: 7/39 => 223
+2p crit: 129/256 => no
+2p damage: 31/39 => 247
+
+turn 3
+choose: 1p=move3 2p=switch2
+1p crit: 6/256 => yes
+1p damage: 10/39 => 226
+
+turn 4
+choose: 1p=move3 2p=switch1
+1p crit: 2/256 => yes
+1p damage: 12/39 => 228
+
+turn 5
+choose: 1p=move4 2p=move2
+1p protect: 152/255 => yes
+
+turn 6
+choose: 1p=move3 2p=move1
+1p crit: 18/256 => no
+1p damage: 12/39 => 228
+
+turn 7
+choose: 1p=move1 2p=move2
+1p accuracy: 40/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move2
+1p protect: 147/255 => yes

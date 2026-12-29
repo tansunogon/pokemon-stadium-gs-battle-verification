@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ゴース type=どく/ゴースト lv=50 sex=f hp=114 atk=115 def=128 spe=24 s_atk=109 s_def=67 item=きのみ moves=ほろびのうた,バトンタッチ,やどりぎのタネ,ギガドレイン happiness=55 hidden_power=みず/49
+クヌギダマ type=むし lv=50 sex=f hp=91 atk=78 def=130 spe=65 s_atk=97 s_def=79 moves=はねる,じばく,まもる,すなあらし hidden_power=いわ/41
+フリーザー type=こおり/ひこう lv=50 sex=none hp=200 atk=86 def=98 spe=51 s_atk=118 s_def=74 item=おうごんのみ moves=どろぼう,バトンタッチ,しんぴのまもり,あやしいひかり hidden_power=いわ/37
+
+party 2p: 4
+マンキー type=かくとう lv=100 sex=f hp=82 atk=67 def=100 spe=123 s_atk=60 s_def=113 moves=まきびし,ナイトヘッド,おいうち,ふきとばし hidden_power=ほのお/34
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=63 atk=126 def=139 spe=112 s_atk=135 s_def=55 moves=はねる,どろぼう,どくどく,やどりぎのタネ hidden_power=エスパー/32
+ライコウ type=でんき lv=50 sex=none hp=131 atk=124 def=80 spe=102 s_atk=122 s_def=77 moves=ねむる,へんしん,みがわり,ふきとばし hidden_power=ひこう/59
+グランブル type=ノーマル lv=50 sex=f hp=63 atk=75 def=131 spe=42 s_atk=88 s_def=117 item=おうごんのみ moves=あさのひざし,どろぼう,バトンタッチ,ミラーコート hidden_power=みず/68
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move3
+2p accuracy: 102/256 => yes
+1p crit: 58/256 => no
+1p damage: 10/39 => 226
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 84/256 => yes
+replace: 1p=3

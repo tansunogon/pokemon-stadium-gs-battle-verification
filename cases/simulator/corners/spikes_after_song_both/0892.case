@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+スリーパー type=エスパー lv=14 sex=m hp=16 atk=96 def=92 spe=106 s_atk=102 s_def=137 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,へんしん happiness=27 hidden_power=どく/52
+ヌオー type=みず/じめん lv=50 sex=m hp=158 atk=127 def=58 spe=71 s_atk=122 s_def=110 moves=はねる,じたばた,ちきゅうなげ,みがわり happiness=157 hidden_power=かくとう/51
+
+party 2p: 3
+パラセクト type=くさ/むし lv=50 sex=f hp=15 atk=95 def=59 spe=95 s_atk=49 s_def=118 item=きせきのみ moves=ほろびのうた,バトンタッチ,みちづれ,まきつく hidden_power=ひこう/39
+ウパー type=みず/じめん lv=14 sex=f hp=176 atk=62 def=110 spe=199 s_atk=105 s_def=116 moves=ちきゅうなげ,まきびし,でんじは,いたみわけ happiness=86 hidden_power=はがね/31
+ビリリダマ type=でんき lv=50 sex=none hp=188 atk=120 def=120 spe=74 s_atk=133 s_def=69 item=きせきのみ moves=みがわり,ゆびをふる,だましうち,とっしん hidden_power=エスパー/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

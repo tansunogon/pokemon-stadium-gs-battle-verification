@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+イトマル type=どく/むし lv=50 sex=m hp=56 atk=67 def=95 spe=60 s_atk=127 s_def=114 item=たべのこし moves=ほろびのうた,バトンタッチ,みがわり,まもる happiness=38 hidden_power=あく/70
+スターミー type=みず/エスパー lv=50 sex=none hp=129 atk=110 def=45 spe=60 s_atk=44 s_def=128 moves=はねる,じたばた,だましうち,みらいよち hidden_power=いわ/35
+ソーナンス type=エスパー lv=50 sex=m hp=165 atk=119 def=128 spe=104 s_atk=117 s_def=120 item=きせきのみ moves=とっしん,ねむりごな,へんしん,ゆびをふる happiness=1 hidden_power=ほのお/62
+
+party 2p: 4
+デリバード type=こおり/ひこう lv=50 sex=f hp=115 atk=103 def=84 spe=149 s_atk=43 s_def=83 moves=まきびし,ナイトヘッド,あやしいひかり,いたみわけ happiness=46 hidden_power=くさ/41
+パルシェン type=みず/こおり lv=50 sex=m hp=65 atk=136 def=71 spe=102 s_atk=133 s_def=83 item=きせきのみ moves=はねる,ふくろだたき,リフレクター,じこさいせい hidden_power=あく/62
+ニョロトノ type=みず lv=50 sex=f hp=185 atk=125 def=54 spe=123 s_atk=101 s_def=82 item=きのみジュース moves=じばく,こうそくスピン,おいうち,ほろびのうた hidden_power=くさ/45
+マルマイン type=でんき lv=50 sex=none hp=91 atk=113 def=62 spe=56 s_atk=96 s_def=71 item=たべのこし moves=カウンター,ちきゅうなげ,ふくろだたき,アンコール hidden_power=はがね/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 5/256 => yes
+2p damage: 18/39 => 234
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+1p metronome: いかりのまえば
+1p accuracy: 147/256 => yes

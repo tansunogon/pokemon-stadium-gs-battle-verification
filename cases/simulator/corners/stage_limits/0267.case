@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+ミュウ type=エスパー lv=50 sex=none hp=267 atk=61 def=98 spe=91 s_atk=72 s_def=133 moves=サイコキネシス,こうそくいどう,ドわすれ,はらだいこ happiness=122 hidden_power=くさ/66
+ガルーラ type=ノーマル lv=50 sex=f hp=527 atk=102 def=142 spe=62 s_atk=126 s_def=71 moves=あまえる,くろいきり,シャドーボール,あまいかおり happiness=126 hidden_power=いわ/35
+
+party 2p: 3
+ムチュール type=こおり/エスパー lv=50 sex=f hp=338 atk=95 def=65 spe=73 s_atk=112 s_def=99 moves=ちいさくなる,しろいきり,サイコキネシス,シャドーボール happiness=242 hidden_power=はがね/69
+オムナイト type=みず/いわ lv=50 sex=m hp=328 atk=86 def=46 spe=70 s_atk=46 s_def=130 moves=なきごえ,いばる,なみのり,サイコキネシス hidden_power=むし/51
+ウインディ type=ほのお lv=50 sex=m hp=394 atk=146 def=139 spe=87 s_atk=120 s_def=160 moves=シャドーボール,あまいかおり,たいあたり,なきごえ happiness=53 hidden_power=でんき/51
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move4 2p=switch2
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+
+turn 4
+choose: 1p=move4 2p=switch1
+
+turn 5
+choose: 1p=switch2 2p=move1
+
+turn 6
+choose: 1p=move1 2p=switch2
+
+turn 7
+choose: 1p=move2 2p=move3
+2p crit: 46/256 => no
+2p damage: 11/39 => 227
+
+turn 8
+choose: 1p=move4 2p=move4
+2p crit: 140/256 => no
+2p damage: 9/39 => 225
+2p secondary: 26/256 => no
+
+turn 9
+choose: 1p=move2 2p=move2
+2p accuracy: 4/256 => yes
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes

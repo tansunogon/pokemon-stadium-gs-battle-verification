@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+ヒメグマ type=ノーマル lv=50 sex=f hp=299 atk=69 def=103 spe=159 s_atk=133 s_def=87 item=せんせいのツメ moves=でんじは,バトンタッチ,まもる,みちづれ happiness=158 hidden_power=ドラゴン/44
+ヒマナッツ type=くさ lv=50 sex=f hp=195 atk=148 def=43 spe=93 s_atk=131 s_def=44 item=せんせいのツメ moves=でんこうせっか,でんじは,バトンタッチ,おいうち hidden_power=はがね/36
+
+party 2p: 2
+シードラ type=みず lv=50 sex=m hp=262 atk=79 def=139 spe=159 s_atk=84 s_def=72 item=おうじゃのしるし moves=カウンター,あてみなげ,ばくれつパンチ,みちづれ hidden_power=あく/61
+ラプラス type=みず/こおり lv=50 sex=m hp=196 atk=93 def=55 spe=159 s_atk=149 s_def=147 item=せんせいのツメ moves=ミラーコート,でんじは,ほえる,カウンター hidden_power=くさ/56
+
+turn 1
+choose: 1p=move3 2p=move4
+1p protect: 204/255 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=switch1 2p=move4
+
+turn 4
+choose: 1p=switch2 2p=switch1
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move4 2p=move2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+2p crit: 16/256 => yes
+2p damage: 5/39 => 221
+2p kings_rock: 16/256 => yes
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+
+turn 7
+choose: 1p=move2 2p=move3
+2p paralysis: 11/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move1
+replace: 1p=1
+2p paralysis: 80/256 => no

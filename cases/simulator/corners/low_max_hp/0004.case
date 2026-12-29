@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=33 atk=142 def=56 spe=108 s_atk=156 s_def=58 item=たべのこし moves=どくのこな,すなあらし,みねうち,ねむりごな hidden_power=くさ/34
+イシツブテ type=じめん/いわ lv=5 sex=f hp=36 atk=118 def=56 spe=102 s_atk=81 s_def=146 moves=にほんばれ,じこさいせい,はねる,あくむ hidden_power=こおり/49
+ミルタンク type=ノーマル lv=50 sex=f hp=33 atk=100 def=45 spe=52 s_atk=151 s_def=44 moves=まきびし,みがわり,あやしいひかり,はねる happiness=102 hidden_power=じめん/35
+ピッピ type=ノーマル lv=50 sex=f hp=28 atk=86 def=139 spe=49 s_atk=43 s_def=144 item=たべのこし moves=みがわり,ほのおのうず,はねる,じこさいせい happiness=26 hidden_power=ゴースト/50
+
+party 2p: 4
+オタチ type=ノーマル lv=5 sex=f hp=20 atk=142 def=41 spe=139 s_atk=144 s_def=56 moves=ねむりごな,まきびし,どくのこな,やどりぎのタネ hidden_power=かくとう/50
+ソーナンス type=エスパー lv=5 sex=m hp=29 atk=42 def=116 spe=94 s_atk=72 s_def=147 moves=はらだいこ,にほんばれ,ほのおのうず,ねむりごな hidden_power=ほのお/53
+トサキント type=みず lv=5 sex=m hp=19 atk=45 def=59 spe=143 s_atk=136 s_def=55 item=たべのこし moves=すなあらし,いたみわけ,あくむ,ねむりごな happiness=107 hidden_power=いわ/67
+オムナイト type=みず/いわ lv=50 sex=m hp=19 atk=147 def=62 spe=54 s_atk=116 s_def=100 item=たべのこし moves=うずしお,にほんばれ,ほのおのうず,じこさいせい happiness=26 hidden_power=でんき/45
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 192/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 42/256 => yes
+2p sleep: 1/19 => 1
+
+turn 3
+choose: 1p=move4 2p=move4
+2p accuracy: 229/256 => yes
+1p accuracy: 144/256 => yes
+1p sleep: 17/19 => 3
+
+turn 4
+choose: 1p=move2 2p=move4
+
+turn 5
+choose: 1p=switch2 2p=move2
+
+turn 6
+choose: 1p=switch4 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move3
+2p accuracy: 20/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move4
+2p accuracy: 209/256 => yes
+1p accuracy: 126/256 => yes
+1p crit: 15/256 => yes
+1p damage: 23/39 => 239
+1p trap_turns: 4/4 => 6
+replace: 2p=4

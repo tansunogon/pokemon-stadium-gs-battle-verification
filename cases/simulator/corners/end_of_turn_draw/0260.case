@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+ラプラス type=みず/こおり lv=50 sex=f hp=26 atk=139 def=147 spe=93 s_atk=120 s_def=85 moves=まきびし,すなあらし,はねる,まきつく hidden_power=ドラゴン/37
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=25 atk=146 def=104 spe=85 s_atk=107 s_def=131 moves=みねうち,はねる,すなあらし,うずしお hidden_power=はがね/39
+
+party 2p: 1
+ヨルノズク type=ノーマル/ひこう lv=50 sex=f hp=56 atk=119 def=61 spe=151 s_atk=144 s_def=104 moves=うずしお,みねうち,しめつける,すなあらし happiness=118 hidden_power=ドラゴン/40
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 27/256 => yes
+2p crit: 6/256 => yes
+2p damage: 17/39 => 233
+2p trap_turns: 2/4 => 4
+
+turn 2
+choose: 1p=move2 2p=move1
+2p accuracy: 179/256 => no
+2p crit: 18/256 => no
+2p damage: 23/39 => 239
+
+turn 3
+choose: 1p=move4 2p=move3
+2p accuracy: 177/256 => yes
+2p crit: 17/256 => yes
+2p damage: 30/39 => 246
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+1p crit: 94/256 => no
+1p damage: 9/39 => 225

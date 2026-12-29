@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+フシギバナ type=くさ/どく lv=50 sex=f hp=47 atk=90 def=114 spe=129 s_atk=155 s_def=102 moves=みらいよち,どくどく,ほろびのうた,みちづれ hidden_power=かくとう/44
+
+party 2p: 1
+サンドパン type=じめん lv=50 sex=f hp=30 atk=113 def=80 spe=115 s_atk=75 s_def=60 item=きあいのハチマキ moves=すなあらし,ほろびのうた,のろい,じばく happiness=181 hidden_power=くさ/34
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 16/256 => yes
+2p damage: 35/39 => 251

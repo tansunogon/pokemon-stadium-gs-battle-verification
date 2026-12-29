@@ -1,0 +1,68 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+リザード type=ほのお lv=1 sex=m hp=804 atk=991 def=991 spe=411 s_atk=3 s_def=995 item=こおったきのみ moves=まるくなる,やつあたり,じばく,かみなり hidden_power=いわ/68
+ヘラクロス type=かくとう/むし lv=1 sex=f hp=778 atk=928 def=599 spe=106 s_atk=263 s_def=31 item=きよめのおふだ moves=なみのり,はかいこうせん,じばく,ころがる hidden_power=エスパー/37
+カブト type=みず/いわ lv=1 sex=m hp=728 atk=540 def=3 spe=3 s_atk=1 s_def=590 moves=サイコウェーブ,やつあたり,めざめるパワー,はかいこうせん hidden_power=はがね/49
+
+party 2p: 2
+ポリゴン type=ノーマル lv=1 sex=none hp=396 atk=990 def=1 spe=475 s_atk=990 s_def=994 item=はかいのいでんし moves=だいもんじ,リフレクター,かみなり,たいあたり hidden_power=むし/47
+ニョロゾ type=みず lv=1 sex=f hp=995 atk=999 def=2 spe=996 s_atk=995 s_def=3 item=おうじゃのしるし moves=じばく,めざめるパワー,にほんばれ,ころがる hidden_power=でんき/36
+
+turn 1
+choose: 1p=move1 2p=move1
+2p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 110/256 => no
+2p accuracy: 101/256 => yes
+2p damage: 4/39 => 220
+2p kings_rock: 227/256 => no
+
+turn 3
+choose: 1p=move3 2p=none
+2p crit: 17/256 => yes
+2p accuracy: 41/256 => yes
+2p damage: 29/39 => 245
+2p kings_rock: 13/256 => yes
+
+turn 4
+choose: 1p=move4 2p=none
+2p crit: 18/256 => no
+2p accuracy: 44/256 => yes
+2p damage: 7/39 => 223
+2p kings_rock: 16/256 => yes
+
+turn 5
+choose: 1p=move4 2p=none
+2p crit: 33/256 => no
+2p accuracy: 28/256 => yes
+2p damage: 39/39 => 255
+2p kings_rock: 56/256 => no
+1p crit: 74/256 => no
+1p accuracy: 143/256 => yes
+1p secondary: 67/256 => yes
+1p damage: 39/39 => 255
+
+turn 6
+choose: 1p=move4 2p=none
+1p crit: 2/256 => yes
+1p accuracy: 87/256 => yes
+1p secondary: 17/256 => yes
+1p damage: 6/39 => 222
+2p paralysis: 63/256 => yes
+
+turn 7
+choose: 1p=switch3 2p=move3
+2p paralysis: 19/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move4
+2p paralysis: 63/256 => yes
+1p crit: 57/256 => no
+1p damage: 1/39 => 217

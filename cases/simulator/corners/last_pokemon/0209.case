@@ -1,0 +1,21 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+サンドパン type=じめん lv=50 sex=f hp=18 atk=46 def=97 spe=45 s_atk=108 s_def=94 moves=じばく,とっしん,まもる,ほろびのうた hidden_power=エスパー/35
+オオタチ type=ノーマル lv=50 sex=f hp=70 atk=41 def=54 spe=97 s_atk=158 s_def=158 moves=だいばくはつ,すてみタックル,まもる,どくどく hidden_power=いわ/47
+
+party 2p: 1
+ルギア type=ひこう/エスパー lv=50 sex=none hp=51 atk=63 def=155 spe=64 s_atk=157 s_def=115 item=きあいのハチマキ moves=とっしん,まもる,どくどく,だいばくはつ hidden_power=むし/39
+
+turn 1
+choose: 1p=move3 2p=move1
+1p protect: 203/255 => yes
+2p crit: 178/256 => no
+2p damage: 7/39 => 223
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 16/256 => yes
+2p damage: 2/39 => 218

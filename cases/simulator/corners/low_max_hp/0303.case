@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+ウツドン type=くさ/どく lv=50 sex=f hp=22 atk=61 def=63 spe=65 s_atk=107 s_def=143 item=たべのこし moves=みねうち,どくどく,まきびし,はらだいこ hidden_power=あく/46
+ランターン type=みず/でんき lv=50 sex=f hp=38 atk=56 def=45 spe=108 s_atk=141 s_def=124 item=たべのこし moves=いたみわけ,やどりぎのタネ,どくのこな,まきつく hidden_power=エスパー/49
+
+party 2p: 4
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=32 atk=78 def=40 spe=128 s_atk=94 s_def=124 item=たべのこし moves=にほんばれ,すなあらし,みがわり,あくむ hidden_power=でんき/36
+オーダイル type=みず lv=50 sex=m hp=11 atk=136 def=66 spe=123 s_atk=83 s_def=63 item=たべのこし moves=みがわり,まきびし,あさのひざし,のろい happiness=185 hidden_power=でんき/34
+ディグダ type=じめん lv=50 sex=f hp=36 atk=93 def=148 spe=59 s_atk=118 s_def=146 moves=うずしお,あくむ,ほのおのうず,みがわり happiness=220 hidden_power=ほのお/47
+オーダイル type=みず lv=5 sex=m hp=12 atk=52 def=51 spe=149 s_atk=81 s_def=104 moves=はらだいこ,すなあらし,どくどく,やどりぎのタネ hidden_power=ほのお/48
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+
+turn 3
+choose: 1p=move3 2p=move4
+
+turn 4
+choose: 1p=move3 2p=move2
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 2/256 => yes
+1p damage: 24/39 => 240
+
+turn 6
+choose: 1p=move2 2p=move2
+1p accuracy: 221/256 => no
+replace: 2p=3
+
+turn 7
+choose: 1p=move3 2p=move1
+2p accuracy: 179/256 => no
+2p crit: 18/256 => no
+2p damage: 20/39 => 236
+
+turn 8
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 30/39 => 246
+2p accuracy: 179/256 => no
+2p crit: 247/256 => no
+2p damage: 30/39 => 246

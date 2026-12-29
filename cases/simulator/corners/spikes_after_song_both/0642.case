@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ニドラン♂ type=どく lv=55 sex=m hp=11 atk=104 def=82 spe=131 s_atk=103 s_def=118 moves=まきびし,ちきゅうなげ,バトンタッチ,でんこうせっか happiness=153 hidden_power=ほのお/37
+シェルダー type=みず lv=50 sex=f hp=169 atk=134 def=92 spe=67 s_atk=60 s_def=134 moves=はねる,のろい,こらえる,なみのり happiness=45 hidden_power=あく/37
+
+party 2p: 2
+サンドパン type=じめん lv=50 sex=f hp=63 atk=76 def=59 spe=35 s_atk=107 s_def=135 item=おうごんのみ moves=ほろびのうた,バトンタッチ,ゆびをふる,みらいよち happiness=161 hidden_power=ゴースト/44
+アーボ type=どく lv=10 sex=f hp=130 atk=133 def=135 spe=189 s_atk=134 s_def=101 moves=ナイトヘッド,まきびし,どくどく,ねむる hidden_power=かくとう/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move4 2p=move4
+1p crit: 7/256 => yes
+1p damage: 19/39 => 235

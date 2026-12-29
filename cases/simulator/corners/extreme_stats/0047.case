@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ハクリュー type=ドラゴン lv=50 sex=m hp=304 atk=3 def=128 spe=970 s_atk=991 s_def=1 item=りゅうのキバ moves=じばく,おんがえし,たいあたり,つるぎのまい hidden_power=こおり/64
+デルビル type=ほのお/あく lv=1 sex=f hp=380 atk=1 def=478 spe=814 s_atk=990 s_def=994 item=みずたまリボン moves=リフレクター,ひかりのかべ,やつあたり,つるぎのまい happiness=42 hidden_power=はがね/46
+
+party 2p: 3
+スイクン type=みず lv=100 sex=none hp=508 atk=991 def=990 spe=1 s_atk=564 s_def=213 moves=トリプルキック,きしかいせい,たいあたり,ひかりのかべ hidden_power=こおり/31
+シードラ type=みず lv=1 sex=m hp=879 atk=442 def=868 spe=3 s_atk=480 s_def=999 item=きのみ moves=なみのり,めざめるパワー,れんぞくぎり,きしかいせい hidden_power=いわ/59
+コイキング type=みず lv=50 sex=m hp=900 atk=771 def=993 spe=775 s_atk=3 s_def=995 item=でんきだま moves=やつあたり,つるぎのまい,じばく,れんぞくぎり happiness=247 hidden_power=むし/60
+
+turn 1
+choose: 1p=move2 2p=switch3
+1p crit: 95/256 => no
+1p damage: 14/39 => 230
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+2p crit: 2/256 => yes
+2p damage: 1/39 => 217
+replace: 1p=2 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p crit: 9/256 => yes
+1p damage: 28/39 => 244
+2p crit: 115/256 => no
+2p damage: 30/39 => 246
+
+turn 4
+choose: 1p=move2 2p=move3
+2p crit: 8/256 => yes
+2p accuracy: 65/256 => yes
+2p damage: 36/39 => 252
+
+turn 5
+choose: 1p=move2 2p=move3
+2p crit: 8/256 => yes
+2p accuracy: 101/256 => yes
+2p damage: 1/39 => 217
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 18/256 => no
+1p damage: 8/39 => 224
+
+turn 7
+choose: 1p=move2 2p=move2
+2p crit: 17/256 => yes
+2p damage: 31/39 => 247
+
+turn 8
+choose: 1p=move4 2p=move1
+2p crit: 220/256 => no
+2p damage: 8/39 => 224

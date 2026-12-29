@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ジュゴン type=みず/こおり lv=50 sex=m hp=651 atk=157 def=106 spe=47 s_atk=45 s_def=98 moves=いばる,こうそくいどう,バトンタッチ,いやなおと hidden_power=ドラゴン/61
+ニョロゾ type=みず lv=50 sex=m hp=340 atk=78 def=71 spe=79 s_atk=67 s_def=134 moves=ちいさくなる,たいあたり,わたほうし,あまえる happiness=82 hidden_power=あく/51
+アーボ type=どく lv=50 sex=f hp=659 atk=123 def=137 spe=47 s_atk=86 s_def=82 moves=なきごえ,こうそくいどう,とける,たいあたり happiness=226 hidden_power=かくとう/41
+
+party 2p: 3
+ヤドラン type=みず/エスパー lv=50 sex=m hp=625 atk=57 def=133 spe=136 s_atk=75 s_def=110 moves=わたほうし,バトンタッチ,つるぎのまい,かげぶんしん happiness=132 hidden_power=こおり/52
+オーダイル type=みず lv=50 sex=m hp=587 atk=83 def=141 spe=70 s_atk=97 s_def=137 moves=くろいきり,じこあんじ,すなかけ,サイコキネシス happiness=166 hidden_power=じめん/59
+チコリータ type=くさ lv=50 sex=m hp=537 atk=49 def=133 spe=127 s_atk=72 s_def=139 moves=オーロラビーム,はがねのつばさ,じこあんじ,いやなおと hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move1 2p=move1
+2p accuracy: 216/256 => yes
+1p accuracy: 229/256 => yes
+1p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move1 2p=move4
+2p confusion: 1/2 => yes
+1p accuracy: 165/256 => yes
+
+turn 3
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=switch1 2p=move1
+2p crit: 3/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 25/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+2p accuracy: 128/256 => yes
+1p accuracy: 189/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+2p accuracy: 188/256 => yes
+replace: 1p=2
+
+turn 8
+choose: 1p=move4 2p=move4
+2p accuracy: 56/256 => yes
+
+turn 9
+choose: 1p=move4 2p=move3

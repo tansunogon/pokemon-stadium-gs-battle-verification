@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ゴースト type=どく/ゴースト lv=50 sex=m hp=16 atk=91 def=101 spe=19 s_atk=82 s_def=80 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,じばく,おいうち happiness=223 hidden_power=むし/52
+ゴローン type=じめん/いわ lv=50 sex=m hp=141 atk=108 def=68 spe=68 s_atk=57 s_def=66 moves=はねる,おいうち,はかいこうせん,どろぼう happiness=10 hidden_power=いわ/53
+
+party 2p: 3
+カモネギ type=ノーマル/ひこう lv=14 sex=f hp=80 atk=59 def=97 spe=115 s_atk=86 s_def=106 moves=まきびし,ナイトヘッド,すなあらし,しんぴのまもり happiness=187 hidden_power=エスパー/31
+ダグトリオ type=じめん lv=50 sex=m hp=175 atk=84 def=64 spe=69 s_atk=61 s_def=137 moves=はねる,ゆびをふる,みがわり,へんしん hidden_power=こおり/68
+マンキー type=かくとう lv=50 sex=f hp=196 atk=102 def=46 spe=83 s_atk=74 s_def=101 moves=ほろびのうた,おいうち,こうそくスピン,いたみわけ hidden_power=はがね/43
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 149/256 => no
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 83/256 => no
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move2
+1p quick_claw: 61/256 => no
+2p metronome: ひのこ
+2p crit: 54/256 => no
+2p damage: 11/39 => 227
+2p secondary: 100/256 => no

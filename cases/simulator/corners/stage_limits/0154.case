@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=616 atk=69 def=76 spe=84 s_atk=40 s_def=111 moves=げんしのちから,なきごえ,しろいきり,かげぶんしん hidden_power=でんき/61
+ミュウ type=エスパー lv=50 sex=none hp=675 atk=143 def=134 spe=72 s_atk=141 s_def=83 moves=つるぎのまい,わたほうし,はらだいこ,ちいさくなる hidden_power=むし/69
+マタドガス type=どく lv=50 sex=f hp=454 atk=84 def=81 spe=83 s_atk=132 s_def=59 moves=ドわすれ,かげぶんしん,すなかけ,わたほうし hidden_power=あく/39
+
+party 2p: 3
+ポニータ type=ほのお lv=50 sex=m hp=279 atk=110 def=131 spe=158 s_atk=95 s_def=74 moves=のろい,あまいかおり,じこあんじ,つるぎのまい hidden_power=ゴースト/54
+バリヤード type=エスパー lv=50 sex=m hp=535 atk=48 def=63 spe=96 s_atk=63 s_def=59 moves=げんしのちから,たいあたり,じこあんじ,いばる hidden_power=かくとう/55
+ドードリオ type=ノーマル/ひこう lv=50 sex=m hp=218 atk=149 def=94 spe=93 s_atk=76 s_def=145 moves=あまいかおり,つるぎのまい,じこあんじ,いやなおと hidden_power=ドラゴン/56
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=switch3 2p=move3
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move4
+
+turn 5
+choose: 1p=move1 2p=switch2
+
+turn 6
+choose: 1p=move3 2p=move2
+2p crit: 14/256 => yes
+2p damage: 2/39 => 218
+
+turn 7
+choose: 1p=move3 2p=move1
+2p crit: 17/256 => yes
+2p damage: 17/39 => 233
+2p secondary: 6/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move1
+2p crit: 93/256 => no
+2p damage: 17/39 => 233
+2p secondary: 25/256 => yes
+
+turn 9
+choose: 1p=move3 2p=move1
+2p crit: 14/256 => yes
+2p damage: 13/39 => 229
+2p secondary: 14/256 => yes

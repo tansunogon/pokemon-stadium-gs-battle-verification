@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+グランブル type=ノーマル lv=74 sex=f hp=106 atk=108 def=139 spe=88 s_atk=91 s_def=56 moves=まきびし,ちきゅうなげ,たいあたり,カウンター hidden_power=はがね/69
+ピッピ type=ノーマル lv=50 sex=f hp=82 atk=81 def=76 spe=114 s_atk=76 s_def=41 item=おうごんのみ moves=はねる,やどりぎのタネ,だいばくはつ,はらだいこ happiness=100 hidden_power=ほのお/47
+ドンファン type=じめん lv=50 sex=f hp=120 atk=40 def=83 spe=79 s_atk=41 s_def=64 item=せんせいのツメ moves=いやしのすず,きしかいせい,みちづれ,カウンター hidden_power=はがね/46
+ニューラ type=こおり/あく lv=50 sex=f hp=143 atk=133 def=105 spe=63 s_atk=52 s_def=60 item=おうごんのみ moves=だましうち,はらだいこ,ほえる,ちきゅうなげ happiness=48 hidden_power=ひこう/39
+
+party 2p: 3
+ラプラス type=みず/こおり lv=50 sex=f hp=84 atk=83 def=44 spe=38 s_atk=116 s_def=42 item=きのみ moves=ほろびのうた,バトンタッチ,あやしいひかり,ねむる happiness=1 hidden_power=どく/49
+サンダー type=でんき/ひこう lv=50 sex=none hp=162 atk=63 def=58 spe=64 s_atk=69 s_def=49 moves=はねる,のろい,ちきゅうなげ,しんぴのまもり hidden_power=エスパー/44
+サイドン type=じめん/いわ lv=50 sex=f hp=149 atk=129 def=66 spe=88 s_atk=97 s_def=104 item=きあいのハチマキ moves=ふきとばし,だいばくはつ,みがわり,あさのひざし hidden_power=どく/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+1p accuracy: 126/256 => yes
+
+turn 6
+choose: 1p=switch1 2p=switch3
+both switch_order: 1/2 => 1p

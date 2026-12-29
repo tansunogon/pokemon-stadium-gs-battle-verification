@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+レディバ type=ひこう/むし lv=50 sex=m hp=143 atk=92 def=43 spe=68 s_atk=112 s_def=138 moves=ねむりごな,どくどく,なみのり,ひかりのかべ happiness=90 hidden_power=ほのお/57
+ヨーギラス type=じめん/いわ lv=50 sex=f hp=175 atk=47 def=112 spe=77 s_atk=120 s_def=107 moves=ほえる,リフレクター,なみのり,どくどく hidden_power=ドラゴン/46
+スイクン type=みず lv=50 sex=none hp=235 atk=50 def=120 spe=64 s_atk=70 s_def=66 moves=バトンタッチ,あやしいひかり,どくどく,こうそくスピン hidden_power=エスパー/67
+
+party 2p: 3
+フリーザー type=こおり/ひこう lv=50 sex=none hp=291 atk=51 def=68 spe=112 s_atk=41 s_def=76 moves=バトンタッチ,なみのり,こうそくスピン,リフレクター happiness=243 hidden_power=エスパー/32
+ヒトデマン type=みず lv=50 sex=none hp=172 atk=59 def=95 spe=158 s_atk=67 s_def=108 moves=あやしいひかり,しんぴのまもり,ひかりのかべ,ねむりごな happiness=171 hidden_power=みず/54
+ウソッキー type=いわ lv=50 sex=f hp=220 atk=157 def=48 spe=102 s_atk=139 s_def=140 moves=あやしいひかり,しんぴのまもり,ねむりごな,リフレクター hidden_power=エスパー/43
+
+turn 1
+choose: 1p=move3 2p=switch2
+1p crit: 65/256 => no
+1p damage: 12/39 => 228
+
+turn 2
+choose: 1p=move4 2p=move3
+
+turn 3
+choose: 1p=move2 2p=switch3
+1p accuracy: 208/256 => yes
+
+turn 4
+choose: 1p=switch3 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move4 2p=move4
+2p accuracy: 197/256 => no
+1p crit: 179/256 => no
+1p damage: 17/39 => 233
+
+turn 6
+choose: 1p=move3 2p=move2
+1p accuracy: 144/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p confuse_turns: 2/4 => 3
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+1p confusion: 2/2 => no
+1p accuracy: 217/256 => no
+
+turn 9
+choose: 1p=switch1 2p=move2
+
+turn 10
+choose: 1p=move1 2p=switch1
+1p accuracy: 126/256 => yes

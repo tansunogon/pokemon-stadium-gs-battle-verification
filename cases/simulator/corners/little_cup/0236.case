@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+スリーパー type=エスパー lv=5 sex=m hp=38 atk=18 def=18 spe=8 s_atk=16 s_def=11 item=メタルパウダー moves=みらいよち,みがわり,りゅうのいかり,れいとうビーム hidden_power=あく/70
+カブト type=みず/いわ lv=5 sex=m hp=16 atk=14 def=8 spe=21 s_atk=24 s_def=25 moves=みがわり,たいあたり,じばく,みらいよち hidden_power=いわ/43
+クラブ type=みず lv=5 sex=m hp=40 atk=6 def=17 spe=25 s_atk=11 s_def=23 item=ピントレンズ moves=まきびし,ソニックブーム,れいとうビーム,じばく hidden_power=くさ/70
+
+party 2p: 3
+マグマッグ type=ほのお lv=5 sex=f hp=17 atk=24 def=12 spe=9 s_atk=16 s_def=6 moves=ねむりごな,すなあらし,みがわり,どくどく happiness=116 hidden_power=くさ/37
+ピクシー type=ノーマル lv=5 sex=m hp=33 atk=16 def=24 spe=9 s_atk=13 s_def=25 moves=まきびし,みがわり,すなあらし,みらいよち hidden_power=でんき/54
+サイホーン type=じめん/いわ lv=5 sex=m hp=25 atk=15 def=13 spe=20 s_atk=16 s_def=8 item=おまもりこばん moves=じばく,みがわり,ソニックブーム,みちづれ happiness=143 hidden_power=ひこう/69
+
+turn 1
+choose: 1p=move3 2p=move4
+2p accuracy: 19/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+2p accuracy: 217/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 191/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move4
+2p accuracy: 62/256 => yes
+1p crit: 28/256 => no
+1p damage: 10/39 => 226
+1p secondary: 25/256 => yes
+1p future_damage: 6/39 => 222
+1p future_accuracy: 3/256 => yes
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move3
+2p accuracy: 43/256 => yes
+1p crit: 135/256 => no
+1p damage: 31/39 => 247
+1p secondary: 5/256 => yes
+replace: 2p=2
+
+turn 6
+choose: 1p=switch2 2p=move4
+
+turn 7
+choose: 1p=move2 2p=move2
+1p crit: 78/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 242/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 23/39 => 239
+replace: 1p=3
+2p future_damage: 3/39 => 219
+2p future_accuracy: 4/256 => yes

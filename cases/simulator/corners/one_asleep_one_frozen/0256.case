@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+カメックス type=みず lv=50 sex=m hp=214 atk=84 def=155 spe=49 s_atk=71 s_def=112 item=きせきのみ moves=かえんぐるま,ふぶき,ほえる,ねむりごな happiness=97 hidden_power=エスパー/36
+ニドラン♂ type=どく lv=50 sex=m hp=251 atk=144 def=102 spe=136 s_atk=69 s_def=90 item=きせきのみ moves=ねむりごな,ねむる,ふぶき,みがわり hidden_power=ゴースト/50
+フシギソウ type=くさ/どく lv=50 sex=m hp=285 atk=53 def=134 spe=116 s_atk=111 s_def=65 item=きせきのみ moves=バトンタッチ,ほえる,ふぶき,みがわり hidden_power=ひこう/56
+
+party 2p: 4
+パラセクト type=くさ/むし lv=50 sex=m hp=195 atk=151 def=82 spe=152 s_atk=67 s_def=147 item=きせきのみ moves=いびき,キノコのほうし,ねむる,ねごと hidden_power=エスパー/66
+ライチュウ type=でんき lv=50 sex=f hp=225 atk=42 def=149 spe=64 s_atk=143 s_def=102 moves=ふぶき,ほえる,れいとうビーム,いびき happiness=104 hidden_power=はがね/39
+ポリゴン type=ノーマル lv=50 sex=none hp=289 atk=111 def=86 spe=96 s_atk=70 s_def=101 item=やけたきのみ moves=れいとうビーム,いやしのすず,ねごと,ねむりごな happiness=74 hidden_power=あく/53
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=179 atk=154 def=95 spe=157 s_atk=86 s_def=91 item=やけたきのみ moves=ねむりごな,いやしのすず,ほえる,キノコのほうし hidden_power=どく/57
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p crit: 11/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 156/256 => yes
+1p secondary: 26/256 => no
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p crit: 18/256 => no
+2p damage: 38/39 => 254
+2p accuracy: 99/256 => yes
+2p secondary: 18/256 => yes
+
+turn 3
+choose: 1p=move4 2p=switch4
+
+turn 4
+choose: 1p=move2 2p=move4
+
+turn 5
+choose: 1p=move1 2p=move3
+2p force_switch: 3
+
+turn 6
+choose: 1p=move4 2p=switch2
+
+turn 7
+choose: 1p=move2 2p=move2
+2p force_switch: 2
+
+turn 8
+choose: 1p=move1 2p=switch3

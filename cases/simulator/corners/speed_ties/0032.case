@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 2
+オムスター type=みず/いわ lv=50 sex=m hp=230 atk=116 def=63 spe=86 s_atk=113 s_def=103 item=おうじゃのしるし moves=こらえる,でんこうせっか,こうそくいどう,ばくれつパンチ happiness=27 hidden_power=あく/42
+メリープ type=でんき lv=50 sex=m hp=248 atk=66 def=119 spe=86 s_atk=113 s_def=87 item=せんせいのツメ moves=ミラーコート,こうそくいどう,でんこうせっか,ばくれつパンチ hidden_power=あく/63
+
+party 2p: 3
+アズマオウ type=みず lv=50 sex=f hp=178 atk=158 def=59 spe=86 s_atk=93 s_def=124 item=せんせいのツメ moves=ばくれつパンチ,でんじは,あてみなげ,みちづれ happiness=246 hidden_power=いわ/31
+ベトベトン type=どく lv=50 sex=m hp=184 atk=142 def=146 spe=86 s_atk=57 s_def=116 item=おうじゃのしるし moves=しんそく,こうそくいどう,カウンター,ミラーコート hidden_power=みず/62
+ヒトカゲ type=ほのお lv=50 sex=m hp=293 atk=151 def=64 spe=86 s_atk=44 s_def=145 moves=バトンタッチ,こわいかお,たいあたり,こうそくいどう hidden_power=エスパー/59
+
+turn 1
+choose: 1p=move4 2p=move3
+1p crit: 17/256 => yes
+1p damage: 1/39 => 217
+1p accuracy: 127/256 => yes
+1p secondary: 75/256 => yes
+1p confuse_turns: 1/4 => 2
+2p confusion: 2/2 => no
+2p crit: 1/256 => yes
+2p damage: 37/39 => 253
+replace: 1p=2
+
+turn 2
+choose: 1p=move2 2p=switch2
+
+turn 3
+choose: 1p=move3 2p=switch3
+1p crit: 3/256 => yes
+1p damage: 5/39 => 221
+
+turn 4
+choose: 1p=move4 2p=move4
+1p quick_claw: 97/256 => no
+1p crit: 10/256 => yes
+1p damage: 28/39 => 244
+1p accuracy: 180/256 => no
+1p secondary: 256/256 => no
+
+turn 5
+choose: 1p=move4 2p=move3
+1p quick_claw: 103/256 => no
+both speed_tie: 2/2 => 2p
+2p crit: 17/256 => yes
+2p damage: 35/39 => 251
+2p accuracy: 242/256 => yes
+1p crit: 18/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 26/256 => yes
+1p secondary: 157/256 => yes
+1p confuse_turns: 1/4 => 2
+
+turn 6
+choose: 1p=move1 2p=move4
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move4 2p=move1
+1p quick_claw: 166/256 => no
+both speed_tie: 1/2 => 1p
+1p crit: 44/256 => no
+1p damage: 10/39 => 226
+1p accuracy: 41/256 => yes
+1p secondary: 255/256 => yes
+replace: 2p=1
+
+turn 8
+choose: 1p=move2 2p=move2
+both claw_order: 1/2 => 1p
+1p quick_claw: 60/256 => yes

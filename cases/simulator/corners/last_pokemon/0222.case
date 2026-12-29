@@ -1,0 +1,36 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=68 atk=122 def=88 spe=127 s_atk=62 s_def=149 moves=とっしん,みがわり,すなあらし,じごくぐるま hidden_power=いわ/53
+レディバ type=ひこう/むし lv=50 sex=m hp=14 atk=44 def=141 spe=90 s_atk=105 s_def=104 item=きあいのハチマキ moves=じごくぐるま,まきつく,すてみタックル,すなあらし hidden_power=むし/54
+
+party 2p: 1
+マタドガス type=どく lv=50 sex=m hp=52 atk=89 def=145 spe=130 s_atk=136 s_def=127 item=きあいのハチマキ moves=みちづれ,すてみタックル,どくどく,だいばくはつ happiness=44 hidden_power=みず/52
+
+turn 1
+choose: 1p=move2 2p=move3
+2p accuracy: 32/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+2p crit: 147/256 => no
+2p damage: 34/39 => 250
+
+turn 3
+choose: 1p=switch2 2p=move3
+2p accuracy: 145/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move3
+2p accuracy: 14/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move3
+2p accuracy: 141/256 => yes
+
+turn 6
+choose: 1p=move4 2p=move4
+2p crit: 17/256 => yes
+2p damage: 19/39 => 235

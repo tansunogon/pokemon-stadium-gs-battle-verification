@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+ムウマ type=ゴースト lv=50 sex=m hp=635 atk=96 def=138 spe=72 s_atk=67 s_def=145 moves=あまいかおり,いばる,たいあたり,わたほうし hidden_power=はがね/69
+フシギソウ type=くさ/どく lv=50 sex=f hp=280 atk=147 def=65 spe=154 s_atk=124 s_def=109 moves=はがねのつばさ,すなかけ,いばる,こうそくいどう hidden_power=じめん/34
+シェルダー type=みず lv=50 sex=f hp=605 atk=124 def=159 spe=59 s_atk=103 s_def=132 moves=とける,サイコキネシス,シャドーボール,ちいさくなる hidden_power=かくとう/43
+
+party 2p: 3
+ニドキング type=どく/じめん lv=50 sex=m hp=678 atk=138 def=141 spe=51 s_atk=144 s_def=160 moves=いばる,しろいきり,あまいかおり,はがねのつばさ hidden_power=くさ/70
+モンジャラ type=くさ lv=50 sex=m hp=334 atk=73 def=93 spe=122 s_atk=95 s_def=123 moves=すなかけ,しろいきり,わたほうし,シャドーボール hidden_power=じめん/62
+エアームド type=ひこう/はがね lv=50 sex=m hp=322 atk=117 def=91 spe=110 s_atk=41 s_def=48 moves=オーロラビーム,すなかけ,ドわすれ,とける happiness=189 hidden_power=こおり/64
+
+turn 1
+choose: 1p=move3 2p=move4
+1p crit: 14/256 => yes
+1p damage: 34/39 => 250
+1p accuracy: 58/256 => yes
+2p crit: 102/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 4/256 => yes
+2p secondary: 24/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move2
+1p crit: 202/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 243/256 => no
+
+turn 3
+choose: 1p=switch2 2p=move1
+2p accuracy: 120/256 => yes
+2p confuse_turns: 1/4 => 2
+
+turn 4
+choose: 1p=move4 2p=move3
+1p confusion: 2/2 => no
+
+turn 5
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 25/39 => 241
+1p accuracy: 230/256 => no
+1p secondary: 122/256 => no
+2p confuse_turns: 2/4 => 3
+
+turn 6
+choose: 1p=move2 2p=move1
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=move4
+1p confusion: 2/2 => no
+1p crit: 7/256 => yes
+1p damage: 16/39 => 232
+1p accuracy: 109/256 => yes
+1p secondary: 26/256 => no
+2p crit: 136/256 => no
+2p damage: 28/39 => 244
+2p secondary: 20/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+1p accuracy: 219/256 => yes
+1p confuse_turns: 3/4 => 4
+2p confusion: 2/2 => no
+
+turn 9
+choose: 1p=move3 2p=move4
+1p accuracy: 229/256 => yes
+2p confusion: 1/2 => yes

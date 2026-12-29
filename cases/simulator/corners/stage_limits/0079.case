@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+モココ type=でんき lv=50 sex=f hp=585 atk=76 def=61 spe=61 s_atk=113 s_def=62 moves=かげぶんしん,いばる,はらだいこ,こうそくいどう happiness=97 hidden_power=ほのお/39
+ニドラン♂ type=どく lv=50 sex=m hp=429 atk=66 def=46 spe=82 s_atk=135 s_def=112 moves=あまえる,はらだいこ,げんしのちから,たいあたり hidden_power=どく/66
+オムスター type=みず/いわ lv=50 sex=m hp=506 atk=65 def=66 spe=53 s_atk=94 s_def=158 moves=シャドーボール,あまいかおり,のろい,しろいきり hidden_power=みず/45
+
+party 2p: 2
+ヒマナッツ type=くさ lv=50 sex=f hp=668 atk=46 def=70 spe=56 s_atk=74 s_def=107 moves=かげぶんしん,ちいさくなる,シャドーボール,ドわすれ hidden_power=くさ/31
+コイル type=でんき/はがね lv=50 sex=none hp=657 atk=93 def=60 spe=140 s_atk=124 s_def=153 moves=ちいさくなる,しろいきり,げんしのちから,いやなおと happiness=152 hidden_power=ほのお/58
+
+turn 1
+choose: 1p=move4 2p=move2
+
+turn 2
+choose: 1p=move3 2p=move4
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move2 2p=move2
+1p accuracy: 137/256 => yes
+1p confuse_turns: 3/4 => 4
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move4
+2p confusion: 2/2 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+1p accuracy: 137/256 => yes
+2p confusion: 2/2 => no
+
+turn 7
+choose: 1p=move2 2p=move4
+1p accuracy: 53/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 8/256 => yes
+2p damage: 23/39 => 239
+2p secondary: 51/256 => yes
+
+turn 9
+choose: 1p=move3 2p=move2

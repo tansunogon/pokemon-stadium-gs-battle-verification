@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=397 atk=74 def=156 spe=105 s_atk=157 s_def=134 moves=しろいきり,とける,ちいさくなる,かげぶんしん hidden_power=でんき/41
+レアコイル type=でんき/はがね lv=50 sex=none hp=504 atk=47 def=60 spe=94 s_atk=124 s_def=144 moves=シャドーボール,たいあたり,のろい,はがねのつばさ hidden_power=ゴースト/37
+
+party 2p: 3
+フシギバナ type=くさ/どく lv=50 sex=m hp=563 atk=160 def=61 spe=141 s_atk=136 s_def=81 moves=バトンタッチ,くろいきり,なきごえ,いばる happiness=153 hidden_power=みず/52
+マグカルゴ type=ほのお/いわ lv=50 sex=m hp=453 atk=56 def=89 spe=86 s_atk=160 s_def=151 moves=サイコキネシス,じこあんじ,ドわすれ,くろいきり happiness=177 hidden_power=ドラゴン/69
+ニドラン♂ type=どく lv=50 sex=m hp=273 atk=62 def=47 spe=117 s_atk=85 s_def=95 moves=たいあたり,つるぎのまい,いばる,なきごえ hidden_power=みず/49
+
+turn 1
+choose: 1p=move3 2p=move1
+replace: 2p=2
+
+turn 2
+choose: 1p=move3 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move2
+
+turn 4
+choose: 1p=move3 2p=move3
+
+turn 5
+choose: 1p=move2 2p=move3
+
+turn 6
+choose: 1p=switch2 2p=move2
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 67/256 => no
+1p damage: 27/39 => 243
+1p accuracy: 131/256 => no
+
+turn 8
+choose: 1p=move2 2p=move1
+1p crit: 211/256 => no
+1p damage: 21/39 => 237
+1p accuracy: 100/256 => yes
+2p crit: 217/256 => no
+2p damage: 4/39 => 220
+2p secondary: 26/256 => no
+
+turn 9
+choose: 1p=move2 2p=move1
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+1p accuracy: 106/256 => yes
+2p crit: 157/256 => no
+2p damage: 9/39 => 225
+2p secondary: 19/256 => yes

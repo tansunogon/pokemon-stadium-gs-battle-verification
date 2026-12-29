@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+オムスター type=みず/いわ lv=50 sex=m hp=19 atk=48 def=99 spe=86 s_atk=116 s_def=130 moves=ほろびのうた,バトンタッチ,へんしん,でんじは hidden_power=どく/61
+マグカルゴ type=ほのお/いわ lv=15 sex=m hp=162 atk=112 def=56 spe=146 s_atk=92 s_def=104 moves=ちきゅうなげ,まきびし,どろぼう,ねむりごな hidden_power=ひこう/64
+アーボック type=どく lv=50 sex=m hp=138 atk=41 def=54 spe=134 s_atk=137 s_def=41 item=おうごんのみ moves=でんじは,ちきゅうなげ,ふきとばし,くろいまなざし hidden_power=でんき/67
+
+party 2p: 3
+ライコウ type=でんき lv=16 sex=none hp=17 atk=86 def=95 spe=95 s_atk=106 s_def=114 moves=まきびし,ちきゅうなげ,バトンタッチ,たいあたり hidden_power=みず/54
+ジュゴン type=みず/こおり lv=50 sex=f hp=75 atk=59 def=65 spe=92 s_atk=89 s_def=115 moves=はねる,がまん,なみのり,ギガドレイン hidden_power=ほのお/37
+サイホーン type=じめん/いわ lv=50 sex=m hp=188 atk=49 def=84 spe=91 s_atk=126 s_def=76 moves=アンコール,まきびし,でんじは,ギガドレイン happiness=12 hidden_power=こおり/67
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 18/256 => no
+2p damage: 9/39 => 225
+replace: 1p=3
+
+turn 6
+choose: 1p=move2 2p=move1
+2p encore_turns: 3/4 => 5

@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=16 atk=148 def=118 spe=63 s_atk=150 s_def=79 moves=みちづれ,みがわり,れんぞくパンチ,どくどく hidden_power=ゴースト/41
+サンド type=じめん lv=50 sex=f hp=20 atk=137 def=101 spe=151 s_atk=90 s_def=70 item=せんせいのツメ moves=れんぞくパンチ,みちづれ,どくどく,みがわり hidden_power=どく/31
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=24 atk=115 def=111 spe=60 s_atk=160 s_def=87 item=きあいのハチマキ moves=みちづれ,どくどく,じばく,まきびし happiness=205 hidden_power=あく/69
+
+party 2p: 2
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=44 atk=141 def=117 spe=135 s_atk=160 s_def=115 moves=おいうち,まきびし,じばく,みちづれ happiness=71 hidden_power=エスパー/61
+ヤドン type=みず/エスパー lv=50 sex=m hp=16 atk=59 def=92 spe=150 s_atk=156 s_def=118 item=きあいのハチマキ moves=じばく,みちづれ,はかいこうせん,どくどく hidden_power=どく/52
+
+turn 1
+choose: 1p=move4 2p=move1
+2p crit: 12/256 => yes
+2p damage: 19/39 => 235
+replace: 1p=2
+
+turn 2
+choose: 1p=switch3 2p=move1
+2p crit: 124/256 => no
+2p damage: 28/39 => 244
+
+turn 3
+choose: 1p=move3 2p=move3
+2p crit: 12/256 => yes
+2p damage: 3/39 => 219
+1p focus_band: 31/256 => no

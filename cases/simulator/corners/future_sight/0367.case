@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 2
+オニドリル type=ノーマル/ひこう lv=50 sex=m hp=115 atk=153 def=148 spe=81 s_atk=87 s_def=46 moves=はかいこうせん,こらえる,みらいよち,まもる happiness=178 hidden_power=みず/58
+プテラ type=ひこう/いわ lv=50 sex=m hp=48 atk=79 def=109 spe=144 s_atk=127 s_def=63 item=きあいのハチマキ moves=まもる,みらいよち,あなをほる,テクスチャー２ happiness=89 hidden_power=はがね/68
+
+party 2p: 3
+オムナイト type=みず/いわ lv=50 sex=m hp=66 atk=58 def=136 spe=118 s_atk=155 s_def=75 moves=カウンター,はかいこうせん,みらいよち,おいうち hidden_power=いわ/69
+ピカチュウ type=でんき lv=50 sex=m hp=91 atk=62 def=134 spe=114 s_atk=142 s_def=55 item=きあいのハチマキ moves=カウンター,はかいこうせん,ミラーコート,みらいよち hidden_power=エスパー/68
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=85 atk=86 def=150 spe=153 s_atk=95 s_def=86 moves=はかいこうせん,ほえる,みらいよち,テクスチャー２ hidden_power=じめん/59
+
+turn 1
+choose: 1p=move4 2p=move2
+1p protect: 42/255 => yes
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+
+turn 2
+choose: 1p=move4 2p=move2
+1p protect: 111/255 => yes
+2p crit: 12/256 => yes
+2p damage: 10/39 => 226
+
+turn 3
+choose: 1p=move2 2p=move3
+1p protect: 8/255 => yes
+
+turn 4
+choose: 1p=move4 2p=move1
+1p protect: 212/255 => no
+
+turn 5
+choose: 1p=move4 2p=move1
+1p protect: 105/255 => yes
+2p future_damage: 13/39 => 229
+2p future_accuracy: 196/256 => yes
+
+turn 6
+choose: 1p=switch2 2p=move2
+2p crit: 1/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 43/256 => yes
+
+turn 7
+choose: 1p=switch1 2p=none
+
+turn 8
+choose: 1p=move3 2p=switch3

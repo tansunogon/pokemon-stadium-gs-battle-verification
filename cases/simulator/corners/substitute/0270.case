@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+サナギラス type=じめん/いわ lv=50 sex=m hp=37 atk=62 def=160 spe=130 s_atk=89 s_def=70 moves=みがわり,トリプルキック,れんぞくパンチ,とっしん hidden_power=でんき/68
+ミルタンク type=ノーマル lv=50 sex=f hp=94 atk=156 def=73 spe=133 s_atk=135 s_def=154 moves=がまん,じばく,みがわり,にどげり hidden_power=ほのお/35
+
+party 2p: 2
+ドククラゲ type=みず/どく lv=50 sex=m hp=46 atk=139 def=131 spe=74 s_atk=82 s_def=126 moves=ゆめくい,トリプルキック,みがわり,がまん hidden_power=エスパー/51
+イノムー type=こおり/じめん lv=50 sex=f hp=85 atk=63 def=70 spe=81 s_atk=106 s_def=153 moves=トリプルキック,みがわり,いかりのまえば,カウンター hidden_power=くさ/34
+
+turn 1
+choose: 1p=switch2 2p=move2
+2p accuracy: 81/256 => yes
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p triple_kick: 3/3 => 3
+2p crit: 13/256 => yes
+2p damage: 33/39 => 249
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+replace: 1p=1
+
+turn 2
+choose: 1p=move3 2p=move4
+1p accuracy: 77/256 => yes
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p multi_hit: 2/8 => 2
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+2p bide_turns: 1/2 => 3
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+1p accuracy: 217/256 => no
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 230/256 => no
+1p crit: 6/256 => yes
+1p damage: 35/39 => 251
+
+turn 5
+choose: 1p=move3 2p=switch2
+1p accuracy: 196/256 => yes
+1p crit: 136/256 => no
+1p damage: 37/39 => 253
+1p multi_hit: 4/8 => 3
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+1p crit: 8/256 => yes
+1p damage: 8/39 => 224
+
+turn 6
+choose: 1p=move1 2p=switch1
+
+turn 7
+choose: 1p=move4 2p=move2
+1p crit: 16/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 217/256 => no
+2p accuracy: 35/256 => yes
+2p crit: 21/256 => no
+2p damage: 37/39 => 253
+2p triple_kick: 2/3 => 2
+2p crit: 234/256 => no
+2p damage: 22/39 => 238
+
+turn 8
+choose: 1p=move1 2p=move3

@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ナッシー type=くさ/エスパー lv=50 sex=m hp=16 atk=117 def=71 spe=54 s_atk=87 s_def=129 moves=のろい,こらえる,みちづれ,すなあらし hidden_power=でんき/70
+
+party 2p: 2
+モンジャラ type=くさ lv=50 sex=f hp=38 atk=118 def=109 spe=93 s_atk=79 s_def=65 moves=じごくぐるま,すなあらし,じばく,まもる hidden_power=かくとう/33
+オオタチ type=ノーマル lv=50 sex=f hp=14 atk=80 def=147 spe=125 s_atk=80 s_def=125 moves=みらいよち,だいばくはつ,のろい,こらえる hidden_power=みず/37
+
+turn 1
+choose: 1p=move3 2p=move3
+2p crit: 6/256 => yes
+2p damage: 16/39 => 232

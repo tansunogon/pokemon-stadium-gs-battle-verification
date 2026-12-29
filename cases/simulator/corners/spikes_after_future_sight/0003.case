@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ヒトデマン type=みず lv=50 sex=none hp=11 atk=89 def=67 spe=19 s_atk=58 s_def=39 item=たべのこし moves=はねる,バトンタッチ,がまん,じこさいせい hidden_power=エスパー/49
+ゴーリキー type=かくとう lv=33 sex=m hp=11 atk=62 def=54 spe=99 s_atk=107 s_def=96 moves=ちきゅうなげ,たいあたり,みがわり,はらだいこ hidden_power=じめん/38
+
+party 2p: 3
+ヨルノズク type=ノーマル/ひこう lv=10 sex=m hp=34 atk=99 def=63 spe=100 s_atk=462 s_def=51 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=ほのお/63
+ワニノコ type=みず lv=50 sex=m hp=154 atk=117 def=116 spe=61 s_atk=69 s_def=108 item=たべのこし moves=ねむる,たいあたり,ねむりごな,じばく happiness=210 hidden_power=むし/51
+ブビィ type=ほのお lv=50 sex=f hp=175 atk=81 def=46 spe=66 s_atk=43 s_def=140 item=きのみ moves=こうそくスピン,みねうち,あやしいひかり,きしかいせい happiness=113 hidden_power=はがね/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move3
+replace: 1p=1

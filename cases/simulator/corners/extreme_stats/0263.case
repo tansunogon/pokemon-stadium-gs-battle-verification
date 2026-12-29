@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+タッツー type=みず lv=1 sex=f hp=899 atk=990 def=994 spe=287 s_atk=3 s_def=993 item=どくけしのみ moves=あまごい,なみのり,はかいこうせん,ひかりのかべ happiness=78 hidden_power=いわ/46
+エーフィ type=エスパー lv=50 sex=m hp=641 atk=487 def=236 spe=990 s_atk=1 s_def=719 item=きのみジュース moves=はかいこうせん,マグニチュード,ソーラービーム,れんぞくぎり hidden_power=はがね/37
+エビワラー type=かくとう lv=100 sex=m hp=623 atk=996 def=1 spe=865 s_atk=817 s_def=757 item=とけないこおり moves=ソーラービーム,トリプルキック,だいもんじ,やつあたり hidden_power=かくとう/52
+
+party 2p: 3
+サイホーン type=じめん/いわ lv=50 sex=f hp=582 atk=2 def=997 spe=994 s_atk=994 s_def=992 item=ラッキーパンチ moves=マグニチュード,リフレクター,めざめるパワー,トリプルキック hidden_power=くさ/49
+オコリザル type=かくとう lv=50 sex=f hp=775 atk=1 def=994 spe=998 s_atk=819 s_def=997 moves=じばく,プレゼント,マグニチュード,だいもんじ hidden_power=エスパー/49
+ヒノアラシ type=ほのお lv=100 sex=m hp=688 atk=869 def=1 spe=2 s_atk=991 s_def=2 item=ピントレンズ moves=れんぞくぎり,まるくなる,サイコウェーブ,たいあたり hidden_power=くさ/51
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 7/256 => yes
+1p damage: 29/39 => 245
+
+turn 2
+choose: 1p=switch3 2p=move4
+2p accuracy: 43/256 => yes
+2p crit: 149/256 => no
+2p damage: 1/39 => 217
+2p triple_kick: 1/3 => 1
+
+turn 3
+choose: 1p=move2 2p=switch2
+1p accuracy: 85/256 => yes
+1p crit: 17/256 => yes
+1p damage: 16/39 => 232
+1p triple_kick: 2/3 => 2
+1p crit: 12/256 => yes
+1p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move1 2p=switch1
+
+turn 5
+choose: 1p=none 2p=switch3
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231
+
+turn 6
+choose: 1p=switch1 2p=move3
+2p psywave: 8/150 => 8
+2p accuracy: 204/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move4
+2p crit: 18/256 => yes
+2p damage: 14/39 => 230
+2p accuracy: 243/256 => no
+
+turn 8
+choose: 1p=move3 2p=move3
+2p psywave: 44/150 => 44
+2p accuracy: 68/256 => yes

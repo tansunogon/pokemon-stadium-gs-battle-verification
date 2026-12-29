@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ウパー type=みず/じめん lv=50 sex=m hp=57 atk=99 def=84 spe=60 s_atk=65 s_def=53 item=たべのこし moves=ほろびのうた,バトンタッチ,どくどく,くろいまなざし hidden_power=エスパー/51
+サンドパン type=じめん lv=50 sex=m hp=138 atk=44 def=72 spe=52 s_atk=115 s_def=101 moves=はねる,きしかいせい,じばく,みねうち hidden_power=ほのお/56
+バタフリー type=ひこう/むし lv=50 sex=m hp=95 atk=135 def=127 spe=70 s_atk=94 s_def=88 moves=じこさいせい,ほろびのうた,あやしいひかり,みちづれ happiness=38 hidden_power=あく/66
+
+party 2p: 3
+ミュウツー type=エスパー lv=50 sex=none hp=103 atk=81 def=92 spe=80 s_atk=114 s_def=121 moves=まきびし,ナイトヘッド,あやしいひかり,みがわり hidden_power=どく/31
+ラフレシア type=くさ/どく lv=50 sex=m hp=18 atk=45 def=40 spe=75 s_atk=133 s_def=133 item=たべのこし moves=はねる,ミラーコート,ゆびをふる,だいばくはつ happiness=151 hidden_power=はがね/56
+キュウコン type=ほのお lv=50 sex=f hp=177 atk=62 def=46 spe=89 s_atk=129 s_def=115 item=きのみ moves=ミラーコート,ほろびのうた,ギガドレイン,リフレクター hidden_power=でんき/50
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move3
+2p metronome: ロケットずつき
+
+turn 6
+choose: 1p=move3 2p=none
+2p crit: 145/256 => no
+2p damage: 26/39 => 242
+replace: 1p=3

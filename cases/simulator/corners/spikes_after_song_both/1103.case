@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ムウマ type=ゴースト lv=50 sex=m hp=16 atk=94 def=52 spe=43 s_atk=138 s_def=70 moves=ほろびのうた,バトンタッチ,みねうち,しんぴのまもり hidden_power=ひこう/61
+コクーン type=どく/むし lv=100 sex=f hp=186 atk=53 def=109 spe=94 s_atk=101 s_def=125 moves=ちきゅうなげ,まきびし,がまん,みちづれ happiness=138 hidden_power=みず/31
+ヒトカゲ type=ほのお lv=50 sex=m hp=176 atk=103 def=108 spe=89 s_atk=85 s_def=78 item=せんせいのツメ moves=ちきゅうなげ,おいうち,ギガドレイン,みらいよち hidden_power=どく/59
+ツボツボ type=むし/いわ lv=50 sex=f hp=138 atk=109 def=139 spe=106 s_atk=127 s_def=40 item=きのみ moves=はかいこうせん,やどりぎのタネ,みちづれ,ゆびをふる hidden_power=ドラゴン/41
+
+party 2p: 3
+ミュウツー type=エスパー lv=14 sex=none hp=110 atk=85 def=102 spe=89 s_atk=114 s_def=139 moves=まきびし,ナイトヘッド,バトンタッチ,あやしいひかり happiness=71 hidden_power=いわ/51
+ピカチュウ type=でんき lv=50 sex=f hp=134 atk=119 def=139 spe=105 s_atk=112 s_def=112 moves=はねる,だいばくはつ,のろい,あやしいひかり happiness=58 hidden_power=どく/40
+プテラ type=ひこう/いわ lv=50 sex=m hp=131 atk=56 def=86 spe=98 s_atk=78 s_def=89 item=おうごんのみ moves=のろい,たいあたり,まもる,まきつく hidden_power=エスパー/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+1p quick_claw: 61/256 => no
+2p accuracy: 138/256 => yes
+2p crit: 220/256 => no
+2p damage: 3/39 => 219
+2p trap_turns: 4/4 => 6
+1p crit: 18/256 => no
+1p damage: 32/39 => 248
+
+turn 6
+choose: 1p=move2 2p=move2
+1p quick_claw: 30/256 => yes
+1p crit: 6/256 => yes
+1p damage: 37/39 => 253
+2p crit: 138/256 => no
+2p damage: 11/39 => 227
+2p accuracy: 39/256 => yes

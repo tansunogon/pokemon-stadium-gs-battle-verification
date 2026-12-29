@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+モココ type=でんき lv=50 sex=f hp=286 atk=73 def=54 spe=96 s_atk=74 s_def=53 item=せんせいのツメ moves=バトンタッチ,でんじは,こらえる,こうそくいどう hidden_power=かくとう/45
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=161 atk=148 def=49 spe=96 s_atk=60 s_def=148 item=せんせいのツメ moves=みちづれ,でんじは,こらえる,あてみなげ hidden_power=でんき/59
+ジュゴン type=みず/こおり lv=50 sex=m hp=238 atk=54 def=101 spe=96 s_atk=159 s_def=53 item=せんせいのツメ moves=しんそく,ほえる,こらえる,カウンター happiness=211 hidden_power=あく/65
+
+party 2p: 3
+コンパン type=どく/むし lv=50 sex=f hp=113 atk=70 def=120 spe=96 s_atk=108 s_def=75 item=せんせいのツメ moves=こらえる,カウンター,たいあたり,ばくれつパンチ happiness=99 hidden_power=あく/45
+ナッシー type=くさ/エスパー lv=50 sex=m hp=243 atk=154 def=111 spe=75 s_atk=82 s_def=146 item=せんせいのツメ moves=カウンター,しんそく,ほえる,まもる hidden_power=ドラゴン/64
+ハガネール type=じめん/はがね lv=50 sex=m hp=250 atk=131 def=48 spe=96 s_atk=160 s_def=123 item=せんせいのツメ moves=あてみなげ,おいうち,こうそくいどう,カウンター hidden_power=いわ/57
+
+turn 1
+choose: 1p=move2 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 15/256 => yes
+2p paralysis: 32/256 => yes
+
+turn 2
+choose: 1p=move3 2p=switch2
+
+turn 3
+choose: 1p=switch2 2p=move2
+2p crit: 247/256 => no
+2p damage: 22/39 => 238
+
+turn 4
+choose: 1p=move4 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 56/256 => yes
+1p crit: 85/256 => no
+1p damage: 3/39 => 219
+
+turn 5
+choose: 1p=move2 2p=move4
+2p protect: 25/255 => yes
+
+turn 6
+choose: 1p=move4 2p=switch1
+1p crit: 135/256 => no
+1p damage: 17/39 => 233
+
+turn 7
+choose: 1p=switch3 2p=switch3
+both switch_order: 2/2 => 2p
+
+turn 8
+choose: 1p=move4 2p=move4
+both claw_order: 2/2 => 2p
+2p quick_claw: 170/256 => no
+1p quick_claw: 60/256 => yes

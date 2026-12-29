@@ -1,0 +1,28 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ポニータ type=ほのお lv=50 sex=m hp=61 atk=87 def=60 spe=89 s_atk=115 s_def=97 item=きせきのみ moves=ほろびのうた,バトンタッチ,とっしん,へんしん happiness=172 hidden_power=ほのお/52
+ゴマゾウ type=じめん lv=16 sex=f hp=95 atk=93 def=74 spe=186 s_atk=41 s_def=129 moves=ナイトヘッド,まきびし,まもる,いたみわけ hidden_power=エスパー/41
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=189 atk=112 def=50 spe=88 s_atk=51 s_def=128 item=きのみ moves=ねむりごな,まもる,ミラーコート,あさのひざし hidden_power=でんき/36
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=199 atk=83 def=77 spe=44 s_atk=116 s_def=46 item=せんせいのツメ moves=だましうち,たいあたり,はらだいこ,ふきとばし hidden_power=くさ/42
+
+party 2p: 2
+ロコン type=ほのお lv=50 sex=m hp=18 atk=80 def=44 spe=101 s_atk=63 s_def=90 item=きのみ moves=まきびし,ナイトヘッド,バトンタッチ,みらいよち happiness=177 hidden_power=エスパー/53
+ハリーセン type=みず/どく lv=50 sex=m hp=66 atk=63 def=47 spe=136 s_atk=138 s_def=86 moves=はねる,まきつく,たいあたり,はかいこうせん hidden_power=でんき/69
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

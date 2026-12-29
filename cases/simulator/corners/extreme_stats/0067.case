@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ドーブル type=ノーマル lv=100 sex=m hp=717 atk=1 def=949 spe=998 s_atk=545 s_def=991 item=おうじゃのしるし moves=つるぎのまい,なみのり,やつあたり,プレゼント hidden_power=むし/52
+フーディン type=エスパー lv=50 sex=m hp=417 atk=997 def=2 spe=992 s_atk=2 s_def=2 item=ラッキーパンチ moves=ころがる,つるぎのまい,あまごい,おんがえし hidden_power=ほのお/32
+
+party 2p: 3
+エーフィ type=エスパー lv=100 sex=m hp=513 atk=429 def=997 spe=1 s_atk=1 s_def=738 item=きのみ moves=プレゼント,ころがる,はかいこうせん,サイコウェーブ hidden_power=ドラゴン/69
+レアコイル type=でんき/はがね lv=1 sex=none hp=468 atk=991 def=994 spe=3 s_atk=1 s_def=992 item=きのみジュース moves=はかいこうせん,にほんばれ,プレゼント,おんがえし hidden_power=くさ/59
+イノムー type=こおり/じめん lv=100 sex=f hp=783 atk=997 def=2 spe=998 s_atk=957 s_def=990 moves=まるくなる,つるぎのまい,めざめるパワー,あまごい hidden_power=ほのお/44
+
+turn 1
+choose: 1p=move3 2p=move4
+1p crit: 10/256 => yes
+1p kings_rock: 19/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 95/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 159/256 => yes
+
+turn 3
+choose: 1p=move3 2p=none
+1p crit: 17/256 => yes
+1p kings_rock: 13/256 => yes
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 229/256 => yes
+2p crit: 18/256 => no
+2p present: 41/256 => 40
+2p damage: 14/39 => 230
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 94/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move3 2p=none
+1p crit: 194/256 => no
+1p kings_rock: 8/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 7/256 => yes
+1p damage: 39/39 => 255
+1p kings_rock: 22/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move4
+1p crit: 2/256 => yes
+1p damage: 39/39 => 255
+1p kings_rock: 30/256 => yes

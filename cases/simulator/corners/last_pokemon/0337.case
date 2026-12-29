@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ドーブル type=ノーマル lv=50 sex=f hp=39 atk=79 def=140 spe=68 s_atk=159 s_def=53 moves=こらえる,みがわり,だいばくはつ,やどりぎのタネ hidden_power=くさ/38
+
+party 2p: 1
+ピクシー type=ノーマル lv=50 sex=f hp=29 atk=134 def=155 spe=41 s_atk=97 s_def=101 item=きあいのハチマキ moves=みらいよち,ほろびのうた,すてみタックル,じばく hidden_power=かくとう/37
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 1/256 => yes
+1p damage: 1/39 => 217
+2p focus_band: 113/256 => no

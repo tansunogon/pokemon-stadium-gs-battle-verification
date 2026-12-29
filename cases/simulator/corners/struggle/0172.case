@@ -1,0 +1,50 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+シェルダー type=みず lv=50 sex=f hp=199 atk=78 def=153 spe=99 s_atk=89 s_def=72 moves=カウンター,アンコール,みちづれ,のろい hidden_power=いわ/37 pp=2,2,1,1
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=106 atk=41 def=54 spe=87 s_atk=123 s_def=74 moves=おいうち,バトンタッチ,みちづれ,のろい hidden_power=ドラゴン/34 pp=2,0,1,0
+ウリムー type=こおり/じめん lv=50 sex=m hp=194 atk=68 def=153 spe=126 s_atk=49 s_def=153 item=ふしぎなきのみ moves=まもる,ねむる,おいうち,ねごと hidden_power=ゴースト/53 pp=0,1,2,0
+
+party 2p: 2
+ヤミカラス type=ひこう/あく lv=50 sex=m hp=99 atk=93 def=147 spe=137 s_atk=43 s_def=157 moves=まもる,みがわり,カウンター,へんしん happiness=5 hidden_power=じめん/65 pp=0,0,0,0
+ビリリダマ type=でんき lv=50 sex=none hp=103 atk=130 def=116 spe=84 s_atk=48 s_def=117 moves=ものまね,かなしばり,へんしん,まもる hidden_power=はがね/62 pp=2,1,0,0
+
+turn 1
+choose: 1p=move2 2p=struggle
+2p crit: 12/256 => yes
+2p damage: 3/39 => 219
+
+turn 2
+choose: 1p=move1 2p=struggle
+2p crit: 14/256 => yes
+2p damage: 7/39 => 223
+
+turn 3
+choose: 1p=move2 2p=struggle
+2p crit: 5/256 => yes
+2p damage: 10/39 => 226
+
+turn 4
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move3 2p=move1
+
+turn 6
+choose: 1p=move1 2p=move1
+1p crit: 48/256 => no
+1p damage: 9/39 => 225
+
+turn 7
+choose: 1p=move1 2p=move2
+1p crit: 27/256 => no
+1p damage: 34/39 => 250
+2p accuracy: 59/256 => yes
+
+turn 8
+choose: 1p=struggle 2p=move1
+1p crit: 5/256 => yes
+1p damage: 15/39 => 231

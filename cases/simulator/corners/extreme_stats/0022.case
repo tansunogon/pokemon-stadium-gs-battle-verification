@@ -1,0 +1,70 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=100 sex=m hp=857 atk=130 def=517 spe=3 s_atk=995 s_def=895 item=きあいのハチマキ moves=つるぎのまい,めざめるパワー,サイコウェーブ,マグニチュード happiness=108 hidden_power=ほのお/33
+ペルシアン type=ノーマル lv=1 sex=m hp=402 atk=12 def=2 spe=236 s_atk=907 s_def=993 item=メタルコート moves=サイコウェーブ,だいもんじ,じばく,かみなり hidden_power=こおり/64
+サニーゴ type=みず/いわ lv=100 sex=m hp=648 atk=1 def=993 spe=990 s_atk=618 s_def=1 item=しんぴのしずく moves=トリプルキック,はかいこうせん,れんぞくぎり,サイコウェーブ happiness=178 hidden_power=じめん/51
+
+party 2p: 3
+ギャラドス type=みず/ひこう lv=1 sex=f hp=978 atk=373 def=551 spe=109 s_atk=2 s_def=992 item=ながねぎ moves=まるくなる,あまごい,やつあたり,プレゼント happiness=120 hidden_power=いわ/37
+カポエラー type=かくとう lv=1 sex=m hp=613 atk=1 def=2 spe=3 s_atk=884 s_def=2 item=おうじゃのしるし moves=サイコウェーブ,ひかりのかべ,かみなり,あまごい hidden_power=くさ/70
+サンド type=じめん lv=1 sex=m hp=755 atk=381 def=999 spe=823 s_atk=992 s_def=990 item=メタルパウダー moves=リフレクター,マグニチュード,めざめるパワー,ソーラービーム hidden_power=ドラゴン/60
+
+turn 1
+choose: 1p=move1 2p=switch3
+
+turn 2
+choose: 1p=move4 2p=move1
+1p crit: 220/256 => no
+1p magnitude: 94/256 => 7
+1p damage: 4/39 => 220
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 180/256 => no
+2p magnitude: 59/256 => 6
+2p damage: 16/39 => 232
+1p crit: 12/256 => yes
+1p damage: 29/39 => 245
+
+turn 4
+choose: 1p=switch3 2p=move2
+2p crit: 246/256 => no
+2p magnitude: 163/256 => 7
+2p damage: 22/39 => 238
+
+turn 5
+choose: 1p=move1 2p=move3
+1p accuracy: 76/256 => yes
+1p crit: 195/256 => no
+1p damage: 2/39 => 218
+1p triple_kick: 2/3 => 2
+1p crit: 18/256 => no
+1p damage: 5/39 => 221
+2p crit: 9/256 => yes
+2p damage: 1/39 => 217
+replace: 1p=2
+
+turn 6
+choose: 1p=move2 2p=move3
+2p crit: 18/256 => no
+2p damage: 16/39 => 232
+1p crit: 1/256 => yes
+1p damage: 13/39 => 229
+1p accuracy: 71/256 => yes
+1p secondary: 21/256 => yes
+
+turn 7
+choose: 1p=move3 2p=switch1
+1p crit: 196/256 => no
+1p damage: 1/39 => 217
+replace: 1p=1
+
+turn 8
+choose: 1p=move1 2p=move4
+2p accuracy: 30/256 => yes
+2p crit: 34/256 => no
+2p present: 160/256 => 80
+2p damage: 36/39 => 252

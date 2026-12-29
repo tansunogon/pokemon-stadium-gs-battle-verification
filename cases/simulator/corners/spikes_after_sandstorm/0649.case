@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=93 sex=f hp=18 atk=57 def=121 spe=133 s_atk=130 s_def=54 item=せんせいのツメ moves=ちきゅうなげ,だいばくはつ,リフレクター,みがわり hidden_power=みず/31
+カモネギ type=ノーマル/ひこう lv=100 sex=f hp=108 atk=54 def=101 spe=41 s_atk=134 s_def=68 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=でんき/46
+
+party 2p: 2
+デンリュウ type=でんき lv=16 sex=f hp=108 atk=81 def=96 spe=51 s_atk=56 s_def=111 item=せんせいのツメ moves=ちきゅうなげ,まきつく,だましうち,リフレクター hidden_power=くさ/38
+ムチュール type=こおり/エスパー lv=100 sex=f hp=101 atk=43 def=114 spe=73 s_atk=57 s_def=118 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,はねる hidden_power=あく/65
+
+turn 1
+choose: 1p=move1 2p=move1
+both claw_order: 2/2 => 2p
+2p quick_claw: 60/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1 2p=1

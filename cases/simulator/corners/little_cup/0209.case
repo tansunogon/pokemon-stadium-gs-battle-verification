@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+モココ type=でんき lv=5 sex=f hp=24 atk=18 def=21 spe=9 s_atk=25 s_def=22 item=おうごんのみ moves=すなあらし,じばく,みちづれ,たいあたり happiness=202 hidden_power=あく/42
+ウツドン type=くさ/どく lv=5 sex=f hp=37 atk=24 def=9 spe=21 s_atk=14 s_def=24 item=けむりだま moves=やどりぎのタネ,りゅうのいかり,みらいよち,どくどく happiness=152 hidden_power=ほのお/47
+ライチュウ type=でんき lv=5 sex=f hp=20 atk=5 def=16 spe=9 s_atk=17 s_def=18 item=メタルパウダー moves=みらいよち,じばく,たいあたり,りゅうのいかり happiness=196 hidden_power=かくとう/36
+
+party 2p: 3
+コイル type=でんき/はがね lv=5 sex=none hp=29 atk=16 def=23 spe=23 s_atk=10 s_def=20 item=せんせいのツメ moves=やどりぎのタネ,まきびし,れいとうビーム,じばく happiness=157 hidden_power=じめん/35
+チョンチー type=みず/でんき lv=5 sex=m hp=25 atk=16 def=18 spe=17 s_atk=17 s_def=24 moves=りゅうのいかり,ねむりごな,まきびし,みらいよち happiness=209 hidden_power=いわ/54
+ライコウ type=でんき lv=5 sex=none hp=30 atk=22 def=20 spe=16 s_atk=10 s_def=18 moves=どくどく,みらいよち,じばく,ねむりごな hidden_power=かくとう/52
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p crit: 160/256 => no
+1p damage: 2/39 => 218
+replace: 1p=2 2p=3
+
+turn 2
+choose: 1p=switch3 2p=move3
+2p crit: 26/256 => no
+2p damage: 21/39 => 237
+replace: 1p=2 2p=1
+
+turn 3
+choose: 1p=move4 2p=move3
+2p quick_claw: 36/256 => yes
+2p crit: 15/256 => yes
+2p damage: 1/39 => 217
+2p secondary: 231/256 => no
+1p accuracy: 182/256 => yes
+
+turn 4
+choose: 1p=move3 2p=move3
+2p quick_claw: 30/256 => yes
+2p crit: 4/256 => yes
+2p damage: 39/39 => 255
+2p secondary: 17/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+2p quick_claw: 38/256 => yes
+1p thaw: 13/256 => yes
+
+turn 6
+choose: 1p=move2 2p=move3
+2p quick_claw: 118/256 => no
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p secondary: 21/256 => yes

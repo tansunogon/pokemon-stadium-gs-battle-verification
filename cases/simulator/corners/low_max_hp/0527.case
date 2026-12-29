@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+パラセクト type=くさ/むし lv=50 sex=m hp=34 atk=124 def=69 spe=90 s_atk=148 s_def=82 item=たべのこし moves=はらだいこ,どくのこな,どくどく,ほのおのうず hidden_power=ドラゴン/59
+ドガース type=どく lv=5 sex=f hp=27 atk=65 def=94 spe=91 s_atk=129 s_def=158 item=たべのこし moves=あくむ,うずしお,ほのおのうず,のろい hidden_power=ドラゴン/49
+メリープ type=でんき lv=50 sex=m hp=23 atk=124 def=77 spe=82 s_atk=113 s_def=94 item=たべのこし moves=あやしいひかり,はらだいこ,はねる,あくむ hidden_power=どく/67
+
+party 2p: 4
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=19 atk=122 def=139 spe=62 s_atk=94 s_def=44 item=たべのこし moves=いたみわけ,うずしお,のろい,にほんばれ hidden_power=かくとう/42
+ブーバー type=ほのお lv=5 sex=m hp=21 atk=139 def=112 spe=125 s_atk=53 s_def=143 item=たべのこし moves=あさのひざし,どくどく,やどりぎのタネ,うずしお hidden_power=かくとう/61
+ポニータ type=ほのお lv=5 sex=f hp=18 atk=48 def=88 spe=114 s_atk=124 s_def=106 item=たべのこし moves=まきびし,あくむ,どくのこな,うずしお hidden_power=ひこう/41
+パラセクト type=くさ/むし lv=50 sex=f hp=30 atk=129 def=100 spe=91 s_atk=126 s_def=141 moves=どくのこな,あさのひざし,まきびし,にほんばれ hidden_power=かくとう/39
+
+turn 1
+choose: 1p=move3 2p=move4
+1p accuracy: 183/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 179/256 => no
+1p crit: 18/256 => no
+1p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 178/256 => yes
+1p crit: 99/256 => no
+1p damage: 35/39 => 251
+1p trap_turns: 3/4 => 5
+
+turn 5
+choose: 1p=move2 2p=move2
+1p accuracy: 162/256 => yes
+1p crit: 8/256 => yes
+1p damage: 11/39 => 227
+2p accuracy: 179/256 => no
+2p crit: 5/256 => yes
+2p damage: 5/39 => 221
+replace: 2p=4
+
+turn 6
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+
+turn 7
+choose: 1p=move3 2p=switch2
+1p accuracy: 178/256 => yes
+1p crit: 86/256 => no
+1p trap_turns: 4/4 => 6
+
+turn 8
+choose: 1p=move1 2p=move3
+2p accuracy: 97/256 => yes
+replace: 1p=1

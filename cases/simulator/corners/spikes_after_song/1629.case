@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+イトマル type=どく/むし lv=50 sex=m hp=16 atk=66 def=113 spe=26 s_atk=126 s_def=103 item=おうごんのみ moves=ほろびのうた,バトンタッチ,がまん,しんぴのまもり hidden_power=あく/66
+ベイリーフ type=くさ lv=50 sex=m hp=150 atk=40 def=51 spe=84 s_atk=103 s_def=120 moves=はねる,カウンター,だましうち,はかいこうせん hidden_power=むし/56
+シェルダー type=みず lv=50 sex=m hp=153 atk=57 def=94 spe=111 s_atk=67 s_def=129 item=きのみ moves=あやしいひかり,こうそくスピン,ミラーコート,だましうち hidden_power=どく/62
+テッポウオ type=みず lv=50 sex=f hp=135 atk=67 def=43 spe=107 s_atk=81 s_def=72 item=たべのこし moves=まもる,こらえる,でんじは,どくどく hidden_power=ほのお/31
+
+party 2p: 3
+ハッサム type=むし/はがね lv=15 sex=m hp=112 atk=68 def=140 spe=148 s_atk=129 s_def=68 moves=まきびし,ナイトヘッド,こらえる,ふくろだたき hidden_power=いわ/54
+ブルー type=ノーマル lv=50 sex=m hp=123 atk=114 def=56 spe=119 s_atk=53 s_def=91 moves=はねる,どくどく,でんこうせっか,がまん hidden_power=どく/53
+ヤドラン type=みず/エスパー lv=50 sex=f hp=164 atk=130 def=105 spe=69 s_atk=90 s_def=42 moves=みらいよち,カウンター,じたばた,はかいこうせん hidden_power=かくとう/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+2p crit: 7/256 => yes
+2p damage: 7/39 => 223
+replace: 1p=3
+
+turn 6
+choose: 1p=switch4 2p=move3
+2p crit: 30/256 => no
+2p damage: 38/39 => 254

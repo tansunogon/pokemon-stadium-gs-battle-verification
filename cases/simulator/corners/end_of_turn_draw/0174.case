@@ -1,0 +1,20 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 2
+ワニノコ type=みず lv=50 sex=f hp=36 atk=134 def=143 spe=101 s_atk=61 s_def=115 moves=うずしお,すなあらし,まきつく,ナイトヘッド hidden_power=かくとう/43
+クヌギダマ type=むし lv=50 sex=f hp=54 atk=139 def=136 spe=81 s_atk=159 s_def=121 moves=まきつく,はねる,しめつける,ナイトヘッド happiness=38 hidden_power=ゴースト/50
+
+party 2p: 1
+ドククラゲ type=みず/どく lv=50 sex=f hp=53 atk=131 def=155 spe=117 s_atk=86 s_def=115 moves=はねる,すなあらし,うずしお,ナイトヘッド hidden_power=あく/37
+
+turn 1
+choose: 1p=move2 2p=move4
+replace: 1p=2
+
+turn 2
+choose: 1p=move4 2p=move4
+
+turn 3
+choose: 1p=move2 2p=move2

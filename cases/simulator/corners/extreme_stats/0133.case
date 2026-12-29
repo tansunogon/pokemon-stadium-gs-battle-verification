@@ -1,0 +1,73 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=604 atk=880 def=728 spe=296 s_atk=999 s_def=1 item=こおったきのみ moves=マグニチュード,ころがる,まるくなる,れんぞくぎり happiness=76 hidden_power=ほのお/62
+ダグトリオ type=じめん lv=100 sex=f hp=692 atk=5 def=991 spe=3 s_atk=999 s_def=991 moves=つるぎのまい,リフレクター,まるくなる,たいあたり hidden_power=いわ/49
+ホウオウ type=ほのお/ひこう lv=1 sex=none hp=839 atk=865 def=994 spe=860 s_atk=414 s_def=991 item=でんきだま moves=ソーラービーム,おんがえし,プレゼント,かみなり hidden_power=エスパー/33
+
+party 2p: 3
+ヨーギラス type=じめん/いわ lv=100 sex=m hp=745 atk=999 def=2 spe=996 s_atk=2 s_def=70 moves=だいもんじ,まるくなる,リフレクター,れんぞくぎり hidden_power=でんき/61
+パラセクト type=くさ/むし lv=1 sex=f hp=710 atk=1 def=999 spe=452 s_atk=994 s_def=991 item=おまもりこばん moves=プレゼント,なみのり,サイコウェーブ,ころがる happiness=64 hidden_power=どく/44
+テッポウオ type=みず lv=100 sex=f hp=897 atk=419 def=19 spe=3 s_atk=1 s_def=996 moves=まるくなる,おんがえし,じばく,はかいこうせん hidden_power=みず/32
+
+turn 1
+choose: 1p=move4 2p=move4
+2p crit: 20/256 => no
+2p accuracy: 242/256 => yes
+2p damage: 12/39 => 228
+1p crit: 17/256 => yes
+1p accuracy: 75/256 => yes
+1p damage: 31/39 => 247
+replace: 2p=2
+
+turn 2
+choose: 1p=switch3 2p=move1
+2p accuracy: 175/256 => yes
+2p crit: 80/256 => no
+2p present: 51/256 => 40
+2p damage: 27/39 => 243
+
+turn 3
+choose: 1p=move3 2p=move2
+1p accuracy: 127/256 => yes
+1p crit: 18/256 => no
+1p present: 102/256 => 40
+1p damage: 1/39 => 217
+2p crit: 126/256 => no
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 229/256 => yes
+1p crit: 17/256 => yes
+1p present: 170/256 => 80
+1p damage: 34/39 => 250
+2p psywave: 1/1 => 1
+2p accuracy: 190/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move4
+2p crit: 206/256 => no
+2p accuracy: 40/256 => yes
+2p damage: 35/39 => 251
+
+turn 6
+choose: 1p=none 2p=none
+1p crit: 18/256 => no
+2p crit: 9/256 => yes
+2p accuracy: 174/256 => yes
+2p damage: 21/39 => 237
+
+turn 7
+choose: 1p=move1 2p=none
+2p crit: 14/256 => yes
+2p accuracy: 162/256 => yes
+2p damage: 17/39 => 233
+
+turn 8
+choose: 1p=none 2p=none
+1p crit: 125/256 => no
+2p crit: 17/256 => yes
+2p accuracy: 230/256 => no

@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ワンリキー type=かくとう lv=50 sex=m hp=86 atk=133 def=97 spe=41 s_atk=133 s_def=117 item=たべのこし moves=ほろびのうた,バトンタッチ,まきつく,いやしのすず happiness=45 hidden_power=あく/61
+ネイティ type=ひこう/エスパー lv=100 sex=f hp=100 atk=131 def=95 spe=179 s_atk=84 s_def=113 moves=ナイトヘッド,まきびし,だいばくはつ,じたばた happiness=37 hidden_power=ひこう/36
+ベトベトン type=どく lv=50 sex=m hp=179 atk=95 def=89 spe=138 s_atk=105 s_def=116 item=きのみ moves=がまん,ねむりごな,みねうち,だましうち hidden_power=ひこう/64
+トサキント type=みず lv=50 sex=f hp=80 atk=46 def=76 spe=43 s_atk=93 s_def=41 moves=こうそくスピン,こらえる,まきつく,のろい happiness=199 hidden_power=じめん/47
+
+party 2p: 3
+モンジャラ type=くさ lv=75 sex=f hp=101 atk=48 def=71 spe=172 s_atk=120 s_def=79 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,でんじは hidden_power=こおり/42
+テッポウオ type=みず lv=50 sex=m hp=112 atk=76 def=135 spe=113 s_atk=106 s_def=137 moves=はねる,だいばくはつ,たいあたり,とっしん hidden_power=でんき/64
+シェルダー type=みず lv=50 sex=f hp=93 atk=47 def=136 spe=68 s_atk=104 s_def=78 moves=リフレクター,すなあらし,だましうち,ねむりごな hidden_power=ほのお/46
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=switch4 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 73/256 => yes
+2p sleep: 17/19 => 3

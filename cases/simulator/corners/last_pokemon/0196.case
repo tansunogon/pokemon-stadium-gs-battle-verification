@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ギャラドス type=みず/ひこう lv=50 sex=m hp=38 atk=89 def=50 spe=131 s_atk=44 s_def=139 moves=すてみタックル,みらいよち,だいばくはつ,のろい hidden_power=むし/61
+
+party 2p: 1
+ラプラス type=みず/こおり lv=50 sex=f hp=42 atk=117 def=45 spe=114 s_atk=114 s_def=66 moves=みちづれ,こらえる,まきつく,すてみタックル hidden_power=じめん/33
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 12/256 => yes
+1p damage: 12/39 => 228

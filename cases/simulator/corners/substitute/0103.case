@@ -1,0 +1,84 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 3
+マルマイン type=でんき lv=50 sex=none hp=81 atk=45 def=124 spe=52 s_atk=94 s_def=158 moves=みだれづき,とっしん,れんぞくパンチ,みがわり happiness=208 hidden_power=はがね/34
+グライガー type=じめん/ひこう lv=50 sex=m hp=106 atk=109 def=67 spe=135 s_atk=91 s_def=84 moves=にどげり,ゆめくい,みがわり,いかりのまえば happiness=200 hidden_power=じめん/54
+ユンゲラー type=エスパー lv=50 sex=m hp=101 atk=43 def=160 spe=156 s_atk=96 s_def=87 moves=じばく,トリプルキック,とっしん,みがわり hidden_power=くさ/34
+
+party 2p: 3
+フシギダネ type=くさ/どく lv=50 sex=m hp=35 atk=63 def=152 spe=48 s_atk=154 s_def=66 moves=みがわり,トリプルキック,ゆめくい,みだれづき happiness=208 hidden_power=でんき/51
+ヤドラン type=みず/エスパー lv=50 sex=f hp=93 atk=152 def=96 spe=66 s_atk=106 s_def=45 item=おうじゃのしるし moves=とっしん,にどげり,やどりぎのタネ,みがわり happiness=4 hidden_power=エスパー/36
+ニドクイン type=どく/じめん lv=50 sex=f hp=34 atk=65 def=142 spe=87 s_atk=76 s_def=107 moves=やどりぎのタネ,とっしん,いたみわけ,みがわり happiness=109 hidden_power=ほのお/48
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 76/256 => yes
+1p crit: 10/256 => yes
+1p damage: 3/39 => 219
+1p multi_hit: 3/8 => 2
+1p crit: 25/256 => no
+1p damage: 27/39 => 243
+2p accuracy: 58/256 => yes
+2p crit: 17/256 => yes
+2p damage: 21/39 => 237
+2p triple_kick: 1/3 => 1
+
+turn 2
+choose: 1p=move2 2p=move2
+1p crit: 5/256 => yes
+1p damage: 11/39 => 227
+1p accuracy: 181/256 => yes
+2p accuracy: 229/256 => yes
+2p crit: 254/256 => no
+2p damage: 8/39 => 224
+2p triple_kick: 1/3 => 1
+
+turn 3
+choose: 1p=move4 2p=move4
+2p accuracy: 79/256 => yes
+2p crit: 93/256 => no
+2p damage: 19/39 => 235
+2p multi_hit: 8/8 => 5
+2p crit: 33/256 => no
+2p damage: 11/39 => 227
+2p crit: 7/256 => yes
+2p damage: 6/39 => 222
+2p crit: 18/256 => no
+2p damage: 4/39 => 220
+2p crit: 16/256 => yes
+2p damage: 3/39 => 219
+
+turn 4
+choose: 1p=switch2 2p=move1
+
+turn 5
+choose: 1p=move4 2p=move3
+1p accuracy: 230/256 => no
+2p crit: 3/256 => yes
+2p damage: 22/39 => 238
+
+turn 6
+choose: 1p=move4 2p=move4
+1p accuracy: 84/256 => yes
+2p accuracy: 216/256 => yes
+2p crit: 9/256 => yes
+2p damage: 35/39 => 251
+2p multi_hit: 3/8 => 2
+2p crit: 23/256 => no
+2p damage: 34/39 => 250
+
+turn 7
+choose: 1p=move3 2p=move4
+2p accuracy: 141/256 => yes
+2p crit: 9/256 => yes
+2p damage: 12/39 => 228
+2p multi_hit: 3/8 => 2
+2p crit: 179/256 => no
+2p damage: 17/39 => 233
+
+turn 8
+choose: 1p=move2 2p=switch3
+1p crit: 14/256 => yes
+1p damage: 19/39 => 235

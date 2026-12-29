@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ウツドン type=くさ/どく lv=14 sex=m hp=19 atk=115 def=66 spe=190 s_atk=705 s_def=99 moves=まきびし,みらいよち,ナイトヘッド,すなあらし hidden_power=はがね/61
+カメール type=みず lv=50 sex=f hp=93 atk=92 def=121 spe=118 s_atk=77 s_def=86 item=きのみ moves=ちきゅうなげ,みちづれ,アンコール,ほえる happiness=3 hidden_power=いわ/48
+オコリザル type=かくとう lv=50 sex=m hp=119 atk=78 def=42 spe=59 s_atk=93 s_def=79 item=たべのこし moves=まきつく,だいばくはつ,ふきとばし,リフレクター hidden_power=ひこう/62
+
+party 2p: 3
+ウツボット type=くさ/どく lv=50 sex=f hp=16 atk=119 def=66 spe=51 s_atk=117 s_def=28 item=たべのこし moves=はねる,バトンタッチ,どくどく,いたみわけ hidden_power=かくとう/44
+ポニータ type=ほのお lv=15 sex=m hp=11 atk=40 def=67 spe=106 s_atk=133 s_def=132 moves=ナイトヘッド,ミラーコート,まきつく,ほろびのうた hidden_power=どく/52
+フーディン type=エスパー lv=50 sex=m hp=153 atk=51 def=105 spe=94 s_atk=41 s_def=46 item=おうごんのみ moves=じこさいせい,みらいよち,はかいこうせん,なみのり happiness=245 hidden_power=かくとう/50
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move1 2p=move1
+1p future_damage: 37/39 => 253
+1p future_accuracy: 104/256 => yes
+replace: 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move4
+2p crit: 117/256 => no
+2p damage: 27/39 => 243
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move2

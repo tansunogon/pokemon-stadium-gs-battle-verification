@@ -1,0 +1,40 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+シェルダー type=みず lv=50 sex=f hp=17 atk=119 def=48 spe=51 s_atk=91 s_def=99 item=きせきのみ moves=ほろびのうた,バトンタッチ,ほえる,ギガドレイン hidden_power=みず/32
+ロコン type=ほのお lv=50 sex=f hp=191 atk=69 def=139 spe=68 s_atk=139 s_def=67 moves=はねる,みねうち,すなあらし,たいあたり happiness=218 hidden_power=みず/50
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=63 atk=77 def=78 spe=108 s_atk=75 s_def=137 item=きせきのみ moves=ふくろだたき,きしかいせい,みちづれ,バトンタッチ hidden_power=みず/46
+モルフォン type=どく/むし lv=50 sex=m hp=108 atk=108 def=123 spe=133 s_atk=126 s_def=40 item=せんせいのツメ moves=じばく,だましうち,くろいまなざし,たいあたり happiness=237 hidden_power=はがね/67
+
+party 2p: 4
+マタドガス type=どく lv=15 sex=f hp=150 atk=75 def=73 spe=115 s_atk=77 s_def=40 moves=まきびし,ちきゅうなげ,どろぼう,みらいよち hidden_power=みず/45
+ニドラン♂ type=どく lv=50 sex=m hp=19 atk=133 def=122 spe=77 s_atk=128 s_def=120 item=せんせいのツメ moves=はねる,のろい,でんこうせっか,ふくろだたき happiness=104 hidden_power=くさ/56
+ジュゴン type=みず/こおり lv=50 sex=f hp=85 atk=66 def=138 spe=97 s_atk=69 s_def=131 item=せんせいのツメ moves=おいうち,だいばくはつ,じこさいせい,なみのり hidden_power=はがね/47
+スリープ type=エスパー lv=50 sex=f hp=160 atk=96 def=126 spe=119 s_atk=104 s_def=76 item=おうごんのみ moves=みらいよち,みちづれ,くろいまなざし,がまん hidden_power=はがね/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 10/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move1
+2p quick_claw: 26/256 => yes
+replace: 1p=4
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 14/256 => yes
+2p damage: 26/39 => 242

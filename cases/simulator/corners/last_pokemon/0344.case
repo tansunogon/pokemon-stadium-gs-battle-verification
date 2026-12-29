@@ -1,0 +1,20 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+タマタマ type=くさ/エスパー lv=50 sex=f hp=24 atk=88 def=100 spe=148 s_atk=127 s_def=155 moves=すてみタックル,こらえる,みちづれ,ほろびのうた hidden_power=みず/42
+ピジョン type=ノーマル/ひこう lv=50 sex=f hp=42 atk=44 def=98 spe=156 s_atk=111 s_def=160 moves=すてみタックル,ほろびのうた,のろい,どくどく happiness=162 hidden_power=あく/36
+
+party 2p: 1
+ウパー type=みず/じめん lv=50 sex=f hp=50 atk=85 def=146 spe=139 s_atk=110 s_def=154 moves=だいばくはつ,みらいよち,おいうち,じばく hidden_power=むし/37
+
+turn 1
+choose: 1p=switch2 2p=move3
+2p crit: 7/256 => yes
+2p damage: 21/39 => 237
+
+turn 2
+choose: 1p=move3 2p=move1
+2p crit: 4/256 => yes
+2p damage: 15/39 => 231

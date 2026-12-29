@@ -1,0 +1,57 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+トゲピー type=ノーマル lv=50 sex=f hp=189 atk=124 def=84 spe=151 s_atk=72 s_def=80 moves=たいあたり,アンコール,こらえる,かなしばり hidden_power=ゴースト/43 pp=2,2,2,0
+キュウコン type=ほのお lv=50 sex=f hp=83 atk=159 def=84 spe=89 s_atk=77 s_def=112 moves=がまん,カウンター,ねむる,おいうち hidden_power=あく/44 pp=0,0,1,2
+
+party 2p: 3
+エレキッド type=でんき lv=50 sex=f hp=172 atk=70 def=112 spe=75 s_atk=64 s_def=44 moves=カウンター,へんしん,こらえる,まもる hidden_power=ほのお/34 pp=0,0,1,1
+ポリゴン type=ノーマル lv=50 sex=none hp=136 atk=94 def=152 spe=40 s_atk=68 s_def=42 moves=みちづれ,おいうち,ねごと,たいあたり hidden_power=みず/50 pp=2,2,0,0
+アーボック type=どく lv=50 sex=f hp=128 atk=151 def=47 spe=49 s_atk=52 s_def=159 moves=へんしん,たいあたり,こらえる,みがわり happiness=0 hidden_power=くさ/49 pp=2,0,2,2
+
+turn 1
+choose: 1p=move3 2p=move3
+1p protect: 183/255 => yes
+
+turn 2
+choose: 1p=move2 2p=move4
+2p protect: 185/255 => yes
+
+turn 3
+choose: 1p=move1 2p=struggle
+1p crit: 10/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 243/256 => no
+2p crit: 11/256 => yes
+2p damage: 2/39 => 218
+
+turn 4
+choose: 1p=move2 2p=struggle
+2p crit: 71/256 => no
+2p damage: 27/39 => 243
+
+turn 5
+choose: 1p=move1 2p=struggle
+1p crit: 15/256 => yes
+1p damage: 3/39 => 219
+1p accuracy: 246/256 => no
+2p crit: 243/256 => no
+2p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move3 2p=struggle
+1p protect: 203/255 => yes
+2p crit: 17/256 => yes
+2p damage: 4/39 => 220
+
+turn 7
+choose: 1p=switch2 2p=struggle
+2p crit: 197/256 => no
+2p damage: 30/39 => 246
+
+turn 8
+choose: 1p=switch1 2p=struggle
+2p crit: 199/256 => no
+2p damage: 2/39 => 218

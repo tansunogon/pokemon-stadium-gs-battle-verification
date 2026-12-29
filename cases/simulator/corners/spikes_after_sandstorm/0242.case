@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+パウワウ type=みず lv=100 sex=f hp=114 atk=106 def=82 spe=88 s_atk=52 s_def=53 item=たべのこし moves=ナイトヘッド,しんぴのまもり,ふくろだたき,みちづれ hidden_power=いわ/32
+ポリゴン２ type=ノーマル lv=14 sex=none hp=101 atk=102 def=98 spe=131 s_atk=137 s_def=76 moves=ちきゅうなげ,まきびし,はねる hidden_power=みず/51
+セレビィ type=くさ/エスパー lv=50 sex=none hp=157 atk=70 def=90 spe=76 s_atk=125 s_def=77 moves=やどりぎのタネ,あやしいひかり,くろいまなざし,ミラーコート hidden_power=ドラゴン/37
+
+party 2p: 3
+サニーゴ type=みず/いわ lv=100 sex=f hp=101 atk=110 def=59 spe=130 s_atk=69 s_def=134 moves=ナイトヘッド,ふくろだたき,どくどく,でんこうせっか hidden_power=かくとう/45
+トサキント type=みず lv=100 sex=f hp=15 atk=66 def=97 spe=49 s_atk=136 s_def=48 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=むし/49
+エレブー type=でんき lv=50 sex=f hp=168 atk=86 def=136 spe=106 s_atk=131 s_def=132 item=たべのこし moves=こらえる,みちづれ,しんぴのまもり,ねむりごな happiness=153 hidden_power=エスパー/38
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 55/256 => yes
+2p sleep: 8/19 => 2
+replace: 1p=3
+
+turn 7
+choose: 1p=move1 2p=move4
+2p accuracy: 14/256 => yes
+2p sleep: 1/19 => 1

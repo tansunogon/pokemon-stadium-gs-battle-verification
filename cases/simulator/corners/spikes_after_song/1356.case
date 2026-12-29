@@ -1,0 +1,34 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+キリンリキ type=ノーマル/エスパー lv=100 sex=m hp=193 atk=40 def=88 spe=170 s_atk=44 s_def=75 moves=まきびし,ナイトヘッド,まきつく,へんしん hidden_power=エスパー/56
+ベトベトン type=どく lv=50 sex=f hp=20 atk=93 def=50 spe=113 s_atk=92 s_def=79 item=きあいのハチマキ moves=はねる,まもる,どろぼう,まきつく hidden_power=ひこう/32
+
+party 2p: 2
+チョンチー type=みず/でんき lv=50 sex=f hp=114 atk=92 def=47 spe=59 s_atk=138 s_def=59 item=きのみジュース moves=ほろびのうた,バトンタッチ,どくどく,ねむりごな hidden_power=ひこう/34
+フシギバナ type=くさ/どく lv=50 sex=m hp=105 atk=46 def=85 spe=40 s_atk=128 s_def=95 moves=はねる,ねむりごな,バトンタッチ,やどりぎのタネ hidden_power=くさ/31
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+1p protect: 3/255 => yes
+
+turn 6
+choose: 1p=move1 2p=move4
+2p accuracy: 75/256 => yes
+2p sleep: 10/19 => 2

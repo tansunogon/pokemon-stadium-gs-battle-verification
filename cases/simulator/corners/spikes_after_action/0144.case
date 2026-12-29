@@ -1,0 +1,48 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ムチュール type=こおり/エスパー lv=50 sex=f hp=12 atk=87 def=80 spe=113 s_atk=83 s_def=92 moves=ちきゅうなげ,みねうち,どろぼう,すなあらし hidden_power=でんき/69
+パウワウ type=みず lv=50 sex=f hp=57 atk=56 def=106 spe=126 s_atk=55 s_def=112 moves=ちきゅうなげ,まきびし,だましうち,はねる hidden_power=あく/37
+ポリゴン type=ノーマル lv=50 sex=none hp=176 atk=47 def=122 spe=61 s_atk=110 s_def=102 item=たべのこし moves=だましうち,ミラーコート,へんしん,ギガドレイン hidden_power=くさ/44
+ドガース type=どく lv=50 sex=f hp=64 atk=94 def=81 spe=56 s_atk=93 s_def=100 item=せんせいのツメ moves=だいばくはつ,ミラーコート,まもる,ちきゅうなげ hidden_power=あく/46
+
+party 2p: 3
+コラッタ type=ノーマル lv=10 sex=f hp=57 atk=103 def=120 spe=111 s_atk=91 s_def=116 moves=ナイトヘッド,いやしのすず,あやしいひかり,でんこうせっか hidden_power=こおり/35
+ハクリュー type=ドラゴン lv=50 sex=f hp=57 atk=138 def=55 spe=68 s_atk=124 s_def=129 moves=ちきゅうなげ,まきびし,だましうち,はねる happiness=68 hidden_power=どく/41
+クロバット type=どく/ひこう lv=50 sex=f hp=122 atk=108 def=59 spe=112 s_atk=113 s_def=57 item=きあいのハチマキ moves=カウンター,ギガドレイン,どくどく,じたばた happiness=49 hidden_power=こおり/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 11/39 => 227
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move4
+replace: 1p=1
+
+turn 7
+choose: 1p=move3 2p=move2
+1p crit: 230/256 => no
+1p damage: 7/39 => 223
+1p secondary: 147/256 => yes
+2p crit: 14/256 => yes
+2p damage: 36/39 => 252
+1p focus_band: 137/256 => no
+replace: 1p=3

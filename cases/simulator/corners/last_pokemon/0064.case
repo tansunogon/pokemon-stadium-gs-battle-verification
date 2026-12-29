@@ -1,0 +1,22 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ハガネール type=じめん/はがね lv=50 sex=m hp=25 atk=159 def=152 spe=54 s_atk=44 s_def=142 moves=おいうち,ほろびのうた,だいばくはつ,とっしん hidden_power=みず/59
+
+party 2p: 1
+ガーディ type=ほのお lv=50 sex=m hp=41 atk=94 def=107 spe=83 s_atk=96 s_def=105 moves=じばく,のろい,だいばくはつ,こらえる happiness=176 hidden_power=みず/46
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move4
+2p protect: 14/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+both speed_tie: 2/2 => 2p
+2p crit: 58/256 => no
+2p damage: 35/39 => 251

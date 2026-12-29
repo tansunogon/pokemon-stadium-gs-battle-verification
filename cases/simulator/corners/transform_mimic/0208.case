@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+コイル type=でんき/はがね lv=50 sex=none hp=153 atk=73 def=123 spe=100 s_atk=121 s_def=74 moves=じこあんじ,オウムがえし,かなしばり,ほえる hidden_power=ひこう/33 pp=7,8,7,6
+アズマオウ type=みず lv=50 sex=m hp=147 atk=43 def=149 spe=105 s_atk=152 s_def=121 moves=オウムがえし,テクスチャー２,スケッチ,つるぎのまい happiness=183 hidden_power=かくとう/66 pp=4,6,1,2
+モルフォン type=どく/むし lv=50 sex=m hp=160 atk=50 def=152 spe=113 s_atk=47 s_def=103 moves=テクスチャー２,へんしん,オウムがえし,アンコール hidden_power=ゴースト/54 pp=9,10,5,5
+
+party 2p: 2
+サニーゴ type=みず/いわ lv=50 sex=f hp=293 atk=151 def=48 spe=120 s_atk=69 s_def=115 moves=ほえる,テクスチャー,バトンタッチ,めざめるパワー happiness=34 hidden_power=あく/66 pp=9,10,9,7
+ライチュウ type=でんき lv=50 sex=m hp=161 atk=145 def=112 spe=108 s_atk=98 s_def=74 moves=テクスチャー,テクスチャー２,うらみ,へんしん hidden_power=じめん/66 pp=5,3,10,3
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 81/256 => no
+2p damage: 4/39 => 220
+
+turn 2
+choose: 1p=move4 2p=move3
+replace: 2p=2
+1p force_switch: 1
+
+turn 3
+choose: 1p=move1 2p=move2
+2p conversion: 4
+
+turn 4
+choose: 1p=move3 2p=move2
+1p accuracy: 112/256 => yes
+1p disable_turns: 6/7 => 6
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 12/256 => yes
+2p damage: 14/39 => 230
+1p crit: 9/256 => yes
+1p damage: 12/39 => 228
+
+turn 6
+choose: 1p=move3 2p=move1
+1p accuracy: 137/256 => yes
+2p force_switch: 2
+
+turn 7
+choose: 1p=move1 2p=switch2
+
+turn 8
+choose: 1p=move3 2p=switch1

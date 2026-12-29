@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ニドキング type=どく/じめん lv=50 sex=m hp=17 atk=134 def=56 spe=97 s_atk=128 s_def=90 item=せんせいのツメ moves=ナイトヘッド,のろい,やどりぎのタネ,ふきとばし happiness=114 hidden_power=あく/63
+カイリキー type=かくとう lv=100 sex=m hp=103 atk=2 def=999 spe=111 s_atk=2 s_def=999 moves=ちきゅうなげ,まきびし,はねる happiness=80 hidden_power=いわ/34
+エレキッド type=でんき lv=50 sex=m hp=139 atk=135 def=42 spe=50 s_atk=102 s_def=52 item=せんせいのツメ moves=とっしん,すなあらし,なみのり,こらえる hidden_power=みず/52
+エレキッド type=でんき lv=50 sex=m hp=104 atk=100 def=134 spe=54 s_atk=104 s_def=62 item=たべのこし moves=おいうち,でんじは,まきつく,やどりぎのタネ hidden_power=じめん/49
+
+party 2p: 2
+フーディン type=エスパー lv=15 sex=m hp=57 atk=47 def=102 spe=72 s_atk=98 s_def=48 moves=ちきゅうなげ,すなあらし,とっしん,なみのり hidden_power=くさ/42
+タッツー type=みず lv=100 sex=f hp=105 atk=5 def=999 spe=46 s_atk=5 s_def=999 item=きあいのハチマキ moves=ナイトヘッド,まきびし,ほのおのうず,はねる hidden_power=くさ/39
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 65/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 11/39 => 227
+2p trap_turns: 2/4 => 4
+replace: 1p=1
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move1
+1p protect: 145/255 => yes
+
+turn 7
+choose: 1p=move3 2p=move2
+1p quick_claw: 61/256 => no
+1p crit: 6/256 => yes
+1p damage: 35/39 => 251

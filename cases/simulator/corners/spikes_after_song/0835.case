@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+エレブー type=でんき lv=50 sex=f hp=16 atk=45 def=123 spe=35 s_atk=56 s_def=56 moves=ほろびのうた,バトンタッチ,とっしん,だいばくはつ hidden_power=ほのお/31
+クサイハナ type=くさ/どく lv=50 sex=m hp=189 atk=70 def=129 spe=105 s_atk=69 s_def=109 moves=はねる,でんじは,カウンター,がまん hidden_power=こおり/56
+キングラー type=みず lv=50 sex=m hp=105 atk=77 def=72 spe=45 s_atk=89 s_def=124 item=せんせいのツメ moves=のろい,どろぼう,ミラーコート,ほえる hidden_power=ほのお/69
+ニドラン♀ type=どく lv=50 sex=f hp=191 atk=119 def=51 spe=50 s_atk=67 s_def=76 item=きのみ moves=まきびし,やどりぎのタネ,ゆびをふる,どくどく hidden_power=どく/42
+
+party 2p: 3
+ヤンヤンマ type=ひこう/むし lv=14 sex=m hp=174 atk=64 def=102 spe=155 s_atk=57 s_def=79 moves=まきびし,ナイトヘッド,ほろびのうた,あやしいひかり happiness=242 hidden_power=どく/58
+サニーゴ type=みず/いわ lv=50 sex=m hp=111 atk=100 def=49 spe=127 s_atk=81 s_def=119 item=せんせいのツメ moves=はねる,ミラーコート,ふきとばし,きしかいせい hidden_power=くさ/54
+リザード type=ほのお lv=50 sex=m hp=65 atk=52 def=115 spe=72 s_atk=66 s_def=45 moves=ねむる,アンコール,バトンタッチ,ほろびのうた hidden_power=ひこう/39
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 245/256 => no
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+1p accuracy: 177/256 => yes
+replace: 1p=3
+
+turn 6
+choose: 1p=move1 2p=move2

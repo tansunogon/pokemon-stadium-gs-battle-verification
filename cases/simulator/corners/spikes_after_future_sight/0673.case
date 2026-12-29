@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ミニリュウ type=ドラゴン lv=50 sex=f hp=51 atk=111 def=99 spe=13 s_atk=89 s_def=17 item=きせきのみ moves=はねる,バトンタッチ,だいばくはつ,ゆびをふる happiness=48 hidden_power=いわ/44
+ミニリュウ type=ドラゴン lv=100 sex=f hp=12 atk=89 def=72 spe=115 s_atk=108 s_def=50 moves=ちきゅうなげ,まきつく,はらだいこ,どろぼう hidden_power=でんき/34
+パラス type=くさ/むし lv=50 sex=f hp=63 atk=78 def=75 spe=73 s_atk=140 s_def=82 item=せんせいのツメ moves=とっしん,じたばた,やどりぎのタネ,どくどく hidden_power=あく/49
+
+party 2p: 1
+ヤドラン type=みず/エスパー lv=50 sex=f hp=115 atk=104 def=80 spe=69 s_atk=745 s_def=50 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=64 hidden_power=じめん/49
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 35/39 => 251
+2p future_accuracy: 33/256 => yes
+replace: 1p=1
+replace: 1p=3
+
+turn 5
+choose: 1p=move2 2p=move1
+1p quick_claw: 51/256 => yes

@@ -1,0 +1,18 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=41 atk=112 def=49 spe=139 s_atk=117 s_def=97 moves=こらえる,じばく,ほろびのうた,のろい happiness=163 hidden_power=どく/41
+
+party 2p: 1
+ヘルガー type=ほのお/あく lv=50 sex=m hp=22 atk=51 def=91 spe=112 s_atk=135 s_def=95 item=きあいのハチマキ moves=すてみタックル,こらえる,やどりぎのタネ,みちづれ hidden_power=かくとう/59
+
+turn 1
+choose: 1p=move3 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move4
+1p crit: 131/256 => no
+1p damage: 1/39 => 217
+2p focus_band: 220/256 => no

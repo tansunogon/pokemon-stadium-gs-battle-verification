@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+バンギラス type=いわ/あく lv=50 sex=m hp=62 atk=101 def=130 spe=35 s_atk=58 s_def=65 item=きせきのみ moves=ほろびのうた,バトンタッチ,じばく,ちきゅうなげ happiness=112 hidden_power=くさ/68
+ベロリンガ type=ノーマル lv=55 sex=m hp=115 atk=112 def=139 spe=135 s_atk=138 s_def=48 moves=ちきゅうなげ,まきびし,じこさいせい,まもる hidden_power=でんき/69
+パラセクト type=くさ/むし lv=50 sex=m hp=64 atk=89 def=124 spe=90 s_atk=122 s_def=132 item=たべのこし moves=ほえる,へんしん,ふくろだたき,こらえる happiness=38 hidden_power=エスパー/55
+アリゲイツ type=みず lv=50 sex=m hp=196 atk=71 def=57 spe=68 s_atk=68 s_def=41 item=おうごんのみ moves=じこさいせい,いたみわけ,ミラーコート,はかいこうせん happiness=38 hidden_power=こおり/47
+
+party 2p: 4
+ポリゴン２ type=ノーマル lv=55 sex=none hp=56 atk=75 def=59 spe=92 s_atk=65 s_def=70 item=きあいのハチマキ moves=まきびし,ちきゅうなげ,バトンタッチ,たいあたり hidden_power=こおり/62
+グライガー type=じめん/ひこう lv=50 sex=f hp=188 atk=84 def=122 spe=124 s_atk=129 s_def=41 moves=はねる,じたばた,バトンタッチ,くろいまなざし hidden_power=ほのお/35
+オーダイル type=みず lv=50 sex=m hp=145 atk=68 def=122 spe=72 s_atk=115 s_def=93 item=たべのこし moves=きしかいせい,やどりぎのタネ,ほろびのうた,あさのひざし hidden_power=みず/38
+カブトプス type=みず/いわ lv=50 sex=m hp=84 atk=80 def=109 spe=96 s_atk=94 s_def=103 item=たべのこし moves=きしかいせい,どくどく,カウンター,じたばた hidden_power=ひこう/61
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=3 2p=4
+
+turn 5
+choose: 1p=move2 2p=move4
+
+turn 6
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p

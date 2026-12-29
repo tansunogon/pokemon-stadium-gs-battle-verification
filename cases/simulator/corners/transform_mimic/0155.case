@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 2
+マリル type=みず lv=50 sex=m hp=161 atk=75 def=118 spe=78 s_atk=156 s_def=71 moves=のろい,アンコール,ものまね,めざめるパワー hidden_power=いわ/54 pp=4,5,5,9
+バタフリー type=ひこう/むし lv=50 sex=m hp=147 atk=132 def=94 spe=99 s_atk=116 s_def=144 moves=みがわり,かなしばり,うらみ,テクスチャー２ hidden_power=じめん/67 pp=7,3,1,7
+
+party 2p: 3
+ゴルダック type=みず lv=50 sex=m hp=262 atk=148 def=75 spe=75 s_atk=67 s_def=78 moves=じこあんじ,みがわり,のろい,うらみ happiness=201 hidden_power=くさ/68 pp=9,10,9,1
+フシギバナ type=くさ/どく lv=50 sex=f hp=132 atk=60 def=88 spe=119 s_atk=113 s_def=43 moves=うらみ,ほえる,テクスチャー,たいあたり hidden_power=ゴースト/49 pp=7,9,4,6
+アリゲイツ type=みず lv=50 sex=m hp=178 atk=117 def=68 spe=142 s_atk=117 s_def=128 moves=スケッチ,バトンタッチ,つるぎのまい,うらみ hidden_power=むし/40 pp=1,6,1,6
+
+turn 1
+choose: 1p=move4 2p=move4
+1p crit: 252/256 => no
+1p damage: 20/39 => 236
+2p spite: 3/4 => 4
+
+turn 2
+choose: 1p=move3 2p=move3
+
+turn 3
+choose: 1p=move3 2p=move1
+1p spite: 3/4 => 4
+
+turn 4
+choose: 1p=move4 2p=move3
+1p crit: 85/256 => no
+1p damage: 1/39 => 217
+
+turn 5
+choose: 1p=move2 2p=switch2
+
+turn 6
+choose: 1p=move1 2p=move2
+2p force_switch: 2
+
+turn 7
+choose: 1p=switch1 2p=move2
+2p force_switch: 2
+
+turn 8
+choose: 1p=move3 2p=switch3

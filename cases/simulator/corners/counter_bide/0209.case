@@ -1,0 +1,81 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 2
+ガラガラ type=じめん lv=50 sex=f hp=236 atk=72 def=126 spe=137 s_atk=148 s_def=64 item=きあいのハチマキ moves=ふくろだたき,にどげり,めざめるパワー,なみのり hidden_power=いわ/49
+フシギバナ type=くさ/どく lv=50 sex=m hp=127 atk=101 def=57 spe=127 s_atk=133 s_def=135 item=きあいのハチマキ moves=ふくろだたき,みがわり,ちきゅうなげ,こらえる happiness=49 hidden_power=あく/62
+
+party 2p: 3
+ダグトリオ type=じめん lv=50 sex=m hp=254 atk=52 def=80 spe=106 s_atk=104 s_def=117 item=きあいのハチマキ moves=おいうち,たいあたり,じしん,ミラーコート hidden_power=こおり/60
+ポリゴン２ type=ノーマル lv=50 sex=none hp=300 atk=146 def=157 spe=43 s_atk=130 s_def=122 item=きあいのハチマキ moves=にどげり,たいあたり,ちきゅうなげ,のろい happiness=17 hidden_power=どく/44
+オオタチ type=ノーマル lv=50 sex=m hp=168 atk=121 def=114 spe=66 s_atk=42 s_def=62 item=ひかりのこな moves=みがわり,ちきゅうなげ,ミラーコート,ふくろだたき happiness=89 hidden_power=かくとう/66
+
+turn 1
+choose: 1p=move3 2p=move1
+1p crit: 87/256 => no
+1p damage: 9/39 => 225
+2p crit: 9/256 => yes
+2p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move4 2p=move2
+1p crit: 197/256 => no
+1p damage: 24/39 => 240
+2p crit: 16/256 => yes
+2p damage: 20/39 => 236
+2p accuracy: 161/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move1
+1p crit: 12/256 => yes
+1p damage: 32/39 => 248
+1p crit: 51/256 => no
+1p damage: 21/39 => 237
+2p crit: 165/256 => no
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 4/39 => 220
+2p crit: 17/256 => yes
+2p damage: 15/39 => 231
+2p secondary: 82/256 => no
+
+turn 5
+choose: 1p=move3 2p=move1
+1p crit: 7/256 => yes
+1p damage: 4/39 => 220
+2p crit: 54/256 => no
+2p damage: 19/39 => 235
+
+turn 6
+choose: 1p=move2 2p=switch3
+1p accuracy: 236/256 => no
+1p crit: 223/256 => no
+1p damage: 34/39 => 250
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 134/256 => yes
+1p crit: 88/256 => no
+1p damage: 30/39 => 246
+1p crit: 18/256 => no
+1p damage: 16/39 => 232
+2p crit: 15/256 => yes
+2p damage: 10/39 => 226
+2p crit: 18/256 => no
+2p damage: 2/39 => 218
+2p crit: 18/256 => no
+2p damage: 30/39 => 246
+
+turn 8
+choose: 1p=move2 2p=move2
+1p accuracy: 139/256 => yes
+1p crit: 1/256 => yes
+1p damage: 26/39 => 242
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+1p focus_band: 130/256 => no
+replace: 1p=2

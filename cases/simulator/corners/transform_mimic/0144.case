@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+パラセクト type=くさ/むし lv=50 sex=f hp=150 atk=44 def=155 spe=94 s_atk=83 s_def=85 moves=のろい,じこあんじ,うらみ,めざめるパワー hidden_power=くさ/37 pp=1,1,8,9
+ハガネール type=じめん/はがね lv=50 sex=m hp=172 atk=91 def=81 spe=134 s_atk=119 s_def=107 moves=ほえる,じこあんじ,バトンタッチ,かなしばり hidden_power=はがね/69 pp=9,10,8,1
+ランターン type=みず/でんき lv=50 sex=f hp=258 atk=73 def=46 spe=134 s_atk=72 s_def=66 moves=へんしん,かなしばり,スケッチ,アンコール hidden_power=みず/46 pp=3,4,1,5
+
+party 2p: 3
+サワムラー type=かくとう lv=50 sex=m hp=155 atk=146 def=57 spe=134 s_atk=109 s_def=137 moves=みがわり,へんしん,バトンタッチ,つるぎのまい hidden_power=はがね/57 pp=3,4,1,2
+ベトベトン type=どく lv=50 sex=m hp=197 atk=108 def=91 spe=78 s_atk=107 s_def=88 moves=うらみ,のろい,たいあたり,じこあんじ hidden_power=あく/64 pp=2,10,9,3
+コクーン type=どく/むし lv=50 sex=m hp=237 atk=45 def=117 spe=149 s_atk=104 s_def=139 moves=オウムがえし,バトンタッチ,つるぎのまい,めざめるパワー happiness=38 hidden_power=ほのお/62 pp=9,8,10,1
+
+turn 1
+choose: 1p=move3 2p=move2
+
+turn 2
+choose: 1p=move2 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 3
+choose: 1p=move4 2p=move4
+both speed_tie: 2/2 => 2p
+2p crit: 10/256 => yes
+2p damage: 18/39 => 234
+1p crit: 3/256 => yes
+1p damage: 10/39 => 226
+
+turn 4
+choose: 1p=move3 2p=move1
+both speed_tie: 2/2 => 2p
+1p spite: 4/4 => 5
+
+turn 5
+choose: 1p=move3 2p=move4
+2p crit: 9/256 => yes
+2p damage: 14/39 => 230
+
+turn 6
+choose: 1p=move1 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move2
+both speed_tie: 2/2 => 2p
+1p spite: 2/4 => 3
+
+turn 8
+choose: 1p=move3 2p=move3
+both speed_tie: 1/2 => 1p
+2p spite: 2/4 => 3

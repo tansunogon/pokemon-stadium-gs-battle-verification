@@ -1,0 +1,69 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+サンドパン type=じめん lv=50 sex=f hp=12 atk=157 def=139 spe=119 s_atk=155 s_def=41 moves=じばく,れんぞくパンチ,まきびし,みちづれ happiness=17 hidden_power=でんき/37
+ミュウツー type=エスパー lv=50 sex=none hp=40 atk=132 def=99 spe=156 s_atk=128 s_def=108 moves=じばく,みちづれ,まきびし,はかいこうせん hidden_power=ほのお/41
+ネイティ type=ひこう/エスパー lv=50 sex=m hp=23 atk=113 def=53 spe=65 s_atk=102 s_def=85 item=きあいのハチマキ moves=どくどく,みがわり,じばく,みちづれ hidden_power=かくとう/60
+
+party 2p: 3
+ゲンガー type=どく/ゴースト lv=50 sex=m hp=24 atk=43 def=153 spe=55 s_atk=154 s_def=64 item=せんせいのツメ moves=みがわり,れんぞくパンチ,みちづれ,はかいこうせん happiness=233 hidden_power=ドラゴン/69
+プテラ type=ひこう/いわ lv=50 sex=f hp=22 atk=106 def=68 spe=104 s_atk=65 s_def=64 item=せんせいのツメ moves=みちづれ,おいうち,はかいこうせん,れんぞくパンチ happiness=248 hidden_power=はがね/40
+カポエラー type=かくとう lv=50 sex=m hp=19 atk=138 def=145 spe=67 s_atk=111 s_def=76 moves=どくどく,みちづれ,おいうち,みらいよち happiness=236 hidden_power=いわ/38
+
+turn 1
+choose: 1p=move3 2p=move3
+2p quick_claw: 19/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move3
+2p quick_claw: 15/256 => yes
+1p crit: 1/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move3 2p=switch3
+
+turn 4
+choose: 1p=move4 2p=move4
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 114/256 => yes
+replace: 2p=2
+
+turn 5
+choose: 1p=none 2p=move4
+2p quick_claw: 93/256 => no
+2p accuracy: 103/256 => yes
+2p crit: 17/256 => yes
+2p damage: 34/39 => 250
+2p multi_hit: 2/8 => 2
+2p crit: 8/256 => yes
+2p damage: 36/39 => 252
+
+turn 6
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+replace: 1p=3 2p=1
+
+turn 7
+choose: 1p=move1 2p=move2
+2p quick_claw: 59/256 => yes
+2p accuracy: 123/256 => yes
+2p crit: 53/256 => no
+2p damage: 29/39 => 245
+2p multi_hit: 1/8 => 2
+2p crit: 61/256 => no
+2p damage: 34/39 => 250
+1p accuracy: 168/256 => yes
+
+turn 8
+choose: 1p=move2 2p=move4
+2p quick_claw: 45/256 => yes
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 91/256 => yes
+1p focus_band: 30/256 => yes

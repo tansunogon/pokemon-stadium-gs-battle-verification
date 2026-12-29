@@ -1,0 +1,23 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+リングマ type=ノーマル lv=50 sex=f hp=19 atk=85 def=76 spe=48 s_atk=93 s_def=106 moves=どくどく,みがわり,とっしん,ほろびのうた hidden_power=エスパー/49
+ウツボット type=くさ/どく lv=50 sex=f hp=65 atk=131 def=98 spe=150 s_atk=122 s_def=93 moves=じばく,じごくぐるま,どくどく,みがわり happiness=112 hidden_power=こおり/32
+
+party 2p: 1
+ヒトデマン type=みず lv=50 sex=none hp=18 atk=135 def=150 spe=116 s_atk=60 s_def=147 item=きあいのハチマキ moves=のろい,ほろびのうた,みらいよち,みがわり hidden_power=あく/42
+
+turn 1
+choose: 1p=move4 2p=move1
+
+turn 2
+choose: 1p=move4 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move1
+
+turn 4
+choose: 1p=move1 2p=move4
+1p accuracy: 81/256 => yes

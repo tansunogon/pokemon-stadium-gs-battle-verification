@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=310 atk=706 def=2 spe=712 s_atk=995 s_def=649 item=のろいのおふだ moves=おんがえし,れんぞくぎり,かみなり,マグニチュード hidden_power=じめん/70
+イトマル type=どく/むし lv=1 sex=m hp=405 atk=409 def=1 spe=997 s_atk=994 s_def=995 item=おうじゃのしるし moves=れんぞくぎり,なみのり,めざめるパワー,サイコウェーブ happiness=224 hidden_power=でんき/56
+
+party 2p: 3
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=813 atk=998 def=990 spe=516 s_atk=592 s_def=993 moves=ひかりのかべ,プレゼント,だいもんじ,あまごい happiness=125 hidden_power=ゴースト/37
+パラス type=くさ/むし lv=1 sex=f hp=699 atk=1 def=3 spe=2 s_atk=871 s_def=998 moves=まるくなる,あまごい,トリプルキック,きしかいせい happiness=8 hidden_power=じめん/32
+パラセクト type=くさ/むし lv=50 sex=f hp=955 atk=3 def=994 spe=990 s_atk=2 s_def=3 item=きのみジュース moves=ころがる,マグニチュード,ひかりのかべ,トリプルキック happiness=85 hidden_power=いわ/34
+
+turn 1
+choose: 1p=move3 2p=move3
+1p crit: 73/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 3/256 => yes
+2p crit: 15/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 139/256 => yes
+2p secondary: 14/256 => yes
+
+turn 2
+choose: 1p=move1 2p=switch2
+1p crit: 14/256 => yes
+1p damage: 26/39 => 242
+replace: 2p=3
+
+turn 3
+choose: 1p=move2 2p=switch1
+1p crit: 18/256 => no
+1p accuracy: 242/256 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p crit: 8/256 => yes
+1p magnitude: 30/256 => 5
+2p accuracy: 35/256 => yes
+2p crit: 5/256 => yes
+2p present: 127/256 => 80
+2p damage: 11/39 => 227
+replace: 1p=2
+
+turn 5
+choose: 1p=move4 2p=move3
+1p psywave: 1/1 => 1
+1p accuracy: 83/256 => yes
+1p kings_rock: 31/256 => no
+2p crit: 18/256 => no
+2p damage: 29/39 => 245
+2p accuracy: 206/256 => yes
+2p secondary: 18/256 => yes
+
+turn 6
+choose: 1p=move1 2p=move3
+1p crit: 204/256 => no
+1p accuracy: 243/256 => no
+2p crit: 46/256 => no
+2p damage: 39/39 => 255
+2p accuracy: 217/256 => no
+2p secondary: 26/256 => no
+
+turn 7
+choose: 1p=move2 2p=switch3
+1p crit: 110/256 => no
+1p damage: 23/39 => 239
+1p kings_rock: 140/256 => no
+
+turn 8
+choose: 1p=move2 2p=move3
+1p crit: 8/256 => yes
+1p damage: 18/39 => 234
+1p kings_rock: 24/256 => yes

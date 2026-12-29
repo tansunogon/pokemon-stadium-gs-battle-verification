@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=57 atk=72 def=92 spe=28 s_atk=100 s_def=77 item=きせきのみ moves=ほろびのうた,バトンタッチ,おいうち,ミラーコート hidden_power=あく/42
+ブルー type=ノーマル lv=50 sex=f hp=93 atk=83 def=140 spe=133 s_atk=95 s_def=59 moves=はねる,ミラーコート,ねむる,でんこうせっか happiness=50 hidden_power=じめん/55
+ブビィ type=ほのお lv=50 sex=m hp=77 atk=79 def=78 spe=58 s_atk=114 s_def=64 item=せんせいのツメ moves=ねむる,へんしん,アンコール,なみのり happiness=11 hidden_power=ドラゴン/61
+ツボツボ type=むし/いわ lv=50 sex=m hp=161 atk=73 def=138 spe=99 s_atk=40 s_def=127 item=たべのこし moves=ミラーコート,じばく,おいうち,でんこうせっか hidden_power=あく/59
+
+party 2p: 3
+ジュゴン type=みず/こおり lv=50 sex=f hp=175 atk=88 def=120 spe=167 s_atk=87 s_def=102 moves=まきびし,ちきゅうなげ,とっしん,ふきとばし hidden_power=どく/46
+ギャラドス type=みず/ひこう lv=50 sex=f hp=26 atk=140 def=120 spe=42 s_atk=81 s_def=80 item=たべのこし moves=はねる,ねむる,ふきとばし,はかいこうせん hidden_power=でんき/50
+ヨーギラス type=じめん/いわ lv=50 sex=m hp=140 atk=75 def=81 spe=42 s_atk=116 s_def=109 item=たべのこし moves=ちきゅうなげ,たいあたり,リフレクター,ほろびのうた happiness=124 hidden_power=むし/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=switch3
+1p crit: 185/256 => no
+1p damage: 4/39 => 220
+replace: 1p=4
+
+turn 6
+choose: 1p=move4 2p=move2
+1p crit: 11/256 => yes
+1p damage: 25/39 => 241
+2p crit: 219/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 80/256 => yes

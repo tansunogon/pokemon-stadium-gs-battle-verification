@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+メタモン type=ノーマル lv=100 sex=none hp=768 atk=994 def=3 spe=2 s_atk=996 s_def=375 item=やけたきのみ moves=あまごい,リフレクター,なみのり,にほんばれ happiness=63 hidden_power=エスパー/67
+ポリゴン type=ノーマル lv=50 sex=none hp=827 atk=992 def=995 spe=344 s_atk=514 s_def=997 item=ピンクのリボン moves=かみなり,たいあたり,きしかいせい,めざめるパワー hidden_power=かくとう/57
+トサキント type=みず lv=100 sex=f hp=431 atk=371 def=2 spe=1 s_atk=371 s_def=1 item=ふしぎなきのみ moves=ソーラービーム,だいもんじ,ころがる,あまごい happiness=253 hidden_power=エスパー/39
+
+party 2p: 3
+シードラ type=みず lv=100 sex=f hp=999 atk=3 def=506 spe=484 s_atk=999 s_def=33 item=やけたきのみ moves=まるくなる,たいあたり,プレゼント,つるぎのまい hidden_power=むし/32
+サンダース type=でんき lv=100 sex=m hp=953 atk=3 def=998 spe=999 s_atk=1 s_def=864 item=きのみジュース moves=かみなり,なみのり,だいもんじ,プレゼント hidden_power=ひこう/38
+ビリリダマ type=でんき lv=50 sex=none hp=701 atk=902 def=566 spe=652 s_atk=2 s_def=994 moves=はかいこうせん,じばく,にほんばれ,トリプルキック happiness=196 hidden_power=いわ/48
+
+turn 1
+choose: 1p=move1 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move4 2p=move4
+
+turn 4
+choose: 1p=move4 2p=switch2
+
+turn 5
+choose: 1p=switch2 2p=move4
+2p accuracy: 229/256 => yes
+2p crit: 247/256 => no
+2p present: 127/256 => 80
+2p damage: 1/39 => 217
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 139/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 218/256 => no
+2p secondary: 26/256 => no
+1p crit: 39/256 => no
+1p damage: 30/39 => 246
+
+turn 7
+choose: 1p=move3 2p=move2
+2p crit: 7/256 => yes
+
+turn 8
+choose: 1p=move1 2p=move2
+2p crit: 133/256 => no
+1p crit: 105/256 => no
+1p accuracy: 123/256 => yes
+1p secondary: 76/256 => yes
+1p damage: 39/39 => 255

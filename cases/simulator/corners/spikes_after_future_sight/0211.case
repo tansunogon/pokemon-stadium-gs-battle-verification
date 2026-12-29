@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+セレビィ type=くさ/エスパー lv=50 sex=none hp=57 atk=140 def=137 spe=26 s_atk=111 s_def=38 moves=はねる,バトンタッチ,ねむりごな,まきつく hidden_power=ひこう/54
+オドシシ type=ノーマル lv=10 sex=f hp=21 atk=88 def=79 spe=87 s_atk=129 s_def=114 moves=ちきゅうなげ,きしかいせい,ミラーコート,だましうち hidden_power=じめん/31
+メリープ type=でんき lv=50 sex=m hp=119 atk=104 def=111 spe=80 s_atk=48 s_def=43 item=おうごんのみ moves=ちきゅうなげ,ふきとばし,リフレクター,どろぼう hidden_power=でんき/57
+
+party 2p: 3
+ニューラ type=こおり/あく lv=50 sex=f hp=11 atk=57 def=102 spe=81 s_atk=407 s_def=74 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=205 hidden_power=あく/42
+タッツー type=みず lv=50 sex=m hp=149 atk=72 def=91 spe=124 s_atk=71 s_def=52 item=たべのこし moves=あやしいひかり,いたみわけ,アンコール,まきびし hidden_power=エスパー/64
+ゴローン type=じめん/いわ lv=50 sex=f hp=192 atk=66 def=126 spe=125 s_atk=115 s_def=136 item=きのみジュース moves=はかいこうせん,バトンタッチ,でんこうせっか,じこさいせい hidden_power=ゴースト/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move2 2p=move3
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move4
+2p future_damage: 29/39 => 245
+2p future_accuracy: 1/256 => yes
+replace: 1p=1
+replace: 1p=3 2p=2
+
+turn 5
+choose: 1p=move2 2p=move3
+1p force_switch: 3
+
+turn 6
+choose: 1p=move1 2p=move4

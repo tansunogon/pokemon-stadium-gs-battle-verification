@@ -1,0 +1,51 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+サンダース type=でんき lv=5 sex=m hp=27 atk=7 def=18 spe=23 s_atk=12 s_def=9 item=せんせいのツメ moves=ねむりごな,ソニックブーム,りゅうのいかり,たいあたり hidden_power=ほのお/53
+ミニリュウ type=ドラゴン lv=5 sex=f hp=33 atk=18 def=13 spe=19 s_atk=8 s_def=6 item=おうごんのみ moves=ねむりごな,りゅうのいかり,すなあらし,じばく hidden_power=じめん/45
+カブト type=みず/いわ lv=5 sex=m hp=34 atk=16 def=12 spe=13 s_atk=13 s_def=5 item=おうごんのみ moves=ねむりごな,みらいよち,まきびし,おいうち happiness=104 hidden_power=エスパー/44
+
+party 2p: 3
+ペルシアン type=ノーマル lv=5 sex=m hp=20 atk=18 def=21 spe=24 s_atk=9 s_def=24 item=みずたまリボン moves=すなあらし,みちづれ,みがわり,やどりぎのタネ happiness=92 hidden_power=あく/67
+ヘルガー type=ほのお/あく lv=5 sex=f hp=25 atk=12 def=18 spe=23 s_atk=17 s_def=17 item=ラッキーパンチ moves=すなあらし,じばく,りゅうのいかり,みらいよち hidden_power=ゴースト/45
+チコリータ type=くさ lv=5 sex=m hp=11 atk=24 def=21 spe=20 s_atk=21 s_def=22 item=やわらかいすな moves=じばく,おいうち,ソニックブーム,まきびし hidden_power=ひこう/56
+
+turn 1
+choose: 1p=move3 2p=switch2
+
+turn 2
+choose: 1p=move2 2p=switch3
+1p accuracy: 195/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move2
+1p quick_claw: 61/256 => no
+2p crit: 15/256 => yes
+2p damage: 37/39 => 253
+
+turn 4
+choose: 1p=move3 2p=move3
+1p quick_claw: 186/256 => no
+2p accuracy: 74/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move2
+1p quick_claw: 61/256 => no
+1p accuracy: 196/256 => yes
+2p crit: 129/256 => no
+2p damage: 36/39 => 252
+
+turn 6
+choose: 1p=move1 2p=switch2
+1p accuracy: 192/256 => no
+
+turn 7
+choose: 1p=switch2 2p=move1
+
+turn 8
+choose: 1p=move4 2p=move2
+2p crit: 61/256 => no
+2p damage: 21/39 => 237
+replace: 1p=3 2p=3

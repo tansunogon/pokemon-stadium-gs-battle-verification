@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+スリープ type=エスパー lv=48 sex=f hp=11 atk=119 def=57 spe=114 s_atk=45 s_def=73 moves=ナイトヘッド,こらえる,ちきゅうなげ,こうそくスピン happiness=92 hidden_power=あく/36
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=13 atk=139 def=124 spe=43 s_atk=79 s_def=63 moves=ちきゅうなげ,まきびし,バトンタッチ happiness=32 hidden_power=じめん/67
+
+party 2p: 2
+クラブ type=みず lv=10 sex=f hp=54 atk=52 def=135 spe=109 s_atk=130 s_def=99 item=たべのこし moves=ナイトヘッド,とっしん,でんこうせっか,みらいよち hidden_power=ゴースト/47
+ニョロボン type=みず/かくとう lv=10 sex=f hp=62 atk=123 def=64 spe=114 s_atk=96 s_def=134 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,バトンタッチ hidden_power=ほのお/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 1p=1
+replace: 1p=2
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 95/256 => no
+2p damage: 31/39 => 247

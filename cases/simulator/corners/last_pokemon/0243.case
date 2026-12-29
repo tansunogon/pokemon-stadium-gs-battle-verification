@@ -1,0 +1,16 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 2
+ブラッキー type=あく lv=50 sex=m hp=70 atk=83 def=45 spe=150 s_atk=158 s_def=106 moves=まきつく,だいばくはつ,みがわり,じごくぐるま happiness=163 hidden_power=こおり/66
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=28 atk=127 def=92 spe=119 s_atk=107 s_def=92 moves=とっしん,こらえる,だいばくはつ,みらいよち hidden_power=こおり/59
+
+party 2p: 1
+オドシシ type=ノーマル lv=50 sex=m hp=35 atk=58 def=89 spe=142 s_atk=76 s_def=53 item=きあいのハチマキ moves=まきつく,すなあらし,みらいよち,とっしん happiness=217 hidden_power=でんき/58
+
+turn 1
+choose: 1p=move2 2p=move4
+1p crit: 16/256 => yes
+1p damage: 7/39 => 223
+2p focus_band: 172/256 => no

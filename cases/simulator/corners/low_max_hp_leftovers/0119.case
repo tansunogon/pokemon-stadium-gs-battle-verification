@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 最大HPが 16 前後のポケモンの たべのこし
+rule: normal
+
+party 1p: 3
+ベイリーフ type=くさ lv=5 sex=f hp=14 atk=38 def=38 spe=57 s_atk=43 s_def=25 item=たべのこし moves=みねうち,すなあらし,まもる,はねる hidden_power=どく/39
+イトマル type=どく/むし lv=10 sex=f hp=18 atk=21 def=27 spe=8 s_atk=32 s_def=36 item=たべのこし moves=まきつく,すなあらし,みねうち,やどりぎのタネ hidden_power=こおり/48
+パラセクト type=くさ/むし lv=10 sex=f hp=15 atk=48 def=13 spe=11 s_atk=49 s_def=14 item=たべのこし moves=まもる,みがわり,すなあらし,はねる hidden_power=ゴースト/44
+
+party 2p: 3
+ペルシアン type=ノーマル lv=10 sex=m hp=16 atk=38 def=39 spe=35 s_atk=55 s_def=17 item=たべのこし moves=まもる,みがわり,みねうち,はねる hidden_power=むし/57
+サニーゴ type=みず/いわ lv=5 sex=f hp=14 atk=25 def=29 spe=33 s_atk=21 s_def=31 item=たべのこし moves=やどりぎのタネ,まきつく,まもる,はねる hidden_power=こおり/32
+パルシェン type=みず/こおり lv=10 sex=f hp=17 atk=5 def=18 spe=17 s_atk=35 s_def=19 item=たべのこし moves=やどりぎのタネ,みねうち,はねる,まもる hidden_power=ドラゴン/34
+
+turn 1
+choose: 1p=move2 2p=move3
+2p crit: 1/256 => yes
+2p damage: 12/39 => 228
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move1
+2p protect: 115/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move2
+1p protect: 75/255 => yes
+
+turn 4
+choose: 1p=move3 2p=move4
+
+turn 5
+choose: 1p=move4 2p=move4
+
+turn 6
+choose: 1p=move2 2p=move4
+
+turn 7
+choose: 1p=move1 2p=move2
+
+turn 8
+choose: 1p=move2 2p=move2

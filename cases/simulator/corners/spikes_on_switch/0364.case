@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: 交代・バトンタッチ・ほえる で出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+デンリュウ type=でんき lv=55 sex=m hp=17 atk=129 def=58 spe=131 s_atk=100 s_def=86 moves=ちきゅうなげ,ほえる,ゆびをふる,きしかいせい happiness=142 hidden_power=むし/58
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=69 atk=103 def=53 spe=66 s_atk=122 s_def=74 moves=ナイトヘッド,まきびし,はねる hidden_power=どく/43
+オドシシ type=ノーマル lv=50 sex=m hp=127 atk=83 def=103 spe=70 s_atk=82 s_def=47 item=たべのこし moves=まもる,こらえる,ミラーコート,がまん happiness=24 hidden_power=どく/52
+
+party 2p: 2
+ニューラ type=こおり/あく lv=15 sex=m hp=60 atk=55 def=106 spe=69 s_atk=112 s_def=140 item=きあいのハチマキ moves=ナイトヘッド,じたばた,いやしのすず,はらだいこ hidden_power=こおり/54
+サンダー type=でんき/ひこう lv=50 sex=none hp=59 atk=93 def=80 spe=116 s_atk=121 s_def=57 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,バトンタッチ hidden_power=ひこう/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=2
+
+turn 6
+choose: 1p=move1 2p=move1
+replace: 1p=1
+replace: 1p=3
+
+turn 7
+choose: 1p=move4 2p=move1
+1p bide_turns: 1/2 => 3

@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ズバット type=どく/ひこう lv=50 sex=f hp=67 atk=109 def=97 spe=83 s_atk=66 s_def=152 moves=まもる,みちづれ,まきつく,だいばくはつ hidden_power=ほのお/39
+
+party 2p: 1
+バタフリー type=ひこう/むし lv=50 sex=f hp=14 atk=70 def=140 spe=148 s_atk=158 s_def=41 moves=まもる,すなあらし,だいばくはつ,みちづれ happiness=77 hidden_power=はがね/38
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move4 2p=move2
+1p crit: 1/256 => yes
+1p damage: 13/39 => 229

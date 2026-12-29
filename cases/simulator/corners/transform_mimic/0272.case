@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: へんしん・ものまね・スケッチ のあとの技・PP・タイプ
+rule: normal
+
+party 1p: 3
+トゲピー type=ノーマル lv=50 sex=f hp=183 atk=139 def=115 spe=62 s_atk=155 s_def=47 moves=スケッチ,つるぎのまい,バトンタッチ,テクスチャー２ hidden_power=じめん/38 pp=1,4,8,6
+クサイハナ type=くさ/どく lv=50 sex=f hp=258 atk=160 def=113 spe=132 s_atk=124 s_def=52 moves=つるぎのまい,テクスチャー,じこあんじ,オウムがえし hidden_power=ほのお/46 pp=7,3,3,10
+コイル type=でんき/はがね lv=50 sex=none hp=259 atk=87 def=136 spe=83 s_atk=112 s_def=61 moves=めざめるパワー,テクスチャー２,スケッチ,へんしん hidden_power=はがね/34 pp=2,4,1,10
+
+party 2p: 2
+スリーパー type=エスパー lv=50 sex=m hp=205 atk=97 def=77 spe=114 s_atk=50 s_def=118 moves=かなしばり,たいあたり,バトンタッチ,アンコール hidden_power=じめん/70 pp=7,9,10,4
+ガルーラ type=ノーマル lv=50 sex=f hp=255 atk=144 def=72 spe=113 s_atk=90 s_def=116 moves=ものまね,じこあんじ,めざめるパワー,つるぎのまい hidden_power=あく/57 pp=2,7,5,8
+
+turn 1
+choose: 1p=move3 2p=move1
+2p accuracy: 141/256 => no
+replace: 1p=2
+
+turn 2
+choose: 1p=switch3 2p=move2
+2p crit: 17/256 => yes
+2p damage: 22/39 => 238
+2p accuracy: 242/256 => yes
+
+turn 3
+choose: 1p=move4 2p=switch2
+
+turn 4
+choose: 1p=move2 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 5
+choose: 1p=move4 2p=move2
+both speed_tie: 1/2 => 1p
+
+turn 6
+choose: 1p=move1 2p=move4
+both speed_tie: 1/2 => 1p
+
+turn 7
+choose: 1p=move1 2p=move4
+both speed_tie: 2/2 => 2p
+
+turn 8
+choose: 1p=switch1 2p=move4

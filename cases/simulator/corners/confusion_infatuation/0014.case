@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 2
+ゴルダック type=みず lv=50 sex=f hp=34 atk=139 def=47 spe=82 s_atk=82 s_def=78 moves=まもる,あやしいひかり,ねむる,がまん hidden_power=ゴースト/37
+キャタピー type=むし lv=50 sex=f hp=92 atk=158 def=95 spe=67 s_atk=58 s_def=122 item=おうじゃのしるし moves=ちょうおんぱ,ふみつけ,しんぴのまもり,ばくれつパンチ hidden_power=ひこう/49
+
+party 2p: 2
+ムチュール type=こおり/エスパー lv=50 sex=f hp=26 atk=152 def=129 spe=116 s_atk=141 s_def=159 moves=しんぴのまもり,バトンタッチ,ふみつけ,リフレクター happiness=228 hidden_power=むし/37
+ロコン type=ほのお lv=50 sex=f hp=92 atk=124 def=89 spe=144 s_atk=54 s_def=153 item=きせきのみ moves=いばる,しんぴのまもり,ばくれつパンチ,あやしいひかり happiness=236 hidden_power=エスパー/37
+
+turn 1
+choose: 1p=switch2 2p=move2
+replace: 2p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p accuracy: 230/256 => no
+1p accuracy: 195/256 => no
+
+turn 3
+choose: 1p=move2 2p=move1
+2p accuracy: 191/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+1p confusion: 1/2 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move1
+2p accuracy: 155/256 => yes
+2p confuse_turns: 4/4 => 5
+1p confusion: 1/2 => yes

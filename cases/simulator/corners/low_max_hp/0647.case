@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+オムスター type=みず/いわ lv=50 sex=m hp=26 atk=69 def=89 spe=146 s_atk=81 s_def=114 item=たべのこし moves=まきびし,みねうち,まきつく,みがわり hidden_power=こおり/62
+マルマイン type=でんき lv=5 sex=none hp=25 atk=77 def=52 spe=145 s_atk=98 s_def=49 item=たべのこし moves=どくどく,すなあらし,いたみわけ,どくのこな hidden_power=どく/62
+
+party 2p: 2
+クサイハナ type=くさ/どく lv=50 sex=m hp=20 atk=154 def=53 spe=102 s_atk=153 s_def=143 moves=どくのこな,あやしいひかり,のろい,みねうち happiness=172 hidden_power=ひこう/59
+デンリュウ type=でんき lv=50 sex=f hp=19 atk=160 def=90 spe=46 s_atk=114 s_def=123 moves=ねむりごな,あくむ,まきびし,まきつく happiness=226 hidden_power=はがね/36
+
+turn 1
+choose: 1p=move1 2p=move2
+2p confuse_turns: 1/4 => 2
+
+turn 2
+choose: 1p=move4 2p=switch2
+1p confusion: 2/2 => no
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 32/256 => no
+1p damage: 1/39 => 217
+
+turn 4
+choose: 1p=move2 2p=move2
+1p crit: 10/256 => yes
+1p damage: 13/39 => 229
+
+turn 5
+choose: 1p=move4 2p=move4
+2p accuracy: 17/256 => yes
+2p crit: 48/256 => no
+2p damage: 39/39 => 255
+2p trap_turns: 4/4 => 6
+
+turn 6
+choose: 1p=move3 2p=switch1
+1p accuracy: 188/256 => yes
+1p crit: 17/256 => yes
+1p damage: 26/39 => 242
+1p trap_turns: 1/4 => 3
+replace: 2p=2

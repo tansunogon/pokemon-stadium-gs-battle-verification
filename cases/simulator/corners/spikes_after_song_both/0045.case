@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ゴーリキー type=かくとう lv=50 sex=m hp=17 atk=73 def=40 spe=71 s_atk=89 s_def=72 item=せんせいのツメ moves=ほろびのうた,バトンタッチ,でんじは,まもる happiness=213 hidden_power=ゴースト/48
+バリヤード type=エスパー lv=10 sex=m hp=165 atk=106 def=89 spe=99 s_atk=139 s_def=76 moves=ナイトヘッド,まきびし,くろいまなざし,みがわり hidden_power=かくとう/57
+ムウマ type=ゴースト lv=50 sex=m hp=196 atk=96 def=58 spe=40 s_atk=103 s_def=128 item=たべのこし moves=どくどく,どろぼう,ギガドレイン,みらいよち happiness=219 hidden_power=あく/51
+
+party 2p: 3
+カメックス type=みず lv=14 sex=m hp=11 atk=119 def=52 spe=81 s_atk=136 s_def=72 item=せんせいのツメ moves=まきびし,ナイトヘッド,バトンタッチ,でんじは hidden_power=エスパー/64
+ドードー type=ノーマル/ひこう lv=50 sex=m hp=146 atk=62 def=59 spe=77 s_atk=47 s_def=103 moves=はねる,ギガドレイン,でんじは,どろぼう happiness=169 hidden_power=ゴースト/58
+シードラ type=みず lv=50 sex=f hp=123 atk=79 def=90 spe=77 s_atk=67 s_def=132 moves=きしかいせい,リフレクター,はらだいこ,じばく hidden_power=でんき/45
+
+turn 1
+choose: 1p=move1 2p=move1
+both claw_order: 1/2 => 1p
+1p quick_claw: 16/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+both claw_order: 1/2 => 1p
+1p quick_claw: 51/256 => yes
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+2p quick_claw: 246/256 => no
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move3 2p=move3
+1p quick_claw: 181/256 => no
+
+turn 6
+choose: 1p=move4 2p=move3
+1p protect: 57/255 => yes
+2p paralysis: 132/256 => no

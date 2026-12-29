@@ -1,0 +1,14 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ミュウツー type=エスパー lv=50 sex=none hp=19 atk=53 def=98 spe=103 s_atk=92 s_def=80 moves=じばく,だいばくはつ,のろい,おいうち hidden_power=エスパー/66
+
+party 2p: 1
+ウツボット type=くさ/どく lv=50 sex=f hp=56 atk=87 def=80 spe=68 s_atk=69 s_def=156 moves=みちづれ,みらいよち,ほろびのうた,じばく hidden_power=どく/31
+
+turn 1
+choose: 1p=move2 2p=move2
+1p crit: 12/256 => yes
+1p damage: 19/39 => 235

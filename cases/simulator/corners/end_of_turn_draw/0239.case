@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ニドクイン type=どく/じめん lv=50 sex=f hp=38 atk=148 def=94 spe=132 s_atk=120 s_def=109 moves=みらいよち,しめつける,まきつく,みねうち hidden_power=くさ/44
+
+party 2p: 1
+ミニリュウ type=ドラゴン lv=50 sex=f hp=58 atk=103 def=98 spe=74 s_atk=153 s_def=73 moves=うずしお,みらいよち,はねる,しめつける hidden_power=かくとう/44
+
+turn 1
+choose: 1p=move3 2p=move4
+1p accuracy: 200/256 => yes
+1p crit: 6/256 => yes
+1p damage: 22/39 => 238
+1p trap_turns: 3/4 => 5
+2p accuracy: 192/256 => no
+2p crit: 82/256 => no
+2p damage: 29/39 => 245
+
+turn 2
+choose: 1p=move1 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move3
+1p crit: 165/256 => no
+1p damage: 33/39 => 249
+
+turn 4
+choose: 1p=move1 2p=move1
+2p accuracy: 15/256 => yes
+2p crit: 15/256 => yes
+2p damage: 15/39 => 231
+2p trap_turns: 4/4 => 6
+1p future_damage: 23/39 => 239
+1p future_accuracy: 88/256 => yes
+2p future_damage: 3/39 => 219
+2p future_accuracy: 58/256 => yes

@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ライコウ type=でんき lv=50 sex=none hp=57 atk=94 def=85 spe=86 s_atk=78 s_def=79 item=せんせいのツメ moves=ちきゅうなげ,こらえる,ふくろだたき,ねむる hidden_power=エスパー/38
+パルシェン type=みず/こおり lv=14 sex=f hp=11 atk=89 def=56 spe=130 s_atk=108 s_def=86 item=きあいのハチマキ moves=ナイトヘッド,まきびし,とっしん,はねる hidden_power=ゴースト/32
+ハピナス type=ノーマル lv=50 sex=f hp=80 atk=72 def=50 spe=60 s_atk=95 s_def=69 moves=じばく,アンコール,まもる,こらえる hidden_power=いわ/33
+
+party 2p: 4
+ニョロモ type=みず lv=50 sex=f hp=57 atk=100 def=113 spe=54 s_atk=88 s_def=66 item=きあいのハチマキ moves=ナイトヘッド,はらだいこ,みちづれ,がまん hidden_power=はがね/31
+ルギア type=ひこう/エスパー lv=10 sex=none hp=15 atk=44 def=98 spe=127 s_atk=120 s_def=128 item=きあいのハチマキ moves=ちきゅうなげ,まきびし,たいあたり,はねる hidden_power=あく/39
+ピッピ type=ノーマル lv=50 sex=f hp=144 atk=129 def=58 spe=41 s_atk=81 s_def=87 item=きのみ moves=がまん,ねむる,バトンタッチ,みがわり happiness=160 hidden_power=でんき/70
+コイル type=でんき/はがね lv=50 sex=none hp=173 atk=55 def=41 spe=58 s_atk=40 s_def=83 item=きのみジュース moves=とっしん,みねうち,ちきゅうなげ,じばく hidden_power=でんき/46
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 61/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 1/39 => 217
+1p accuracy: 1/256 => yes
+2p focus_band: 204/256 => no
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+1p crit: 215/256 => no
+1p damage: 36/39 => 252

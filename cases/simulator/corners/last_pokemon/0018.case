@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ニドリーナ type=どく lv=50 sex=f hp=69 atk=86 def=47 spe=62 s_atk=128 s_def=78 moves=みらいよち,じばく,だいばくはつ,すなあらし happiness=16 hidden_power=じめん/62
+
+party 2p: 1
+ニョロモ type=みず lv=50 sex=f hp=36 atk=108 def=85 spe=125 s_atk=103 s_def=47 item=きあいのハチマキ moves=どくどく,ほろびのうた,すなあらし,とっしん hidden_power=こおり/43
+
+turn 1
+choose: 1p=move3 2p=move2
+1p crit: 2/256 => yes
+1p damage: 24/39 => 240
+2p focus_band: 74/256 => no

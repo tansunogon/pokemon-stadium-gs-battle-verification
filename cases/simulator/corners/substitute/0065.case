@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 3
+ネイティ type=ひこう/エスパー lv=50 sex=f hp=106 atk=155 def=114 spe=43 s_atk=118 s_def=144 item=おうじゃのしるし moves=みがわり,じばく,いたみわけ,どくどく hidden_power=いわ/44
+コクーン type=どく/むし lv=50 sex=m hp=54 atk=116 def=118 spe=57 s_atk=147 s_def=74 moves=どくどく,いたみわけ,みがわり,カウンター hidden_power=でんき/52
+フシギバナ type=くさ/どく lv=50 sex=m hp=62 atk=102 def=119 spe=118 s_atk=131 s_def=154 item=おうじゃのしるし moves=カウンター,どくどく,れんぞくパンチ,みがわり hidden_power=ひこう/61
+
+party 2p: 3
+フシギソウ type=くさ/どく lv=50 sex=m hp=60 atk=71 def=151 spe=97 s_atk=138 s_def=60 item=おうじゃのしるし moves=トリプルキック,ゆめくい,どくどく,みがわり hidden_power=ゴースト/58
+フリーザー type=こおり/ひこう lv=50 sex=none hp=35 atk=102 def=118 spe=140 s_atk=84 s_def=88 moves=みがわり,どくどく,カウンター,ゆめくい happiness=11 hidden_power=ゴースト/40
+オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=119 atk=107 def=73 spe=69 s_atk=46 s_def=76 moves=バトンタッチ,みがわり,いたみわけ,みだれづき hidden_power=かくとう/56
+
+turn 1
+choose: 1p=move1 2p=switch3
+
+turn 2
+choose: 1p=move2 2p=move3
+1p crit: 11/256 => yes
+1p damage: 17/39 => 233
+replace: 1p=3 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 37/256 => yes
+1p crit: 8/256 => yes
+1p damage: 36/39 => 252
+1p multi_hit: 6/8 => 3
+1p crit: 1/256 => yes
+1p damage: 15/39 => 231
+1p crit: 1/256 => yes
+1p damage: 11/39 => 227
+1p kings_rock: 170/256 => no
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 111/256 => yes
+1p crit: 223/256 => no
+1p damage: 1/39 => 217
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+1p accuracy: 87/256 => yes
+2p crit: 5/256 => yes
+2p damage: 25/39 => 241
+
+turn 6
+choose: 1p=move2 2p=move3
+1p accuracy: 216/256 => yes
+2p accuracy: 216/256 => yes
+
+turn 7
+choose: 1p=switch2 2p=move2
+2p crit: 99/256 => no
+2p damage: 37/39 => 253
+
+turn 8
+choose: 1p=move4 2p=move2
+2p crit: 9/256 => yes
+2p damage: 34/39 => 250

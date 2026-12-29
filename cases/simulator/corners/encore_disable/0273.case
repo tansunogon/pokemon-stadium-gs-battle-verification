@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: アンコール・かなしばり・うらみ と、PP が切れる技
+rule: normal
+
+party 1p: 3
+チョンチー type=みず/でんき lv=50 sex=m hp=228 atk=98 def=160 spe=94 s_atk=131 s_def=55 moves=たいあたり,へんしん,れんぞくぎり,あばれる hidden_power=あく/54 pp=1,3,2,4
+アリアドス type=どく/むし lv=50 sex=f hp=305 atk=51 def=58 spe=107 s_atk=81 s_def=53 item=ふしぎなきのみ moves=れんぞくぎり,あばれる,ソーラービーム,アンコール hidden_power=はがね/37 pp=4,3,4,2
+カメール type=みず lv=50 sex=m hp=295 atk=126 def=149 spe=62 s_atk=145 s_def=73 item=ふしぎなきのみ moves=いかり,ころがる,バトンタッチ,みがわり happiness=235 hidden_power=ひこう/49 pp=3,3,2,1
+
+party 2p: 2
+ライコウ type=でんき lv=50 sex=none hp=158 atk=104 def=87 spe=63 s_atk=149 s_def=113 item=ふしぎなきのみ moves=アンコール,オウムがえし,ものまね,あばれる happiness=191 hidden_power=かくとう/64 pp=4,1,4,3
+ラッキー type=ノーマル lv=50 sex=f hp=203 atk=135 def=112 spe=148 s_atk=76 s_def=87 moves=ものまね,バトンタッチ,ねごと,ほえる happiness=23 hidden_power=でんき/53 pp=2,3,2,2
+
+turn 1
+choose: 1p=move4 2p=switch2
+1p rampage_turns: 1/2 => 2
+1p crit: 245/256 => no
+1p damage: 8/39 => 224
+
+turn 2
+choose: 1p=none 2p=move4
+1p rampage_confuse: 1/2 => 2
+1p crit: 249/256 => no
+1p damage: 19/39 => 235
+2p force_switch: 2
+
+turn 3
+choose: 1p=move2 2p=move3
+1p rampage_turns: 2/2 => 3
+1p crit: 91/256 => no
+1p damage: 11/39 => 227
+
+turn 4
+choose: 1p=none 2p=switch1
+1p crit: 17/256 => yes
+1p damage: 36/39 => 252
+
+turn 5
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 81/256 => no
+1p damage: 19/39 => 235
+2p encore_turns: 4/4 => 6
+
+turn 6
+choose: 1p=move2 2p=switch2
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move2 2p=move3
+1p rampage_turns: 2/2 => 3
+1p crit: 13/256 => yes
+1p damage: 29/39 => 245
+
+turn 8
+choose: 1p=none 2p=move1
+1p crit: 63/256 => no
+1p damage: 12/39 => 228

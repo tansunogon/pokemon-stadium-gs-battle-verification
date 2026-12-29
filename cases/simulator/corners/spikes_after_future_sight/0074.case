@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ワンリキー type=かくとう lv=14 sex=m hp=11 atk=63 def=94 spe=159 s_atk=692 s_def=80 moves=まきびし,みらいよち,ちきゅうなげ,すなあらし hidden_power=ひこう/66
+ラプラス type=みず/こおり lv=50 sex=m hp=69 atk=44 def=102 spe=95 s_atk=125 s_def=126 moves=ふくろだたき,ほえる,みちづれ,すなあらし hidden_power=エスパー/61
+ワニノコ type=みず lv=50 sex=m hp=167 atk=89 def=118 spe=79 s_atk=41 s_def=55 item=きあいのハチマキ moves=ちきゅうなげ,こらえる,でんこうせっか,ミラーコート happiness=241 hidden_power=じめん/41
+
+party 2p: 4
+ライコウ type=でんき lv=50 sex=none hp=16 atk=89 def=86 spe=44 s_atk=93 s_def=26 item=きのみ moves=はねる,バトンタッチ,まもる,でんじは happiness=14 hidden_power=ゴースト/65
+カブト type=みず/いわ lv=10 sex=m hp=17 atk=64 def=76 spe=110 s_atk=97 s_def=115 moves=ナイトヘッド,まきつく,みらいよち,ちきゅうなげ hidden_power=いわ/64
+ギャラドス type=みず/ひこう lv=50 sex=f hp=89 atk=93 def=121 spe=43 s_atk=101 s_def=44 moves=ふきとばし,どろぼう,たいあたり,だいばくはつ hidden_power=いわ/45
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=157 atk=126 def=111 spe=41 s_atk=80 s_def=137 item=たべのこし moves=すなあらし,しんぴのまもり,バトンタッチ,きしかいせい hidden_power=ゴースト/40
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=switch2 2p=move1
+1p future_damage: 22/39 => 238
+1p future_accuracy: 63/256 => yes
+replace: 2p=1
+replace: 2p=4
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move2
+2p crit: 7/256 => yes
+2p damage: 25/39 => 241
+2p secondary: 97/256 => yes

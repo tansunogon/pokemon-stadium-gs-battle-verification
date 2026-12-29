@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+ガラガラ type=じめん lv=50 sex=f hp=97 atk=81 def=156 spe=74 s_atk=112 s_def=104 moves=まもる,みがわり,がまん,のろい happiness=151 hidden_power=ひこう/38 pp=1,0,1,1
+ゴーリキー type=かくとう lv=50 sex=f hp=180 atk=127 def=160 spe=109 s_atk=134 s_def=108 moves=ねむる,かなしばり,へんしん,こらえる happiness=237 hidden_power=かくとう/34 pp=0,0,0,1
+カメックス type=みず lv=50 sex=m hp=69 atk=114 def=51 spe=65 s_atk=52 s_def=102 moves=うらみ,アンコール,たいあたり,バトンタッチ hidden_power=みず/67 pp=0,1,0,1
+
+party 2p: 3
+キリンリキ type=ノーマル/エスパー lv=50 sex=m hp=90 atk=79 def=138 spe=93 s_atk=135 s_def=65 item=ふしぎなきのみ moves=がまん,ねむる,ものまね,みがわり hidden_power=あく/54 pp=1,2,0,1
+コイキング type=みず lv=50 sex=m hp=105 atk=80 def=71 spe=66 s_atk=70 s_def=90 moves=バトンタッチ,たいあたり,ねむる,のろい hidden_power=じめん/52 pp=0,0,1,1
+ポポッコ type=くさ/ひこう lv=50 sex=f hp=108 atk=67 def=90 spe=46 s_atk=100 s_def=99 moves=みがわり,たいあたり,まもる,みちづれ happiness=137 hidden_power=ほのお/37 pp=2,1,0,1
+
+turn 1
+choose: 1p=move1 2p=switch3
+
+turn 2
+choose: 1p=move4 2p=switch1
+
+turn 3
+choose: 1p=move3 2p=move1
+2p bide_turns: 1/2 => 3
+1p bide_turns: 1/2 => 3
+
+turn 4
+choose: 1p=struggle 2p=switch3
+
+turn 5
+choose: 1p=struggle 2p=move1
+
+turn 6
+choose: 1p=struggle 2p=move2
+1p crit: 18/256 => no
+1p damage: 8/39 => 224
+2p crit: 18/256 => no
+2p damage: 14/39 => 230
+2p accuracy: 238/256 => yes
+
+turn 7
+choose: 1p=struggle 2p=move4
+1p crit: 13/256 => yes
+1p damage: 1/39 => 217
+
+turn 8
+choose: 1p=struggle 2p=move1
+1p crit: 12/256 => yes
+1p damage: 8/39 => 224
+replace: 1p=2 2p=2

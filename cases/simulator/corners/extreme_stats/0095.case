@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+サンダー type=でんき/ひこう lv=100 sex=none hp=758 atk=3 def=797 spe=991 s_atk=991 s_def=991 item=しんぴのしずく moves=めざめるパワー,なみのり,マグニチュード,やつあたり hidden_power=はがね/66
+ダグトリオ type=じめん lv=100 sex=f hp=839 atk=148 def=1 spe=758 s_atk=331 s_def=1 item=のろいのおふだ moves=ころがる,かみなり,リフレクター,サイコウェーブ hidden_power=ほのお/39
+
+party 2p: 3
+ヌオー type=みず/じめん lv=100 sex=f hp=553 atk=2 def=2 spe=996 s_atk=332 s_def=885 item=おうじゃのしるし moves=プレゼント,れんぞくぎり,じばく,ソーラービーム hidden_power=みず/36
+ゲンガー type=どく/ゴースト lv=1 sex=f hp=824 atk=995 def=997 spe=3 s_atk=187 s_def=2 moves=おんがえし,だいもんじ,かみなり,れんぞくぎり happiness=173 hidden_power=いわ/40
+ヒトカゲ type=ほのお lv=1 sex=f hp=531 atk=570 def=997 spe=1 s_atk=1 s_def=2 item=おうじゃのしるし moves=やつあたり,ソーラービーム,ひかりのかべ,かみなり hidden_power=いわ/43
+
+turn 1
+choose: 1p=move2 2p=switch3
+1p crit: 14/256 => yes
+1p damage: 10/39 => 226
+replace: 2p=2
+
+turn 2
+choose: 1p=move2 2p=move4
+1p crit: 18/256 => no
+1p damage: 39/39 => 255
+replace: 2p=1
+
+turn 3
+choose: 1p=move3 2p=move1
+2p accuracy: 230/256 => no
+2p crit: 211/256 => no
+2p damage: 1/39 => 217
+1p crit: 139/256 => no
+1p magnitude: 129/256 => 7
+1p damage: 7/39 => 223
+
+turn 4
+choose: 1p=move3 2p=move3
+2p crit: 8/256 => yes
+2p damage: 25/39 => 241
+2p kings_rock: 6/256 => yes

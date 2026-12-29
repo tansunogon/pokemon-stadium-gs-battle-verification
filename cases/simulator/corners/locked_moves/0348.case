@@ -1,0 +1,72 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+ポポッコ type=くさ/ひこう lv=50 sex=m hp=341 atk=45 def=67 spe=97 s_atk=67 s_def=111 item=おうじゃのしるし moves=れんぞくぎり,ロケットずつき,ほえる,しんぴのまもり hidden_power=みず/67
+デリバード type=こおり/ひこう lv=50 sex=f hp=310 atk=62 def=124 spe=44 s_atk=103 s_def=53 item=きせきのみ moves=れんぞくぎり,ほえる,ころがる,あやしいひかり hidden_power=じめん/42
+
+party 2p: 2
+コラッタ type=ノーマル lv=50 sex=f hp=164 atk=83 def=149 spe=42 s_atk=93 s_def=93 item=おうじゃのしるし moves=アンコール,あばれる,あやしいひかり,げきりん hidden_power=くさ/44
+ピジョット type=ノーマル/ひこう lv=50 sex=f hp=159 atk=65 def=74 spe=117 s_atk=47 s_def=43 item=おうじゃのしるし moves=げきりん,あばれる,そらをとぶ,でんじは hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 17/256 => yes
+1p accuracy: 247/256 => no
+2p rampage_turns: 1/2 => 2
+2p crit: 162/256 => no
+2p damage: 12/39 => 228
+2p kings_rock: 213/256 => no
+
+turn 2
+choose: 1p=move3 2p=none
+2p rampage_confuse: 2/2 => 3
+2p crit: 3/256 => yes
+2p damage: 15/39 => 231
+2p kings_rock: 31/256 => no
+1p force_switch: 2
+
+turn 3
+choose: 1p=move2 2p=move1
+2p rampage_turns: 2/2 => 3
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+2p kings_rock: 24/256 => yes
+
+turn 4
+choose: 1p=switch2 2p=none
+2p crit: 14/256 => yes
+2p damage: 27/39 => 243
+2p kings_rock: 18/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 17/256 => yes
+2p damage: 36/39 => 252
+2p kings_rock: 135/256 => no
+
+turn 6
+choose: 1p=move1 2p=move4
+2p confusion: 2/2 => no
+1p paralysis: 28/256 => yes
+
+turn 7
+choose: 1p=move3 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 176/256 => no
+2p damage: 31/39 => 247
+2p kings_rock: 22/256 => yes
+
+turn 8
+choose: 1p=move1 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 152/256 => no
+2p damage: 27/39 => 243
+2p kings_rock: 152/256 => no
+1p paralysis: 150/256 => no
+1p crit: 26/256 => no
+1p accuracy: 242/256 => yes
+1p damage: 22/39 => 238
+1p kings_rock: 235/256 => no

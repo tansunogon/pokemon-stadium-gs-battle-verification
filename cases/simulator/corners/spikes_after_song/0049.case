@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+イシツブテ type=じめん/いわ lv=50 sex=f hp=57 atk=46 def=52 spe=28 s_atk=58 s_def=59 item=たべのこし moves=ほろびのうた,バトンタッチ,でんこうせっか,ねむりごな hidden_power=ドラゴン/43
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=154 atk=108 def=96 spe=56 s_atk=63 s_def=66 moves=はねる,ねむる,でんこうせっか,おいうち hidden_power=ゴースト/46
+
+party 2p: 2
+カブトプス type=みず/いわ lv=50 sex=m hp=135 atk=91 def=65 spe=141 s_atk=99 s_def=89 moves=まきびし,ちきゅうなげ,ねむる,バトンタッチ hidden_power=ほのお/36
+ニドラン♀ type=どく lv=50 sex=f hp=16 atk=44 def=133 spe=61 s_atk=60 s_def=73 item=おうごんのみ moves=はねる,ふくろだたき,しんぴのまもり,ほえる happiness=118 hidden_power=いわ/47
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 32/39 => 248
+
+turn 6
+choose: 1p=move1 2p=move1

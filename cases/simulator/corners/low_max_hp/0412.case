@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 2
+エアームド type=ひこう/はがね lv=50 sex=f hp=26 atk=93 def=50 spe=156 s_atk=63 s_def=81 item=たべのこし moves=まきつく,あさのひざし,やどりぎのタネ,みねうち happiness=206 hidden_power=いわ/36
+ピジョット type=ノーマル/ひこう lv=5 sex=f hp=39 atk=104 def=46 spe=152 s_atk=89 s_def=138 item=たべのこし moves=うずしお,はねる,どくのこな,みねうち hidden_power=でんき/48
+
+party 2p: 2
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=17 atk=72 def=117 spe=69 s_atk=46 s_def=78 moves=ほのおのうず,あくむ,すなあらし,にほんばれ happiness=13 hidden_power=いわ/34
+メリープ type=でんき lv=5 sex=m hp=34 atk=135 def=44 spe=56 s_atk=121 s_def=141 moves=あやしいひかり,あさのひざし,まきつく,はらだいこ hidden_power=こおり/52
+
+turn 1
+choose: 1p=move4 2p=move2
+1p crit: 17/256 => yes
+1p damage: 11/39 => 227
+
+turn 2
+choose: 1p=move2 2p=move3
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move1
+2p confuse_turns: 3/4 => 4
+
+turn 4
+choose: 1p=move1 2p=move1
+1p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes
+2p accuracy: 217/256 => no
+2p crit: 18/256 => no
+2p damage: 27/39 => 243
+
+turn 6
+choose: 1p=move2 2p=move3
+1p confusion: 2/2 => no
+2p accuracy: 130/256 => yes
+2p crit: 6/256 => yes
+2p damage: 5/39 => 221
+2p trap_turns: 1/4 => 3
+
+turn 7
+choose: 1p=move3 2p=move1
+1p accuracy: 191/256 => yes
+2p confuse_turns: 4/4 => 5
+
+turn 8
+choose: 1p=move2 2p=move3
+1p confusion: 1/2 => yes
+replace: 1p=1

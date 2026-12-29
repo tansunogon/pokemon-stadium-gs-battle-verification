@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=50 sex=m hp=11 atk=101 def=107 spe=115 s_atk=139 s_def=45 moves=まきびし,ちきゅうなげ,バトンタッチ,みらいよち hidden_power=くさ/54
+マグカルゴ type=ほのお/いわ lv=50 sex=f hp=165 atk=55 def=139 spe=99 s_atk=79 s_def=42 moves=はねる,アンコール,おいうち,やどりぎのタネ hidden_power=ほのお/34
+ピチュー type=でんき lv=50 sex=f hp=80 atk=86 def=49 spe=110 s_atk=128 s_def=112 item=おうごんのみ moves=はらだいこ,あさのひざし,こうそくスピン,たいあたり hidden_power=あく/38
+
+party 2p: 3
+エレキッド type=でんき lv=50 sex=m hp=57 atk=66 def=136 spe=49 s_atk=81 s_def=86 moves=ほろびのうた,バトンタッチ,おいうち,どくどく hidden_power=ドラゴン/54
+ブビィ type=ほのお lv=10 sex=m hp=134 atk=113 def=97 spe=160 s_atk=92 s_def=55 moves=ちきゅうなげ,まきびし,とっしん,ゆびをふる hidden_power=みず/57
+ネイティオ type=ひこう/エスパー lv=50 sex=f hp=145 atk=121 def=108 spe=40 s_atk=57 s_def=114 item=きのみジュース moves=まきつく,おいうち,じばく,じこさいせい hidden_power=ドラゴン/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+replace: 1p=3 2p=3
+
+turn 5
+choose: 1p=move3 2p=move4
+1p crit: 147/256 => no
+1p damage: 13/39 => 229
+
+turn 6
+choose: 1p=move4 2p=move3
+1p crit: 18/256 => no
+1p damage: 34/39 => 250
+1p accuracy: 238/256 => yes
+2p crit: 65/256 => no
+2p damage: 28/39 => 244

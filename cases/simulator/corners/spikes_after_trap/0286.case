@@ -1,0 +1,33 @@
+format: 1
+# 境目の場面: しめつける系 のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ニョロボン type=みず/かくとう lv=10 sex=m hp=16 atk=98 def=101 spe=111 s_atk=69 s_def=63 item=たべのこし moves=ナイトヘッド,みがわり,みねうち,だいばくはつ hidden_power=あく/70
+ルギア type=ひこう/エスパー lv=15 sex=none hp=16 atk=4 def=999 spe=57 s_atk=4 s_def=999 moves=ちきゅうなげ,まきびし,はねる happiness=133 hidden_power=ほのお/37
+
+party 2p: 3
+カメール type=みず lv=15 sex=m hp=11 atk=137 def=47 spe=114 s_atk=109 s_def=84 moves=ナイトヘッド,こうそくスピン,こらえる,しんぴのまもり hidden_power=みず/37
+パラセクト type=くさ/むし lv=14 sex=m hp=38 atk=5 def=999 spe=92 s_atk=5 s_def=999 moves=ちきゅうなげ,まきびし,からではさむ,はねる happiness=163 hidden_power=くさ/56
+ブルー type=ノーマル lv=50 sex=f hp=77 atk=50 def=101 spe=70 s_atk=108 s_def=82 item=せんせいのツメ moves=いたみわけ,ほえる,ちきゅうなげ,すなあらし hidden_power=いわ/41
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 2/2 => 2p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+2p accuracy: 1/256 => yes
+2p crit: 256/256 => no
+2p damage: 25/39 => 241
+2p trap_turns: 1/4 => 3
+replace: 1p=1

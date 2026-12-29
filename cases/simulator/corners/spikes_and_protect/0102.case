@@ -1,0 +1,53 @@
+format: 1
+# 境目の場面: まきびし で HP 0 のポケモンが倒れて、まもる・みきり・こらえる が次のターンに残る
+rule: normal
+
+party 1p: 4
+ゴース type=どく/ゴースト lv=100 sex=f hp=160 atk=85 def=91 spe=170 s_atk=105 s_def=62 moves=まきびし,ちきゅうなげ,どろぼう,ギガドレイン hidden_power=じめん/41
+カモネギ type=ノーマル/ひこう lv=50 sex=f hp=77 atk=48 def=64 spe=85 s_atk=98 s_def=100 moves=はねる,こらえる,ギガドレイン,まもる hidden_power=どく/46
+ニドキング type=どく/じめん lv=50 sex=m hp=160 atk=53 def=108 spe=55 s_atk=109 s_def=97 item=たべのこし moves=みがわり,だましうち,じたばた,まきつく hidden_power=エスパー/40
+キングドラ type=みず/ドラゴン lv=50 sex=f hp=76 atk=47 def=113 spe=119 s_atk=93 s_def=95 item=おうごんのみ moves=みねうち,とっしん,まきびし,おいうち happiness=208 hidden_power=くさ/41
+
+party 2p: 3
+カメックス type=みず lv=50 sex=m hp=114 atk=136 def=100 spe=40 s_atk=67 s_def=104 moves=ほろびのうた,バトンタッチ,ちきゅうなげ,いたみわけ hidden_power=くさ/64
+トサキント type=みず lv=50 sex=f hp=144 atk=98 def=58 spe=117 s_atk=121 s_def=125 moves=はねる,みらいよち,だいばくはつ,ねむりごな hidden_power=ドラゴン/33
+リザードン type=ほのお/ひこう lv=50 sex=m hp=67 atk=51 def=88 spe=137 s_atk=102 s_def=109 item=せんせいのツメ moves=ちきゅうなげ,みがわり,バトンタッチ,みちづれ hidden_power=むし/64
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=switch2 2p=move2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 2p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+1p protect: 15/255 => yes
+replace: 2p=3
+2p future_damage: 32/39 => 248
+2p future_accuracy: 229/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move2
+2p quick_claw: 201/256 => no
+1p crit: 256/256 => no
+1p damage: 36/39 => 252
+
+turn 7
+choose: 1p=move1 2p=move1
+2p quick_claw: 61/256 => no
+replace: 1p=4
+
+turn 8
+choose: 1p=move2 2p=move2
+2p quick_claw: 61/256 => no
+1p crit: 11/256 => yes
+1p damage: 31/39 => 247
+1p accuracy: 156/256 => yes

@@ -1,0 +1,61 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+フシギバナ type=くさ/どく lv=1 sex=m hp=316 atk=991 def=991 spe=993 s_atk=192 s_def=3 item=きあいのハチマキ moves=あまごい,リフレクター,ひかりのかべ,つるぎのまい happiness=183 hidden_power=いわ/49
+クロバット type=どく/ひこう lv=50 sex=f hp=640 atk=529 def=992 spe=991 s_atk=2 s_def=828 item=けむりだま moves=たいあたり,れんぞくぎり,トリプルキック,ソーラービーム happiness=25 hidden_power=ドラゴン/44
+サイホーン type=じめん/いわ lv=100 sex=f hp=398 atk=991 def=362 spe=330 s_atk=993 s_def=2 item=きのみ moves=ソーラービーム,ころがる,きしかいせい,トリプルキック hidden_power=ドラゴン/35
+
+party 2p: 3
+ニドキング type=どく/じめん lv=50 sex=m hp=659 atk=101 def=992 spe=2 s_atk=1 s_def=994 item=おうじゃのしるし moves=なみのり,ころがる,はかいこうせん,マグニチュード hidden_power=ドラゴン/59
+ウリムー type=こおり/じめん lv=50 sex=f hp=371 atk=662 def=993 spe=162 s_atk=581 s_def=103 item=こおったきのみ moves=まるくなる,あまごい,トリプルキック,やつあたり happiness=43 hidden_power=エスパー/42
+ラフレシア type=くさ/どく lv=100 sex=m hp=664 atk=2 def=3 spe=999 s_atk=994 s_def=990 moves=リフレクター,じばく,マグニチュード,なみのり hidden_power=くさ/70
+
+turn 1
+choose: 1p=move2 2p=move1
+2p crit: 54/256 => no
+2p damage: 30/39 => 246
+2p kings_rock: 31/256 => no
+
+turn 2
+choose: 1p=move1 2p=move1
+2p crit: 13/256 => yes
+2p damage: 27/39 => 243
+2p kings_rock: 7/256 => yes
+
+turn 3
+choose: 1p=move1 2p=move4
+2p crit: 17/256 => yes
+2p magnitude: 231/256 => 9
+2p damage: 9/39 => 225
+2p kings_rock: 33/256 => no
+
+turn 4
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 5
+choose: 1p=move2 2p=move4
+1p crit: 7/256 => yes
+1p accuracy: 242/256 => yes
+1p damage: 12/39 => 228
+2p crit: 93/256 => no
+2p damage: 7/39 => 223
+
+turn 6
+choose: 1p=switch3 2p=move3
+2p accuracy: 57/256 => yes
+2p crit: 58/256 => no
+2p damage: 39/39 => 255
+2p triple_kick: 2/3 => 2
+2p crit: 14/256 => yes
+2p damage: 38/39 => 254
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move4
+2p crit: 15/256 => yes
+2p damage: 1/39 => 217

@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: みらいよち のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ヤドラン type=みず/エスパー lv=11 sex=m hp=59 atk=140 def=126 spe=191 s_atk=715 s_def=98 moves=まきびし,みらいよち,ナイトヘッド,すなあらし happiness=245 hidden_power=ほのお/57
+ベトベトン type=どく lv=50 sex=m hp=135 atk=77 def=48 spe=42 s_atk=131 s_def=88 item=せんせいのツメ moves=はかいこうせん,みらいよち,のろい,ふきとばし hidden_power=かくとう/54
+
+party 2p: 4
+ヒマナッツ type=くさ lv=50 sex=m hp=12 atk=117 def=79 spe=56 s_atk=79 s_def=40 moves=はねる,バトンタッチ,ほろびのうた,へんしん hidden_power=はがね/55
+スイクン type=みず lv=50 sex=none hp=20 atk=68 def=84 spe=50 s_atk=105 s_def=113 moves=ちきゅうなげ,まきびし,こらえる,ミラーコート hidden_power=どく/42
+イノムー type=こおり/じめん lv=50 sex=f hp=198 atk=140 def=105 spe=127 s_atk=61 s_def=51 item=せんせいのツメ moves=まきびし,じこさいせい,はかいこうせん,ふくろだたき hidden_power=どく/36
+カメックス type=みず lv=50 sex=m hp=170 atk=120 def=131 spe=81 s_atk=135 s_def=119 item=きあいのハチマキ moves=だましうち,しんぴのまもり,やどりぎのタネ,はらだいこ hidden_power=はがね/51
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move2
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move1
+1p future_damage: 9/39 => 225
+1p future_accuracy: 48/256 => yes
+replace: 2p=1
+replace: 2p=3
+
+turn 5
+choose: 1p=move4 2p=move1
+2p quick_claw: 5/256 => yes
+replace: 1p=2
+
+turn 6
+choose: 1p=move4 2p=move2
+1p force_switch: 4

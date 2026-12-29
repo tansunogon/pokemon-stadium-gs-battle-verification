@@ -1,0 +1,46 @@
+format: 1
+# 境目の場面: リトルカップのルールと、レベルの低いポケモン
+rule: little_cup
+
+party 1p: 3
+エイパム type=ノーマル lv=5 sex=m hp=27 atk=9 def=15 spe=19 s_atk=10 s_def=10 item=おうごんのみ moves=じばく,まきびし,おいうち,ねむりごな happiness=41 hidden_power=かくとう/69
+フシギバナ type=くさ/どく lv=5 sex=m hp=38 atk=24 def=21 spe=25 s_atk=6 s_def=12 item=まがったスプーン moves=みがわり,おいうち,どくどく,ねむりごな happiness=88 hidden_power=あく/31
+サンド type=じめん lv=5 sex=m hp=36 atk=10 def=21 spe=10 s_atk=13 s_def=19 item=ながねぎ moves=どくどく,りゅうのいかり,じばく,すなあらし happiness=120 hidden_power=むし/57
+
+party 2p: 3
+リングマ type=ノーマル lv=5 sex=m hp=35 atk=19 def=15 spe=22 s_atk=15 s_def=24 item=けむりだま moves=どくどく,すなあらし,じばく,まきびし hidden_power=こおり/65
+ヤドキング type=みず/エスパー lv=5 sex=m hp=23 atk=12 def=9 spe=5 s_atk=13 s_def=21 item=きせきのタネ moves=すなあらし,みちづれ,どくどく,みらいよち happiness=123 hidden_power=あく/63
+トゲチック type=ノーマル/ひこう lv=5 sex=m hp=24 atk=15 def=21 spe=6 s_atk=8 s_def=7 item=のろいのおふだ moves=りゅうのいかり,みらいよち,やどりぎのタネ,じばく hidden_power=ドラゴン/44
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move2 2p=move2
+
+turn 3
+choose: 1p=move1 2p=move4
+1p crit: 85/256 => no
+1p damage: 36/39 => 252
+replace: 1p=2 2p=2
+
+turn 4
+choose: 1p=switch3 2p=move3
+2p accuracy: 229/256 => no
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 17/256 => yes
+1p damage: 15/39 => 231
+replace: 1p=2 2p=3
+
+turn 6
+choose: 1p=move1 2p=move2
+
+turn 7
+choose: 1p=move1 2p=move1
+
+turn 8
+choose: 1p=move1 2p=move1
+2p future_damage: 30/39 => 246
+2p future_accuracy: 208/256 => yes

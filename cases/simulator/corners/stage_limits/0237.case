@@ -1,0 +1,63 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 3
+カモネギ type=ノーマル/ひこう lv=50 sex=m hp=602 atk=135 def=122 spe=62 s_atk=99 s_def=144 moves=いやなおと,のろい,なみのり,はらだいこ hidden_power=あく/60
+ヤンヤンマ type=ひこう/むし lv=50 sex=m hp=580 atk=102 def=129 spe=107 s_atk=47 s_def=121 moves=なきごえ,はがねのつばさ,シャドーボール,バトンタッチ hidden_power=ひこう/51
+ネイティオ type=ひこう/エスパー lv=50 sex=m hp=504 atk=134 def=139 spe=109 s_atk=120 s_def=89 moves=はらだいこ,はがねのつばさ,かげぶんしん,ちいさくなる hidden_power=どく/61
+
+party 2p: 2
+キレイハナ type=くさ lv=50 sex=f hp=290 atk=44 def=56 spe=92 s_atk=103 s_def=146 moves=シャドーボール,なきごえ,げんしのちから,ちいさくなる hidden_power=ほのお/42
+ウリムー type=こおり/じめん lv=50 sex=m hp=549 atk=85 def=55 spe=72 s_atk=64 s_def=157 moves=バトンタッチ,ちいさくなる,はがねのつばさ,とける hidden_power=かくとう/57
+
+turn 1
+choose: 1p=move1 2p=move2
+1p accuracy: 195/256 => yes
+
+turn 2
+choose: 1p=move4 2p=switch2
+
+turn 3
+choose: 1p=move3 2p=move4
+1p crit: 99/256 => no
+1p damage: 19/39 => 235
+
+turn 4
+choose: 1p=move1 2p=move4
+1p accuracy: 16/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 39/39 => 255
+2p accuracy: 230/256 => no
+2p secondary: 1/256 => yes
+1p accuracy: 239/256 => no
+
+turn 6
+choose: 1p=move3 2p=move1
+replace: 2p=1
+1p crit: 6/256 => yes
+1p damage: 2/39 => 218
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 13/256 => yes
+2p damage: 20/39 => 236
+2p secondary: 26/256 => no
+1p accuracy: 110/256 => yes
+
+turn 8
+choose: 1p=move3 2p=move3
+2p crit: 2/256 => yes
+2p damage: 24/39 => 240
+2p secondary: 12/256 => yes
+1p crit: 137/256 => no
+1p damage: 6/39 => 222
+
+turn 9
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 9/39 => 225
+2p secondary: 26/256 => no

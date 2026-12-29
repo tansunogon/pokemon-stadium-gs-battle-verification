@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+ゴルバット type=どく/ひこう lv=50 sex=f hp=112 atk=123 def=121 spe=138 s_atk=86 s_def=70 moves=がまん,こらえる,ねごと,カウンター hidden_power=いわ/36 pp=0,1,0,0
+ムウマ type=ゴースト lv=50 sex=m hp=147 atk=60 def=117 spe=154 s_atk=52 s_def=119 item=ふしぎなきのみ moves=こらえる,たいあたり,かなしばり,のろい hidden_power=でんき/56 pp=1,1,1,0
+オムナイト type=みず/いわ lv=50 sex=m hp=180 atk=113 def=157 spe=75 s_atk=98 s_def=88 item=ふしぎなきのみ moves=アンコール,へんしん,みがわり,ものまね hidden_power=こおり/64 pp=0,0,2,2
+
+party 2p: 3
+ガーディ type=ほのお lv=50 sex=m hp=130 atk=94 def=51 spe=77 s_atk=82 s_def=140 moves=たいあたり,ねごと,こらえる,みがわり hidden_power=じめん/68 pp=1,0,1,0
+カイリキー type=かくとう lv=50 sex=f hp=95 atk=76 def=130 spe=115 s_atk=120 s_def=41 item=ふしぎなきのみ moves=みがわり,たいあたり,うらみ,まもる hidden_power=あく/39 pp=0,1,2,0
+メリープ type=でんき lv=50 sex=f hp=179 atk=145 def=129 spe=139 s_atk=87 s_def=118 item=ふしぎなきのみ moves=バトンタッチ,アンコール,おいうち,ねごと hidden_power=こおり/49 pp=0,0,1,2
+
+turn 1
+choose: 1p=move2 2p=move1
+1p protect: 178/255 => yes
+2p crit: 18/256 => no
+2p damage: 34/39 => 250
+2p accuracy: 100/256 => yes
+
+turn 2
+choose: 1p=struggle 2p=move3
+2p protect: 130/255 => yes
+1p crit: 17/256 => yes
+1p damage: 24/39 => 240
+
+turn 3
+choose: 1p=struggle 2p=struggle
+1p crit: 13/256 => yes
+1p damage: 9/39 => 225
+replace: 2p=2
+
+turn 4
+choose: 1p=struggle 2p=move2
+1p crit: 10/256 => yes
+1p damage: 33/39 => 249
+2p crit: 13/256 => yes
+2p damage: 34/39 => 250
+2p accuracy: 48/256 => yes
+
+turn 5
+choose: 1p=struggle 2p=move1
+1p crit: 17/256 => yes
+1p damage: 4/39 => 220
+
+turn 6
+choose: 1p=struggle 2p=move3
+1p crit: 18/256 => no
+1p damage: 3/39 => 219
+replace: 2p=3
+
+turn 7
+choose: 1p=struggle 2p=move3
+2p crit: 192/256 => no
+2p damage: 24/39 => 240
+1p crit: 204/256 => no
+1p damage: 10/39 => 226
+
+turn 8
+choose: 1p=struggle 2p=move4
+1p crit: 4/256 => yes
+1p damage: 4/39 => 220
+replace: 1p=3

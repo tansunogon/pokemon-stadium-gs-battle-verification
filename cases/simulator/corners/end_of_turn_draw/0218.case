@@ -1,0 +1,26 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ポリゴン２ type=ノーマル lv=50 sex=none hp=33 atk=67 def=120 spe=77 s_atk=75 s_def=94 moves=まきびし,ナイトヘッド,みらいよち,うずしお hidden_power=はがね/66
+
+party 2p: 1
+マダツボミ type=くさ/どく lv=50 sex=f hp=20 atk=98 def=109 spe=142 s_atk=131 s_def=83 moves=みらいよち,ナイトヘッド,まきびし,みねうち hidden_power=でんき/49
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=move3 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p accuracy: 37/256 => yes
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+1p trap_turns: 4/4 => 6
+1p future_damage: 14/39 => 230
+1p future_accuracy: 189/256 => yes
+2p future_damage: 25/39 => 241
+2p future_accuracy: 73/256 => yes

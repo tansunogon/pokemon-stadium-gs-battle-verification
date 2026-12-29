@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ニドラン♀ type=どく lv=50 sex=f hp=17 atk=105 def=105 spe=30 s_atk=103 s_def=139 item=きのみジュース moves=ほろびのうた,バトンタッチ,アンコール,すなあらし happiness=72 hidden_power=あく/31
+ドードリオ type=ノーマル/ひこう lv=50 sex=f hp=186 atk=65 def=134 spe=88 s_atk=107 s_def=88 moves=はねる,アンコール,すなあらし,ねむる hidden_power=みず/31
+
+party 2p: 2
+セレビィ type=くさ/エスパー lv=16 sex=none hp=141 atk=84 def=101 spe=149 s_atk=126 s_def=47 moves=まきびし,ナイトヘッド,ゆびをふる,いたみわけ happiness=166 hidden_power=ひこう/51
+アリアドス type=どく/むし lv=50 sex=f hp=132 atk=68 def=58 spe=67 s_atk=88 s_def=125 item=きのみ moves=はねる,あやしいひかり,ゆびをふる,ねむりごな happiness=253 hidden_power=ほのお/33
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move4 2p=move2
+2p confuse_turns: 1/4 => 2
+1p confusion: 1/2 => yes

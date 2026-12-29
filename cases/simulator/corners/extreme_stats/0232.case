@@ -1,0 +1,81 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+ヘルガー type=ほのお/あく lv=50 sex=m hp=719 atk=165 def=758 spe=1 s_atk=85 s_def=992 moves=あまごい,はかいこうせん,ころがる,サイコウェーブ hidden_power=いわ/62
+イシツブテ type=じめん/いわ lv=50 sex=f hp=954 atk=993 def=2 spe=435 s_atk=659 s_def=993 item=おうじゃのしるし moves=じばく,あまごい,にほんばれ,だいもんじ happiness=89 hidden_power=ひこう/33
+サンダー type=でんき/ひこう lv=50 sex=none hp=828 atk=3 def=2 spe=996 s_atk=998 s_def=602 item=きせきのタネ moves=かみなり,マグニチュード,あまごい,おんがえし hidden_power=かくとう/37
+
+party 2p: 3
+ベトベトン type=どく lv=50 sex=m hp=465 atk=3 def=996 spe=999 s_atk=978 s_def=214 item=おうじゃのしるし moves=プレゼント,まるくなる,はかいこうせん,じばく hidden_power=かくとう/67
+スターミー type=みず/エスパー lv=50 sex=none hp=566 atk=2 def=994 spe=2 s_atk=168 s_def=995 item=たべのこし moves=だいもんじ,プレゼント,マグニチュード,おんがえし hidden_power=どく/46
+ウツボット type=くさ/どく lv=50 sex=f hp=962 atk=262 def=1 spe=993 s_atk=3 s_def=995 item=メタルコート moves=はかいこうせん,まるくなる,あまごい,ソーラービーム hidden_power=くさ/42
+
+turn 1
+choose: 1p=move1 2p=move4
+2p crit: 2/256 => yes
+2p damage: 21/39 => 237
+2p kings_rock: 151/256 => no
+replace: 2p=2
+
+turn 2
+choose: 1p=move3 2p=move3
+2p crit: 10/256 => yes
+2p magnitude: 197/256 => 8
+2p damage: 10/39 => 226
+1p crit: 15/256 => yes
+1p accuracy: 206/256 => yes
+1p damage: 25/39 => 241
+
+turn 3
+choose: 1p=none 2p=move4
+2p crit: 7/256 => yes
+2p damage: 26/39 => 242
+1p crit: 4/256 => yes
+1p accuracy: 44/256 => yes
+1p damage: 15/39 => 231
+
+turn 4
+choose: 1p=none 2p=move3
+2p crit: 17/256 => yes
+2p magnitude: 162/256 => 7
+2p damage: 6/39 => 222
+1p crit: 18/256 => no
+1p accuracy: 215/256 => yes
+1p damage: 34/39 => 250
+
+turn 5
+choose: 1p=none 2p=move2
+2p accuracy: 229/256 => yes
+2p crit: 18/256 => no
+2p present: 161/256 => 80
+2p damage: 15/39 => 231
+1p crit: 15/256 => yes
+1p accuracy: 181/256 => yes
+1p damage: 14/39 => 230
+
+turn 6
+choose: 1p=none 2p=move4
+2p crit: 217/256 => no
+2p damage: 39/39 => 255
+1p crit: 132/256 => no
+1p accuracy: 25/256 => yes
+1p damage: 8/39 => 224
+
+turn 7
+choose: 1p=switch2 2p=move1
+2p crit: 13/256 => yes
+2p damage: 21/39 => 237
+2p accuracy: 211/256 => yes
+2p secondary: 62/256 => no
+
+turn 8
+choose: 1p=move4 2p=move3
+1p crit: 3/256 => yes
+1p damage: 12/39 => 228
+1p accuracy: 216/256 => yes
+1p secondary: 8/256 => yes
+2p crit: 188/256 => no
+2p magnitude: 77/256 => 6
+2p damage: 1/39 => 217

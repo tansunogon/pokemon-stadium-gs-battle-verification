@@ -1,0 +1,64 @@
+format: 1
+# 境目の場面: こんらん・メロメロ・まひ が重なるときと、自分への攻撃
+rule: normal
+
+party 1p: 3
+キュウコン type=ほのお lv=50 sex=f hp=101 atk=82 def=149 spe=150 s_atk=158 s_def=144 item=おうじゃのしるし moves=ちょうおんぱ,ばくれつパンチ,メロメロ,あばれる hidden_power=はがね/42
+ライコウ type=でんき lv=50 sex=none hp=101 atk=138 def=77 spe=145 s_atk=97 s_def=151 item=おうじゃのしるし moves=まもる,あやしいひかり,バトンタッチ,ふみつけ hidden_power=ほのお/49
+ベトベトン type=どく lv=50 sex=f hp=94 atk=141 def=90 spe=55 s_atk=86 s_def=49 moves=まもる,でんじは,あばれる,いばる hidden_power=ほのお/33
+
+party 2p: 3
+ブビィ type=ほのお lv=50 sex=m hp=51 atk=114 def=91 spe=92 s_atk=116 s_def=90 moves=まもる,ふみつけ,ばくれつパンチ,しんぴのまもり hidden_power=どく/61
+ヤドラン type=みず/エスパー lv=50 sex=f hp=64 atk=97 def=56 spe=114 s_atk=140 s_def=82 item=おうじゃのしるし moves=でんじは,みがわり,あばれる,しんぴのまもり hidden_power=かくとう/41
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=91 atk=80 def=76 spe=83 s_atk=69 s_def=134 moves=ちょうおんぱ,がまん,でんじは,あばれる happiness=117 hidden_power=ゴースト/61
+
+turn 1
+choose: 1p=move2 2p=move1
+2p protect: 4/255 => yes
+1p crit: 15/256 => yes
+1p damage: 29/39 => 245
+1p secondary: 72/256 => yes
+
+turn 2
+choose: 1p=move1 2p=move4
+1p accuracy: 121/256 => yes
+1p confuse_turns: 4/4 => 5
+2p confusion: 1/2 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 18/39 => 234
+1p accuracy: 27/256 => yes
+1p secondary: 161/256 => yes
+replace: 2p=2
+
+turn 4
+choose: 1p=move4 2p=move2
+1p rampage_turns: 2/2 => 3
+1p crit: 126/256 => no
+1p damage: 3/39 => 219
+1p kings_rock: 31/256 => no
+
+turn 5
+choose: 1p=none 2p=move3
+1p crit: 10/256 => yes
+1p damage: 9/39 => 225
+replace: 2p=3
+
+turn 6
+choose: 1p=none 2p=move1
+1p rampage_confuse: 1/2 => 2
+1p crit: 5/256 => yes
+1p damage: 38/39 => 254
+1p kings_rock: 132/256 => no
+2p accuracy: 140/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+1p confusion: 1/2 => yes
+
+turn 8
+choose: 1p=move3 2p=move2
+2p bide_turns: 1/2 => 3
+1p paralysis: 27/256 => yes

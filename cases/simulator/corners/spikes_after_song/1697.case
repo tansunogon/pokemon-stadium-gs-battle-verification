@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=57 atk=113 def=77 spe=32 s_atk=51 s_def=91 item=たべのこし moves=ほろびのうた,バトンタッチ,こらえる,みらいよち hidden_power=ゴースト/56
+ツボツボ type=むし/いわ lv=50 sex=m hp=91 atk=108 def=51 spe=58 s_atk=71 s_def=132 moves=はねる,じばく,こうそくスピン,まきびし hidden_power=こおり/69
+ズバット type=どく/ひこう lv=50 sex=f hp=165 atk=136 def=137 spe=64 s_atk=78 s_def=110 item=せんせいのツメ moves=アンコール,あさのひざし,じたばた,バトンタッチ happiness=111 hidden_power=ドラゴン/34
+ニドラン♂ type=どく lv=50 sex=m hp=152 atk=130 def=89 spe=92 s_atk=118 s_def=109 moves=へんしん,だましうち,ゆびをふる,ねむる hidden_power=かくとう/57
+
+party 2p: 3
+サンダース type=でんき lv=50 sex=f hp=122 atk=56 def=51 spe=189 s_atk=100 s_def=116 moves=まきびし,ナイトヘッド,ミラーコート,ちきゅうなげ hidden_power=じめん/37
+ブビィ type=ほのお lv=50 sex=m hp=179 atk=97 def=135 spe=74 s_atk=132 s_def=115 item=きのみ moves=はねる,アンコール,とっしん,じたばた happiness=239 hidden_power=こおり/54
+ヒトカゲ type=ほのお lv=50 sex=m hp=68 atk=103 def=105 spe=68 s_atk=120 s_def=130 item=おうごんのみ moves=とっしん,ギガドレイン,ねむる,ミラーコート hidden_power=ドラゴン/52
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move2
+replace: 1p=4
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 191/256 => no
+2p damage: 21/39 => 237
+2p accuracy: 207/256 => yes

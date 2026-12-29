@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+バルキー type=かくとう lv=50 sex=m hp=13 atk=118 def=80 spe=46 s_atk=89 s_def=71 item=おうごんのみ moves=ほろびのうた,バトンタッチ,いたみわけ,ふきとばし hidden_power=いわ/61
+グライガー type=じめん/ひこう lv=50 sex=f hp=60 atk=44 def=72 spe=109 s_atk=118 s_def=128 moves=はねる,アンコール,ねむりごな,だましうち hidden_power=じめん/39
+サンドパン type=じめん lv=50 sex=m hp=113 atk=85 def=122 spe=52 s_atk=79 s_def=85 item=きせきのみ moves=みがわり,カウンター,あさのひざし,すなあらし hidden_power=ひこう/69
+パウワウ type=みず lv=50 sex=f hp=123 atk=132 def=43 spe=94 s_atk=117 s_def=131 item=きあいのハチマキ moves=みがわり,まきびし,なみのり,ふきとばし happiness=147 hidden_power=じめん/43
+
+party 2p: 3
+スターミー type=みず/エスパー lv=12 sex=none hp=100 atk=115 def=83 spe=142 s_atk=58 s_def=95 moves=まきびし,ナイトヘッド,いやしのすず,ゆびをふる happiness=229 hidden_power=ほのお/66
+バンギラス type=いわ/あく lv=50 sex=m hp=119 atk=50 def=99 spe=124 s_atk=77 s_def=50 item=せんせいのツメ moves=はねる,ねむる,バトンタッチ,みらいよち happiness=148 hidden_power=ドラゴン/59
+ウリムー type=こおり/じめん lv=50 sex=m hp=109 atk=125 def=58 spe=87 s_atk=125 s_def=69 item=おうごんのみ moves=じたばた,すなあらし,とっしん,おいうち hidden_power=かくとう/53
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 5/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move3
+2p quick_claw: 222/256 => no
+replace: 2p=3
+replace: 1p=4
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 235/256 => no
+2p damage: 1/39 => 217
+2p accuracy: 80/256 => yes
+1p force_switch: 1

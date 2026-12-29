@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+アリアドス type=どく/むし lv=50 sex=f hp=493 atk=42 def=84 spe=140 s_atk=132 s_def=103 moves=こうそくいどう,なきごえ,すなかけ,くろいきり hidden_power=じめん/32
+サイホーン type=じめん/いわ lv=50 sex=f hp=315 atk=138 def=44 spe=145 s_atk=145 s_def=109 moves=はらだいこ,オーロラビーム,のろい,こうそくいどう hidden_power=ドラゴン/37
+
+party 2p: 2
+エンテイ type=ほのお lv=50 sex=none hp=261 atk=53 def=120 spe=137 s_atk=129 s_def=72 moves=たいあたり,あまえる,いやなおと,サイコキネシス hidden_power=じめん/32
+ナッシー type=くさ/エスパー lv=50 sex=f hp=417 atk=132 def=143 spe=104 s_atk=128 s_def=72 moves=はらだいこ,しろいきり,じこあんじ,とける hidden_power=むし/42
+
+turn 1
+choose: 1p=move1 2p=switch2
+
+turn 2
+choose: 1p=move1 2p=move3
+
+turn 3
+choose: 1p=move1 2p=move2
+
+turn 4
+choose: 1p=move4 2p=move4
+
+turn 5
+choose: 1p=switch2 2p=move4
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move1
+
+turn 8
+choose: 1p=move3 2p=switch1
+
+turn 9
+choose: 1p=move2 2p=move4
+1p crit: 108/256 => no
+1p damage: 32/39 => 248
+1p secondary: 26/256 => no
+2p crit: 120/256 => no
+2p damage: 28/39 => 244
+2p secondary: 25/256 => yes

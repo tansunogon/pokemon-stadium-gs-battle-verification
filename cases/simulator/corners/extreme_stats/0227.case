@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+マンタイン type=みず/ひこう lv=1 sex=f hp=359 atk=2 def=1 spe=3 s_atk=1 s_def=23 item=きのみジュース moves=れんぞくぎり,おんがえし,かみなり,マグニチュード hidden_power=ドラゴン/34
+ウインディ type=ほのお lv=50 sex=f hp=658 atk=919 def=994 spe=993 s_atk=302 s_def=3 item=とけないこおり moves=サイコウェーブ,マグニチュード,まるくなる,なみのり hidden_power=くさ/42
+
+party 2p: 2
+ポリゴン type=ノーマル lv=1 sex=none hp=915 atk=812 def=1 spe=997 s_atk=2 s_def=2 item=きあいのハチマキ moves=なみのり,ころがる,れんぞくぎり,プレゼント happiness=129 hidden_power=ドラゴン/67
+カモネギ type=ノーマル/ひこう lv=1 sex=m hp=375 atk=3 def=2 spe=990 s_atk=3 s_def=2 item=せんせいのツメ moves=にほんばれ,はかいこうせん,あまごい,じばく happiness=207 hidden_power=くさ/54
+
+turn 1
+choose: 1p=move2 2p=move4
+2p accuracy: 249/256 => no
+2p crit: 83/256 => no
+2p damage: 1/39 => 217
+1p crit: 4/256 => yes
+1p damage: 29/39 => 245
+
+turn 2
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p accuracy: 179/256 => yes
+2p damage: 14/39 => 230
+1p crit: 17/256 => yes
+1p accuracy: 218/256 => yes
+1p damage: 21/39 => 237
+
+turn 3
+choose: 1p=move2 2p=move2
+2p crit: 98/256 => no
+2p accuracy: 35/256 => yes
+2p damage: 6/39 => 222
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=none
+2p crit: 120/256 => no
+2p accuracy: 230/256 => no
+1p psywave: 26/75 => 26
+1p accuracy: 227/256 => no
+
+turn 5
+choose: 1p=move3 2p=move2
+2p crit: 9/256 => yes
+2p accuracy: 36/256 => yes
+2p damage: 38/39 => 254
+
+turn 6
+choose: 1p=move4 2p=none
+2p crit: 13/256 => yes
+2p accuracy: 164/256 => yes
+2p damage: 16/39 => 232
+1p crit: 5/256 => yes
+1p damage: 6/39 => 222
+
+turn 7
+choose: 1p=move2 2p=none
+2p crit: 14/256 => yes
+2p accuracy: 237/256 => no
+1p crit: 132/256 => no
+1p magnitude: 141/256 => 7
+1p damage: 30/39 => 246
+2p focus_band: 2/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+2p crit: 209/256 => no
+2p damage: 39/39 => 255
+1p crit: 17/256 => yes
+1p damage: 30/39 => 246
+2p focus_band: 169/256 => no
+replace: 2p=2

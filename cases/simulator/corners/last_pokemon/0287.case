@@ -1,0 +1,15 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ムウマ type=ゴースト lv=50 sex=f hp=56 atk=65 def=55 spe=154 s_atk=110 s_def=108 item=きあいのハチマキ moves=みがわり,じばく,おいうち,みちづれ hidden_power=はがね/42
+
+party 2p: 1
+エレブー type=でんき lv=50 sex=f hp=44 atk=150 def=51 spe=70 s_atk=118 s_def=141 item=きあいのハチマキ moves=みちづれ,だいばくはつ,みがわり,のろい hidden_power=かくとう/44
+
+turn 1
+choose: 1p=move2 2p=move3
+1p crit: 9/256 => yes
+1p damage: 36/39 => 252
+2p focus_band: 31/256 => no

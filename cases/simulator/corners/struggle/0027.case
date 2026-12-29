@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 3
+オオタチ type=ノーマル lv=50 sex=m hp=168 atk=84 def=107 spe=70 s_atk=62 s_def=149 item=ふしぎなきのみ moves=おいうち,バトンタッチ,のろい,みがわり hidden_power=ゴースト/56 pp=0,1,0,0
+カメール type=みず lv=50 sex=m hp=68 atk=84 def=139 spe=50 s_atk=61 s_def=112 moves=おいうち,カウンター,アンコール,まもる hidden_power=ひこう/67 pp=0,2,0,2
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=158 atk=144 def=110 spe=101 s_atk=66 s_def=50 moves=こらえる,かなしばり,のろい,ものまね hidden_power=あく/60 pp=1,0,1,0
+
+party 2p: 3
+ニドラン♂ type=どく lv=50 sex=m hp=164 atk=138 def=122 spe=86 s_atk=132 s_def=120 item=ふしぎなきのみ moves=ねむる,まもる,バトンタッチ,うらみ happiness=42 hidden_power=でんき/54 pp=2,1,2,0
+デンリュウ type=でんき lv=50 sex=f hp=99 atk=71 def=98 spe=65 s_atk=68 s_def=147 item=ふしぎなきのみ moves=うらみ,ものまね,かなしばり,カウンター hidden_power=どく/37 pp=2,1,0,2
+マリル type=みず lv=50 sex=m hp=115 atk=61 def=142 spe=103 s_atk=99 s_def=57 item=ふしぎなきのみ moves=バトンタッチ,へんしん,みちづれ,かなしばり happiness=126 hidden_power=ドラゴン/53 pp=2,1,2,1
+
+turn 1
+choose: 1p=move2 2p=move2
+2p protect: 208/255 => yes
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move2
+2p protect: 97/255 => yes
+
+turn 3
+choose: 1p=move1 2p=move3
+1p protect: 78/255 => yes
+replace: 2p=3
+
+turn 4
+choose: 1p=struggle 2p=move4
+2p accuracy: 140/256 => yes
+1p crit: 4/256 => yes
+1p damage: 24/39 => 240
+
+turn 5
+choose: 1p=struggle 2p=move1
+replace: 2p=1
+1p crit: 74/256 => no
+1p damage: 39/39 => 255
+
+turn 6
+choose: 1p=struggle 2p=move2
+2p protect: 205/255 => yes
+1p crit: 17/256 => yes
+1p damage: 21/39 => 237
+
+turn 7
+choose: 1p=struggle 2p=move2
+2p protect: 72/255 => yes
+1p crit: 77/256 => no
+1p damage: 32/39 => 248
+
+turn 8
+choose: 1p=struggle 2p=move1
+1p crit: 102/256 => no
+1p damage: 9/39 => 225

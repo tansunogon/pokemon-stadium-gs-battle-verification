@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+オニスズメ type=ノーマル/ひこう lv=50 sex=m hp=16 atk=93 def=84 spe=125 s_atk=74 s_def=55 moves=あさのひざし,にほんばれ,のろい,いたみわけ hidden_power=むし/68
+アーボック type=どく lv=5 sex=m hp=20 atk=151 def=81 spe=97 s_atk=48 s_def=116 item=たべのこし moves=にほんばれ,あやしいひかり,はねる,みねうち hidden_power=みず/55
+ニドリーノ type=どく lv=50 sex=m hp=25 atk=129 def=157 spe=155 s_atk=134 s_def=100 item=たべのこし moves=どくどく,にほんばれ,ほのおのうず,ねむりごな hidden_power=でんき/34
+
+party 2p: 4
+ニャース type=ノーマル lv=5 sex=m hp=40 atk=80 def=42 spe=140 s_atk=112 s_def=121 moves=すなあらし,のろい,あやしいひかり,あくむ hidden_power=みず/56
+フシギバナ type=くさ/どく lv=50 sex=m hp=33 atk=131 def=113 spe=50 s_atk=40 s_def=114 moves=ねむりごな,はらだいこ,どくのこな,あくむ hidden_power=くさ/34
+レディアン type=ひこう/むし lv=50 sex=f hp=26 atk=98 def=154 spe=122 s_atk=139 s_def=157 moves=じこさいせい,のろい,みねうち,すなあらし happiness=160 hidden_power=じめん/32
+グライガー type=じめん/ひこう lv=50 sex=f hp=11 atk=152 def=139 spe=87 s_atk=156 s_def=86 moves=どくのこな,のろい,うずしお,はらだいこ hidden_power=あく/42
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=switch3 2p=move4
+
+turn 3
+choose: 1p=move3 2p=move4
+1p accuracy: 158/256 => yes
+1p crit: 162/256 => no
+1p damage: 21/39 => 237
+1p trap_turns: 4/4 => 6
+
+turn 4
+choose: 1p=move2 2p=move1
+2p accuracy: 191/256 => yes
+2p sleep: 10/19 => 2
+
+turn 5
+choose: 1p=move3 2p=move1
+2p accuracy: 201/256 => no
+
+turn 6
+choose: 1p=move4 2p=move3
+2p accuracy: 153/256 => yes
+replace: 2p=1
+
+turn 7
+choose: 1p=move4 2p=move1
+1p accuracy: 156/256 => yes
+1p sleep: 4/19 => 2
+
+turn 8
+choose: 1p=switch2 2p=move2

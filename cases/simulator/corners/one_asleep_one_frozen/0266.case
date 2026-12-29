@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 3
+オクタン type=みず lv=50 sex=f hp=207 atk=127 def=107 spe=73 s_atk=146 s_def=64 moves=せいなるほのお,バトンタッチ,にほんばれ,ふぶき hidden_power=いわ/47
+アンノーン type=エスパー lv=50 sex=none hp=225 atk=89 def=150 spe=60 s_atk=70 s_def=49 item=やけたきのみ moves=れいとうビーム,かえんぐるま,せいなるほのお,にほんばれ hidden_power=どく/61
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=159 atk=87 def=147 spe=84 s_atk=122 s_def=111 item=きせきのみ moves=キノコのほうし,ふぶき,いやしのすず,いびき hidden_power=いわ/57
+
+party 2p: 3
+マンキー type=かくとう lv=50 sex=m hp=218 atk=54 def=152 spe=145 s_atk=138 s_def=60 item=やけたきのみ moves=キノコのほうし,れいとうビーム,かえんぐるま,バトンタッチ hidden_power=はがね/63
+ギャラドス type=みず/ひこう lv=50 sex=m hp=165 atk=66 def=127 spe=152 s_atk=70 s_def=132 moves=いやしのすず,ねむる,みがわり,ねむりごな happiness=225 hidden_power=みず/59
+ブラッキー type=あく lv=50 sex=m hp=173 atk=92 def=82 spe=92 s_atk=74 s_def=105 item=はっかのみ moves=キノコのほうし,ねむる,ほえる,せいなるほのお hidden_power=みず/69
+
+turn 1
+choose: 1p=move2 2p=switch3
+replace: 1p=3
+
+turn 2
+choose: 1p=move4 2p=switch2
+1p crit: 3/256 => yes
+1p damage: 37/39 => 253
+1p secondary: 23/256 => yes
+
+turn 3
+choose: 1p=move2 2p=switch1
+1p crit: 3/256 => yes
+1p damage: 6/39 => 222
+1p accuracy: 178/256 => yes
+1p secondary: 14/256 => yes
+
+turn 4
+choose: 1p=switch1 2p=move2
+2p crit: 11/256 => yes
+2p damage: 38/39 => 254
+2p secondary: 25/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move4
+replace: 2p=2
+1p thaw: 26/256 => no
+
+turn 6
+choose: 1p=switch3 2p=move2
+
+turn 7
+choose: 1p=move2 2p=switch3
+1p crit: 7/256 => yes
+1p damage: 15/39 => 231
+1p accuracy: 14/256 => yes
+1p secondary: 26/256 => no
+
+turn 8
+choose: 1p=move1 2p=switch2
+1p sleep: 4/19 => 2

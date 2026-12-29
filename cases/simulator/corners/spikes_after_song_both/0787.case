@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+キングドラ type=みず/ドラゴン lv=50 sex=m hp=88 atk=139 def=132 spe=23 s_atk=57 s_def=79 item=きのみジュース moves=ほろびのうた,バトンタッチ,だいばくはつ,いやしのすず hidden_power=ほのお/58
+ブルー type=ノーマル lv=10 sex=f hp=102 atk=119 def=49 spe=59 s_atk=46 s_def=112 moves=ちきゅうなげ,まきびし,だいばくはつ,こうそくスピン hidden_power=エスパー/39
+ラプラス type=みず/こおり lv=50 sex=m hp=148 atk=96 def=95 spe=137 s_atk=138 s_def=52 item=きあいのハチマキ moves=バトンタッチ,くろいまなざし,ほえる,まきつく hidden_power=かくとう/68
+
+party 2p: 2
+イノムー type=こおり/じめん lv=55 sex=m hp=11 atk=42 def=115 spe=44 s_atk=93 s_def=91 item=たべのこし moves=まきびし,ちきゅうなげ,バトンタッチ,リフレクター hidden_power=でんき/67
+ホーホー type=ノーマル/ひこう lv=50 sex=m hp=191 atk=53 def=60 spe=117 s_atk=68 s_def=99 moves=はねる,リフレクター,アンコール,すなあらし hidden_power=あく/57
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1

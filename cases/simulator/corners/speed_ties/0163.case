@@ -1,0 +1,49 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+デリバード type=こおり/ひこう lv=50 sex=f hp=290 atk=95 def=50 spe=26 s_atk=112 s_def=75 moves=たいあたり,あてみなげ,おいうち,バトンタッチ hidden_power=はがね/31
+ヘルガー type=ほのお/あく lv=50 sex=f hp=137 atk=130 def=104 spe=26 s_atk=117 s_def=44 item=せんせいのツメ moves=こうそくいどう,あてみなげ,まもる,おいうち hidden_power=こおり/45
+マンタイン type=みず/ひこう lv=50 sex=f hp=287 atk=112 def=160 spe=26 s_atk=127 s_def=122 item=せんせいのツメ moves=たいあたり,でんじは,おいうち,まもる happiness=180 hidden_power=ほのお/42
+
+party 2p: 2
+ヒトデマン type=みず lv=50 sex=none hp=232 atk=99 def=51 spe=26 s_atk=105 s_def=71 item=おうじゃのしるし moves=ミラーコート,こらえる,みちづれ,でんこうせっか happiness=86 hidden_power=ほのお/67
+レアコイル type=でんき/はがね lv=50 sex=none hp=281 atk=155 def=44 spe=26 s_atk=88 s_def=64 item=おうじゃのしるし moves=カウンター,ほえる,まもる,でんこうせっか happiness=113 hidden_power=ひこう/37
+
+turn 1
+choose: 1p=move2 2p=move1
+both speed_tie: 2/2 => 2p
+1p crit: 19/256 => no
+1p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move4 2p=move1
+replace: 1p=2
+
+turn 3
+choose: 1p=move4 2p=move1
+1p crit: 176/256 => no
+1p damage: 25/39 => 241
+
+turn 4
+choose: 1p=move1 2p=move1
+
+turn 5
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=move4 2p=move2
+replace: 1p=3
+2p force_switch: 1
+
+turn 7
+choose: 1p=move1 2p=switch1
+1p crit: 1/256 => yes
+1p damage: 6/39 => 222
+1p accuracy: 243/256 => no
+
+turn 8
+choose: 1p=move4 2p=switch2
+replace: 1p=3

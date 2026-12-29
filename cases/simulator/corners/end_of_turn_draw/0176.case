@@ -1,0 +1,17 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ニョロゾ type=みず lv=50 sex=f hp=12 atk=144 def=107 spe=119 s_atk=133 s_def=96 moves=はねる,しめつける,ナイトヘッド,まきつく happiness=84 hidden_power=はがね/35
+
+party 2p: 1
+マリル type=みず lv=50 sex=f hp=51 atk=112 def=80 spe=128 s_atk=92 s_def=121 moves=みねうち,すなあらし,しめつける,うずしお hidden_power=こおり/42
+
+turn 1
+choose: 1p=move1 2p=move1
+2p crit: 8/256 => yes
+2p damage: 39/39 => 255
+
+turn 2
+choose: 1p=move3 2p=move2

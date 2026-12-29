@@ -1,0 +1,39 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ブースター type=ほのお lv=50 sex=m hp=57 atk=132 def=57 spe=44 s_atk=117 s_def=48 item=たべのこし moves=ほろびのうた,バトンタッチ,ギガドレイン,きしかいせい hidden_power=じめん/61
+フリーザー type=こおり/ひこう lv=50 sex=none hp=114 atk=109 def=88 spe=49 s_atk=79 s_def=72 moves=はねる,カウンター,ふきとばし,すなあらし happiness=12 hidden_power=でんき/47
+ポニータ type=ほのお lv=50 sex=m hp=134 atk=98 def=69 spe=101 s_atk=87 s_def=135 moves=ちきゅうなげ,ほえる,こうそくスピン,とっしん happiness=236 hidden_power=くさ/68
+オムナイト type=みず/いわ lv=50 sex=m hp=101 atk=83 def=92 spe=60 s_atk=65 s_def=123 item=たべのこし moves=おいうち,まきつく,みねうち,でんじは hidden_power=いわ/41
+
+party 2p: 3
+オクタン type=みず lv=50 sex=m hp=76 atk=49 def=126 spe=148 s_atk=119 s_def=80 moves=まきびし,ナイトヘッド,じばく,でんこうせっか happiness=142 hidden_power=くさ/57
+ゴローン type=じめん/いわ lv=50 sex=m hp=23 atk=114 def=121 spe=116 s_atk=46 s_def=40 item=きあいのハチマキ moves=はねる,ねむりごな,じたばた,とっしん hidden_power=でんき/68
+サンド type=じめん lv=50 sex=f hp=196 atk=136 def=96 spe=53 s_atk=120 s_def=135 item=せんせいのツメ moves=あさのひざし,こうそくスピン,ほえる,じばく hidden_power=でんき/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+replace: 1p=4
+
+turn 6
+choose: 1p=switch3 2p=move4
+2p crit: 5/256 => yes
+2p damage: 36/39 => 252
+2p accuracy: 106/256 => yes
+replace: 1p=4 2p=1

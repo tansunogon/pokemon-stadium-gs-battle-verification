@@ -1,0 +1,37 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+マルマイン type=でんき lv=50 sex=none hp=62 atk=108 def=70 spe=85 s_atk=71 s_def=108 item=たべのこし moves=ナイトヘッド,みがわり,ミラーコート,まきびし hidden_power=ドラゴン/64
+ソーナンス type=エスパー lv=14 sex=m hp=59 atk=115 def=52 spe=117 s_atk=82 s_def=45 moves=ナイトヘッド,まきびし,はねる hidden_power=むし/53
+
+party 2p: 3
+クラブ type=みず lv=55 sex=f hp=57 atk=72 def=113 spe=50 s_atk=107 s_def=134 moves=ちきゅうなげ,いたみわけ,ギガドレイン,しんぴのまもり hidden_power=かくとう/33
+マダツボミ type=くさ/どく lv=50 sex=m hp=16 atk=82 def=46 spe=41 s_atk=62 s_def=63 moves=ちきゅうなげ,まきびし,すなあらし,はねる hidden_power=ほのお/65
+ホーホー type=ノーマル/ひこう lv=50 sex=f hp=61 atk=94 def=130 spe=46 s_atk=88 s_def=84 moves=あやしいひかり,じこさいせい,まきつく,リフレクター happiness=134 hidden_power=でんき/42
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move2 2p=move3
+2p accuracy: 169/256 => yes
+2p crit: 95/256 => no
+2p damage: 25/39 => 241
+replace: 1p=1

@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ヤドラン type=みず/エスパー lv=14 sex=f hp=16 atk=79 def=71 spe=105 s_atk=133 s_def=113 item=せんせいのツメ moves=まきびし,ちきゅうなげ,バトンタッチ,くろいまなざし happiness=176 hidden_power=いわ/48
+ペルシアン type=ノーマル lv=50 sex=m hp=174 atk=126 def=69 spe=44 s_atk=91 s_def=73 moves=はねる,へんしん,ねむりごな,ゆびをふる hidden_power=エスパー/68
+
+party 2p: 2
+オドシシ type=ノーマル lv=50 sex=f hp=16 atk=139 def=132 spe=64 s_atk=116 s_def=81 moves=ほろびのうた,バトンタッチ,アンコール,ねむりごな hidden_power=エスパー/46
+ルギア type=ひこう/エスパー lv=14 sex=none hp=88 atk=131 def=101 spe=121 s_atk=90 s_def=76 moves=ナイトヘッド,まきびし,みがわり,あさのひざし hidden_power=でんき/34
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 24/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p quick_claw: 60/256 => yes
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+1p quick_claw: 53/256 => yes
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1

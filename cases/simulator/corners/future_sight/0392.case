@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: みらいよち と、交代・おいうち・まもる・こらえる・持ち物
+rule: normal
+
+party 1p: 3
+メガニウム type=くさ lv=50 sex=m hp=89 atk=72 def=94 spe=81 s_atk=56 s_def=140 item=きあいのハチマキ moves=みがわり,バトンタッチ,みらいよち,まもる hidden_power=あく/51
+カイリュー type=ひこう/ドラゴン lv=50 sex=m hp=107 atk=44 def=40 spe=58 s_atk=90 s_def=131 moves=みらいよち,カウンター,ミラーコート,みがわり hidden_power=あく/68
+ライチュウ type=でんき lv=50 sex=f hp=63 atk=109 def=87 spe=89 s_atk=43 s_def=41 item=ひかりのこな moves=みらいよち,カウンター,はねる,はかいこうせん hidden_power=ドラゴン/35
+
+party 2p: 3
+ピッピ type=ノーマル lv=50 sex=f hp=52 atk=157 def=48 spe=70 s_atk=141 s_def=130 item=きあいのハチマキ moves=まもる,みらいよち,はねる,ミラーコート happiness=18 hidden_power=こおり/61
+フシギダネ type=くさ/どく lv=50 sex=m hp=79 atk=43 def=121 spe=104 s_atk=124 s_def=53 item=ひかりのこな moves=みらいよち,おいうち,こらえる,バトンタッチ hidden_power=じめん/69
+キングラー type=みず lv=50 sex=m hp=102 atk=106 def=126 spe=44 s_atk=152 s_def=100 moves=みらいよち,あなをほる,ミラーコート,バトンタッチ happiness=254 hidden_power=ドラゴン/62
+
+turn 1
+choose: 1p=move2 2p=move2
+replace: 1p=3
+
+turn 2
+choose: 1p=move3 2p=move3
+
+turn 3
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p
+2p future_damage: 1/39 => 217
+2p future_accuracy: 210/256 => no
+
+turn 4
+choose: 1p=switch2 2p=move1
+
+turn 5
+choose: 1p=move3 2p=switch3
+
+turn 6
+choose: 1p=move2 2p=switch1
+2p future_damage: 9/39 => 225
+2p future_accuracy: 188/256 => yes
+
+turn 7
+choose: 1p=move2 2p=move2
+
+turn 8
+choose: 1p=switch1 2p=move4

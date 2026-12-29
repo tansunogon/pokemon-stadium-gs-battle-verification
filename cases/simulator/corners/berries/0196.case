@@ -1,0 +1,60 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+ベロリンガ type=ノーマル lv=50 sex=m hp=14 atk=140 def=72 spe=62 s_atk=84 s_def=132 item=きのみ moves=どくどく,ナイトヘッド,バトンタッチ,みねうち happiness=83 hidden_power=みず/64
+イワーク type=じめん/いわ lv=50 sex=f hp=55 atk=118 def=80 spe=134 s_atk=79 s_def=68 item=きせきのみ moves=みがわり,まきつく,どろぼう,みねうち hidden_power=かくとう/31
+カポエラー type=かくとう lv=50 sex=m hp=51 atk=50 def=76 spe=91 s_atk=153 s_def=114 item=きせきのみ moves=ナイトヘッド,どろぼう,みねうち,やどりぎのタネ hidden_power=でんき/64
+
+party 2p: 3
+プテラ type=ひこう/いわ lv=50 sex=m hp=28 atk=149 def=56 spe=69 s_atk=122 s_def=158 item=きせきのみ moves=すなあらし,まきびし,やどりぎのタネ,こらえる hidden_power=くさ/43
+ヒトカゲ type=ほのお lv=50 sex=m hp=25 atk=116 def=63 spe=71 s_atk=53 s_def=128 item=きせきのみ moves=みだれづき,まきつく,まきびし,はらだいこ happiness=75 hidden_power=こおり/56
+エンテイ type=ほのお lv=50 sex=none hp=24 atk=65 def=40 spe=44 s_atk=160 s_def=119 item=きのみ moves=まきびし,みねうち,みだれづき,どくどく hidden_power=こおり/37
+
+turn 1
+choose: 1p=switch2 2p=move3
+2p accuracy: 230/256 => no
+
+turn 2
+choose: 1p=move1 2p=move3
+2p accuracy: 136/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p accuracy: 164/256 => yes
+1p crit: 101/256 => no
+1p damage: 16/39 => 232
+1p trap_turns: 4/4 => 6
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 214/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+1p crit: 8/256 => yes
+1p damage: 15/39 => 231
+2p accuracy: 49/256 => yes
+replace: 2p=3
+
+turn 6
+choose: 1p=move1 2p=move3
+2p accuracy: 32/256 => yes
+2p crit: 5/256 => yes
+2p damage: 24/39 => 240
+2p multi_hit: 7/8 => 4
+2p crit: 11/256 => yes
+2p damage: 5/39 => 221
+2p crit: 2/256 => yes
+2p damage: 15/39 => 231
+2p crit: 196/256 => no
+2p damage: 13/39 => 229
+
+turn 7
+choose: 1p=switch1 2p=move4
+2p accuracy: 4/256 => yes
+
+turn 8
+choose: 1p=switch3 2p=move4
+2p accuracy: 106/256 => yes

@@ -1,0 +1,32 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ガーディ type=ほのお lv=50 sex=m hp=77 atk=131 def=93 spe=40 s_atk=57 s_def=65 item=きのみ moves=ほろびのうた,バトンタッチ,どろぼう,みらいよち hidden_power=エスパー/46
+ブースター type=ほのお lv=50 sex=m hp=62 atk=51 def=46 spe=124 s_atk=127 s_def=132 moves=はねる,ふくろだたき,はかいこうせん,のろい hidden_power=ドラゴン/51
+
+party 2p: 2
+ニドリーノ type=どく lv=68 sex=m hp=143 atk=107 def=57 spe=182 s_atk=78 s_def=139 moves=まきびし,ナイトヘッド,ほえる,あさのひざし happiness=70 hidden_power=みず/48
+エレキッド type=でんき lv=50 sex=m hp=17 atk=98 def=133 spe=140 s_atk=134 s_def=101 item=せんせいのツメ moves=はねる,とっしん,ミラーコート,ギガドレイン happiness=71 hidden_power=ひこう/37
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+2p quick_claw: 27/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=move4
+2p quick_claw: 124/256 => no
+2p crit: 17/256 => yes
+2p damage: 1/39 => 217

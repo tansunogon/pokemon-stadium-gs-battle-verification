@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: みちづれ で両方が倒れる場面
+rule: normal
+
+party 1p: 3
+カメール type=みず lv=50 sex=f hp=13 atk=150 def=129 spe=90 s_atk=45 s_def=96 item=きあいのハチマキ moves=どくどく,みらいよち,じばく,みちづれ hidden_power=じめん/41
+カメール type=みず lv=50 sex=m hp=55 atk=119 def=68 spe=103 s_atk=148 s_def=152 item=きあいのハチマキ moves=みがわり,どくどく,みちづれ,やどりぎのタネ happiness=57 hidden_power=ひこう/69
+グライガー type=じめん/ひこう lv=50 sex=f hp=18 atk=160 def=128 spe=90 s_atk=160 s_def=153 moves=れんぞくパンチ,みちづれ,どくどく,おいうち happiness=53 hidden_power=エスパー/50
+
+party 2p: 2
+ラプラス type=みず/こおり lv=50 sex=f hp=46 atk=135 def=108 spe=132 s_atk=97 s_def=89 item=きあいのハチマキ moves=みらいよち,みちづれ,やどりぎのタネ,じばく hidden_power=あく/33
+サンド type=じめん lv=50 sex=f hp=21 atk=135 def=121 spe=101 s_atk=120 s_def=136 item=せんせいのツメ moves=みちづれ,みがわり,おいうち,どくどく happiness=233 hidden_power=じめん/49
+
+turn 1
+choose: 1p=switch2 2p=move4
+2p crit: 82/256 => no
+2p damage: 28/39 => 244
+1p focus_band: 31/256 => no
+replace: 1p=1 2p=2
+
+turn 2
+choose: 1p=move1 2p=move1
+2p quick_claw: 38/256 => yes
+1p accuracy: 118/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move1
+2p quick_claw: 58/256 => yes
+1p crit: 14/256 => yes
+1p damage: 32/39 => 248

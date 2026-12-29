@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ブーバー type=ほのお lv=50 sex=f hp=57 atk=48 def=44 spe=10 s_atk=83 s_def=125 item=きせきのみ moves=ほろびのうた,バトンタッチ,まきつく,ふくろだたき hidden_power=かくとう/43
+ストライク type=ひこう/むし lv=50 sex=f hp=149 atk=43 def=136 spe=54 s_atk=63 s_def=93 moves=はねる,みらいよち,ほろびのうた,こらえる hidden_power=あく/47
+フシギダネ type=くさ/どく lv=50 sex=m hp=171 atk=107 def=67 spe=98 s_atk=128 s_def=60 item=きのみジュース moves=こらえる,こうそくスピン,どろぼう,くろいまなざし happiness=38 hidden_power=あく/59
+
+party 2p: 4
+サワムラー type=かくとう lv=50 sex=m hp=164 atk=90 def=114 spe=174 s_atk=96 s_def=134 moves=まきびし,ナイトヘッド,あやしいひかり,たいあたり happiness=94 hidden_power=くさ/44
+ニドラン♂ type=どく lv=50 sex=m hp=20 atk=88 def=84 spe=93 s_atk=106 s_def=118 moves=はねる,みらいよち,ねむる,だいばくはつ happiness=185 hidden_power=こおり/55
+キャタピー type=むし lv=50 sex=m hp=186 atk=50 def=58 spe=88 s_atk=63 s_def=91 item=たべのこし moves=ねむりごな,まもる,みがわり,だましうち hidden_power=どく/69
+ゲンガー type=どく/ゴースト lv=50 sex=f hp=160 atk=80 def=101 spe=99 s_atk=77 s_def=116 item=たべのこし moves=こらえる,ねむりごな,リフレクター,あさのひざし happiness=141 hidden_power=はがね/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move3 2p=move2
+1p crit: 129/256 => no
+1p damage: 2/39 => 218
+1p secondary: 16/256 => yes

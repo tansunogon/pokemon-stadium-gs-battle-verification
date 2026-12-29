@@ -1,0 +1,56 @@
+format: 1
+# 境目の場面: リフレクター などの最後のターンと、まきびし・こうそくスピン
+rule: normal
+
+party 1p: 3
+キャタピー type=むし lv=50 sex=f hp=189 atk=113 def=110 spe=88 s_atk=46 s_def=71 moves=バトンタッチ,リフレクター,こうそくスピン,どくどく happiness=62 hidden_power=はがね/34
+ライチュウ type=でんき lv=50 sex=m hp=290 atk=66 def=106 spe=53 s_atk=47 s_def=108 moves=しんぴのまもり,あやしいひかり,まきびし,なみのり happiness=161 hidden_power=ドラゴン/56
+ニドリーナ type=どく lv=50 sex=f hp=173 atk=120 def=149 spe=80 s_atk=64 s_def=125 moves=たいあたり,ほえる,ひかりのかべ,こうそくスピン hidden_power=みず/47
+
+party 2p: 3
+ディグダ type=じめん lv=50 sex=f hp=190 atk=81 def=131 spe=115 s_atk=53 s_def=148 moves=あやしいひかり,ほえる,リフレクター,たいあたり hidden_power=ほのお/37
+ニドラン♀ type=どく lv=50 sex=f hp=257 atk=65 def=70 spe=50 s_atk=134 s_def=126 moves=あやしいひかり,どくどく,こうそくスピン,ねむりごな hidden_power=かくとう/34
+リザード type=ほのお lv=50 sex=m hp=250 atk=127 def=50 spe=44 s_atk=60 s_def=50 moves=ねむりごな,しんぴのまもり,あやしいひかり,ひかりのかべ hidden_power=じめん/62
+
+turn 1
+choose: 1p=move3 2p=move4
+2p crit: 26/256 => no
+2p damage: 36/39 => 252
+2p accuracy: 104/256 => yes
+1p crit: 2/256 => yes
+1p damage: 2/39 => 218
+
+turn 2
+choose: 1p=switch2 2p=move2
+2p force_switch: 1
+
+turn 3
+choose: 1p=switch3 2p=move2
+2p force_switch: 1
+
+turn 4
+choose: 1p=switch3 2p=move1
+2p confuse_turns: 2/4 => 3
+
+turn 5
+choose: 1p=switch2 2p=switch3
+both switch_order: 1/2 => 1p
+
+turn 6
+choose: 1p=switch1 2p=move2
+
+turn 7
+choose: 1p=switch2 2p=move1
+2p accuracy: 142/256 => yes
+2p sleep: 13/19 => 3
+
+turn 8
+choose: 1p=move4 2p=move4
+
+turn 9
+choose: 1p=move1 2p=move1
+2p accuracy: 193/256 => no
+
+turn 10
+choose: 1p=switch3 2p=move1
+2p accuracy: 153/256 => yes

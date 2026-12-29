@@ -1,0 +1,67 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 3
+ルギア type=ひこう/エスパー lv=50 sex=none hp=107 atk=62 def=122 spe=69 s_atk=86 s_def=47 moves=とっしん,バトンタッチ,みがわり,ギガドレイン hidden_power=でんき/44
+ツボツボ type=むし/いわ lv=50 sex=f hp=119 atk=99 def=81 spe=44 s_atk=87 s_def=107 item=おうじゃのしるし moves=みがわり,いかりのまえば,じばく,みねうち happiness=16 hidden_power=ドラゴン/33
+ナッシー type=くさ/エスパー lv=50 sex=m hp=114 atk=42 def=99 spe=53 s_atk=45 s_def=97 moves=ギガドレイン,れんぞくパンチ,みがわり,みだれづき happiness=156 hidden_power=いわ/62
+
+party 2p: 3
+ワタッコ type=くさ/ひこう lv=50 sex=f hp=89 atk=107 def=130 spe=147 s_atk=93 s_def=75 moves=ダブルニードル,いたみわけ,どくどく,みがわり hidden_power=くさ/39
+トランセル type=むし lv=50 sex=m hp=65 atk=54 def=95 spe=49 s_atk=116 s_def=63 item=おうじゃのしるし moves=どくどく,カウンター,いかりのまえば,みがわり hidden_power=あく/58
+パラセクト type=くさ/むし lv=50 sex=f hp=100 atk=50 def=67 spe=65 s_atk=105 s_def=64 moves=みがわり,にどげり,やどりぎのタネ,カウンター happiness=104 hidden_power=ほのお/36
+
+turn 1
+choose: 1p=move1 2p=move4
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+1p accuracy: 220/256 => no
+
+turn 2
+choose: 1p=switch2 2p=move1
+2p secondary: 29/256 => yes
+2p crit: 18/256 => no
+2p damage: 6/39 => 222
+2p crit: 11/256 => yes
+2p damage: 28/39 => 244
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 229/256 => yes
+1p kings_rock: 107/256 => no
+
+turn 4
+choose: 1p=move1 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move1
+2p crit: 215/256 => no
+2p damage: 8/39 => 224
+2p crit: 106/256 => no
+2p damage: 25/39 => 241
+1p crit: 5/256 => yes
+1p damage: 31/39 => 247
+replace: 1p=1 2p=2
+
+turn 6
+choose: 1p=move2 2p=move4
+replace: 1p=3
+
+turn 7
+choose: 1p=move4 2p=move1
+1p accuracy: 203/256 => yes
+1p crit: 5/256 => yes
+1p damage: 20/39 => 236
+1p multi_hit: 1/8 => 2
+1p crit: 159/256 => no
+1p damage: 12/39 => 228
+2p accuracy: 90/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+1p accuracy: 232/256 => no
+1p crit: 49/256 => no
+1p damage: 16/39 => 232
+2p accuracy: 229/256 => yes
+2p kings_rock: 30/256 => yes

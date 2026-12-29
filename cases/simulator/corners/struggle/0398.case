@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: PP がなくなったときの わるあがき
+rule: normal
+
+party 1p: 2
+ミュウツー type=エスパー lv=50 sex=none hp=78 atk=145 def=116 spe=152 s_atk=92 s_def=140 moves=みちづれ,うらみ,かなしばり,のろい hidden_power=あく/53 pp=1,1,1,2
+カイリュー type=ひこう/ドラゴン lv=50 sex=f hp=65 atk=120 def=63 spe=127 s_atk=51 s_def=98 moves=こらえる,バトンタッチ,へんしん,おいうち happiness=246 hidden_power=いわ/40 pp=1,0,2,0
+
+party 2p: 3
+ヒマナッツ type=くさ lv=50 sex=f hp=154 atk=59 def=69 spe=83 s_atk=149 s_def=137 item=ふしぎなきのみ moves=カウンター,ねむる,まもる,のろい hidden_power=はがね/49 pp=0,2,1,2
+クラブ type=みず lv=50 sex=f hp=153 atk=81 def=69 spe=139 s_atk=103 s_def=71 moves=おいうち,アンコール,のろい,ねむる happiness=143 hidden_power=あく/36 pp=2,2,1,2
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=80 atk=134 def=142 spe=78 s_atk=84 s_def=94 moves=カウンター,うらみ,のろい,へんしん hidden_power=かくとう/52 pp=2,0,2,1
+
+turn 1
+choose: 1p=move2 2p=move2
+
+turn 2
+choose: 1p=move1 2p=move1
+
+turn 3
+choose: 1p=move3 2p=move3
+2p protect: 119/255 => yes
+
+turn 4
+choose: 1p=move4 2p=move2
+
+turn 5
+choose: 1p=move4 2p=move1
+
+turn 6
+choose: 1p=struggle 2p=move4
+1p crit: 131/256 => no
+1p damage: 27/39 => 243
+
+turn 7
+choose: 1p=struggle 2p=move1
+1p crit: 256/256 => no
+1p damage: 16/39 => 232
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=switch3

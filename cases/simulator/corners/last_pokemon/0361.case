@@ -1,0 +1,24 @@
+format: 1
+# 境目の場面: 両方の最後の 1 匹が同時に倒れる場面
+rule: normal
+
+party 1p: 1
+ヒノアラシ type=ほのお lv=50 sex=f hp=11 atk=149 def=69 spe=88 s_atk=150 s_def=48 moves=まもる,どくどく,ほろびのうた,みらいよち happiness=120 hidden_power=いわ/47
+
+party 2p: 2
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=19 atk=152 def=128 spe=141 s_atk=96 s_def=160 moves=やどりぎのタネ,ほろびのうた,みがわり,じごくぐるま happiness=246 hidden_power=あく/36
+ソーナンス type=エスパー lv=50 sex=m hp=24 atk=81 def=150 spe=116 s_atk=156 s_def=95 item=きあいのハチマキ moves=おいうち,すてみタックル,じばく,とっしん hidden_power=かくとう/62
+
+turn 1
+choose: 1p=move3 2p=move2
+
+turn 2
+choose: 1p=move4 2p=move3
+
+turn 3
+choose: 1p=move3 2p=move3
+
+turn 4
+choose: 1p=move4 2p=move3
+1p future_damage: 31/39 => 247
+1p future_accuracy: 230/256 => no

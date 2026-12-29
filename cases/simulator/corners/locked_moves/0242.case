@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+クロバット type=どく/ひこう lv=50 sex=m hp=234 atk=103 def=53 spe=70 s_atk=101 s_def=70 item=きせきのみ moves=そらをとぶ,しんぴのまもり,はかいこうせん,ころがる hidden_power=むし/61
+クサイハナ type=くさ/どく lv=50 sex=m hp=243 atk=62 def=160 spe=104 s_atk=104 s_def=158 item=おうじゃのしるし moves=まもる,そらをとぶ,ねむりごな,ロケットずつき happiness=57 hidden_power=じめん/57
+スターミー type=みず/エスパー lv=50 sex=none hp=240 atk=140 def=97 spe=107 s_atk=93 s_def=123 item=おうじゃのしるし moves=アンコール,ほえる,そらをとぶ,かなしばり hidden_power=かくとう/31
+
+party 2p: 3
+クロバット type=どく/ひこう lv=50 sex=m hp=346 atk=117 def=42 spe=74 s_atk=91 s_def=78 item=おうじゃのしるし moves=ころがる,はかいこうせん,そらをとぶ,あなをほる hidden_power=あく/52
+ムチュール type=こおり/エスパー lv=50 sex=f hp=296 atk=144 def=107 spe=48 s_atk=93 s_def=53 moves=かなしばり,げきりん,れいとうビーム,しんぴのまもり hidden_power=むし/57
+コクーン type=どく/むし lv=50 sex=m hp=229 atk=56 def=95 spe=45 s_atk=99 s_def=88 moves=そらをとぶ,あばれる,ころがる,れいとうビーム hidden_power=みず/57
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=switch2 2p=none
+2p crit: 3/256 => yes
+2p damage: 18/39 => 234
+2p accuracy: 243/256 => no
+
+turn 3
+choose: 1p=move3 2p=move1
+1p accuracy: 84/256 => yes
+1p sleep: 12/19 => 3
+
+turn 4
+choose: 1p=move3 2p=move3
+1p accuracy: 179/256 => yes
+
+turn 5
+choose: 1p=switch1 2p=move2
+
+turn 6
+choose: 1p=switch3 2p=move1
+2p crit: 187/256 => no
+2p accuracy: 156/256 => yes
+2p damage: 7/39 => 223
+2p kings_rock: 21/256 => yes
+
+turn 7
+choose: 1p=move3 2p=none
+2p crit: 68/256 => no
+
+turn 8
+choose: 1p=none 2p=move2
+1p crit: 18/256 => no
+1p damage: 28/39 => 244
+1p accuracy: 72/256 => yes
+1p kings_rock: 21/256 => yes

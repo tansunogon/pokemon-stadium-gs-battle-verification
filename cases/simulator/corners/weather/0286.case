@@ -1,0 +1,74 @@
+format: 1
+# 境目の場面: 天気の最後のターンと、重ねがけ・回復量・必中
+rule: normal
+
+party 1p: 3
+レアコイル type=でんき/はがね lv=50 sex=none hp=185 atk=111 def=82 spe=63 s_atk=110 s_def=98 moves=あまごい,まもる,ソーラービーム,こうごうせい happiness=189 hidden_power=エスパー/38
+ヨルノズク type=ノーマル/ひこう lv=50 sex=m hp=167 atk=71 def=101 spe=130 s_atk=42 s_def=138 moves=まもる,ソーラービーム,はねる,だいもんじ hidden_power=かくとう/61
+メタモン type=ノーマル lv=50 sex=none hp=130 atk=43 def=103 spe=43 s_atk=106 s_def=155 item=たべのこし moves=なみのり,だいもんじ,まもる,ソーラービーム hidden_power=どく/48
+
+party 2p: 3
+デルビル type=ほのお/あく lv=50 sex=m hp=142 atk=137 def=108 spe=66 s_atk=69 s_def=106 moves=みがわり,はねる,つきのひかり,かみなり hidden_power=あく/61
+ウリムー type=こおり/じめん lv=50 sex=f hp=242 atk=51 def=43 spe=147 s_atk=49 s_def=153 item=たべのこし moves=かみなり,ソーラービーム,こうごうせい,まもる happiness=202 hidden_power=ほのお/41
+ポリゴン type=ノーマル lv=50 sex=none hp=255 atk=48 def=158 spe=55 s_atk=77 s_def=74 item=たべのこし moves=ソーラービーム,みがわり,にほんばれ,つきのひかり hidden_power=でんき/39
+
+turn 1
+choose: 1p=move3 2p=move1
+
+turn 2
+choose: 1p=none 2p=move4
+2p crit: 9/256 => yes
+2p accuracy: 45/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 23/39 => 239
+1p paralysis: 34/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move2
+1p paralysis: 122/256 => no
+1p protect: 185/255 => yes
+
+turn 4
+choose: 1p=move1 2p=switch2
+1p paralysis: 79/256 => no
+
+turn 5
+choose: 1p=move2 2p=move1
+1p paralysis: 82/256 => no
+1p protect: 14/255 => yes
+2p crit: 17/256 => yes
+2p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move2 2p=move1
+1p paralysis: 63/256 => yes
+2p crit: 122/256 => no
+2p secondary: 188/256 => no
+2p damage: 2/39 => 218
+
+turn 7
+choose: 1p=move2 2p=move1
+1p paralysis: 15/256 => yes
+2p crit: 107/256 => no
+2p secondary: 1/256 => yes
+2p damage: 2/39 => 218
+
+turn 8
+choose: 1p=move2 2p=move1
+1p paralysis: 71/256 => no
+1p protect: 71/255 => yes
+2p crit: 1/256 => yes
+2p secondary: 234/256 => no
+
+turn 9
+choose: 1p=move4 2p=move1
+2p crit: 6/256 => yes
+2p accuracy: 131/256 => yes
+2p secondary: 77/256 => no
+2p damage: 16/39 => 232
+1p paralysis: 72/256 => no
+
+turn 10
+choose: 1p=move2 2p=move4
+2p protect: 100/255 => yes
+1p paralysis: 63/256 => yes

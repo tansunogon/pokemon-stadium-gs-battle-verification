@@ -1,0 +1,54 @@
+format: 1
+# 境目の場面: ねむり・こおり は 1 匹だけの制限と、その例外
+rule: normal
+
+party 1p: 4
+イトマル type=どく/むし lv=50 sex=f hp=150 atk=138 def=71 spe=100 s_atk=134 s_def=64 item=やけたきのみ moves=いやしのすず,れいとうビーム,せいなるほのお,キノコのほうし happiness=59 hidden_power=みず/34
+ルージュラ type=こおり/エスパー lv=50 sex=f hp=219 atk=100 def=100 spe=109 s_atk=123 s_def=153 item=きせきのみ moves=ほえる,せいなるほのお,みがわり,ねむる hidden_power=あく/51
+フシギダネ type=くさ/どく lv=50 sex=m hp=245 atk=78 def=94 spe=42 s_atk=112 s_def=44 moves=せいなるほのお,みがわり,ほえる,れいとうビーム hidden_power=じめん/37
+ラプラス type=みず/こおり lv=50 sex=m hp=249 atk=156 def=108 spe=148 s_atk=118 s_def=143 moves=ねごと,みがわり,かえんぐるま,ねむる hidden_power=エスパー/60
+
+party 2p: 4
+ファイヤー type=ほのお/ひこう lv=50 sex=none hp=188 atk=144 def=92 spe=122 s_atk=129 s_def=65 item=やけたきのみ moves=せいなるほのお,にほんばれ,トライアタック,バトンタッチ hidden_power=かくとう/64
+モココ type=でんき lv=50 sex=m hp=293 atk=118 def=76 spe=116 s_atk=61 s_def=156 moves=トライアタック,ねむる,ねむりごな,みがわり hidden_power=ゴースト/51
+ニョロトノ type=みず lv=50 sex=f hp=236 atk=109 def=56 spe=123 s_atk=145 s_def=139 item=きせきのみ moves=バトンタッチ,ねむりごな,ふぶき,ねごと hidden_power=じめん/39
+ベトベター type=どく lv=50 sex=f hp=153 atk=69 def=87 spe=54 s_atk=86 s_def=140 item=はっかのみ moves=ねむる,いやしのすず,にほんばれ,バトンタッチ hidden_power=じめん/36
+
+turn 1
+choose: 1p=switch4 2p=move4
+replace: 2p=4
+
+turn 2
+choose: 1p=switch1 2p=move2
+
+turn 3
+choose: 1p=move4 2p=move2
+1p sleep: 5/19 => 2
+
+turn 4
+choose: 1p=move2 2p=switch2
+1p crit: 10/256 => yes
+1p damage: 1/39 => 217
+1p secondary: 3/256 => yes
+
+turn 5
+choose: 1p=move3 2p=move2
+1p crit: 11/256 => yes
+1p damage: 14/39 => 230
+1p accuracy: 109/256 => yes
+1p secondary: 128/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+1p crit: 32/256 => no
+1p damage: 14/39 => 230
+1p accuracy: 202/256 => yes
+
+turn 7
+choose: 1p=switch4 2p=move2
+
+turn 8
+choose: 1p=move3 2p=switch4
+1p crit: 9/256 => yes
+1p damage: 10/39 => 226
+1p secondary: 26/256 => no

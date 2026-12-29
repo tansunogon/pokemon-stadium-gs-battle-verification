@@ -1,0 +1,27 @@
+format: 1
+# 境目の場面: みがわり が壊れるときの、連続技・吸収・反動・追加効果
+rule: normal
+
+party 1p: 2
+ゴローニャ type=じめん/いわ lv=50 sex=m hp=108 atk=47 def=102 spe=158 s_atk=87 s_def=80 moves=みねうち,じばく,どくどく,みがわり hidden_power=あく/64
+ゴマゾウ type=じめん lv=50 sex=m hp=107 atk=114 def=46 spe=56 s_atk=70 s_def=111 moves=みねうち,にどげり,みがわり,じばく hidden_power=みず/52
+
+party 2p: 3
+スリーパー type=エスパー lv=50 sex=m hp=73 atk=144 def=127 spe=97 s_atk=94 s_def=60 moves=カウンター,はかいこうせん,みだれづき,みがわり happiness=224 hidden_power=くさ/55
+マタドガス type=どく lv=50 sex=m hp=49 atk=143 def=74 spe=126 s_atk=135 s_def=47 moves=いたみわけ,みがわり,カウンター,いかりのまえば hidden_power=どく/54
+モンジャラ type=くさ lv=50 sex=m hp=99 atk=130 def=123 spe=135 s_atk=65 s_def=154 moves=みがわり,がまん,いかりのまえば,れんぞくパンチ hidden_power=はがね/69
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move2 2p=move1
+1p crit: 218/256 => no
+1p damage: 12/39 => 228
+replace: 1p=2 2p=1
+
+turn 3
+choose: 1p=move1 2p=move2
+2p crit: 243/256 => no
+2p damage: 13/39 => 229
+2p accuracy: 42/256 => yes

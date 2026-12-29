@@ -1,0 +1,47 @@
+format: 1
+# 境目の場面: 能力ランクが +6・-6 に達したあとの変化と計算
+rule: normal
+
+party 1p: 2
+オムナイト type=みず/いわ lv=50 sex=m hp=492 atk=59 def=157 spe=50 s_atk=116 s_def=49 moves=わたほうし,しろいきり,こうそくいどう,サイコキネシス hidden_power=ドラゴン/60
+ピッピ type=ノーマル lv=50 sex=f hp=385 atk=146 def=86 spe=56 s_atk=90 s_def=90 moves=のろい,いばる,こうそくいどう,バトンタッチ hidden_power=はがね/46
+
+party 2p: 2
+リザードン type=ほのお/ひこう lv=50 sex=m hp=232 atk=85 def=97 spe=46 s_atk=54 s_def=63 moves=すなかけ,はらだいこ,げんしのちから,わたほうし happiness=32 hidden_power=こおり/46
+トランセル type=むし lv=50 sex=m hp=393 atk=55 def=127 spe=90 s_atk=102 s_def=147 moves=オーロラビーム,のろい,かげぶんしん,はらだいこ happiness=228 hidden_power=いわ/58
+
+turn 1
+choose: 1p=switch2 2p=move4
+2p accuracy: 216/256 => yes
+
+turn 2
+choose: 1p=move3 2p=move1
+
+turn 3
+choose: 1p=move2 2p=move1
+1p accuracy: 21/256 => yes
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+
+turn 4
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+
+turn 5
+choose: 1p=move2 2p=switch2
+1p accuracy: 103/256 => yes
+1p confuse_turns: 2/4 => 3
+
+turn 6
+choose: 1p=move1 2p=move2
+2p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move1 2p=switch1
+
+turn 8
+choose: 1p=move1 2p=move2
+
+turn 9
+choose: 1p=switch1 2p=switch2
+both switch_order: 1/2 => 1p

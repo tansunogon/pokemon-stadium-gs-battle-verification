@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+リザードン type=ほのお/ひこう lv=5 sex=m hp=27 atk=83 def=136 spe=55 s_atk=124 s_def=120 moves=あやしいひかり,じこさいせい,みがわり,のろい happiness=111 hidden_power=こおり/39
+モルフォン type=どく/むし lv=5 sex=f hp=18 atk=122 def=82 spe=148 s_atk=134 s_def=101 item=たべのこし moves=じこさいせい,いたみわけ,うずしお,にほんばれ hidden_power=はがね/49
+ベトベトン type=どく lv=5 sex=m hp=22 atk=118 def=52 spe=49 s_atk=124 s_def=84 item=たべのこし moves=すなあらし,どくのこな,じこさいせい,どくどく hidden_power=でんき/62
+
+party 2p: 2
+カメックス type=みず lv=5 sex=m hp=20 atk=122 def=139 spe=42 s_atk=70 s_def=70 moves=みねうち,あさのひざし,はねる,のろい hidden_power=エスパー/39
+ニドラン♂ type=どく lv=5 sex=m hp=23 atk=102 def=82 spe=86 s_atk=117 s_def=116 item=たべのこし moves=いたみわけ,どくのこな,はらだいこ,あさのひざし hidden_power=いわ/45
+
+turn 1
+choose: 1p=move3 2p=move4
+
+turn 2
+choose: 1p=switch2 2p=move4
+
+turn 3
+choose: 1p=switch3 2p=move1
+2p crit: 6/256 => yes
+2p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move1 2p=move3
+replace: 1p=2
+
+turn 5
+choose: 1p=switch1 2p=move3
+
+turn 6
+choose: 1p=move3 2p=move3
+
+turn 7
+choose: 1p=move1 2p=switch2
+1p confuse_turns: 3/4 => 4
+
+turn 8
+choose: 1p=move3 2p=move4
+2p confusion: 2/2 => no

@@ -1,0 +1,31 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 2
+ルージュラ type=こおり/エスパー lv=43 sex=f hp=17 atk=51 def=48 spe=73 s_atk=75 s_def=116 moves=まきびし,ナイトヘッド,バトンタッチ,じたばた hidden_power=かくとう/53
+ベイリーフ type=くさ lv=50 sex=m hp=146 atk=40 def=126 spe=88 s_atk=129 s_def=132 moves=はねる,だましうち,じこさいせい,だいばくはつ hidden_power=ゴースト/50
+
+party 2p: 4
+イシツブテ type=じめん/いわ lv=50 sex=m hp=50 atk=69 def=120 spe=66 s_atk=55 s_def=94 item=たべのこし moves=ほろびのうた,バトンタッチ,だいばくはつ,ちきゅうなげ hidden_power=ゴースト/57
+ブラッキー type=あく lv=15 sex=m hp=113 atk=61 def=49 spe=165 s_atk=51 s_def=135 moves=ナイトヘッド,まきびし,みがわり,じばく happiness=209 hidden_power=いわ/60
+アリゲイツ type=みず lv=50 sex=m hp=90 atk=78 def=105 spe=116 s_atk=81 s_def=123 item=おうごんのみ moves=だいばくはつ,なみのり,あさのひざし,じたばた hidden_power=でんき/50
+エンテイ type=ほのお lv=50 sex=none hp=176 atk=73 def=49 spe=70 s_atk=119 s_def=115 item=おうごんのみ moves=おいうち,ギガドレイン,とっしん,だましうち hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move2 2p=move1

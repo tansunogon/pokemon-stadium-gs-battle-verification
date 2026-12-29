@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+キレイハナ type=くさ lv=50 sex=f hp=40 atk=84 def=56 spe=140 s_atk=153 s_def=73 moves=いたみわけ,どくどく,どくのこな,あやしいひかり hidden_power=じめん/31
+ベイリーフ type=くさ lv=50 sex=m hp=39 atk=88 def=156 spe=131 s_atk=68 s_def=76 moves=うずしお,にほんばれ,ねむりごな,どくどく happiness=250 hidden_power=みず/52
+プリン type=ノーマル lv=5 sex=f hp=39 atk=71 def=159 spe=92 s_atk=66 s_def=64 item=たべのこし moves=ほのおのうず,どくのこな,まきびし,はらだいこ happiness=99 hidden_power=いわ/38
+スイクン type=みず lv=5 sex=none hp=30 atk=149 def=96 spe=124 s_atk=46 s_def=122 item=たべのこし moves=みねうち,やどりぎのタネ,うずしお,すなあらし happiness=147 hidden_power=ドラゴン/31
+
+party 2p: 3
+ププリン type=ノーマル lv=50 sex=f hp=22 atk=74 def=101 spe=99 s_atk=135 s_def=142 moves=すなあらし,じこさいせい,みねうち,にほんばれ hidden_power=むし/47
+ニドラン♀ type=どく lv=50 sex=f hp=39 atk=89 def=89 spe=102 s_atk=66 s_def=54 moves=うずしお,やどりぎのタネ,どくどく,はらだいこ hidden_power=くさ/39
+ゴマゾウ type=じめん lv=50 sex=f hp=35 atk=62 def=90 spe=98 s_atk=133 s_def=52 item=たべのこし moves=どくのこな,のろい,あくむ,いたみわけ happiness=117 hidden_power=ひこう/38
+
+turn 1
+choose: 1p=move2 2p=move2
+1p accuracy: 85/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 90/256 => yes
+
+turn 3
+choose: 1p=switch4 2p=move3
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+
+turn 4
+choose: 1p=move2 2p=move4
+1p accuracy: 134/256 => yes
+
+turn 5
+choose: 1p=move4 2p=move3
+2p crit: 14/256 => yes
+2p damage: 33/39 => 249
+replace: 1p=1
+
+turn 6
+choose: 1p=move4 2p=move3
+1p confuse_turns: 2/4 => 3
+2p confusion: 1/2 => yes
+replace: 2p=3
+
+turn 7
+choose: 1p=move4 2p=switch2
+1p confuse_turns: 3/4 => 4
+
+turn 8
+choose: 1p=move3 2p=move4
+1p accuracy: 75/256 => yes
+2p confusion: 1/2 => yes

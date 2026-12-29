@@ -1,0 +1,29 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ムチュール type=こおり/エスパー lv=50 sex=f hp=53 atk=125 def=77 spe=117 s_atk=114 s_def=99 moves=まきびし,はねる,みらいよち,うずしお hidden_power=あく/52
+
+party 2p: 1
+ハクリュー type=ドラゴン lv=50 sex=f hp=32 atk=109 def=147 spe=116 s_atk=116 s_def=101 moves=ナイトヘッド,しめつける,みらいよち,すなあらし hidden_power=かくとう/35
+
+turn 1
+choose: 1p=move3 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p accuracy: 184/256 => yes
+2p crit: 158/256 => no
+2p damage: 9/39 => 225
+2p trap_turns: 4/4 => 6
+
+turn 3
+choose: 1p=move2 2p=move2
+2p accuracy: 148/256 => yes
+2p crit: 16/256 => yes
+2p damage: 25/39 => 241
+1p future_damage: 19/39 => 235
+1p future_accuracy: 218/256 => yes
+2p future_damage: 10/39 => 226
+2p future_accuracy: 86/256 => yes

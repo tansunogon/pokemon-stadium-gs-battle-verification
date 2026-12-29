@@ -1,0 +1,35 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+カイリキー type=かくとう lv=55 sex=f hp=57 atk=44 def=110 spe=58 s_atk=117 s_def=58 item=きせきのみ moves=まきびし,ナイトヘッド,バトンタッチ,じたばた hidden_power=ひこう/34
+バンギラス type=いわ/あく lv=50 sex=f hp=70 atk=59 def=79 spe=70 s_atk=82 s_def=69 moves=はねる,ミラーコート,くろいまなざし,じこさいせい hidden_power=でんき/46
+ピィ type=ノーマル lv=50 sex=f hp=83 atk=46 def=61 spe=55 s_atk=66 s_def=134 item=きせきのみ moves=のろい,くろいまなざし,カウンター,みらいよち hidden_power=ドラゴン/41
+
+party 2p: 3
+サワムラー type=かくとう lv=50 sex=m hp=80 atk=127 def=74 spe=53 s_atk=103 s_def=119 item=おうごんのみ moves=ほろびのうた,バトンタッチ,みがわり,みちづれ hidden_power=くさ/32
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=105 atk=135 def=116 spe=140 s_atk=48 s_def=67 moves=ナイトヘッド,まきびし,ふきとばし,あさのひざし hidden_power=かくとう/36
+グランブル type=ノーマル lv=50 sex=f hp=140 atk=135 def=134 spe=133 s_atk=66 s_def=78 item=たべのこし moves=でんじは,リフレクター,まもる,じたばた hidden_power=かくとう/36
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 2p=2
+
+turn 3
+choose: 1p=move3 2p=move1
+replace: 1p=2
+
+turn 4
+choose: 1p=move1 2p=move2
+replace: 1p=1 2p=1
+
+turn 5
+choose: 1p=move1 2p=move2
+replace: 1p=3
+
+turn 6
+choose: 1p=move4 2p=move4

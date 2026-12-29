@@ -1,0 +1,45 @@
+format: 1
+# 境目の場面: HP を回復するきのみ・きあいのハチマキ が効く境目
+rule: normal
+
+party 1p: 3
+オニスズメ type=ノーマル/ひこう lv=50 sex=f hp=61 atk=115 def=75 spe=115 s_atk=94 s_def=84 item=きのみジュース moves=れんぞくパンチ,はらだいこ,みだれづき,みがわり hidden_power=ゴースト/36
+ナゾノクサ type=くさ/どく lv=50 sex=m hp=31 atk=72 def=117 spe=105 s_atk=158 s_def=51 item=きせきのみ moves=れんぞくパンチ,やどりぎのタネ,みがわり,まきつく hidden_power=いわ/64
+モココ type=でんき lv=50 sex=m hp=25 atk=71 def=40 spe=110 s_atk=85 s_def=136 item=きせきのみ moves=どくどく,どろぼう,いたみわけ,ナイトヘッド hidden_power=ドラゴン/67
+
+party 2p: 2
+ニューラ type=こおり/あく lv=50 sex=m hp=55 atk=158 def=86 spe=118 s_atk=98 s_def=97 item=きせきのみ moves=やどりぎのタネ,いたみわけ,どくどく,みがわり hidden_power=ひこう/69
+グライガー type=じめん/ひこう lv=50 sex=f hp=36 atk=74 def=58 spe=75 s_atk=74 s_def=90 item=きのみ moves=まきつく,どろぼう,こらえる,れんぞくパンチ hidden_power=あく/42
+
+turn 1
+choose: 1p=move4 2p=switch2
+
+turn 2
+choose: 1p=move3 2p=move2
+1p accuracy: 216/256 => yes
+1p crit: 40/256 => no
+1p damage: 39/39 => 255
+1p multi_hit: 8/8 => 5
+1p crit: 11/256 => yes
+1p damage: 27/39 => 243
+replace: 2p=1
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 190/256 => yes
+1p crit: 16/256 => yes
+1p damage: 34/39 => 250
+1p multi_hit: 1/8 => 2
+1p crit: 62/256 => no
+1p damage: 9/39 => 225
+
+turn 4
+choose: 1p=move4 2p=move1
+2p accuracy: 80/256 => yes
+
+turn 5
+choose: 1p=move1 2p=move1
+2p accuracy: 208/256 => yes
+1p accuracy: 87/256 => yes
+1p crit: 18/256 => no
+1p damage: 28/39 => 244

@@ -1,0 +1,38 @@
+format: 1
+# 境目の場面: ほろびのうた で両方が倒れ、代わりのポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+ゴース type=どく/ゴースト lv=50 sex=m hp=16 atk=132 def=99 spe=69 s_atk=113 s_def=46 item=たべのこし moves=ほろびのうた,バトンタッチ,みがわり,ゆびをふる hidden_power=どく/70
+ハネッコ type=くさ/ひこう lv=10 sex=f hp=156 atk=120 def=75 spe=174 s_atk=53 s_def=127 moves=ちきゅうなげ,まきびし,すなあらし,あやしいひかり happiness=10 hidden_power=でんき/48
+テッポウオ type=みず lv=50 sex=f hp=189 atk=111 def=69 spe=128 s_atk=85 s_def=118 item=きせきのみ moves=ほろびのうた,だましうち,でんこうせっか,なみのり hidden_power=みず/39
+サイホーン type=じめん/いわ lv=50 sex=m hp=175 atk=102 def=108 spe=104 s_atk=102 s_def=103 item=たべのこし moves=ギガドレイン,じたばた,おいうち,でんこうせっか hidden_power=かくとう/68
+
+party 2p: 3
+ヤドキング type=みず/エスパー lv=14 sex=m hp=11 atk=133 def=119 spe=156 s_atk=70 s_def=73 moves=まきびし,ナイトヘッド,バトンタッチ,あさのひざし hidden_power=むし/66
+ガルーラ type=ノーマル lv=50 sex=f hp=191 atk=70 def=46 spe=131 s_atk=51 s_def=53 moves=はねる,まもる,カウンター,どくどく hidden_power=ゴースト/37
+キュウコン type=ほのお lv=50 sex=f hp=160 atk=115 def=103 spe=106 s_atk=87 s_def=101 moves=ほろびのうた,いやしのすず,まきびし,やどりぎのタネ hidden_power=はがね/32
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 4
+choose: 1p=move2 2p=move1
+replace: 1p=1 2p=1
+replace: 1p=4 2p=3
+
+turn 5
+choose: 1p=switch3 2p=move2
+
+turn 6
+choose: 1p=move2 2p=move2
+1p crit: 18/256 => no
+1p damage: 33/39 => 249

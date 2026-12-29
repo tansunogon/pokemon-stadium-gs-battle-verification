@@ -1,0 +1,55 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 4
+ヒマナッツ type=くさ lv=5 sex=m hp=38 atk=65 def=60 spe=110 s_atk=154 s_def=44 item=たべのこし moves=どくどく,はねる,ねむりごな,まきびし hidden_power=ドラゴン/64
+スリーパー type=エスパー lv=5 sex=m hp=18 atk=153 def=145 spe=100 s_atk=133 s_def=99 moves=やどりぎのタネ,じこさいせい,すなあらし,あさのひざし hidden_power=むし/61
+スピアー type=どく/むし lv=5 sex=f hp=37 atk=145 def=146 spe=154 s_atk=130 s_def=139 item=たべのこし moves=どくのこな,ねむりごな,ほのおのうず,やどりぎのタネ happiness=41 hidden_power=いわ/42
+ライコウ type=でんき lv=5 sex=none hp=13 atk=58 def=112 spe=130 s_atk=65 s_def=52 item=たべのこし moves=にほんばれ,ほのおのうず,あさのひざし,やどりぎのタネ hidden_power=むし/62
+
+party 2p: 3
+サンダース type=でんき lv=50 sex=m hp=13 atk=96 def=117 spe=63 s_atk=53 s_def=61 item=たべのこし moves=どくどく,まきびし,はらだいこ,ほのおのうず hidden_power=ゴースト/60
+エビワラー type=かくとう lv=5 sex=m hp=16 atk=116 def=146 spe=100 s_atk=46 s_def=105 item=たべのこし moves=ねむりごな,はらだいこ,はねる,すなあらし happiness=182 hidden_power=みず/68
+ピジョン type=ノーマル/ひこう lv=5 sex=m hp=26 atk=156 def=77 spe=117 s_atk=69 s_def=102 moves=はらだいこ,どくのこな,やどりぎのタネ,いたみわけ hidden_power=エスパー/62
+
+turn 1
+choose: 1p=move4 2p=move4
+2p accuracy: 156/256 => yes
+2p crit: 131/256 => no
+2p damage: 14/39 => 230
+2p trap_turns: 1/4 => 3
+
+turn 2
+choose: 1p=move2 2p=move4
+2p accuracy: 167/256 => yes
+2p crit: 10/256 => yes
+2p damage: 13/39 => 229
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=move2
+1p accuracy: 16/256 => yes
+
+turn 4
+choose: 1p=move1 2p=switch2
+1p accuracy: 18/256 => yes
+
+turn 5
+choose: 1p=switch3 2p=move3
+
+turn 6
+choose: 1p=move3 2p=move4
+1p accuracy: 77/256 => yes
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
+1p trap_turns: 1/4 => 3
+
+turn 7
+choose: 1p=move1 2p=move4
+1p accuracy: 122/256 => yes
+replace: 2p=1
+
+turn 8
+choose: 1p=move1 2p=move3
+1p accuracy: 92/256 => yes

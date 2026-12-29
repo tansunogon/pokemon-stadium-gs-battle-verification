@@ -1,0 +1,79 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+ブースター type=ほのお lv=1 sex=m hp=473 atk=996 def=995 spe=995 s_atk=98 s_def=2 item=やわらかいすな moves=なみのり,かみなり,プレゼント,ソーラービーム hidden_power=ほのお/59
+トランセル type=むし lv=50 sex=f hp=416 atk=125 def=2 spe=2 s_atk=993 s_def=990 item=かたいいし moves=だいもんじ,プレゼント,なみのり,ソーラービーム hidden_power=どく/37
+
+party 2p: 2
+エレキッド type=でんき lv=50 sex=m hp=834 atk=20 def=2 spe=648 s_atk=3 s_def=994 moves=ひかりのかべ,サイコウェーブ,はかいこうせん,トリプルキック hidden_power=でんき/36
+アリゲイツ type=みず lv=50 sex=m hp=362 atk=1 def=991 spe=460 s_atk=448 s_def=3 item=りゅうのウロコ moves=なみのり,リフレクター,ソーラービーム,きしかいせい happiness=149 hidden_power=ひこう/65
+
+turn 1
+choose: 1p=switch2 2p=move1
+
+turn 2
+choose: 1p=move4 2p=move4
+2p accuracy: 117/256 => yes
+2p crit: 7/256 => yes
+2p damage: 2/39 => 218
+2p triple_kick: 3/3 => 3
+2p crit: 7/256 => yes
+2p damage: 29/39 => 245
+2p crit: 17/256 => yes
+2p damage: 10/39 => 226
+
+turn 3
+choose: 1p=none 2p=move4
+2p accuracy: 206/256 => yes
+2p crit: 5/256 => yes
+2p damage: 38/39 => 254
+2p triple_kick: 2/3 => 2
+2p crit: 159/256 => no
+2p damage: 1/39 => 217
+1p crit: 8/256 => yes
+1p damage: 39/39 => 255
+
+turn 4
+choose: 1p=move4 2p=move3
+2p crit: 190/256 => no
+2p damage: 4/39 => 220
+2p accuracy: 229/256 => yes
+replace: 1p=1
+
+turn 5
+choose: 1p=move2 2p=none
+1p crit: 1/256 => yes
+1p accuracy: 109/256 => yes
+1p secondary: 77/256 => no
+
+turn 6
+choose: 1p=move3 2p=move4
+1p accuracy: 230/256 => no
+1p crit: 199/256 => no
+1p damage: 30/39 => 246
+2p accuracy: 77/256 => yes
+2p crit: 244/256 => no
+2p damage: 37/39 => 253
+2p triple_kick: 3/3 => 3
+2p crit: 155/256 => no
+2p damage: 31/39 => 247
+2p crit: 1/256 => yes
+2p damage: 27/39 => 243
+
+turn 7
+choose: 1p=move2 2p=move3
+1p crit: 18/256 => no
+1p accuracy: 179/256 => no
+1p secondary: 34/256 => yes
+2p crit: 17/256 => yes
+2p damage: 12/39 => 228
+2p accuracy: 229/256 => yes
+
+turn 8
+choose: 1p=move3 2p=none
+1p accuracy: 229/256 => yes
+1p crit: 29/256 => no
+1p present: 46/256 => 40
+1p damage: 28/39 => 244

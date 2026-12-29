@@ -1,0 +1,58 @@
+format: 1
+# 境目の場面: 最大HPが小さいポケモンの、割合のダメージと回復
+rule: normal
+
+party 1p: 3
+ドククラゲ type=みず/どく lv=5 sex=m hp=38 atk=145 def=77 spe=81 s_atk=151 s_def=75 moves=うずしお,ねむりごな,すなあらし,どくどく hidden_power=じめん/57
+ビードル type=どく/むし lv=5 sex=f hp=23 atk=75 def=61 spe=156 s_atk=152 s_def=64 item=たべのこし moves=ねむりごな,まきつく,あやしいひかり,まきびし hidden_power=みず/32
+カイリュー type=ひこう/ドラゴン lv=5 sex=m hp=12 atk=124 def=81 spe=155 s_atk=49 s_def=115 item=たべのこし moves=にほんばれ,あくむ,みねうち,あやしいひかり hidden_power=いわ/62
+
+party 2p: 2
+ヨーギラス type=じめん/いわ lv=5 sex=f hp=14 atk=95 def=110 spe=48 s_atk=151 s_def=90 moves=みねうち,まきつく,あやしいひかり,はねる hidden_power=いわ/31
+シードラ type=みず lv=5 sex=m hp=20 atk=49 def=132 spe=160 s_atk=158 s_def=98 moves=はらだいこ,すなあらし,うずしお,はねる hidden_power=かくとう/69
+
+turn 1
+choose: 1p=move1 2p=move3
+1p accuracy: 195/256 => no
+1p crit: 18/256 => no
+1p damage: 36/39 => 252
+2p confuse_turns: 3/4 => 4
+
+turn 2
+choose: 1p=move3 2p=move1
+1p confusion: 2/2 => no
+2p crit: 190/256 => no
+2p damage: 32/39 => 248
+
+turn 3
+choose: 1p=move2 2p=move1
+1p confusion: 1/2 => yes
+2p crit: 14/256 => yes
+2p damage: 17/39 => 233
+
+turn 4
+choose: 1p=move4 2p=move3
+1p confusion: 1/2 => yes
+replace: 1p=3
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 17/256 => yes
+1p damage: 7/39 => 223
+2p confuse_turns: 1/4 => 2
+
+turn 6
+choose: 1p=move1 2p=move3
+1p confusion: 1/2 => yes
+
+turn 7
+choose: 1p=move3 2p=move4
+1p crit: 77/256 => no
+1p damage: 27/39 => 243
+
+turn 8
+choose: 1p=move1 2p=move2
+2p accuracy: 90/256 => yes
+2p crit: 198/256 => no
+2p damage: 22/39 => 238
+2p trap_turns: 3/4 => 5

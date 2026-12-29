@@ -1,0 +1,41 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ベトベター type=どく lv=50 sex=f hp=20 atk=97 def=80 spe=143 s_atk=85 s_def=153 moves=はねる,うずしお,みねうち,みらいよち hidden_power=じめん/44
+
+party 2p: 1
+ゼニガメ type=みず lv=50 sex=f hp=46 atk=82 def=75 spe=141 s_atk=73 s_def=153 moves=すなあらし,みらいよち,まきびし,はねる hidden_power=どく/34
+
+turn 1
+choose: 1p=move2 2p=move3
+1p accuracy: 178/256 => yes
+1p crit: 5/256 => yes
+1p damage: 19/39 => 235
+1p trap_turns: 3/4 => 5
+
+turn 2
+choose: 1p=move2 2p=move2
+1p accuracy: 219/256 => no
+1p crit: 169/256 => no
+1p damage: 24/39 => 240
+
+turn 3
+choose: 1p=move3 2p=move4
+1p crit: 171/256 => no
+1p damage: 24/39 => 240
+
+turn 4
+choose: 1p=move2 2p=move1
+1p accuracy: 170/256 => yes
+1p crit: 17/256 => yes
+1p damage: 38/39 => 254
+2p future_damage: 26/39 => 242
+2p future_accuracy: 229/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move1
+1p accuracy: 178/256 => yes
+1p crit: 152/256 => no
+1p damage: 25/39 => 241

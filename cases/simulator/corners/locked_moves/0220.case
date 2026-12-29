@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 3
+クヌギダマ type=むし lv=50 sex=f hp=329 atk=45 def=148 spe=156 s_atk=57 s_def=96 moves=そらをとぶ,はかいこうせん,しんぴのまもり,まもる happiness=202 hidden_power=みず/45
+チコリータ type=くさ lv=50 sex=m hp=229 atk=136 def=54 spe=85 s_atk=151 s_def=123 moves=ころがる,ふみつけ,ほえる,かなしばり happiness=160 hidden_power=むし/53
+サニーゴ type=みず/いわ lv=50 sex=f hp=238 atk=122 def=114 spe=105 s_atk=91 s_def=79 item=おうじゃのしるし moves=ほえる,ソーラービーム,ふみつけ,しんぴのまもり hidden_power=じめん/32
+
+party 2p: 3
+ドガース type=どく lv=50 sex=m hp=346 atk=114 def=44 spe=153 s_atk=135 s_def=64 item=きせきのみ moves=はなびらのまい,でんじは,ねむりごな,げきりん hidden_power=むし/62
+ウインディ type=ほのお lv=50 sex=m hp=221 atk=70 def=136 spe=138 s_atk=118 s_def=51 moves=ころがる,ねむりごな,アンコール,ほえる hidden_power=みず/49
+コクーン type=どく/むし lv=50 sex=m hp=327 atk=144 def=143 spe=73 s_atk=141 s_def=89 item=おうじゃのしるし moves=あなをほる,ころがる,ほえる,でんじは happiness=138 hidden_power=むし/54
+
+turn 1
+choose: 1p=move2 2p=switch2
+1p crit: 159/256 => no
+1p damage: 31/39 => 247
+1p accuracy: 222/256 => yes
+
+turn 2
+choose: 1p=none 2p=move4
+2p force_switch: 2
+
+turn 3
+choose: 1p=move2 2p=switch1
+1p crit: 3/256 => yes
+1p damage: 28/39 => 244
+1p secondary: 205/256 => no
+
+turn 4
+choose: 1p=move1 2p=move3
+2p accuracy: 172/256 => yes
+2p sleep: 3/19 => 2
+
+turn 5
+choose: 1p=move2 2p=move2
+
+turn 6
+choose: 1p=move1 2p=move1
+2p rampage_turns: 1/2 => 2
+2p crit: 18/256 => no
+2p damage: 11/39 => 227
+1p crit: 18/256 => no
+1p accuracy: 196/256 => yes
+1p damage: 37/39 => 253
+
+turn 7
+choose: 1p=none 2p=none
+2p rampage_confuse: 1/2 => 2
+2p crit: 248/256 => no
+2p damage: 6/39 => 222
+1p crit: 18/256 => no
+1p accuracy: 230/256 => no
+
+turn 8
+choose: 1p=move1 2p=move4
+2p rampage_turns: 2/2 => 3
+2p crit: 2/256 => yes
+2p damage: 31/39 => 247
+1p crit: 111/256 => no
+1p accuracy: 230/256 => no

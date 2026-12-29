@@ -1,0 +1,59 @@
+format: 1
+# 境目の場面: カウンター・ミラーコート・がまん の返すダメージ
+rule: normal
+
+party 1p: 3
+ニョロボン type=みず/かくとう lv=50 sex=f hp=123 atk=67 def=88 spe=51 s_atk=74 s_def=118 item=ひかりのこな moves=のろい,なみのり,カウンター,がまん hidden_power=みず/42
+ガラガラ type=じめん lv=50 sex=f hp=225 atk=43 def=153 spe=118 s_atk=146 s_def=77 item=ひかりのこな moves=ちきゅうなげ,がまん,まもる,みらいよち hidden_power=じめん/36
+ヒメグマ type=ノーマル lv=50 sex=f hp=191 atk=144 def=103 spe=144 s_atk=140 s_def=137 item=きあいのハチマキ moves=がまん,みがわり,なみのり,じしん happiness=11 hidden_power=みず/40
+
+party 2p: 3
+ハネッコ type=くさ/ひこう lv=50 sex=f hp=119 atk=52 def=155 spe=145 s_atk=79 s_def=130 moves=こらえる,じしん,いかり,めざめるパワー happiness=193 hidden_power=くさ/44
+ポッポ type=ノーマル/ひこう lv=50 sex=f hp=201 atk=55 def=130 spe=83 s_atk=139 s_def=160 item=ひかりのこな moves=みらいよち,めざめるパワー,いかり,ちきゅうなげ happiness=149 hidden_power=みず/41
+ハリーセン type=みず/どく lv=50 sex=f hp=186 atk=94 def=42 spe=121 s_atk=129 s_def=138 moves=ふくろだたき,みらいよち,みがわり,こらえる happiness=30 hidden_power=エスパー/37
+
+turn 1
+choose: 1p=move4 2p=move1
+2p protect: 53/255 => yes
+1p bide_turns: 2/2 => 4
+
+turn 2
+choose: 1p=move1 2p=move4
+2p crit: 7/256 => yes
+2p damage: 15/39 => 231
+2p accuracy: 128/256 => yes
+
+turn 3
+choose: 1p=move3 2p=move4
+2p crit: 168/256 => no
+2p damage: 10/39 => 226
+2p accuracy: 10/256 => yes
+
+turn 4
+choose: 1p=move2 2p=move4
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+2p accuracy: 234/256 => yes
+replace: 1p=2
+
+turn 5
+choose: 1p=move2 2p=move2
+2p crit: 77/256 => no
+2p damage: 25/39 => 241
+2p accuracy: 159/256 => yes
+2p secondary: 12/256 => no
+1p bide_turns: 1/2 => 3
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 52/256 => no
+2p accuracy: 161/256 => yes
+2p damage: 36/39 => 252
+
+turn 7
+choose: 1p=move3 2p=move1
+2p protect: 102/255 => yes
+
+turn 8
+choose: 1p=move4 2p=move1
+2p protect: 120/255 => yes

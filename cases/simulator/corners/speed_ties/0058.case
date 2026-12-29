@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: すばやさが同じときと、せんせいのツメ・優先度・まひ
+rule: normal
+
+party 1p: 3
+ゴルバット type=どく/ひこう lv=50 sex=m hp=117 atk=61 def=49 spe=88 s_atk=155 s_def=66 item=せんせいのツメ moves=しんそく,こわいかお,こうそくいどう,ミラーコート happiness=177 hidden_power=どく/59
+ニョロボン type=みず/かくとう lv=50 sex=m hp=204 atk=63 def=105 spe=94 s_atk=136 s_def=119 item=せんせいのツメ moves=まもる,でんじは,おいうち,しんそく hidden_power=はがね/65
+ヌオー type=みず/じめん lv=50 sex=m hp=282 atk=71 def=82 spe=123 s_atk=45 s_def=100 item=せんせいのツメ moves=でんじは,こわいかお,おいうち,みちづれ hidden_power=エスパー/56
+
+party 2p: 3
+ツボツボ type=むし/いわ lv=50 sex=f hp=104 atk=113 def=150 spe=123 s_atk=85 s_def=61 moves=ほえる,あてみなげ,でんこうせっか,たいあたり hidden_power=じめん/46
+ウリムー type=こおり/じめん lv=50 sex=m hp=285 atk=155 def=102 spe=47 s_atk=60 s_def=79 item=せんせいのツメ moves=ほえる,あてみなげ,しんそく,ミラーコート hidden_power=くさ/59
+トゲピー type=ノーマル lv=50 sex=m hp=242 atk=125 def=70 spe=110 s_atk=114 s_def=104 moves=みちづれ,こわいかお,こうそくいどう,こらえる hidden_power=ゴースト/56
+
+turn 1
+choose: 1p=move1 2p=switch2
+1p crit: 18/256 => no
+1p damage: 30/39 => 246
+
+turn 2
+choose: 1p=move4 2p=move2
+both claw_order: 1/2 => 1p
+1p quick_claw: 44/256 => yes
+2p crit: 13/256 => yes
+2p damage: 12/39 => 228
+
+turn 3
+choose: 1p=move1 2p=move3
+both claw_order: 1/2 => 1p
+1p quick_claw: 61/256 => no
+2p quick_claw: 60/256 => yes
+2p crit: 93/256 => no
+2p damage: 18/39 => 234
+replace: 1p=3
+
+turn 4
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p damage: 31/39 => 247
+
+turn 5
+choose: 1p=switch2 2p=move2
+2p crit: 68/256 => no
+2p damage: 8/39 => 224
+
+turn 6
+choose: 1p=switch3 2p=move3
+2p crit: 72/256 => no
+2p damage: 25/39 => 241
+
+turn 7
+choose: 1p=move3 2p=move3
+2p crit: 17/256 => yes
+2p damage: 29/39 => 245
+replace: 1p=2
+
+turn 8
+choose: 1p=move3 2p=move2
+1p crit: 18/256 => no
+1p damage: 13/39 => 229
+2p crit: 6/256 => yes
+2p damage: 24/39 => 240

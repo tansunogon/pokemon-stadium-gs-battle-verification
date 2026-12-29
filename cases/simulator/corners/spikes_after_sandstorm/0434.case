@@ -1,0 +1,30 @@
+format: 1
+# 境目の場面: すなあらし のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+メリープ type=でんき lv=50 sex=m hp=116 atk=49 def=45 spe=42 s_atk=58 s_def=87 item=せんせいのツメ moves=ちきゅうなげ,みねうち,みがわり,じばく hidden_power=ドラゴン/69
+オタチ type=ノーマル lv=50 sex=f hp=17 atk=65 def=43 spe=136 s_atk=113 s_def=119 moves=ちきゅうなげ,まきびし,はねる happiness=199 hidden_power=くさ/36
+グライガー type=じめん/ひこう lv=50 sex=f hp=191 atk=138 def=108 spe=122 s_atk=127 s_def=64 item=きのみ moves=だましうち,こうそくスピン,まきつく,やどりぎのタネ hidden_power=かくとう/50
+
+party 2p: 2
+アリアドス type=どく/むし lv=100 sex=f hp=51 atk=112 def=63 spe=41 s_atk=94 s_def=129 moves=ちきゅうなげ,でんじは,じこさいせい,なみのり hidden_power=エスパー/48
+イトマル type=どく/むし lv=14 sex=f hp=57 atk=68 def=98 spe=94 s_atk=125 s_def=54 moves=ちきゅうなげ,まきびし,すなあらし,はねる happiness=205 hidden_power=いわ/47
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 46/256 => yes
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+replace: 2p=1

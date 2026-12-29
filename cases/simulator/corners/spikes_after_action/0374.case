@@ -1,0 +1,43 @@
+format: 1
+# 境目の場面: 行動の直後に出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 3
+ケンタロス type=ノーマル lv=16 sex=m hp=25 atk=66 def=76 spe=105 s_atk=60 s_def=90 item=せんせいのツメ moves=ちきゅうなげ,たいあたり,まきびし,こうそくスピン happiness=20 hidden_power=エスパー/54
+アズマオウ type=みず lv=14 sex=f hp=52 atk=90 def=128 spe=135 s_atk=77 s_def=125 moves=ちきゅうなげ,まきびし,でんこうせっか,はねる happiness=0 hidden_power=かくとう/35
+ニドリーナ type=どく lv=50 sex=f hp=115 atk=124 def=135 spe=119 s_atk=114 s_def=76 item=きのみジュース moves=いやしのすず,ねむる,リフレクター,ふくろだたき happiness=189 hidden_power=かくとう/31
+
+party 2p: 4
+オドシシ type=ノーマル lv=22 sex=m hp=17 atk=76 def=126 spe=112 s_atk=102 s_def=132 moves=ちきゅうなげ,じたばた,やどりぎのタネ,どろぼう happiness=66 hidden_power=こおり/70
+コイキング type=みず lv=50 sex=m hp=16 atk=137 def=93 spe=45 s_atk=113 s_def=94 moves=ナイトヘッド,まきびし,でんこうせっか,はねる hidden_power=あく/66
+サンダー type=でんき/ひこう lv=50 sex=none hp=133 atk=41 def=81 spe=40 s_atk=64 s_def=53 item=きあいのハチマキ moves=あさのひざし,おいうち,いたみわけ,ゆびをふる hidden_power=かくとう/39
+マグマッグ type=ほのお lv=50 sex=m hp=122 atk=109 def=58 spe=119 s_atk=94 s_def=62 item=せんせいのツメ moves=ミラーコート,おいうち,カウンター,すなあらし happiness=161 hidden_power=あく/69
+
+turn 1
+choose: 1p=move1 2p=move1
+1p quick_claw: 105/256 => no
+
+turn 2
+choose: 1p=switch2 2p=switch2
+both switch_order: 1/2 => 1p
+
+turn 3
+choose: 1p=move1 2p=move1
+
+turn 4
+choose: 1p=move2 2p=move2
+
+turn 5
+choose: 1p=move3 2p=move3
+1p crit: 256/256 => no
+1p damage: 13/39 => 229
+replace: 2p=1
+replace: 2p=3
+
+turn 6
+choose: 1p=move4 2p=move3
+
+turn 7
+choose: 1p=move3 2p=move3
+1p crit: 3/256 => yes
+1p damage: 34/39 => 250

@@ -1,0 +1,62 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 2
+サナギラス type=じめん/いわ lv=100 sex=m hp=496 atk=1 def=999 spe=3 s_atk=794 s_def=997 item=せんせいのツメ moves=リフレクター,にほんばれ,なみのり,はかいこうせん hidden_power=みず/56
+バクフーン type=ほのお lv=50 sex=m hp=505 atk=994 def=1 spe=990 s_atk=3 s_def=352 moves=たいあたり,めざめるパワー,ころがる,ひかりのかべ hidden_power=エスパー/49
+
+party 2p: 2
+スピアー type=どく/むし lv=50 sex=m hp=604 atk=286 def=1 spe=995 s_atk=998 s_def=2 item=きあいのハチマキ moves=おんがえし,ソーラービーム,トリプルキック,めざめるパワー hidden_power=むし/56
+ビードル type=どく/むし lv=50 sex=m hp=996 atk=992 def=1 spe=999 s_atk=997 s_def=2 item=けむりだま moves=プレゼント,めざめるパワー,にほんばれ,リフレクター hidden_power=でんき/51
+
+turn 1
+choose: 1p=move2 2p=move3
+1p quick_claw: 194/256 => no
+2p accuracy: 141/256 => yes
+2p crit: 16/256 => yes
+2p damage: 2/39 => 218
+2p triple_kick: 2/3 => 2
+2p crit: 2/256 => yes
+2p damage: 7/39 => 223
+
+turn 2
+choose: 1p=move1 2p=move1
+1p quick_claw: 42/256 => yes
+2p crit: 17/256 => yes
+2p damage: 2/39 => 218
+
+turn 3
+choose: 1p=move3 2p=move2
+1p quick_claw: 45/256 => yes
+1p crit: 6/256 => yes
+1p damage: 21/39 => 237
+2p crit: 18/256 => no
+2p damage: 21/39 => 237
+
+turn 4
+choose: 1p=move2 2p=switch2
+
+turn 5
+choose: 1p=move3 2p=move2
+1p quick_claw: 40/256 => yes
+1p crit: 252/256 => no
+1p damage: 36/39 => 252
+2p crit: 127/256 => no
+
+turn 6
+choose: 1p=move3 2p=switch1
+1p crit: 8/256 => yes
+1p damage: 39/39 => 255
+2p focus_band: 24/256 => yes
+
+turn 7
+choose: 1p=move4 2p=switch2
+1p crit: 13/256 => yes
+1p damage: 39/39 => 255
+1p accuracy: 21/256 => yes
+
+turn 8
+choose: 1p=none 2p=move2
+1p quick_claw: 68/256 => no
+2p crit: 191/256 => no

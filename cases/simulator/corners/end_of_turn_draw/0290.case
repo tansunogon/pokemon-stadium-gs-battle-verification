@@ -1,0 +1,21 @@
+format: 1
+# 境目の場面: ターン終了時の処理で引き分けになる場面
+rule: normal
+
+party 1p: 1
+ホウオウ type=ほのお/ひこう lv=50 sex=none hp=28 atk=140 def=91 spe=65 s_atk=140 s_def=62 moves=まきつく,はねる,すなあらし,みねうち hidden_power=ゴースト/61
+
+party 2p: 1
+ニョロボン type=みず/かくとう lv=50 sex=f hp=32 atk=133 def=66 spe=157 s_atk=67 s_def=159 moves=みらいよち,みねうち,すなあらし,はねる happiness=8 hidden_power=むし/39
+
+turn 1
+choose: 1p=move2 2p=move3
+
+turn 2
+choose: 1p=move1 2p=move2
+2p crit: 7/256 => yes
+2p damage: 39/39 => 255
+1p accuracy: 157/256 => yes
+1p crit: 2/256 => yes
+1p damage: 19/39 => 235
+1p trap_turns: 1/4 => 3

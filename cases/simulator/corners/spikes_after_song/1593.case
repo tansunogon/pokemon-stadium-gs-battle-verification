@@ -1,0 +1,42 @@
+format: 1
+# 境目の場面: ほろびのうた のあとに出たポケモンが まきびし で HP 0 になる
+rule: normal
+
+party 1p: 4
+フォレトス type=むし/はがね lv=50 sex=f hp=104 atk=53 def=138 spe=45 s_atk=99 s_def=79 item=たべのこし moves=ほろびのうた,バトンタッチ,なみのり,ミラーコート hidden_power=かくとう/33
+セレビィ type=くさ/エスパー lv=50 sex=none hp=123 atk=112 def=75 spe=59 s_atk=61 s_def=46 moves=はねる,どろぼう,のろい,ギガドレイン happiness=110 hidden_power=かくとう/44
+ブビィ type=ほのお lv=50 sex=m hp=195 atk=89 def=115 spe=140 s_atk=97 s_def=60 moves=きしかいせい,どくどく,がまん,まきつく happiness=63 hidden_power=いわ/61
+セレビィ type=くさ/エスパー lv=50 sex=none hp=158 atk=102 def=52 spe=123 s_atk=70 s_def=117 moves=まきつく,ギガドレイン,だましうち,きしかいせい hidden_power=じめん/66
+
+party 2p: 4
+ヤミカラス type=ひこう/あく lv=100 sex=m hp=94 atk=137 def=106 spe=166 s_atk=87 s_def=93 moves=まきびし,ナイトヘッド,たいあたり,じこさいせい hidden_power=かくとう/59
+フォレトス type=むし/はがね lv=50 sex=f hp=199 atk=121 def=78 spe=128 s_atk=94 s_def=71 item=きせきのみ moves=はねる,こらえる,おいうち,みらいよち hidden_power=ほのお/44
+イシツブテ type=じめん/いわ lv=50 sex=f hp=116 atk=67 def=84 spe=138 s_atk=103 s_def=130 item=きせきのみ moves=ギガドレイン,だいばくはつ,みがわり,でんじは hidden_power=どく/47
+コダック type=みず lv=50 sex=f hp=61 atk=112 def=41 spe=137 s_atk=53 s_def=56 item=たべのこし moves=なみのり,じたばた,こうそくスピン,やどりぎのタネ hidden_power=じめん/43
+
+turn 1
+choose: 1p=move1 2p=move1
+
+turn 2
+choose: 1p=move2 2p=move2
+replace: 1p=2
+
+turn 3
+choose: 1p=move1 2p=switch2
+
+turn 4
+choose: 1p=move1 2p=move1
+replace: 1p=1
+
+turn 5
+choose: 1p=move1 2p=move3
+2p crit: 131/256 => no
+2p damage: 9/39 => 225
+replace: 1p=4
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 58/256 => no
+2p damage: 27/39 => 243
+1p crit: 105/256 => no
+1p damage: 3/39 => 219

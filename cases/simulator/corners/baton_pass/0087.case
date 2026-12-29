@@ -1,0 +1,44 @@
+format: 1
+# 境目の場面: バトンタッチ で引き継ぐもの・引き継がないもの
+rule: normal
+
+party 1p: 3
+エレブー type=でんき lv=50 sex=m hp=140 atk=41 def=156 spe=118 s_atk=46 s_def=108 moves=まるくなる,のろい,みやぶる,バトンタッチ happiness=184 hidden_power=ゴースト/60
+ピチュー type=でんき lv=50 sex=m hp=180 atk=123 def=140 spe=122 s_atk=74 s_def=94 moves=バトンタッチ,つるぎのまい,どくどく,あやしいひかり hidden_power=じめん/52
+スピアー type=どく/むし lv=50 sex=f hp=174 atk=87 def=45 spe=132 s_atk=79 s_def=90 moves=あやしいひかり,こうそくいどう,バトンタッチ,のろい hidden_power=むし/46
+
+party 2p: 3
+プリン type=ノーマル lv=50 sex=f hp=190 atk=147 def=91 spe=61 s_atk=64 s_def=149 moves=こうそくいどう,あくむ,バトンタッチ,みがわり hidden_power=ドラゴン/46
+オドシシ type=ノーマル lv=50 sex=m hp=122 atk=121 def=85 spe=121 s_atk=118 s_def=101 moves=バトンタッチ,ほろびのうた,あやしいひかり,くろいまなざし hidden_power=ゴースト/58
+ワニノコ type=みず lv=50 sex=m hp=161 atk=155 def=136 spe=67 s_atk=53 s_def=147 moves=アンコール,バトンタッチ,きあいだめ,まきびし hidden_power=みず/61
+
+turn 1
+choose: 1p=move2 2p=move4
+
+turn 2
+choose: 1p=move1 2p=move3
+replace: 2p=2
+
+turn 3
+choose: 1p=move2 2p=switch3
+
+turn 4
+choose: 1p=move4 2p=move3
+replace: 1p=2
+
+turn 5
+choose: 1p=move2 2p=switch2
+
+turn 6
+choose: 1p=move3 2p=move1
+replace: 2p=1
+1p accuracy: 134/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move2
+both speed_tie: 1/2 => 1p
+replace: 1p=1
+
+turn 8
+choose: 1p=move1 2p=move3
+replace: 2p=2

@@ -1,0 +1,52 @@
+format: 1
+# 境目の場面: あばれる・ころがる・ためる技・はかいこうせん が途中で止まる場面
+rule: normal
+
+party 1p: 2
+ヤドキング type=みず/エスパー lv=50 sex=f hp=226 atk=82 def=126 spe=68 s_atk=65 s_def=62 moves=ソーラービーム,れんぞくぎり,しんぴのまもり,あばれる happiness=25 hidden_power=かくとう/43
+ヤミカラス type=ひこう/あく lv=50 sex=f hp=249 atk=139 def=150 spe=140 s_atk=62 s_def=105 item=きせきのみ moves=げきりん,ねむりごな,しんぴのまもり,れんぞくぎり hidden_power=エスパー/36
+
+party 2p: 2
+ギャラドス type=みず/ひこう lv=50 sex=f hp=282 atk=95 def=125 spe=148 s_atk=139 s_def=58 moves=そらをとぶ,アンコール,ふみつけ,ねむりごな happiness=56 hidden_power=こおり/45
+ナゾノクサ type=くさ/どく lv=50 sex=f hp=335 atk=48 def=63 spe=122 s_atk=121 s_def=68 moves=ソーラービーム,あやしいひかり,でんじは,あなをほる hidden_power=ひこう/44
+
+turn 1
+choose: 1p=move3 2p=move2
+
+turn 2
+choose: 1p=move3 2p=switch2
+
+turn 3
+choose: 1p=move4 2p=move4
+1p rampage_turns: 2/2 => 3
+1p crit: 18/256 => no
+1p damage: 25/39 => 241
+
+turn 4
+choose: 1p=none 2p=none
+2p crit: 163/256 => no
+2p damage: 39/39 => 255
+1p crit: 146/256 => no
+1p damage: 36/39 => 252
+
+turn 5
+choose: 1p=none 2p=switch1
+1p crit: 10/256 => yes
+1p damage: 21/39 => 237
+
+turn 6
+choose: 1p=move4 2p=move3
+2p crit: 43/256 => no
+2p damage: 17/39 => 233
+2p secondary: 27/256 => yes
+
+turn 7
+choose: 1p=move1 2p=move3
+2p crit: 4/256 => yes
+2p damage: 5/39 => 221
+2p secondary: 219/256 => no
+
+turn 8
+choose: 1p=none 2p=move4
+2p accuracy: 188/256 => yes
+2p sleep: 9/19 => 2

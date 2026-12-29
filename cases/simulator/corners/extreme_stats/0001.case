@@ -1,0 +1,83 @@
+format: 1
+# 境目の場面: 能力値が 1 や 999 のときのダメージと行動順
+rule: normal
+
+party 1p: 3
+フォレトス type=むし/はがね lv=100 sex=m hp=592 atk=991 def=1 spe=990 s_atk=3 s_def=998 item=ぎんのこな moves=なみのり,トリプルキック,ひかりのかべ,プレゼント happiness=149 hidden_power=ひこう/65
+ポニータ type=ほのお lv=1 sex=f hp=831 atk=3 def=996 spe=995 s_atk=968 s_def=995 item=のろいのおふだ moves=はかいこうせん,ひかりのかべ,めざめるパワー,リフレクター happiness=253 hidden_power=ドラゴン/46
+トサキント type=みず lv=1 sex=f hp=343 atk=2 def=999 spe=990 s_atk=967 s_def=803 item=おうじゃのしるし moves=ソーラービーム,かみなり,たいあたり,じばく happiness=14 hidden_power=みず/33
+
+party 2p: 3
+ピクシー type=ノーマル lv=1 sex=f hp=874 atk=1 def=998 spe=964 s_atk=716 s_def=3 item=どくバリ moves=れんぞくぎり,トリプルキック,だいもんじ,かみなり hidden_power=かくとう/51
+ヒトカゲ type=ほのお lv=50 sex=m hp=890 atk=190 def=990 spe=999 s_atk=3 s_def=1 item=ぎんのこな moves=トリプルキック,リフレクター,れんぞくぎり,きしかいせい happiness=23 hidden_power=でんき/32
+サニーゴ type=みず/いわ lv=1 sex=f hp=576 atk=996 def=916 spe=990 s_atk=247 s_def=2 moves=ひかりのかべ,トリプルキック,れんぞくぎり,やつあたり hidden_power=じめん/39
+
+turn 1
+choose: 1p=move2 2p=move4
+1p accuracy: 229/256 => yes
+1p crit: 36/256 => no
+1p damage: 22/39 => 238
+1p triple_kick: 3/3 => 3
+1p crit: 122/256 => no
+1p damage: 7/39 => 223
+1p crit: 17/256 => yes
+1p damage: 34/39 => 250
+2p crit: 12/256 => yes
+2p accuracy: 179/256 => no
+2p secondary: 37/256 => yes
+
+turn 2
+choose: 1p=move2 2p=move1
+1p accuracy: 230/256 => no
+1p crit: 18/256 => no
+1p damage: 11/39 => 227
+2p crit: 30/256 => no
+2p accuracy: 91/256 => yes
+
+turn 3
+choose: 1p=move2 2p=move4
+1p accuracy: 230/256 => no
+1p crit: 17/256 => yes
+1p damage: 39/39 => 255
+2p crit: 1/256 => yes
+2p accuracy: 11/256 => yes
+2p secondary: 76/256 => yes
+2p damage: 8/39 => 224
+
+turn 4
+choose: 1p=move1 2p=move3
+2p crit: 17/256 => yes
+2p damage: 13/39 => 229
+2p accuracy: 216/256 => yes
+2p secondary: 21/256 => yes
+1p paralysis: 62/256 => yes
+
+turn 5
+choose: 1p=move2 2p=move4
+2p crit: 63/256 => no
+2p accuracy: 254/256 => no
+2p secondary: 57/256 => yes
+1p paralysis: 16/256 => yes
+
+turn 6
+choose: 1p=move3 2p=move3
+2p crit: 16/256 => yes
+2p damage: 1/39 => 217
+2p accuracy: 113/256 => yes
+2p secondary: 12/256 => yes
+1p paralysis: 64/256 => no
+
+turn 7
+choose: 1p=move1 2p=switch3
+1p paralysis: 19/256 => yes
+
+turn 8
+choose: 1p=move4 2p=move3
+2p crit: 17/256 => yes
+2p accuracy: 141/256 => yes
+2p damage: 36/39 => 252
+1p paralysis: 213/256 => no
+1p accuracy: 198/256 => yes
+1p crit: 250/256 => no
+1p present: 173/256 => 80
+1p damage: 28/39 => 244
